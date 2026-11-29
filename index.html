@@ -1,165 +1,27 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>豊中市立 第十七中学校 ｜ 英語</title>
-<style>
-  :root{
-    /* ベース：さわやかな水色 */
-    --bg:#E9F4F9; --card:#FFFFFF; --ink:#1E3B49; --sub:#5C7682;
-    --line:#D3E6EE; --cream:#FFFFFF;
-    --brand:#2E8FC0; --brand-d:#1F6FA8; --gold:#F4C84A;
-
-    /* メニューのアクセント（水色系で統一） */
-    --aqua:#16A6A0;  --aqua-bg:#DCF1F0;   /* 英単語：アクアグリーン */
-    --ocean:#2E80C2; --ocean-bg:#DCEBF7;  /* 文法：オーシャンブルー */
-    --sky:#2BB0D6;   --sky-bg:#D9F0F8;    /* 夏休み：スカイシアン */
-
-    --shadow:0 4px 16px rgba(30,59,73,.10), 0 1px 3px rgba(30,59,73,.05);
-  }
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html,body{margin:0}
-  body{
-    font-family:"UDデジタル教科書体 NK-R","UD Digi Kyokasho NK-R",
-      -apple-system,"Hiragino Sans","Yu Gothic",sans-serif;
-    background:var(--bg); color:var(--ink); line-height:1.5;
-    display:flex; flex-direction:column; align-items:center; padding:18px;
-  }
-  .wrap{width:100%; max-width:640px}
-
-  /* ===== HERO（さわやかな水色グラデーション）===== */
-  .hero{
-    position:relative; overflow:hidden; border-radius:26px;
-    background:linear-gradient(150deg,#56C2E6 0%,#37A1D2 48%,#2480BA 100%);
-    color:#FFFFFF; padding:40px 30px 34px; box-shadow:var(--shadow);
-  }
-  .hero .watermark{
-    position:absolute; right:-26px; bottom:-46px; font-size:15rem; font-weight:900;
-    line-height:1; color:rgba(255,255,255,.12); letter-spacing:-.04em; pointer-events:none;
-  }
-  .crest{display:flex; align-items:center; gap:14px; margin-bottom:22px}
-  .crest .badge{
-    width:64px; height:64px; flex:0 0 auto; border-radius:50%;
-    background:var(--cream); color:var(--brand-d);
-    display:flex; align-items:center; justify-content:center;
-    font-weight:900; font-size:1.7rem; letter-spacing:-.04em;
-    box-shadow:0 0 0 4px rgba(244,200,74,.55);
-  }
-  .crest .pref{font-size:.86rem; opacity:.92; letter-spacing:.18em; margin-bottom:2px}
-  .crest .eng{font-size:.8rem; opacity:.78; letter-spacing:.32em}
-  .schoolname{
-    font-size:clamp(2.1rem,9vw,3.2rem); font-weight:900; letter-spacing:.02em;
-    line-height:1.1; margin:0 0 4px; text-shadow:0 2px 10px rgba(15,50,70,.30);
-  }
-  .dept{
-    display:inline-block; font-size:.82rem; letter-spacing:.28em; font-weight:700;
-    color:#1F6FA8; background:var(--gold); padding:4px 14px; border-radius:99px;
-    margin-bottom:24px;
-  }
-  .message .lead{
-    font-size:clamp(1.35rem,5.6vw,1.85rem); font-weight:800; line-height:1.4;
-    margin:0 0 10px; text-shadow:0 2px 10px rgba(15,50,70,.30);
-  }
-  .message .lead .hl{color:#FFE08A}
-  .message .desc{
-    font-size:.95rem; opacity:.95; margin:0; line-height:1.7;
-    text-shadow:0 1px 6px rgba(15,50,70,.26);
-  }
-
-  /* ===== MENU ===== */
-  .secttl{
-    display:flex; align-items:center; gap:12px; margin:30px 4px 14px;
-    font-weight:800; font-size:1.05rem; color:var(--brand-d);
-  }
-  .secttl::after{content:""; flex:1; height:2px; background:var(--line); border-radius:2px}
-  .menu{display:flex; flex-direction:column; gap:15px}
-  a.card{
-    display:flex; align-items:center; gap:16px; text-decoration:none;
-    background:var(--card); border:1px solid var(--line);
-    border-left:6px solid var(--ac, var(--line)); border-radius:20px;
-    box-shadow:var(--shadow); padding:22px 24px; color:var(--ink);
-    transition:transform .06s, box-shadow .15s;
-  }
-  a.card:active{transform:scale(.99)}
-  a.card:hover{box-shadow:0 8px 22px rgba(30,59,73,.14)}
-  .icon{flex:0 0 auto; width:56px; height:56px; border-radius:16px;
-    background:var(--ac-bg,#E3EEF3); color:var(--ac,#5C7682);
-    display:flex; align-items:center; justify-content:center;
-    font-size:1.6rem; font-weight:900}
-  .txt{flex:1}
-  .txt .t{font-size:1.16rem; font-weight:800; margin-bottom:3px}
-  .txt .d{font-size:.85rem; color:var(--sub)}
-  .arrow{flex:0 0 auto; color:var(--ac,var(--brand)); font-size:1.4rem; font-weight:800}
-
-  /* 各メニューの水色系カラー */
-  .card.aqua{--ac:var(--aqua);   --ac-bg:var(--aqua-bg)}
-  .card.ocean{--ac:var(--ocean); --ac-bg:var(--ocean-bg)}
-  .card.sky{--ac:var(--sky);     --ac-bg:var(--sky-bg)}
-
-  footer{margin:30px 0 6px; text-align:center; color:var(--sub); font-size:.82rem; line-height:1.8}
-  footer .motto{color:var(--brand-d); font-weight:700; font-size:.92rem}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="単語トラベル">
+<meta name="theme-color" content="#1f4e78">
+<link rel="apple-touch-icon" href="img/ui/ui_coin.webp">
+<title>単語トラベル</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="wrap">
-
-  <!-- HERO -->
-  <header class="hero">
-    <div class="watermark">17</div>
-    <div class="crest">
-      <div class="badge">17</div>
-      <div>
-        <div class="pref">豊中市立</div>
-        <div class="eng">TOYONAKA 17th J.H.S.</div>
-      </div>
-    </div>
-
-    <h1 class="schoolname">第十七中学校</h1>
-    <span class="dept">英語科　ENGLISH</span>
-
-    <div class="message">
-      <p class="lead">行動するから、<span class="hl">やる気</span>がわく。</p>
-      <p class="desc">ひとタップずつ、今日の小さな一歩を。<br>その積み重ねが、すらすら話せる英語力になる。</p>
-    </div>
-  </header>
-
-  <!-- MENU -->
-  <div class="secttl">学習メニュー</div>
-  <div class="menu">
-    <a class="card aqua" href="index2.html">
-      <span class="icon">A</span>
-      <span class="txt">
-        <span class="t">がんばれ英単語テスト</span>
-        <span class="d">単語をくり返し覚えて、土台をつくる</span>
-      </span>
-      <span class="arrow">→</span>
-    </a>
-
-    <a class="card ocean" href="index3.html">
-      <span class="icon">ク</span>
-      <span class="txt">
-        <span class="t">英語クエスト（テストまでに基礎をかためる冒険の旅）</span>
-        <span class="d">二択問題で２学期の文法を確かめ、自信をつけよう</span>
-      </span>
-      <span class="arrow">→</span>
-    </a>
-
-    <a class="card sky" href="natsushuku.html">
-      <span class="icon">夏</span>
-      <span class="txt">
-        <span class="t">夏休みの宿題</span>
-        <span class="d">休みの間も、コツコツ前へ進もう</span>
-      </span>
-      <span class="arrow">→</span>
-    </a>
-  </div>
-
-  <footer>
-    <div class="motto">やる気に満ちあふれた生徒へ</div>
-    豊中市立 第十七中学校　英語科
-  </footer>
-
-</div>
+<div id="app"></div>
+<div id="fx"></div>
+<script src="js/config.js"></script>
+<script src="js/qrcode.js"></script>
+<script src="js/core.js"></script>
+<script src="missions/missions.js"></script>
+<script src="js/app.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/games.js"></script>
+<script src="js/play.js"></script>
+<script src="js/manga.js"></script>
 </body>
 </html>
