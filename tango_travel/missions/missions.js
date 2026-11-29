@@ -7,6 +7,6 @@
    単語トラベルのポイント通帳にポイントが入ります。
    ========================================================= */
 window.TT_MISSIONS = [
-  {id: "fuyu2026", title: "冬休みミッション", icon: "⛄", url: "missions/fuyu2026/index.html", from: "2026-12-01", to: "2027-01-31", grades: [1]}
+  {id: "fuyu2026", title: "冬休みミッション", icon: "⛄", url: "missions/fuyu2026/index.html", from: "2026-11-29", to: "2027-01-20", grades: [1]}
   // 例：{id: "natsu2027", title: "夏休みミッション", icon: "🌻", url: "missions/natsu2027/index.html", from: "2027-07-15", to: "2027-08-31"},
 ];
