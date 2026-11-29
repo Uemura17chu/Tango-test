@@ -246,8 +246,7 @@ function showHome(first) {
     ${ms.map((m, i) => `<button class="btn green" data-m="${i}">${esc(m.icon || "⭐")} ${esc(m.title)}</button>`).join("")}
     <button class="btn" id="rec">▶ おすすめ練習（${esc(rec.short)}）</button>
     <div class="grid">
-      <button class="tile" id="prac"><span class="ic">📚</span>練習する<small>Program・カテゴリ</small></button>
-      <button class="tile" id="game"><span class="ic">🎮</span>ゲーム<small>1回 ${TT.C.GAME_COST}ポイント</small></button>
+      <button class="tile" id="prac"><span class="ic">📚</span>練習する<small>Program・カテゴリ・単語ゲーム</small></button>
       <button class="tile" id="card"><span class="ic">💳</span>会員カード</button>
       <button class="tile" id="map"><span class="ic">🗺️</span>旅の地図<small>${s.city} / 217都市</small></button>
       <button class="tile" id="alb"><span class="ic">📸</span>旅のアルバム</button>
@@ -255,10 +254,11 @@ function showHome(first) {
       <button class="tile" id="fun"><span class="ic">🍽️</span>旅先のお楽しみ<small>レストラン・映画館・本屋</small></button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
+    <button class="playbtn" id="play"><span class="ic">🎡</span><span>あそびば<small>ためたポイントで遊ぶ、ごほうびゲーム（1回 ${TT.C.GAME_COST} ポイント）</small></span></button>
     <div class="hint center" style="margin-top:16px">${esc(TT.C.SCHOOL_NAME || "")}　${esc(numLabel())}</div>`);
   $("rec").onclick = () => Practice.startRecommend();
   $("prac").onclick = () => Practice.menu();
-  $("game").onclick = () => Practice.menu("game");
+  $("play").onclick = () => Play.menu();
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
   $("book").onclick = showBook; $("rep").onclick = showReport; $("fun").onclick = showFun;
   if (basicTop) $("basic").onclick = () => Practice.basicMenu(true);
@@ -329,7 +329,7 @@ function showBook() {
 function showFun() {
   show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">旅先のお楽しみ</div></div>
     <div class="grid">${[["🍽️", "レストラン"], ["🎬", "映画館"], ["📚", "本屋"], ["🧳", "より道の旅"]].map(x => `<div class="tile off"><span class="ic">${x[0]}</span>${x[1]}<small>準備中</small></div>`).join("")}</div>
-    <div class="hint" style="margin-top:12px">ポイントを使って楽しめる場所を、これから増やしていきます。今はゲーム（1回${TT.C.GAME_COST}ポイント）で使えます。</div>`);
+    <div class="hint" style="margin-top:12px">ポイントを使って楽しめる場所を、これから増やしていきます。今は「あそびば」（1回${TT.C.GAME_COST}ポイント）で使えます。</div>`);
 }
 
 /* ---------- 旅のアルバム（音楽に合わせて自動でスライド） ---------- */

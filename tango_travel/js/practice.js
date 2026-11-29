@@ -77,7 +77,7 @@ const Practice = (() => {
     } else {
       return basicMenu(false, kind);
     }
-    show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">${kind === "game" ? "ゲーム：単語を選ぶ" : "練習する"}</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
+    show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">練習する</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
       <div>${T("prog", "📘 Program")}${T("cat", "🗂 カテゴリ")}${T("basic", "🎒 基本の単語チャレンジ")}</div>${body}`);
     bindMenu(kind);
   }
@@ -124,7 +124,7 @@ const Practice = (() => {
     show(`<div class="bar"><button class="back" id="bk">← もどる</button><div class="t">${esc(setName(set))}</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
       <div class="hint">${ws.length} 語のうち ${TT.masteredCount(ws)} 語を覚えた（ちがう日に2回以上正解・聞いて正解・つづりで正解）</div>
       ${kind === "game" ? "" : `<div class="area">練習（ポイントがたまる）</div><div class="grid">${MODES.map(M).join("")}</div>`}
-      <div class="area">ゲーム（1回 ${cost} ポイント）</div><div class="grid">${GAMES.map(M).join("")}</div>
+      <div class="area">単語ゲームで練習（ポイントがたまる）</div><div class="grid">${GAMES.map(M).join("")}</div>
       ${kind === "game" ? "" : `<button class="btn gray" id="list">単語の一覧を見る</button>`}`);
     $("bk").onclick = () => set.t === "basic" ? basicMenu(!!set.first, kind) : menu(kind);
     if ($("list")) $("list").onclick = () => wordList(set, kind);
@@ -132,7 +132,6 @@ const Practice = (() => {
       const id = b.dataset.m; const mo = MODES.find(m => m.id === id);
       if (mo) { const pool = mo.spell ? sp : ws; const pick = pickWords(pool, SESSION); return run(set, pick.map(w => ({w, m: id})), mo.name); }
       const g = GAMES.find(x => x.id === id);
-      if (!TT.spend(cost, "ゲーム：" + g.name)) { pop("ポイントが足りません", "#e04f4f"); return; }
       Games.start(id, g.spell ? sp : ws, set, () => modes(set, kind));
     });
   }

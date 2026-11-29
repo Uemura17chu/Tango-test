@@ -54,7 +54,7 @@
       v: 1, created: today(), entryYear: 0, nums: {}, avatar: null,
       words: {}, stat: {}, days: {}, points: 0, pend: 0, book: [],
       city: 1, step: 0, stamps: [], rank: "", rankSince: "", serial: {},
-      missions: {}, sound: false, lastSet: null, fixUsed: [], wiped: ""
+      missions: {}, sound: false, lastSet: null, fixUsed: [], wiped: "", hi: {}
     };
   }
   let S = null;
