@@ -16,7 +16,7 @@ window.TT_CONFIG = {
   STEPS_PER_CITY: 40,
 
   // コインで使うもの（ごほうびゲームなど）1回に使うポイント。練習の中の単語ゲームはポイントを使わない
-  GAME_COST: 10,
+  GAME_COST: 100,
 
   // はじめて登録したときのポイント
   WELCOME_POINTS: 30,
