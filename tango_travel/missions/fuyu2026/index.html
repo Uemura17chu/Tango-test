@@ -12623,6 +12623,8 @@ function startPre() {
 }
 /* ---------- 登録 ---------- */
 function showRegister() {
+  // 単語トラベルに出席番号と名前があれば、入れずにそのまま始める
+  try { if (window.TT && TT.curNum() && TT.name()) { st = blank(); st.num = TT.curNum(); st.nm = TT.name(); save(); return showTestIntro("pre"); } } catch (e) {}
   show(`<div style="position:fixed;inset:0;z-index:-1;background:url(img/mountain.jpg) center top/cover no-repeat"></div>
   <div class="card" id="regcard" style="background:rgba(255,255,255,.95);padding:14px 16px;margin:clamp(150px,30vh,360px) 0 0;transition:margin-top .25s">
     <div style="text-align:center;font-size:clamp(18px,3.6vw,24px);font-weight:bold;margin-bottom:8px;white-space:nowrap">❄ 冬休み 英語リスニング＆スピーキング</div>
