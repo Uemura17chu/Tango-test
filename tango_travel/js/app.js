@@ -71,11 +71,13 @@ const sndBtn = () => `<button class="iconbtn sndbtn" onclick="SND.toggle()">${SN
 let VOICE = null;
 function pickVoice() {
   const vs = speechSynthesis.getVoices().filter(v => /^en(-|_)/i.test(v.lang));
-  VOICE = vs.find(v => /en-US/i.test(v.lang) && /Samantha|Google US|Aaron|Nicky|Allison/i.test(v.name)) || vs.find(v => /en-US/i.test(v.lang)) || vs[0] || null;
+  VOICE = vs.find(v => /en[-_]US/i.test(v.lang) && /Samantha|Google US|Aaron|Nicky|Allison/i.test(v.name)) || vs.find(v => /en[-_]US/i.test(v.lang)) || vs[0] || null;
 }
 try { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; } catch (e) {}
-function say(text, rate) {
+function say(text, rate, tries) {
   try {
+    // 英語の声がまだ読みこまれていないときは少し待つ（日本語の声で読まれるのを防ぐ）
+    if (!VOICE) { pickVoice(); if (!VOICE && (tries || 0) < 15) return setTimeout(() => say(text, rate, (tries || 0) + 1), 100); }
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(String(text).replace(/~|〜|～/g, "something").replace(/\.\.\./g, "something"));
     u.lang = "en-US"; if (VOICE) u.voice = VOICE; u.rate = rate || .9;
