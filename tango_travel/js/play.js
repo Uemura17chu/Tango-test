@@ -1,5 +1,5 @@
 /* =========================================================
-   単語トラベル あそびば（単語を使わない、ごほうびのゲーム）
+   単語トラベル コインで使えるもの（単語を使わない、ごほうびのゲームなど）
    ポイントを使って遊ぶ。旅は進まない。ハイスコアを記録。
    ========================================================= */
 const Play = (() => {
@@ -25,13 +25,18 @@ const Play = (() => {
   function menu() {
     stop(); SND.play("title");
     const s = TT.get(); const cost = TT.C.GAME_COST || 10;
-    show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">🎡 あそびば</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span>${sndBtn()}</div>
-      <div class="hint">練習でためたポイントで遊べるごほうびゲームです（1回 ${cost} ポイント）。</div>
-      <div class="playgrid">${LIST.map(g => `<button class="pcard" data-p="${g.id}" style="background-image:url(${G}${g.bg}.webp)">
-        <span class="pt"><b>${g.ic} ${g.name}</b><small>${g.desc}</small><i>ハイスコア ${hi(g.id)}</i></span></button>`).join("")}</div>`);
+    const C = `<span class="cost"><img src="img/ui/ui_coin.webp">${cost}</span>`;
+    const SOON = [["🍽️", "レストラン", "game_hanabi_bg2"], ["🎬", "映画館", "game_rocket_bg6"], ["🧳", "より道の旅", "game_race_bg"]];
+    show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">コインで使えるもの</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span>${sndBtn()}</div>
+      <div class="hint">右上の <img src="img/ui/ui_coin.webp" style="width:16px;vertical-align:middle">${cost} は、1回に使うポイントです。練習でポイントをためよう。</div>
+      <div class="playgrid">${LIST.map(g => `<button class="pcard" data-p="${g.id}" style="background-image:url(${G}${g.bg}.webp)">${C}
+        <span class="pt"><b>${g.ic} ${g.name}</b><small>${g.desc}</small><i>ハイスコア ${hi(g.id)}</i></span></button>`).join("")}
+        <button class="pcard" id="shop" style="background-image:url(${G}game_spell_bg.webp)">${C}<span class="pt"><b>📚 本屋</b><small>漫画「ケシゴム団をやっつけろ！」（1話ごと）</small><i>1回買えば何回でも読める</i></span></button>
+        ${SOON.map(x => `<div class="pcard soon" style="background-image:url(${G}${x[2]}.webp)"><span class="pt"><b>${x[0]} ${x[1]}</b><small>準備中</small></span></div>`).join("")}</div>`);
+    $("shop").onclick = () => Manga.shop();
     document.querySelectorAll("[data-p]").forEach(b => b.onclick = () => {
       const g = LIST.find(x => x.id === b.dataset.p);
-      if (!TT.spend(cost, "あそびば：" + g.name)) { pop("ポイントが足りません", "#e04f4f"); return; }
+      if (!TT.spend(cost, "ゲーム：" + g.name)) { pop("ポイントが足りません", "#e04f4f"); return; }
       start(g);
     });
   }
@@ -45,8 +50,8 @@ const Play = (() => {
     const best = setHi(g.id, score); SND.fan();
     const o = overlay(`<img src="img/ui/ui_${best ? "trophy" : "star"}.webp" style="width:110px"><div class="h1">${best ? "ハイスコア更新！" : "おしまい！"}</div>
       <div class="big">${score}${unit || ""}</div><div class="hint">ハイスコア ${hi(g.id)}${unit || ""}</div>
-      <button class="btn gold" id="pa">もう一度（${TT.C.GAME_COST || 10}ポイント）</button><button class="btn gray" id="pm">あそびばにもどる</button>`);
-    o.querySelector("#pa").onclick = () => { o.remove(); if (!TT.spend(TT.C.GAME_COST || 10, "あそびば：" + g.name)) { pop("ポイントが足りません", "#e04f4f"); return menu(); } start(g); };
+      <button class="btn gold" id="pa">もう一度（${TT.C.GAME_COST || 10}ポイント）</button><button class="btn gray" id="pm">もどる</button>`);
+    o.querySelector("#pa").onclick = () => { o.remove(); if (!TT.spend(TT.C.GAME_COST || 10, "ゲーム：" + g.name)) { pop("ポイントが足りません", "#e04f4f"); return menu(); } start(g); };
     o.querySelector("#pm").onclick = () => { o.remove(); menu(); };
   }
   const hud = (l, r) => `<div class="hud"><span id="hl">${l}</span><span id="hr">${r}</span></div>`;

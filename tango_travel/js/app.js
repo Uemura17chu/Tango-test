@@ -164,33 +164,37 @@ function showTitle(msg) {
     const s = TT.get();
     if (!s || !s.entryYear) return showRegister();
     if (TT.needNumber()) return showGradeNumber();
+    if (!s.name) return showNameOnce();
     if (!s.avatar) return showAvatar();
     showHome();
   };
 }
 
 /* ---------- 出席番号 ---------- */
-function numberForm(title, sub, onok, needGrade) {
+function numberForm(title, sub, onok, needGrade, askName) {
   show(`<div class="bar"><div class="t">${title}</div>${sndBtn()}</div>
     <div class="card center"><div class="hint">${sub}</div>
       <input class="tinput" id="num" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="例 1415" autocomplete="off">
+      ${askName ? `<div class="hint" style="margin-top:12px">名前（フルネーム）　※宿題ミッションの報告に使います。この端末の中だけに入ります</div><input class="tinput" id="nm" placeholder="豊中 太郎" autocomplete="off" style="font-size:24px">` : ""}
       <div class="msg ng hide" id="err"></div>
       <button class="btn" id="ok">つぎへ</button></div>`);
   $("num").focus();
   $("ok").onclick = () => {
     const r = TT.checkNumber($("num").value, needGrade);
     if (!r.ok) { $("err").textContent = r.msg; $("err").classList.remove("hide"); return; }
-    show(`<div class="card center"><div class="h1">${r.label}</div>
+    const nm = askName ? $("nm").value.trim() : "";
+    if (askName && !nm) { $("err").textContent = "名前を入れてください"; $("err").classList.remove("hide"); return; }
+    show(`<div class="card center"><div class="h1">${r.label}${nm ? "　" + esc(nm) : ""}</div>
       <div class="q" style="font-size:22px;font-weight:800;margin:14px 0">この番号でまちがいない？</div>
       <div class="msg warn">あとから変えられません</div>
       <button class="btn green" id="y">はい、これでOK</button><button class="btn gray" id="n">入れなおす</button></div>`);
-    $("y").onclick = () => onok(r.num); $("n").onclick = () => numberForm(title, sub, onok, needGrade);
+    $("y").onclick = () => onok(r.num, nm); $("n").onclick = () => numberForm(title, sub, onok, needGrade, askName);
   };
 }
 function showRegister() {
-  numberForm("はじめての登録", "出席番号を4けたで入れてください。<br>（学年・組・番号　例：1年4組15番 → 1415）", num => {
-    const r = TT.register(num); if (!r.ok) return showRegister(); showAvatar();
-  });
+  numberForm("はじめての登録", "出席番号を4けたで入れてください。<br>（学年・組・番号　例：1年4組15番 → 1415）", (num, nm) => {
+    const r = TT.register(num); if (!r.ok) return showRegister(); TT.get().name = nm; TT.save(); showAvatar();
+  }, 0, true);
 }
 function showGradeNumber() {
   const g = TT.grade();
@@ -198,6 +202,15 @@ function showGradeNumber() {
     const r = TT.setGradeNumber(num); if (!r.ok) return showGradeNumber();
     const s = TT.get(); s.avatar ? showHome() : showAvatar();
   }, g);
+}
+
+function showNameOnce() {
+  show(`<div class="bar"><div class="t">名前の登録（1回だけ）</div></div>
+    <div class="card center"><div class="hint">宿題ミッションの報告に使います。この端末の中だけに入り、1回入れたら次からは聞きません。</div>
+    <input class="tinput" id="nm" placeholder="豊中 太郎" autocomplete="off" style="font-size:24px">
+    <div class="msg ng hide" id="err"></div><button class="btn" id="ok">OK</button></div>`);
+  $("ok").onclick = () => { const v = $("nm").value.trim(); if (!v) { $("err").textContent = "名前を入れてください"; $("err").classList.remove("hide"); return; }
+    const s = TT.get(); s.name = v; TT.save(); s.avatar ? showHome() : showAvatar(); };
 }
 
 /* ---------- アバター選び ---------- */
@@ -234,33 +247,34 @@ function showHome(first) {
   const basicTop = g === 1 && TT.today() <= (s.entryYear + "-" + (TT.C.BASIC_TOP_UNTIL || "05-31"));
   const rec = Practice.recommend();
   show(`<div class="bar"><div class="t">単語トラベル</div>
-      <span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span>
+      <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
     ${lc === "final" ? `<div class="msg warn">🎓 3年間の旅もあと少し。「先生に報告」から最後の報告をしよう。</div>` : ""}
+    <div class="homegrid"><div class="homeL">
     ${sceneHTML(s.city, first ? "jump" : "wave")}
-    <div class="card"><div class="row" style="justify-content:space-between"><b>${nx ? `次は ${esc(nx.city)}（${esc(nx.tr)}）まで` : "ゴール！ おかえりなさい"}</b><span class="hint">あと ${nx ? per - s.step : 0} 問</span></div>
+    <div class="card" style="margin:10px 0"><div class="row" style="justify-content:space-between"><b>${nx ? `次は ${esc(nx.city)}（${esc(nx.tr)}）まで` : "ゴール！ おかえりなさい"}</b><span class="hint">あと ${nx ? per - s.step : 0} 問</span></div>
       <div class="prog" style="margin-top:8px"><i style="width:${nx ? s.step / per * 100 : 100}%"></i></div>
-      <div class="hint" style="margin-top:8px">🧭 道しるべ：${esc(rec.text)}</div></div>
+      <div class="hint" style="margin-top:6px">🧭 ${esc(rec.text)}</div></div>
+    </div><div class="homeR">
+    <button class="btn" id="rec" style="margin-top:0">▶ おすすめ練習<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${esc(rec.short)}</small></button>
+    <button class="btn green" id="prac">📚 練習する<small style="display:block;font-size:13px;font-weight:700;opacity:.9">Program・カテゴリ・単語ゲーム</small></button>
     ${basicTop ? `<button class="btn gold" id="basic">🎒 小学校で出会った単語で遊ぼう</button>` : ""}
-    ${ms.map((m, i) => `<button class="btn green" data-m="${i}">${esc(m.icon || "⭐")} ${esc(m.title)}</button>`).join("")}
-    <button class="btn" id="rec">▶ おすすめ練習（${esc(rec.short)}）</button>
+    ${ms.map((m, i) => `<button class="btn gold" data-m="${i}">${esc(m.icon || "⭐")} ${esc(m.title)}</button>`).join("")}
+    </div></div>
     <div class="grid">
-      <button class="tile" id="prac"><span class="ic">📚</span>練習する<small>Program・カテゴリ・単語ゲーム</small></button>
       <button class="tile" id="card"><span class="ic">💳</span>会員カード</button>
       <button class="tile" id="map"><span class="ic">🗺️</span>旅の地図<small>${s.city} / 217都市</small></button>
       <button class="tile" id="alb"><span class="ic">📸</span>旅のアルバム</button>
       <button class="tile" id="book"><span class="ic">📒</span>ポイント通帳</button>
-      <button class="tile" id="fun"><span class="ic">🍽️</span>旅先のお楽しみ<small>レストラン・映画館・本屋</small></button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
-    <button class="playbtn" id="play"><span class="ic">🎡</span><span>あそびば<small>ためたポイントで遊ぶ、ごほうびゲーム（1回 ${TT.C.GAME_COST} ポイント）</small></span></button>
     <div class="hint center" style="margin-top:16px">${esc(TT.C.SCHOOL_NAME || "")}　${esc(numLabel())}</div>`);
   $("rec").onclick = () => Practice.startRecommend();
   $("prac").onclick = () => Practice.menu();
-  $("play").onclick = () => Play.menu();
+  $("coin").onclick = () => Play.menu();
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
-  $("book").onclick = showBook; $("rep").onclick = showReport; $("fun").onclick = showFun;
+  $("book").onclick = showBook; $("rep").onclick = showReport;
   if (basicTop) $("basic").onclick = () => Practice.basicMenu(true);
   document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { location.href = ms[+b.dataset.m].url; });
   if (rk.change === "up" && r) setTimeout(() => { if ($("rec")) cardUp(r); else TT.get().rank = ""; }, 400);
@@ -329,7 +343,7 @@ function showBook() {
 function showFun() {
   show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">旅先のお楽しみ</div></div>
     <div class="grid">${[["🍽️", "レストラン"], ["🎬", "映画館"], ["📚", "本屋"], ["🧳", "より道の旅"]].map(x => `<div class="tile off"><span class="ic">${x[0]}</span>${x[1]}<small>準備中</small></div>`).join("")}</div>
-    <div class="hint" style="margin-top:12px">ポイントを使って楽しめる場所を、これから増やしていきます。今は「あそびば」（1回${TT.C.GAME_COST}ポイント）で使えます。</div>`);
+    <div class="hint" style="margin-top:12px">ポイントを使って楽しめる場所を、これから増やしていきます。トップのコインから使えます。</div>`);
 }
 
 /* ---------- 旅のアルバム（音楽に合わせて自動でスライド） ---------- */

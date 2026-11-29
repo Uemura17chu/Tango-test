@@ -70,6 +70,7 @@
 
   /* ---------- 学年と番号 ---------- */
   function grade() { const s = get(); return s && s.entryYear ? gradeOf(s.entryYear) : 0; }
+  function name() { const s = get(); return (s && s.name) || ""; }
   function curNum() { const s = get(); const g = grade(); return s && s.nums[g] ? s.nums[g] : ""; }
   function needNumber() { const s = get(); if (!s || !s.entryYear) return 1; const g = grade(); return s.nums[g] ? 0 : g; }
   function register(num) {
@@ -227,7 +228,7 @@
 
   window.TT = {
     C, KEY: TT_KEY, today, ymd, parseYmd, jpDate, gradeOf, entryYearFor, checkNumber,
-    get, save, reset, clearAll, grade, curNum, needNumber, register, setGradeNumber,
+    get, save, reset, clearAll, grade, curNum, name, needNumber, register, setGradeNumber,
     addPoints, earn, spend, rate, activeDays30, totalDays, rankInfo, checkRank, nextRankInfo,
     record, mastered, masteredCount, step, missionDay, missionComplete, reportText, chunks, lifecycle
   };
