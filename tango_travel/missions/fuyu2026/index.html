@@ -12550,10 +12550,14 @@ function merge(p) {
 
 /* ---------- 読み上げ ---------- */
 let voice = null;
-function pickVoice() { const vs = speechSynthesis.getVoices(); voice = vs.find(v => v.lang === "en-US" && /Samantha|Google|Alex/i.test(v.name)) || vs.find(v => v.lang === "en-US") || vs.find(v => v.lang.startsWith("en")) || null; }
+function pickVoice() { const vs = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang)); voice = vs.find(v => /en[-_]US/i.test(v.lang) && /Samantha|Google|Alex|Aaron|Nicky/i.test(v.name)) || vs.find(v => /en[-_]US/i.test(v.lang)) || vs[0] || null; }
+// 英語の声が読みこまれるまで少し待つ（iPadで日本語の声で読まれるのを防ぐ）
+function waitVoice() { return new Promise(r => { if (voice) return r(); let n = 0; const t = setInterval(() => { pickVoice(); if (voice || ++n > 20) { clearInterval(t); r(); } }, 100); }); }
 if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 function speak(lines) {
-  return new Promise(res => {
+  // 英語の声がもうあるときは、すぐ読む（タップした瞬間に読まないとiPadが止めることがある）
+  if (!voice) pickVoice();
+  const go = () => new Promise(res => {
     speechSynthesis.cancel();
     lines.forEach((t, i) => {
       const u = new SpeechSynthesisUtterance(t); u.lang = "en-US"; if (voice) u.voice = voice;
@@ -12562,6 +12566,7 @@ function speak(lines) {
       speechSynthesis.speak(u);
     });
   });
+  return voice ? go() : waitVoice().then(go);
 }
 
 /* ---------- 音声認識 ---------- */
