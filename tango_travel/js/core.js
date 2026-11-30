@@ -58,7 +58,6 @@
     };
   }
   let S = null;
-   addEventListener("storage", e => { if (e.key === TT_KEY) S = null; });
   function load() {
     try { const x = JSON.parse(localStorage.getItem(TT_KEY)); if (x && x.v === 1) return x; } catch (e) {}
     return null;
@@ -185,6 +184,12 @@
     save();
     return addPoints(pts || 30, "ミッション " + dayKey);
   }
+  // ミッションの記録（そのミッションの成果QRと同じ中身）を、報告QR用にとっておく
+  function missionData(id, p) {
+    const s = get(); if (!s || !s.entryYear) return;
+    const m = s.missions[id] || (s.missions[id] = {days: [], done: 0});
+    if (m.p === p) return; m.p = p; save();
+  }
   function missionComplete(id, title, pts) {
     const s = get(); if (!s || !s.entryYear) return 0;
     const m = s.missions[id] || (s.missions[id] = {days: [], done: 0});
@@ -194,7 +199,7 @@
   }
 
   /* ---------- 報告QRの中身 ---------- */
-  // TT1|学年|通し番号|1年番号|2年番号|3年番号|カード|都市|覚えた数|問題数|正解数|L|S|W|R|G|30日|旅した日|ポイント|ミッション|Program別
+  // TT1|学年|通し番号|1年番号|2年番号|3年番号|カード|都市|覚えた数|問題数|正解数|L|S|W|R|G|30日|旅した日|ポイント|ミッション|Program別|日付|ミッションの記録（id=成果QRの中身）
   function reportText(progMap) {
     const s = get(); const g = grade();
     s.serial[g] = (s.serial[g] || 0) + 1; save();
@@ -204,7 +209,8 @@
       "TT1", g, s.serial[g], s.nums[1] || "", s.nums[2] || "", s.nums[3] || "",
       s.rank || "-", s.city, progMap ? progMap.total : 0,
       st.q || 0, st.ok || 0, st.L || 0, st.S || 0, st.W || 0, st.R || 0, st.G || 0,
-      activeDays30(), totalDays(), s.points, ms, progMap ? progMap.text : "", today().replace(/-/g, "")
+      activeDays30(), totalDays(), s.points, ms, progMap ? progMap.text : "", today().replace(/-/g, ""),
+      Object.entries(s.missions).filter(([k, v]) => v.p).map(([k, v]) => k + "=" + v.p).join(",")
     ];
     return f.join("|");
   }
@@ -231,6 +237,6 @@
     C, KEY: TT_KEY, today, ymd, parseYmd, jpDate, gradeOf, entryYearFor, checkNumber,
     get, save, reset, clearAll, grade, curNum, name, needNumber, register, setGradeNumber,
     addPoints, earn, spend, rate, activeDays30, totalDays, rankInfo, checkRank, nextRankInfo,
-    record, mastered, masteredCount, step, missionDay, missionComplete, reportText, chunks, lifecycle
+    record, mastered, masteredCount, step, missionDay, missionData, missionComplete, reportText, chunks, lifecycle
   };
 })();

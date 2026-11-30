@@ -145,10 +145,25 @@ async function boot() {
   try { await loadData(); } catch (e) {
     show(`<div class="card"><div class="h1">データが読みこめませんでした</div><div class="hint">インターネットにつながっているか確かめて、もう一度開いてください。</div></div>`); return;
   }
+  // この開き方で記録が残せるか、先に確かめる
+  let canSave = false;
+  try { localStorage.setItem("tt_check", "1"); canSave = localStorage.getItem("tt_check") === "1"; localStorage.removeItem("tt_check"); } catch (e) {}
+  if (!canSave) return showNoStorage();
   const lc = TT.lifecycle();
   if (lc === "fresh") { TT.clearAll(); return showTitle("新しい旅を始めます"); }
   if (lc === "farewell") return showFarewell();
   showTitle();
+}
+function showNoStorage() {
+  show(`<div class="card" style="max-width:640px;margin:30px auto">
+    <div class="h1">⚠ この開き方では、記録が保存できません</div>
+    <div class="hint" style="font-size:16px;line-height:1.8">このままだと、開くたびに出席番号と名前を聞かれ、練習の記録も消えてしまいます。次のどれかが原因です。</div>
+    <ol style="line-height:1.9;font-size:16px">
+      <li><b>プライベートブラウズになっている</b><br>Safariの画面の下（または上）が黒っぽいときはプライベートです。タブのボタン →「プライベート」を切りかえて、ふつうのタブで開き直してください。</li>
+      <li><b>TeamsやLINEなど、ほかのアプリの中で開いている</b><br>右上の「…」や共有ボタンから「Safariで開く」を選んでください。</li>
+      <li><b>Cookieをすべてブロックする設定になっている</b><br>「設定」→「アプリ」→「Safari」→「すべてのCookieをブロック」をオフにしてください。</li>
+    </ol>
+    <div class="msg ok">開き直せたら、Safariの共有ボタン（□↑）→「ホーム画面に追加」をして、次からはホーム画面のアイコンから開いてください。</div></div>`);
 }
 function showTitle(msg) {
   const isIOS = /iPad|iPhone/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
@@ -244,8 +259,12 @@ function showHome(first) {
   const s = TT.get(); const c = DB.route[s.city - 1]; const nx = DB.route[s.city];
   const per = TT.C.STEPS_PER_CITY || 40;
   const rk = TT.checkRank(); const r = rk.rank;
+  // この開き方で記録が残せるか、先に確かめる
+  let canSave = false;
+  try { localStorage.setItem("tt_check", "1"); canSave = localStorage.getItem("tt_check") === "1"; localStorage.removeItem("tt_check"); } catch (e) {}
+  if (!canSave) return showNoStorage();
   const lc = TT.lifecycle(); const g = TT.grade();
-  const ms = (window.TT_MISSIONS || []).filter(m => { const t = TT.today(); return (!m.from || t >= m.from) && (!m.to || t <= m.to) && (!m.grades || m.grades.indexOf(TT.grade()) >= 0); });
+  const ms = (window.TT_MISSIONS || []).filter(m => { const t = TT.today(); return (!m.from || t >= m.from) && (!m.to || t <= m.to) && (!m.grades || m.grades.indexOf(TT.grade()) >= 0) && m.ready !== false; });
   const basicTop = g === 1 && TT.today() <= (s.entryYear + "-" + (TT.C.BASIC_TOP_UNTIL || "05-31"));
   const rec = Practice.recommend();
   show(`<div class="bar"><div class="t">単語トラベル</div>

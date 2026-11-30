@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ミッション（ひな形）</title>
+<style>
+  body{margin:0;font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Meiryo",sans-serif;background:#f3f7fb;color:#24303f}
+  .wrap{max-width:760px;margin:0 auto;padding:16px}
+  .card{background:#fff;border-radius:18px;box-shadow:0 6px 18px rgba(20,40,80,.12);padding:18px;margin:12px 0}
+  .btn{display:block;width:100%;padding:16px;border:0;border-radius:16px;background:#2f7fd8;color:#fff;font-size:20px;font-weight:800;margin:10px 0}
+  .back{position:fixed;left:10px;bottom:10px;background:#fff;border-radius:999px;padding:8px 14px;font-weight:bold;color:#1f3a5f;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<a class="back" href="../../index.html">← 単語トラベル</a>
+
+<!-- 単語トラベルとつなぐ（この2行は消さない） -->
+<script src="../../js/config.js"></script>
+<script src="../../js/core.js"></script>
+<script>
+/* =========================================================
+   ミッションのひな形
+   1. このフォルダをコピーして、名前を missions.js の id と同じにする（例 haru2027）
+   2. 下の MISSION_ID を同じ名前にする
+   3. 問題や画面は自由に作る。次の3つを呼ぶと単語トラベルとつながる
+      - 1日分を終えたとき   TT.missionDay(MISSION_ID, "3日目", 30)   → ポイント30・旅した日
+      - 記録を保存するとき   TT.missionData(MISSION_ID, 記録の文字列) → 報告QRに入る（英数字と . - _ だけ）
+      - 全部終えたとき       TT.missionComplete(MISSION_ID, TITLE, 300) → 完走ボーナス
+   4. missions.js のその行を ready: true にする
+   ========================================================= */
+const MISSION_ID = "haru2027";
+const TITLE = "春休みミッション";
+const DAYS = 10;
+
+const num = (window.TT && TT.curNum()) || "", nm = (window.TT && TT.name()) || "";
+const KEY = "tt_mission_" + MISSION_ID;
+let st = {}; try { st = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+st.done = st.done || [];
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {}
+  // 報告QRに入る記録（例：番号.終えた日の一覧）
+  if (window.TT) TT.missionData(MISSION_ID, [1, num, st.done.join("-")].join("."));
+}
+function draw() {
+  document.getElementById("app").innerHTML = `<div class="card"><h2>${TITLE}</h2>
+    <div>${num ? num + "　" + nm : "単語トラベルから開いてください"}</div>
+    <div>${st.done.length} / ${DAYS} 日</div></div>
+    ${Array.from({length: DAYS}, (_, i) => i + 1).map(d => `<button class="btn" data-d="${d}" ${st.done.includes(d) ? 'style="background:#25a05c"' : ""}>${d}日目${st.done.includes(d) ? "　✔" : ""}</button>`).join("")}`;
+  document.querySelectorAll("[data-d]").forEach(b => b.onclick = () => {
+    const d = +b.dataset.d;
+    // ここに、その日の問題を出す画面を作る。終わったら次を呼ぶ
+    if (!st.done.includes(d)) { st.done.push(d); st.done.sort((a, b) => a - b); }
+    save();
+    if (window.TT) TT.missionDay(MISSION_ID, d + "日目", 30);
+    if (window.TT && st.done.length >= DAYS) TT.missionComplete(MISSION_ID, TITLE, 300);
+    draw();
+  });
+}
+draw();
+</script>
+</body>
+</html>

@@ -12489,7 +12489,10 @@ const isSafari = !/(CriOS|FxiOS|EdgiOS|EdgA|Edg\/|OPiOS|OPR\/|Chrome|Chromium|GS
 function blank() { const d = {}; for (let i = 1; i <= 20; i++) d[i] = {c: 0, l: 0, k: 0, s: 0, r: 0, b: 0, w: 0}; return {v: 2, num: "", nm: "", course: 0, pre: null, post: null, d, prog: null, yes: null, prompted: 0, tp: 0, cur: null, tcur: null}; }
 let st = load();
 function load() { try { const x = JSON.parse(localStorage.getItem(KEY)); if (x && x.v === 2) return x; } catch (e) {} return null; }
-function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); return true; } catch (e) { return false; } }
+function save() {
+  // 単語トラベルの報告QRにも、冬休みの記録をまるごと入れておく
+  try { if (window.TT && st && st.num && typeof payloadStr === "function") TT.missionData("fuyu2026", payloadStr()); } catch (e) {}
+  try { localStorage.setItem(KEY, JSON.stringify(st)); return true; } catch (e) { return false; } }
 try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}
 
 const dayDone = d => st.d[d].k === 1 && st.d[d].s >= 1 && st.d[d].w > 0;
