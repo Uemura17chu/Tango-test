@@ -37,7 +37,7 @@ async function loadData() {
 
 /* ---------- 音 ---------- */
 const SND = {
-  title: new Audio("audio/bgm_title.mp3"), album: new Audio("audio/bgm_album.mp3"), ctx: null, cur: null,
+  title: new Audio("audio/bgm_title.mp3?v=2.4"), album: new Audio("audio/bgm_album.mp3"), ctx: null, cur: null,
   on() { const s = TT.get(); return !!(s && s.sound) || !!SND.tmp; },
   tmp: false,
   play(name) {
