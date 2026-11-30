@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先生用：番号・名前の修正QRを作る</title>
+<style>
+  body{margin:0;font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Meiryo",sans-serif;background:#f3f7fb;color:#24303f}
+  .wrap{max-width:720px;margin:0 auto;padding:16px}
+  h1{font-size:22px}
+  .card{background:#fff;border-radius:18px;box-shadow:0 6px 18px rgba(20,40,80,.12);padding:18px;margin:12px 0}
+  label{display:block;font-weight:800;margin:12px 0 4px}
+  input{width:100%;box-sizing:border-box;font-size:24px;padding:10px;border-radius:12px;border:3px solid #cfdcea}
+  .hint{color:#6b7a8c;font-size:14px;line-height:1.7}
+  .btn{display:block;width:100%;padding:16px;border:0;border-radius:16px;background:#2f7fd8;color:#fff;font-size:20px;font-weight:800;margin:14px 0;cursor:pointer}
+  .ng{background:#fde9e9;color:#9b2525;padding:10px 14px;border-radius:12px;font-weight:700;margin-top:10px}
+  #out{text-align:center}
+  #out svg{width:min(86vw,420px);height:auto}
+  .big{font-size:22px;font-weight:900;margin:8px 0}
+  .tag{display:inline-block;background:#fff4dd;color:#7a4b00;border-radius:999px;padding:4px 12px;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🔧 番号・名前の修正QRを作る（先生用）</h1>
+  <div class="card">
+    <div class="hint">生徒が出席番号や名前をまちがえて登録したときに使います。生徒の単語トラベルで「🔧 先生のQRを読む」からこのQRを写すと、<b>番号と名前だけ</b>が直ります（練習の記録・ポイント・都市はそのまま）。<br>
+    ・番号が「まちがった番号」と同じ端末でだけ効きます　・7日間使えます　・1台につき1回</div>
+    <label>まちがって登録した番号（今、生徒の端末に入っている番号）</label>
+    <input id="w" inputmode="numeric" maxlength="4" placeholder="例 1411">
+    <label>正しい番号（名前だけ直すときは、上と同じ番号）</label>
+    <input id="r" inputmode="numeric" maxlength="4" placeholder="例 1412">
+    <label>正しい名前（名前を直さないときは空のまま）</label>
+    <input id="n" placeholder="例 豊中 花子" style="font-size:20px">
+    <button class="btn" id="mk">修正QRを作る</button>
+    <div id="err"></div>
+  </div>
+  <div class="card" id="out" style="display:none"></div>
+</div>
+<script src="../js/config.js"></script>
+<script src="../js/qrcode.js"></script>
+<script src="../js/core.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+$("mk").onclick = () => {
+  $("err").innerHTML = "";
+  const w = TT.checkNumber($("w").value), r = TT.checkNumber($("r").value), nm = $("n").value.trim();
+  if (!w.ok) return $("err").innerHTML = `<div class="ng">まちがった番号：${esc(w.msg)}</div>`;
+  if (!r.ok) return $("err").innerHTML = `<div class="ng">正しい番号：${esc(r.msg)}</div>`;
+  if (w.g !== r.g) return $("err").innerHTML = `<div class="ng">学年がちがいます。同じ学年の番号どうしで直してください</div>`;
+  if (w.num === r.num && !nm) return $("err").innerHTML = `<div class="ng">番号が同じで、名前も空です。直すところがありません</div>`;
+  const code = TT.makeFix(w.num, r.num, nm, 7);
+  // iPadのカメラで写しても開けるように、単語トラベルのアドレスを付ける
+  const url = location.href.replace(/teacher\/fix\.html.*$/, "index.html") + "#fix=" + code;
+  const qr = qrcode(0, "M"); qr.addData(url); qr.make();
+  const until = code.split(".")[4];
+  $("out").style.display = "block";
+  $("out").innerHTML = `<div class="big">${esc(w.label)}　→　${esc(r.label)}${nm ? "<br>名前：" + esc(nm) : ""}</div>
+    ${qr.createSvgTag({cellSize: 6, margin: 3, scalable: true})}
+    <div><span class="tag">使える期限：${until.slice(0, 4)}年${+until.slice(4, 6)}月${+until.slice(6)}日まで</span></div>
+    <div class="hint" style="text-align:left;margin-top:10px">生徒には、単語トラベルのトップのいちばん下にある「🔧 先生のQRを読む」→「📷 QRを写す・選ぶ」でこの画面を写してもらってください。<br>
+    ホーム画面のアイコンから使っている生徒は、iPadのカメラアプリではなく、必ずアプリの中のボタンから読ませてください（カメラアプリで読むとSafariで開き、ホーム画面のアプリの記録は直りません）。</div>`;
+  $("out").scrollIntoView({behavior: "smooth"});
+};
+</script>
+</body>
+</html>
