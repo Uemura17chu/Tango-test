@@ -199,7 +199,7 @@
   }
 
   /* ---------- 報告QRの中身 ---------- */
-  // TT1|学年|通し番号|1年番号|2年番号|3年番号|カード|都市|覚えた数|問題数|正解数|L|S|W|R|G|30日|旅した日|ポイント|ミッション|Program別|日付|ミッションの記録（id=成果QRの中身）
+  // TT1|学年|通し番号|1年番号|2年番号|3年番号|カード|都市|覚えた数|問題数|正解数|L|S|W|R|G|30日|旅した日|ポイント|ミッション|Program別|日付|ミッションの記録（id=成果QRの中身）|名前(base64)
   function reportText(progMap) {
     const s = get(); const g = grade();
     s.serial[g] = (s.serial[g] || 0) + 1; save();
@@ -210,7 +210,8 @@
       s.rank || "-", s.city, progMap ? progMap.total : 0,
       st.q || 0, st.ok || 0, st.L || 0, st.S || 0, st.W || 0, st.R || 0, st.G || 0,
       activeDays30(), totalDays(), s.points, ms, progMap ? progMap.text : "", today().replace(/-/g, ""),
-      Object.entries(s.missions).filter(([k, v]) => v.p && (!v.g || v.g === g)).map(([k, v]) => k + "=" + v.p).join(",")
+      Object.entries(s.missions).filter(([k, v]) => v.p && (!v.g || v.g === g)).map(([k, v]) => k + "=" + v.p).join(","),
+      s.name ? b64e(s.name) : ""
     ];
     return f.join("|");
   }
@@ -278,7 +279,7 @@
     C, KEY: TT_KEY, today, ymd, parseYmd, jpDate, gradeOf, entryYearFor, checkNumber,
     get, save, reset, clearAll, grade, curNum, name, needNumber, register, setGradeNumber,
     addPoints, earn, spend, rate, activeDays30, totalDays, rankInfo, checkRank, nextRankInfo,
-    makeFix, parseFix, checkFix, applyFix,
+    makeFix, parseFix, checkFix, applyFix, b64e, b64d,
     record, mastered, masteredCount, step, missionDay, missionData, missionComplete, reportText, chunks, lifecycle
   };
 })();
