@@ -58,6 +58,7 @@
     };
   }
   let S = null;
+   addEventListener("storage", e => { if (e.key === TT_KEY) S = null; });
   function load() {
     try { const x = JSON.parse(localStorage.getItem(TT_KEY)); if (x && x.v === 1) return x; } catch (e) {}
     return null;
