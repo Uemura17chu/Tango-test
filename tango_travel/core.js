@@ -188,7 +188,7 @@
   function missionData(id, p) {
     const s = get(); if (!s || !s.entryYear) return;
     const m = s.missions[id] || (s.missions[id] = {days: [], done: 0});
-    if (m.p === p) return; m.p = p; save();
+    if (m.p === p) return; m.p = p; m.g = m.g || grade(); save();
   }
   function missionComplete(id, title, pts) {
     const s = get(); if (!s || !s.entryYear) return 0;
@@ -210,7 +210,7 @@
       s.rank || "-", s.city, progMap ? progMap.total : 0,
       st.q || 0, st.ok || 0, st.L || 0, st.S || 0, st.W || 0, st.R || 0, st.G || 0,
       activeDays30(), totalDays(), s.points, ms, progMap ? progMap.text : "", today().replace(/-/g, ""),
-      Object.entries(s.missions).filter(([k, v]) => v.p).map(([k, v]) => k + "=" + v.p).join(",")
+      Object.entries(s.missions).filter(([k, v]) => v.p && (!v.g || v.g === g)).map(([k, v]) => k + "=" + v.p).join(",")
     ];
     return f.join("|");
   }
