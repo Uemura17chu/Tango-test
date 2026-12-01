@@ -81,7 +81,7 @@ function parseFuyu(code) {
 function fuyuCols(p) {
   const done = p.d.filter(x => x.k === 1 && x.s >= 1 && x.w > 0).length;
   const out = [p.nm, p.n, done, p.pre ? p.pre[0] : "", p.post ? p.post[0] : ""];
-  p.d.forEach(x => out.push(x.k || x.l ? x.l : "", x.s ? (x.s >= 2 ? "2問" : "1問") : "", x.w ? "済" : ""));
+  p.d.forEach(x => out.push(x.k || x.l ? x.l : "", x.s ? (x.s >= 2 ? "クリア" : "飛ばした") : "", x.w ? "済" : ""));
   return out;
 }
 
