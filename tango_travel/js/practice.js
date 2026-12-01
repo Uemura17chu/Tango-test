@@ -37,14 +37,14 @@ const Practice = (() => {
     const set = defaultSet(); const ws = setWords(set);
     const m = TT.masteredCount(ws); const left = ws.length - m;
     const today = TT.today();
-    const due = ws.filter(w => { const r = TT.get().words[w.id]; return r && !TT.mastered(w) && r.d[r.d.length - 1] !== today; }).length;
+    const due = ws.filter(w => { const r = TT.get().words[w.id]; return r && !TT.mastered(w) && r.ok >= (TT.C.MASTER_OK || 5) - 1; }).length;
     let text = `${setName(set)}：${m} / ${ws.length} 語を覚えた。`;
-    text += left === 0 ? "全部覚えた！ ほかのProgramやカテゴリにも挑戦しよう。" : due ? `今日もう一度正解すると覚えられる単語が ${due} 語あります。` : `あと ${left} 語。聞く・書くの両方で正解しよう。`;
+    text += left === 0 ? "全部覚えた！ ほかのProgramやカテゴリにも挑戦しよう。" : due ? `あと1回正解すると覚えられる単語が ${due} 語あります。` : `あと ${left} 語。どの練習でも、5回正解で覚えたになるよ。`;
     return {set, text, short: setName(set)};
   }
   function startRecommend() {
     const set = defaultSet(); const ws = setWords(set); const today = TT.today(); const S = TT.get();
-    const score = w => { const r = S.words[w.id]; if (!r) return 0; if (TT.mastered(w)) return 9; return r.d.length + (r.d[r.d.length - 1] === today ? 3 : 0); };
+    const score = w => { const r = S.words[w.id]; if (!r) return 0; if (TT.mastered(w)) return 99; return r.ok; };
     const pick = shuffle(ws).sort((a, b) => score(a) - score(b)).slice(0, SESSION);
     const items = pick.map(w => { const r = S.words[w.id] || {}; let m;
       if (!r.ok) m = Math.random() < .6 ? "listen" : "read";
@@ -122,7 +122,7 @@ const Practice = (() => {
     const M = m => { const n = m.spell ? sp.length : ws.length; const off = n < 4;
       return `<button class="tile ${off ? "off" : ""}" data-m="${m.id}" ${off ? "disabled" : ""}><span class="ic">${m.ic}</span>${m.name}${m.spell ? `<small>つづり ${sp.length} 語</small>` : ""}</button>`; };
     show(`<div class="bar"><button class="back" id="bk">← もどる</button><div class="t">${esc(setName(set))}</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
-      <div class="hint">${ws.length} 語のうち ${TT.masteredCount(ws)} 語を覚えた（ちがう日に2回以上正解・聞いて正解・つづりで正解）</div>
+      <div class="hint">${ws.length} 語のうち ${TT.masteredCount(ws)} 語を覚えた（どの練習でも合計5回正解で「覚えた」）</div>
       ${kind === "game" ? "" : `<div class="area">練習（ポイントがたまる）</div><div class="grid">${MODES.map(M).join("")}</div>`}
       <div class="area">単語ゲームで練習（ポイントがたまる）</div><div class="grid">${GAMES.map(M).join("")}</div>
       ${kind === "game" ? "" : `<button class="btn gray" id="list">単語の一覧を見る</button>`}`);

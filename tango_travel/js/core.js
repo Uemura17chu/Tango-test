@@ -139,7 +139,7 @@
   function record(word, ok, kind) {
     const s = get(); const id = word.id;
     const w = s.words[id] || (s.words[id] = {d: [], L: 0, W: 0, ok: 0, ng: 0});
-    const t = today();
+    const t = today(); const was = mastered(word);
     s.days[t] = (s.days[t] || 0) + 1;
     const g = grade() || 1;
     const st = s.stat[g] || (s.stat[g] = {L: 0, S: 0, W: 0, R: 0, G: 0, q: 0, ok: 0, sess: 0});
@@ -151,12 +151,16 @@
       if (kind.indexOf("L") >= 0) w.L = 1;
       if (kind.indexOf("W") >= 0) w.W = 1;
     } else w.ng++;
+    // 学期ごとの成績用：日ごとの正解数・新しく覚えた単語数（問題数は s.days）
+    if (ok) { s.dok = s.dok || {}; s.dok[t] = (s.dok[t] || 0) + 1; }
+    if (!was && mastered(word)) { s.dm = s.dm || {}; s.dm[t] = (s.dm[t] || 0) + 1; }
     save();
     return w;
   }
   function mastered(word) {
     const w = get().words[word.id]; if (!w) return false;
-    return w.d.length >= 2 && w.L && (word.spell ? w.W : 1);
+    // 覚えた＝練習の形を問わず、合計で MASTER_OK 回（ふつう5回）正解
+    return w.ok >= (C.MASTER_OK || 5);
   }
   function masteredCount(list) { let n = 0; list.forEach(x => { if (mastered(x)) n++; }); return n; }
 
@@ -199,7 +203,17 @@
   }
 
   /* ---------- 報告QRの中身 ---------- */
-  // TT1|学年|通し番号|1年番号|2年番号|3年番号|カード|都市|覚えた数|問題数|正解数|L|S|W|R|G|30日|旅した日|ポイント|ミッション|Program別|日付|ミッションの記録（id=成果QRの中身）|名前(base64)
+  // TT1|学年|通し番号|1年番号|2年番号|3年番号|カード|都市|覚えた数|問題数|正解数|L|S|W|R|G|30日|旅した日|ポイント|ミッション|Program別|日付|ミッションの記録（id=成果QRの中身）|名前(base64)|日ごとの記録
+  // 日ごとの記録（直近 DAILY_DAYS 日・練習した日だけ）：MMDD問題数.正解数.覚えた数（数は36進）をカンマでつなぐ
+  function dailyText() {
+    const s = get(), n = C.DAILY_DAYS || 35, now = new Date(), out = [];
+    for (let i = n - 1; i >= 0; i--) {
+      const d = new Date(now); d.setDate(d.getDate() - i); const k = ymd(d);
+      const q = s.days[k] || 0; if (!q) continue;
+      out.push(k.slice(5).replace("-", "") + q.toString(36) + "." + ((s.dok || {})[k] || 0).toString(36) + "." + ((s.dm || {})[k] || 0).toString(36));
+    }
+    return out.join(",");
+  }
   function reportText(progMap) {
     const s = get(); const g = grade();
     s.serial[g] = (s.serial[g] || 0) + 1; save();
@@ -211,7 +225,8 @@
       st.q || 0, st.ok || 0, st.L || 0, st.S || 0, st.W || 0, st.R || 0, st.G || 0,
       activeDays30(), totalDays(), s.points, ms, progMap ? progMap.text : "", today().replace(/-/g, ""),
       Object.entries(s.missions).filter(([k, v]) => v.p && (!v.g || v.g === g)).map(([k, v]) => k + "=" + v.p).join(","),
-      s.name ? b64e(s.name) : ""
+      s.name ? b64e(s.name) : "",
+      dailyText()
     ];
     return f.join("|");
   }

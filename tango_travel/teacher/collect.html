@@ -94,6 +94,13 @@ function parseTT(text) {
     missions: {}, name: ""};
   (f[22] || "").split(",").filter(Boolean).forEach(x => { const i = x.indexOf("="); r.missions[x.slice(0, i)] = x.slice(i + 1); });
   try { if (f[23]) r.name = TT.b64d(f[23]); } catch (e) {}
+  // 日ごとの記録：MMDD問題数.正解数.覚えた数（36進）。年は報告日から決める
+  r.daily = {};
+  (f[24] || "").split(",").filter(Boolean).forEach(x => {
+    const m = x.match(/^(\d\d)(\d\d)([0-9a-z]+)\.([0-9a-z]+)\.([0-9a-z]+)$/); if (!m || !/^\d{8}$/.test(r.date)) return;
+    let y = +r.date.slice(0, 4); if (+m[1] > +r.date.slice(4, 6)) y--;
+    r.daily[y + "-" + m[1] + "-" + m[2]] = [parseInt(m[3], 36), parseInt(m[4], 36), parseInt(m[5], 36)];
+  });
   r.num = r.nums[g];
   return r;
 }
@@ -104,6 +111,9 @@ function stu(num) { return DB.st[num] || (DB.st[num] = {num, name: "", tt: null,
 function putTT(r) {
   if (!r.num) return "番号なし";
   const s = stu(r.num);
+  // 日ごとの記録は、読むたびに足していく（同じ日は大きいほう＝あとの記録を残す）
+  s.daily = s.daily || {};
+  Object.entries(r.daily || {}).forEach(([k, v]) => { const o = s.daily[k]; if (!o || v[0] >= o[0]) s.daily[k] = v; });
   if (s.tt && s.tt.g === r.g && s.tt.serial >= r.serial) return "same";
   s.tt = r; if (r.name) s.name = r.name; s.at = Date.now();
   Object.entries(r.missions).forEach(([id, code]) => putMission(id, code, s));
@@ -235,6 +245,10 @@ $("xl").onclick = () => {
   const ws = XLSX.utils.aoa_to_sheet(data);
   ws["!freeze"] = {xSplit: 2, ySplit: 2};
   const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, "回収");
+  // 2枚目：日ごとの記録（1行＝1人の1日）
+  const dl = [["出席番号", "名前", "日付", "解いた数", "正解した数", "新しく覚えた単語"]];
+  rs.forEach(s => Object.keys(s.daily || {}).sort().forEach(k => { const v = s.daily[k]; dl.push([s.num, s.name, k.replace(/-/g, "/"), v[0], v[1], v[2]]); }));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(dl), "日ごとの記録");
   const d = new Date(), y = d.getFullYear() + String(d.getMonth() + 1).padStart(2, "0") + String(d.getDate()).padStart(2, "0");
   XLSX.writeFile(wb, `単語トラベル回収_${$("cls").value || "全員"}_${y}.xlsx`);
 };
