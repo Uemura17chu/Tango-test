@@ -31,7 +31,8 @@ const Play = (() => {
       <div class="hint">右上の <img src="img/ui/ui_coin.webp" style="width:16px;vertical-align:middle">${cost} は、1回に使うポイントです。練習でポイントをためよう。</div>
       <div class="playgrid">${LIST.map(g => `<button class="pcard" data-p="${g.id}" style="background-image:url(${G}${g.bg}.webp)">${C}
         <span class="pt"><b>${g.ic} ${g.name}</b><small>${g.desc}</small><i>ハイスコア ${hi(g.id)}</i></span></button>`).join("")}
-        <button class="pcard" id="shop" style="background-image:url(${G}game_spell_bg.webp)">${C}<span class="pt"><b>📚 本屋</b><small>漫画「ケシゴム団をやっつけろ！」（1話ごと）</small><i>1回買えば何回でも読める</i></span></button>
+        <button class="pcard" id="shop" style="background-image:url(${G}game_spell_bg.webp)">${C}<span class="pt"><b>📚 本屋</b><small>漫画「ケシゴム団をやっつけろ！」・絵本</small><i>漫画は1回買えば何回でも読める</i></span></button>
+        <a class="pcard" href="books/koe/index.html" style="background-image:url(books/koe/images/cover.webp);text-decoration:none;color:inherit"><span class="cost" style="color:#1d6b40">無料</span><span class="pt"><b>📖 絵本「声が見えるまち」</b><small>きみの声は、ここにある。</small><i>コインはいりません</i></span></a>
         ${SOON.map(x => `<div class="pcard soon" style="background-image:url(${G}${x[2]}.webp)"><span class="pt"><b>${x[0]} ${x[1]}</b><small>準備中</small></span></div>`).join("")}</div>`);
     $("shop").onclick = () => Manga.shop();
     document.querySelectorAll("[data-p]").forEach(b => b.onclick = () => {
