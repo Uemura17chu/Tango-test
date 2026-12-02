@@ -98,7 +98,6 @@ const Manga = (() => {
   function shop() {
     const s = TT.get(); const cost = TT.C.GAME_COST || 10;
     show(`<div class="bar"><button class="back" onclick="Play.menu()">← もどる</button><div class="t">📚 本屋</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
-      <div class="hint">漫画「ケシゴム団をやっつけろ！」は1回買えば、何回でも読めます。絵本は無料で読めます。</div>
       <div class="playgrid">${EPISODES.map(e => `<button class="pcard" data-e="${e.id}" style="background-image:url(${KYOTO})">
         ${owned(e.id) ? `<span class="cost" style="color:#1d6b40">読める</span>` : `<span class="cost"><img src="img/ui/ui_coin.webp">${cost}</span>`}
         <span class="pt"><b>第${e.no}話「${esc(e.title)}」</b><small>${esc(e.city)}編　キーワード：${esc(e.word)}</small></span></button>`).join("")}
