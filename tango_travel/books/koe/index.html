@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>声が見えるまち</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FBF7EF;--ink:#2E3440;--sub:#6B7280;--fade:900ms}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Meiryo",sans-serif;-webkit-text-size-adjust:100%}
+body{transition:background 1.6s ease,color 1.6s ease}
+body.dark{background:#161B26;color:#E8EAF0}
+.app{min-height:100%;display:flex;flex-direction:column;max-width:860px;margin:0 auto;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px}
+.top .bk{font-size:13px;color:var(--sub);letter-spacing:.08em}
+body.dark .top .bk{color:#8E96A8}
+.btn{font:inherit;font-size:15px;border:0;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;background:#EFE8DA;color:var(--ink)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn.main{background:#3B5B7A;color:#fff}
+body.dark .btn{background:#2A3142;color:#E8EAF0}
+body.dark .btn.main{background:#4E6B8C}
+.stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:8px 0 14px;opacity:1;transition:opacity 450ms ease}
+.stage.out{opacity:0}
+.fig{position:relative;width:min(100%,760px);aspect-ratio:371/162;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(60,50,30,.18);opacity:0;transition:opacity var(--fade) ease;container-type:inline-size;background:#EDE6D6}
+.fig.on{opacity:1}
+.fig img{width:100%;height:100%;object-fit:cover;display:block}
+.v{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-weight:700;font-size:max(11px,3.1cqw);padding:.35em .8em;border-radius:999px;opacity:0;transition:opacity 1.4s ease,background 2.4s ease,box-shadow 2.4s ease;color:#2E3440}
+.v.on{opacity:1}
+.v.yellow{background:rgba(255,236,150,.92);box-shadow:0 0 18px 6px rgba(255,214,90,.55)}
+.v.blue{background:rgba(190,220,255,.92);box-shadow:0 0 18px 6px rgba(110,165,235,.5)}
+.v.red{background:rgba(255,200,195,.92);box-shadow:0 0 18px 6px rgba(235,100,90,.5)}
+.v.gray{background:rgba(220,222,228,.92);box-shadow:0 0 18px 6px rgba(150,155,170,.5)}
+.v.glow{background:rgba(255,250,225,.75);box-shadow:0 0 22px 8px rgba(255,236,170,.6)}
+.v.small{font-size:max(10px,2.6cqw)}
+.v.orb{width:5.5cqw;height:5.5cqw;min-width:18px;min-height:18px;padding:0}
+.v.graytoyellow{background:rgba(220,222,228,.92);box-shadow:0 0 18px 6px rgba(150,155,170,.5)}
+.v.graytoyellow.turn{background:rgba(255,236,150,.95);box-shadow:0 0 22px 8px rgba(255,214,90,.6)}
+.v.slow{transition:opacity 3s ease}
+.v.gone{opacity:0!important;transition:opacity 3.5s ease}
+.txt{width:min(100%,640px);display:flex;flex-direction:column;gap:.15em;font-size:clamp(17px,2.6vw,21px);line-height:1.9;letter-spacing:.03em}
+.txt p{margin:0;opacity:0;transition:opacity 1.1s ease}
+.txt p.on{opacity:1}
+.txt .st{height:.9em}
+.head{width:min(100%,640px);display:flex;flex-direction:column;gap:2px;opacity:0;transition:opacity 1s ease}
+.head.on{opacity:1}
+.head .ch{font-size:13px;color:var(--sub);letter-spacing:.08em}
+.head .tt{font-size:clamp(19px,3vw,24px);font-weight:700}
+.cover{width:100%;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.cover h1{margin:0;font-size:clamp(30px,6vw,46px);letter-spacing:.12em}
+.cover .sub{font-size:clamp(15px,2.4vw,18px);color:var(--sub)}
+.epi{text-align:center}
+.epi .txt{align-items:center;font-size:clamp(18px,2.8vw,23px);line-height:2.1}
+.ends{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;opacity:0;transition:opacity 1.2s ease}
+.ends.on{opacity:1}
+.nav{display:flex;align-items:center;gap:12px}
+.nav .pg{font-size:13px;color:var(--sub);min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+.bar{flex:1;height:4px;border-radius:4px;background:#E6DECD;overflow:hidden}
+body.dark .bar{background:#2A3142}
+.bar i{display:block;height:100%;background:#8BA6C2;transition:width .6s ease}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top"><span class="bk">声が見えるまち</span><button class="btn" id="home">最初から</button></div>
+  <main class="stage" id="stage" aria-live="polite"></main>
+  <div class="nav">
+    <button class="btn" id="prev" aria-label="前のページへ">← 前へ</button>
+    <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+    <span class="pg" id="pg"></span>
+    <button class="btn main" id="next" aria-label="次のページへ">次へ →</button>
+  </div>
+</div>
+<script>
+const PAGES = [{"id": "01", "ch": "第1章 不思議な朝", "title": "いつもと同じ朝", "lines": ["いつもと同じ道。", "いつもと同じ学校。", "いつもと同じ友達。", "少なくとも、陽菜はそう思っていた。"]}, {"id": "02", "ch": "第1章 不思議な朝", "title": "空に浮かぶ文字", "lines": ["道ですれ違ったおばあさんの頭の上に、小さな光が浮かんでいた。", "『今日は、誰かと話せるかな』", "えっ？", "おばあさんは何もしゃべっていない。"], "v": [{"t": "『今日は、誰かと話せるかな』", "c": "glow", "x": 0.47, "y": 0.16}]}, {"id": "03", "ch": "第1章 不思議な朝", "title": "3人だけの秘密", "lines": ["「あれ、見える？」", "陽菜が尋ねると、蓮も美月もうなずいた。", "どうやら3人には、人が口に出せずにいる気持ちが見えるようになったらしい。"]}, {"id": "04", "ch": "第1章 不思議な朝", "title": "声の色", "lines": ["うれしい声は黄色。", "悲しい声は青色。", "怒っている声は赤色。", "そして、誰にも言えないほど苦しい声は、灰色だった。", "まちは、思っていたよりもずっと多くの声であふれていた。"], "v": [{"c": "yellow", "x": 0.2, "y": 0.14, "orb": 1}, {"c": "blue", "x": 0.4, "y": 0.1, "orb": 1}, {"c": "red", "x": 0.6, "y": 0.14, "orb": 1}, {"c": "gray", "x": 0.8, "y": 0.1, "orb": 1}]}, {"id": "05", "ch": "第2章 笑顔の向こう側", "title": "嫌いなんかじゃない", "lines": ["教室の前で、二人の女の子がけんかをしていた。", "「もう知らない！」", "でも、二人の頭の上には、同じ言葉が浮かんでいた。", "『本当は、仲直りしたい』"], "v": [{"t": "『本当は、仲直りしたい』", "c": "blue", "x": 0.29, "y": 0.1}, {"t": "『本当は、仲直りしたい』", "c": "blue", "x": 0.75, "y": 0.1}]}, {"id": "06", "ch": "第2章 笑顔の向こう側", "title": "聞いてほしかった", "lines": ["先生に叱られている男の子がいた。", "男の子は黙って下を向いていた。", "『言い訳じゃないんだ』", "『僕の話も、聞いてほしかったんだ』", "陽菜は、その声を見つめていた。"], "v": [{"t": "『言い訳じゃないんだ』", "c": "blue", "x": 0.24, "y": 0.08}, {"t": "『僕の話も、聞いてほしかったんだ』", "c": "blue", "x": 0.3, "y": 0.24, "d": 1}]}, {"id": "07", "ch": "第2章 笑顔の向こう側", "title": "いつもの美月", "lines": ["「美月、今日も元気？」", "「うん。大丈夫！」", "美月はいつものように笑った。", "けれど、美月の頭の上には何も浮かんでいなかった。", "陽菜は、少し不思議に思った。"]}, {"id": "08", "ch": "第2章 笑顔の向こう側", "title": "声がない人", "lines": ["「美月って、悩みがないんだね」", "蓮が笑いながら言った。", "「そうかもね」", "美月も笑った。", "その笑顔がほんの少し寂しそうだったことに、二人は気づかなかった。"]}, {"id": "09", "ch": "第3章 まちが教えてくれたこと", "title": "バスの中", "lines": ["赤ちゃんが泣いていた。", "お母さんは何度も頭を下げていた。", "『ごめんなさい。迷惑ですよね』", "すると、近くのおじいさんの頭にも声が浮かんだ。", "『謝らなくていいのになあ』"], "v": [{"t": "『ごめんなさい。迷惑ですよね』", "c": "gray", "x": 0.33, "y": 0.09}, {"t": "『謝らなくていいのになあ』", "c": "yellow", "x": 0.76, "y": 0.09, "d": 1}]}, {"id": "10", "ch": "第3章 まちが教えてくれたこと", "title": "小さな一言", "lines": ["陽菜は立ち上がった。", "「ここ、どうぞ」", "お母さんが笑った。", "灰色だった声が、ゆっくり黄色に変わっていった。", "たった一言で、変わるものがあるんだ。"], "v": [{"c": "graytoyellow", "x": 0.79, "y": 0.12, "orb": 1}]}, {"id": "11", "ch": "第3章 まちが教えてくれたこと", "title": "小さくない段差", "lines": ["ベビーカーを押す人が、段差の前で困っていた。", "陽菜たちにとっては、何でもない高さだった。", "でも、その人にとっては、大きな壁だった。", "同じまちに住んでいても、見えている世界は違う。"]}, {"id": "12", "ch": "第3章 まちが教えてくれたこと", "title": "窓の数だけ", "lines": ["帰り道、まちの家々に明かりがともり始めた。", "窓の数だけ、暮らしがある。", "暮らしの数だけ、気持ちがある。", "その夜、陽菜は初めて、まちが生きているように感じた。"]}, {"id": "13", "ch": "第4章 消えた声", "title": "空っぽの席", "lines": ["次の日、美月は学校に来なかった。", "その次の日も。", "さらに、その次の日も。", "美月の席だけが、ずっと空いていた。"]}, {"id": "14", "ch": "第4章 消えた声", "title": "大丈夫だから", "lines": ["陽菜は美月にメッセージを送った。", "「どうしたの？」", "返事はすぐに来た。", "「大丈夫だから。心配しないで」", "いつもと同じ言葉だった。"]}, {"id": "15", "ch": "第4章 消えた声", "title": "透明な声", "lines": ["数日後、二人は公園で美月に会った。", "美月は笑っていた。", "けれど、その頭の上には、やはり何もなかった。", "陽菜は、ようやく気づいた。", "声がないんじゃない。", "声が見えなくなってしまったんだ。"]}, {"id": "16", "ch": "第4章 消えた声", "title": "もう、言わない", "lines": ["「私ね、前はちゃんと言ってたんだよ」", "美月は小さな声で話し始めた。", "「でも、考えすぎだって言われて。みんなも頑張ってるって言われて……」", "「だから、もう言わないことにしたの」", "「大丈夫って言えば、みんな安心するから」"]}, {"id": "17", "ch": "第5章 きみの声を聞かせて", "title": "何も言えなかった", "lines": ["陽菜は、何か励まそうと思った。", "でも、言葉が出てこなかった。", "だから、美月の隣に座った。", "蓮も座った。", "3人は、しばらく何もしゃべらなかった。"]}, {"id": "18", "ch": "第5章 きみの声を聞かせて", "title": "最初の一文字", "lines": ["「大丈夫じゃなくても、いいよ」", "陽菜が言った。", "その瞬間、美月の頭の上に、小さな光が生まれた。", "そこには、たった一言。", "『つらい』", "美月は泣き始めた。"], "v": [{"t": "『つらい』", "c": "glow", "x": 0.5, "y": 0.13, "small": 1}]}, {"id": "19", "ch": "第5章 きみの声を聞かせて", "title": "僕も", "lines": ["「……僕もさ」", "蓮が突然、話し始めた。", "「本当は、学校に行きたくない日があるんだ」", "いつも冗談ばかり言っていた蓮。", "その頭の上にも、灰色の声が浮かび始めた。", "今度は美月が、蓮の話を聞いた。"], "v": [{"c": "gray", "x": 0.5, "y": 0.1, "orb": 1, "slow": 1}]}, {"id": "20", "ch": "第5章 きみの声を聞かせて", "title": "一緒に行こう", "lines": ["「二人だけで抱えることじゃないよ」", "陽菜は言った。", "翌日、3人は信頼できる先生のところへ行った。", "先生は急かさなかった。", "途中で話を止めることもしなかった。", "美月が自分の言葉で話せるまで、耳を傾けてくれた。"]}, {"id": "21", "ch": "最終章 魔法が消えた日", "title": "私たちのまち", "lines": ["3人は、学校やまちで感じたことを少しずつ伝え始めた。", "困っていること。", "変えてほしいこと。", "自分たちにもできそうなこと。", "大人たちも、子どもたちの声を聞いて、一緒に考え始めた。"]}, {"id": "22", "ch": "最終章 魔法が消えた日", "title": "最後の魔法", "lines": ["ある朝、陽菜は気づいた。", "人々の頭の上にあった声が、どこにも見えない。", "「魔法、なくなっちゃったね」", "美月が言った。", "3人は、少しだけ寂しくなった。"], "v": [{"c": "yellow", "x": 0.22, "y": 0.12, "orb": 1, "fade": 1}, {"c": "blue", "x": 0.5, "y": 0.08, "orb": 1, "fade": 1}, {"c": "gray", "x": 0.78, "y": 0.12, "orb": 1, "fade": 1}]}, {"id": "23", "ch": "最終章 魔法が消えた日", "title": "見えなくても", "lines": ["教室の隅で、一人の女の子がうつむいていた。", "頭の上には何も見えない。", "それでも、美月は近づいた。", "「隣に座ってもいい？」", "女の子は、小さくうなずいた。", "もう、魔法は必要なかった。"]}, {"id": "24", "ch": "最終章 魔法が消えた日", "title": "きみの声は、ここにある", "lines": ["このまちには、今日もたくさんの声がある。", "大きな声。", "小さな声。", "まだ言葉になっていない声。", "そして、あなたの声。", "どんな声も、なかったことにされてはいけない。", "だって、このまちは、", "あなたも一緒につくっていくまちだから。"]}, {"id": "epi", "title": "エピローグ", "stanzas": [["あなたは、今日も、", "「大丈夫」と言いましたか？"], ["本当は、大丈夫じゃなかったら。", "うまく言葉にできなかったら。"], ["あなたの気持ちを、", "あなた自身が消してしまわなくていい。"], ["あなたの声には、", "聞いてもらう価値がある。"]]}];
+const N = PAGES.length + 1;          // 表紙 + 24場面 + エピローグ
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let cur = 0, timers = [], busy = false;
+try { const n = +sessionStorage.getItem("koe_page"); if (n > 0 && n < N) cur = n; } catch (e) {}
+const later = (fn, ms) => timers.push(setTimeout(fn, RM ? 0 : ms));
+
+function build(i) {
+  if (i === 0) return `<div class="cover">
+    <div class="fig" id="fig"><img src="images/cover.webp" alt="陽菜・蓮・美月の3人"></div>
+    <h1 class="head" style="width:auto">声が見えるまち</h1>
+    <div class="sub head" style="width:auto">― きみの声は、ここにある。―</div>
+    <div class="ends"><button class="btn main" onclick="go(1)">読みはじめる</button></div></div>`;
+  const p = PAGES[i - 1];
+  if (p.id === "epi") return `<div class="epi"><div class="head" style="align-items:center;margin-bottom:22px"><div class="ch">エピローグ</div></div>
+    <div class="txt">${p.stanzas.map((s, k) => (k ? '<div class="st"></div>' : "") + s.map(l => `<p>${esc(l)}</p>`).join("")).join("")}</div>
+    <div class="ends" style="margin-top:34px"><button class="btn" onclick="go(0)">最初から読む</button><a class="btn main" href="../../index.html" style="text-decoration:none">単語トラベルにもどる</a></div></div>`;
+  const vs = (p.v || []).map((v, k) => `<span class="v ${v.c}${v.orb ? " orb" : ""}${v.small ? " small" : ""}${v.slow ? " slow" : ""}" data-k="${k}" style="left:${v.x * 100}%;top:${v.y * 100}%">${v.t ? esc(v.t) : ""}</span>`).join("");
+  return `<div class="head"><div class="ch">${esc(p.ch)}</div><div class="tt">${esc(p.id)}　${esc(p.title)}</div></div>
+    <div class="fig" id="fig"><img src="images/${p.id}.webp" alt="場面${esc(p.id)}「${esc(p.title)}」のイラスト">${vs}</div>
+    <div class="txt">${p.lines.map(l => `<p>${esc(l)}</p>`).join("")}</div>`;
+}
+
+function show(i) {
+  timers.forEach(clearTimeout); timers = [];
+  const st = $("stage"); st.innerHTML = build(i);
+  const p = PAGES[i - 1];
+  document.body.classList.toggle("dark", !!p && p.id === "epi");
+  $("prev").disabled = i === 0; $("next").disabled = i === N - 1;
+  $("pg").textContent = i === 0 ? "表紙" : (p.id === "epi" ? "おわり" : `${p.id} / 24`);
+  $("prog").style.width = (i / (N - 1) * 100) + "%";
+  try { sessionStorage.setItem("koe_page", i); } catch (e) {}
+  // ゆっくり順番にあらわれる：見出し → 絵 → 声の光 → 本文
+  requestAnimationFrame(() => {
+    st.classList.remove("out");
+    st.querySelectorAll(".head").forEach(h => later(() => h.classList.add("on"), 50));
+    const fig = $("fig"); if (fig) later(() => fig.classList.add("on"), 250);
+    let t = 1200;
+    if (p && p.v) p.v.forEach((v, k) => {
+      const el = st.querySelector(`.v[data-k="${k}"]`); const at = t + (v.d ? 1100 : 0) + (v.slow ? 600 : 0);
+      later(() => el.classList.add("on"), at);
+      if (v.c === "graytoyellow") later(() => el.classList.add("turn"), at + 1800);
+      if (v.fade) later(() => el.classList.add("gone"), at + 1900);
+    });
+    if (p && p.v) t += 900;
+    st.querySelectorAll(".txt p").forEach((el, k) => later(() => el.classList.add("on"), t + k * (p && p.id === "epi" ? 900 : 380)));
+    const n = st.querySelectorAll(".txt p").length;
+    st.querySelectorAll(".ends").forEach(e => later(() => e.classList.add("on"), i === 0 ? 1500 : t + n * 900 + 600));
+  });
+}
+
+function go(i) {
+  if (i < 0 || i >= N || busy) return;
+  busy = true; cur = i;
+  const st = $("stage"); st.classList.add("out");
+  setTimeout(() => { show(cur); busy = false; window.scrollTo(0, 0); }, RM ? 0 : 460);
+}
+$("next").onclick = () => go(cur + 1);
+$("prev").onclick = () => go(cur - 1);
+$("home").onclick = () => go(0);
+addEventListener("keydown", e => { if (e.key === "ArrowRight") go(cur + 1); if (e.key === "ArrowLeft") go(cur - 1); });
+let sx = null;
+addEventListener("touchstart", e => { sx = e.touches[0].clientX; }, {passive: true});
+addEventListener("touchend", e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 60) go(cur + (dx < 0 ? 1 : -1)); });
+show(cur);
+</script>
+</body>
+</html>

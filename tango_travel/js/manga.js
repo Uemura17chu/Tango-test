@@ -98,10 +98,11 @@ const Manga = (() => {
   function shop() {
     const s = TT.get(); const cost = TT.C.GAME_COST || 10;
     show(`<div class="bar"><button class="back" onclick="Play.menu()">← もどる</button><div class="t">📚 本屋</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
-      <div class="hint">「ケシゴム団をやっつけろ！」の漫画が読めます。1回買えば、何回でも読めます。</div>
+      <div class="hint">漫画「ケシゴム団をやっつけろ！」は1回買えば、何回でも読めます。絵本は無料で読めます。</div>
       <div class="playgrid">${EPISODES.map(e => `<button class="pcard" data-e="${e.id}" style="background-image:url(${KYOTO})">
         ${owned(e.id) ? `<span class="cost" style="color:#1d6b40">読める</span>` : `<span class="cost"><img src="img/ui/ui_coin.webp">${cost}</span>`}
         <span class="pt"><b>第${e.no}話「${esc(e.title)}」</b><small>${esc(e.city)}編　キーワード：${esc(e.word)}</small></span></button>`).join("")}
+        <a class="pcard" href="books/koe/index.html" style="background-image:url(books/koe/images/cover.webp);text-decoration:none;color:inherit"><span class="cost" style="color:#1d6b40">無料</span><span class="pt"><b>絵本「声が見えるまち」</b><small>きみの声は、ここにある。（日本語・全24場面）</small></span></a>
         <div class="pcard soon" style="background-image:url(img/cities/city013.webp)"><span class="pt"><b>第2話</b><small>準備中（台北編）</small></span></div></div>`);
     document.querySelectorAll("[data-e]").forEach(b => b.onclick = () => {
       const e = EPISODES.find(x => x.id === b.dataset.e);
