@@ -225,7 +225,7 @@ const Practice = (() => {
     let hints = 0, lock = false;
     $("in").focus();
     $("hint").onclick = () => { hints = Math.min(w.en.length, hints + 1); $("fb").className = "feedback"; $("fb").textContent = w.en.slice(0, hints) + "…"; };
-    const go = () => { if (lock || !$("in").value.trim()) return; lock = true; const ok = isRight(w, $("in").value); if (!ok || listen) say(w.en); judge(w, ok, listen ? "LW" : "W", done, $("fb")); };
+    const go = () => { if (lock || !$("in").value.trim()) return; lock = true; const ok = isRight(w, $("in").value); if (!ok || listen) say(w.en); judge(w, ok, listen ? "LW" : "W", done, $("fb")); if (listen && window.Phonics) Phonics.after(w, $("fb")); };
     $("ok").onclick = go; $("in").onkeydown = e => { if (e.key === "Enter") go(); };
   }
   function tilesQ(w, head, done) {

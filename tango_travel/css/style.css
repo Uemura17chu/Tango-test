@@ -270,3 +270,10 @@ input{font:inherit}
 .tmsg span{font-size:16px;line-height:1.7;white-space:pre-line}
 
 .cr{display:inline-block;margin:14px 0 4px;font-size:12px;color:#6b7a8c;text-decoration:underline;padding:8px}
+
+/* 音とつづり */
+.phonics{margin:8px auto 0;max-width:560px;background:#f3f7fb;border-radius:12px;padding:8px 12px;font-size:15px;line-height:1.7;text-align:left}
+.phonics .ph-lab{font-weight:800;color:#24303f}
+.phonics .ph-w{font-size:18px;letter-spacing:.04em}
+.phonics .ph-hi{background:#ffe48a;border-radius:4px;padding:0 3px;font-weight:900;text-decoration:underline}
+.phonics .ph-btn{font:inherit;font-size:14px;font-weight:800;border:0;border-radius:999px;padding:8px 16px;min-height:40px;background:#fff;box-shadow:var(--sh);cursor:pointer}
