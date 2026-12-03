@@ -74,3 +74,15 @@
 ・BGM・効果音なし。フェードイン・フェードアウトだけの静かな演出。「動きを減らす」設定のiPadでは動きなしで表示。
 ・絵の差し替え：books/koe/images/ の 01.webp〜24.webp、cover.webp を同じ名前で上書きするだけ（横長 約2.3:1 を想定）。
 ・本文と声の光の位置は books/koe/index.html の中の PAGES（本文）と "v"（光の位置 x,y は絵の幅・高さに対する割合）。
+
+■ v2.13（2026-12-04）
+・コインで使えるもの：「ぜんぶ」「ゲーム」「音楽」「本」で切りかえ。新しいものほど左上、入れて14日間は NEW。本屋はなくし、本・漫画・絵本も一覧に直接並ぶ。
+・新しいものを足すとき：js/catalog.js に1行足す（added に入れた日）。
+・値段：js/config.js の GAME_COST（120）・BOOK_COST（30）・MUSIC_COST（50）。本と音楽は1回買えば何回でも。
+・買ったものの記録：単語トラベルの保存データの books / music / manga（報告QRには入らない）。
+・本：books/ の konchu・rekishi・chiri（共通リーダー books/lib）、manabi・drawing・chinese・recipe、koe。コインで開いていない本は、直接アドレスを開いても読めない。
+・ゲーム：games/solar（1回120）、games/yoake（120で5回。進み具合は端末の tt_aurora_v1）。
+・音楽：ソーラーダッシュの3曲（games/solar/audio）を、コインで買って「買った曲を聞く」で聞ける。
+・先生からのメッセージ：js/message.js の text を書きかえるだけ（空にすると消える。until の日付を過ぎると消える）。
+・著作権と利用について：about.html。各ページの下に小さくリンク。
+・全ページに検索よけ（noindex）。

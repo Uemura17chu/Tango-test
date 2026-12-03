@@ -255,6 +255,12 @@ function showLead(gid) {
 }
 
 /* ---------- トップ ---------- */
+/* 先生からのメッセージ（js/message.js を書きかえると変わる） */
+function teacherMsg() {
+  const m = window.TT_MESSAGE; if (!m || !String(m.text || "").trim()) return "";
+  if (m.until && TT.today() > m.until) return "";
+  return `<div class="tmsg"><b>📣 ${esc(m.from || "先生より")}</b><span>${esc(m.text)}</span></div>`;
+}
 function showHome(first) {
   SND.play("title");
   const s = TT.get(); const c = DB.route[s.city - 1]; const nx = DB.route[s.city];
@@ -272,6 +278,7 @@ function showHome(first) {
       <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
+    ${teacherMsg()}
     ${lc === "final" ? `<div class="msg warn">🎓 3年間の旅もあと少し。「先生に報告」から最後の報告をしよう。</div>` : ""}
     <div class="homegrid"><div class="homeL">
     ${sceneHTML(s.city, first ? "jump" : "wave")}
@@ -292,7 +299,8 @@ function showHome(first) {
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
     <div class="hint center" style="margin-top:16px">${esc(TT.C.SCHOOL_NAME || "")}　${esc(numLabel())}　${esc(s.name || "")}</div>
-    <div class="center"><button class="back" id="fixq" style="margin-top:8px;font-size:14px">🔧 先生のQRを読む（番号・名前の修正）</button></div>`);
+    <div class="center"><button class="back" id="fixq" style="margin-top:8px;font-size:14px">🔧 先生のQRを読む（番号・名前の修正）</button></div>
+    <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　著作権と利用について</a></div>`);
   $("fixq").onclick = showFixRead;
   $("rec").onclick = () => Practice.startRecommend();
   $("prac").onclick = () => Practice.menu();

@@ -22,23 +22,104 @@ const Play = (() => {
   const hi = id => (TT.get().hi || {})[id] || 0;
   function setHi(id, sc) { const s = TT.get(); s.hi = s.hi || {}; const best = sc > (s.hi[id] || 0); if (best) { s.hi[id] = sc; TT.save(); } return best; }
 
-  function menu() {
-    stop(); SND.play("title");
-    const s = TT.get(); const cost = TT.C.GAME_COST || 10;
-    const C = `<span class="cost"><img src="img/ui/ui_coin.webp">${cost}</span>`;
-    const SOON = [["🍽️", "レストラン", "game_hanabi_bg2"], ["🎬", "映画館", "game_rocket_bg6"], ["🧳", "より道の旅", "game_race_bg"]];
+  /* ---------- コインで使えるもの（ぜんぶ・ゲーム・音楽・本） ---------- */
+  let tab = "all", mus = null, musId = null;
+  const TABS = [["all", "ぜんぶ"], ["game", "🎮 ゲーム"], ["music", "🎵 音楽"], ["book", "📚 本"]];
+  const dayDiff = (a, b) => Math.round((new Date(b + "T00:00:00") - new Date(a + "T00:00:00")) / 864e5);
+  function items() {
+    return (window.TT_CATALOG || []).map((x, i) => {
+      if (!x.builtin) return Object.assign({k: i}, x);
+      const g = LIST.find(y => y.id === x.id); if (!g) return null;
+      return Object.assign({k: i, title: g.ic + " " + g.name, desc: g.desc, img: G + g.bg + ".webp", hiTxt: "ハイスコア " + hi(g.id)}, x);
+    }).filter(Boolean);
+  }
+  const owns = (s, x) => x.type === "music" ? !!(s.music || {})[x.id] : x.type === "book" ? !!((x.manga ? s.manga : s.books) || {})[x.id] : false;
+  function price(x) { const C = TT.C; return x.type === "game" ? (C.GAME_COST || 120) : x.type === "music" ? (C.MUSIC_COST || 50) : (C.BOOK_COST || 30); }
+  function menu(t) {
+    stop(); stopMusic(); SND.play("title");
+    if (typeof t === "string") tab = t;
+    const s = TT.get(); const today = TT.today();
+    const list = items().filter(x => tab === "all" || x.type === tab)
+      .sort((a, b) => (a.soon ? 1 : 0) - (b.soon ? 1 : 0) || (a.added < b.added ? 1 : a.added > b.added ? -1 : a.k - b.k));
+    const coin = n => `<span class="cost"><img src="img/ui/ui_coin.webp">${n}</span>`;
+    const card = x => {
+      const isNew = !x.soon && dayDiff(x.added, today) >= 0 && dayDiff(x.added, today) < 14;
+      const own = owns(s, x);
+      const tag = x.soon ? "" : own ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${x.type === "music" ? "聞ける" : "読める"}</span>`
+        : x.ticket ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">5回</small></span>` : coin(price(x));
+      const sub = x.soon ? "準備中" : x.hiTxt ? x.hiTxt : x.type === "game" ? (x.ticket ? "1回の交換で5回" : "1回ごと") : own ? "" : "1回買えば何回でも";
+      return `<button class="pcard${x.soon ? " soon" : ""}" data-c="${x.k}" style="background-image:url(${esc(x.img)})">${tag}
+        ${isNew ? `<span class="newtag">NEW</span>` : ""}
+        <span class="pt">${x.kind ? `<small style="font-weight:800">${esc(x.kind)}</small>` : ""}<b>${esc(x.title)}</b><small>${esc(x.desc || "")}</small>${sub ? `<i>${esc(sub)}</i>` : ""}</span></button>`;
+    };
+    const hint = {all: "新しいものほど左上に並びます。", game: "ゲームは1回ごとにコインを使います。", music: "音楽は1回買えば、何回でも聞けます。", book: "本・漫画・絵本は1回買えば、何回でも読めます。"}[tab];
     show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">コインで使えるもの</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span>${sndBtn()}</div>
-      <div class="hint">右上の <img src="img/ui/ui_coin.webp" style="width:16px;vertical-align:middle">${cost} は、1回に使うポイントです。練習でポイントをためよう。</div>
-      <div class="playgrid">${LIST.map(g => `<button class="pcard" data-p="${g.id}" style="background-image:url(${G}${g.bg}.webp)">${C}
-        <span class="pt"><b>${g.ic} ${g.name}</b><small>${g.desc}</small><i>ハイスコア ${hi(g.id)}</i></span></button>`).join("")}
-        <button class="pcard" id="shop" style="background-image:url(${G}game_spell_bg.webp)">${C}<span class="pt"><b>📚 本屋</b><small>漫画「ケシゴム団をやっつけろ！」・絵本「声が見えるまち」</small><i>漫画は1回買えば何回でも読める・絵本は無料</i></span></button>
-        ${SOON.map(x => `<div class="pcard soon" style="background-image:url(${G}${x[2]}.webp)"><span class="pt"><b>${x[0]} ${x[1]}</b><small>準備中</small></span></div>`).join("")}</div>`);
-    $("shop").onclick = () => Manga.shop();
-    document.querySelectorAll("[data-p]").forEach(b => b.onclick = () => {
-      const g = LIST.find(x => x.id === b.dataset.p);
-      if (!TT.spend(cost, "ゲーム：" + g.name)) { pop("ポイントが足りません", "#e04f4f"); return; }
-      start(g);
+      <div class="tabs">${TABS.map(([id, name]) => `<button class="tab${tab === id ? " on" : ""}" data-tab="${id}" aria-pressed="${tab === id}">${name}</button>`).join("")}</div>
+      <div class="hint">${hint}</div>
+      ${tab === "music" && items().some(x => x.type === "music" && owns(s, x)) ? `<button class="btn green" id="player" style="margin:8px 0 0">🎧 買った曲を聞く</button>` : ""}
+      <div class="playgrid">${list.map(card).join("")}</div>
+      <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　作品の著作権と利用について</a></div>`);
+    document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => menu(b.dataset.tab));
+    if ($("player")) $("player").onclick = () => player();
+    document.querySelectorAll("[data-c]").forEach(b => b.onclick = () => use(items().find(x => x.k === +b.dataset.c)));
+  }
+  function ask(text, ok) {
+    const o = overlay(`<div class="h1" style="font-size:20px">${text}</div>
+      <button class="btn gold" id="yes">はい</button><button class="btn gray" id="no">やめる</button>`);
+    let done = false;
+    o.querySelector("#yes").onclick = () => { if (done) return; done = true; o.remove(); ok(); };
+    o.querySelector("#no").onclick = () => o.remove();
+  }
+  const short = () => pop("コインが足りません", "#e04f4f");
+  function use(x) {
+    if (!x || x.soon) return;
+    const s = TT.get();
+    if (x.builtin) {
+      const g = LIST.find(y => y.id === x.id);
+      if (!TT.spend(price(x), "ゲーム：" + g.name)) return short();
+      return start(g);
+    }
+    if (x.type === "game") {
+      if (x.ticket) { location.href = x.href; return; }   // 夜明けまで：ゲームの中で交換する
+      return ask(`${price(x)}コインを使って<br>「${esc(x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))}」で遊びますか？`, () => {
+        if (!TT.spend(price(x), "ゲーム：" + x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))) return short();
+        location.href = x.href;
+      });
+    }
+    const open = () => {
+      if (x.type === "music") return player(x.id);
+      if (x.manga) { const e = Manga.EPISODES.find(e => e.id === x.id); if (e) Manga.read(e); return; }
+      location.href = x.href;
+    };
+    if (owns(s, x)) return open();
+    const what = x.type === "music" ? "音楽" : x.kind || "本";
+    ask(`${price(x)}コインを使って<br>${what}「${esc(x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, "").replace(/^(漫画|絵本)/, ""))}」を${x.type === "music" ? "買います" : "開きます"}か？<div class="hint" style="margin-top:6px">1回買えば、何回でも${x.type === "music" ? "聞けます" : "読めます"}。</div>`, () => {
+      const st = TT.get();
+      if (owns(st, x)) return open();
+      if (!TT.spend(price(x), (x.type === "music" ? "音楽：" : what + "：") + x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))) return short();
+      const box = x.type === "music" ? "music" : x.manga ? "manga" : "books";
+      st[box] = st[box] || {}; st[box][x.id] = TT.today(); TT.save();
+      open();
     });
+  }
+  /* ---------- 音楽プレーヤー（買った曲だけ） ---------- */
+  function stopMusic() { if (mus) { mus.pause(); mus = null; } musId = null; }
+  function player(first) {
+    stop(); SND.stop(); stopMusic();
+    const s = TT.get(); const mine = items().filter(x => x.type === "music" && owns(s, x));
+    show(`<div class="bar"><button class="back" id="mback">← もどる</button><div class="t">🎧 音楽</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
+      <div class="hint">曲を押すと流れます。もう一度押すと止まります。</div>
+      <div class="playgrid">${mine.map(x => `<button class="pcard" data-m="${x.id}" style="background-image:url(${esc(x.img)})"><span class="cost" style="padding:3px 10px" id="st_${x.id}">▶</span>
+        <span class="pt"><b>${esc(x.title)}</b><small>${esc(x.desc)}</small></span></button>`).join("")}</div>`);
+    $("mback").onclick = () => { stopMusic(); menu("music"); };
+    const mark = id => mine.forEach(x => { const e = $("st_" + x.id); if (e) e.textContent = x.id === id ? "■ 停止" : "▶"; });
+    const play = id => {
+      const x = mine.find(y => y.id === id); if (!x) return;
+      if (mus && musId === id) { stopMusic(); return mark(null); }
+      stopMusic(); mus = new Audio(x.src); musId = id; mus.loop = true; mus.play().catch(() => {}); mark(id);
+    };
+    document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => play(b.dataset.m));
+    if (first) play(first);
   }
   function frame(g, inner) {
     show(`<div class="bar"><button class="back" id="pq">× やめる</button><div class="t">${g.ic} ${esc(g.name)}</div><span class="chip">ハイスコア ${hi(g.id)}</span></div>
@@ -50,8 +131,8 @@ const Play = (() => {
     const best = setHi(g.id, score); SND.fan();
     const o = overlay(`<img src="img/ui/ui_${best ? "trophy" : "star"}.webp" style="width:110px"><div class="h1">${best ? "ハイスコア更新！" : "おしまい！"}</div>
       <div class="big">${score}${unit || ""}</div><div class="hint">ハイスコア ${hi(g.id)}${unit || ""}</div>
-      <button class="btn gold" id="pa">もう一度（${TT.C.GAME_COST || 10}ポイント）</button><button class="btn gray" id="pm">もどる</button>`);
-    o.querySelector("#pa").onclick = () => { o.remove(); if (!TT.spend(TT.C.GAME_COST || 10, "ゲーム：" + g.name)) { pop("ポイントが足りません", "#e04f4f"); return menu(); } start(g); };
+      <button class="btn gold" id="pa">もう一度（${TT.C.GAME_COST || 120}コイン）</button><button class="btn gray" id="pm">もどる</button>`);
+    o.querySelector("#pa").onclick = () => { o.remove(); if (!TT.spend(TT.C.GAME_COST || 120, "ゲーム：" + g.name)) { pop("ポイントが足りません", "#e04f4f"); return menu(); } start(g); };
     o.querySelector("#pm").onclick = () => { o.remove(); menu(); };
   }
   const hud = (l, r) => `<div class="hud"><span id="hl">${l}</span><span id="hr">${r}</span></div>`;
