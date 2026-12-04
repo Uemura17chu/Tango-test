@@ -189,10 +189,12 @@ function showTitle(msg) {
     <div class="logo"><div class="en">TANGO <span>TRAVEL</span></div><div class="ja">単語トラベル</div>
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
-    <div style="width:min(420px,90%);margin-top:26px"><button class="btn gold" id="go">✈ 旅に出る</button></div>
+    <div style="width:min(420px,90%);margin-top:26px"><button class="btn gold" id="go">✈ 旅に出る</button>
+      ${!(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>` : ""}</div>
     ${isIOS && !standalone ? `<div class="card hint" style="max-width:520px;text-align:left">📌 記録を消さないために、Safariの共有ボタン（□↑）→「ホーム画面に追加」から開いてください。</div>` : ""}
   </div>`);
   SND.play("title");
+  if ($("mvin")) $("mvin").onclick = () => Move.menu();
   $("go").onclick = () => {
     const s = TT.get();
     if (!s || !s.entryYear) return showRegister();
@@ -317,9 +319,11 @@ function showHome(first) {
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
     <div class="hint center" style="margin-top:16px">${esc(TT.C.SCHOOL_NAME || "")}　${esc(numLabel())}　${esc(s.name || "")}</div>
-    <div class="center"><button class="back" id="fixq" style="margin-top:8px;font-size:14px">🔧 先生のQRを読む（番号・名前の修正）</button></div>
+    <div class="center"><button class="back" id="fixq" style="margin-top:8px;font-size:14px">🔧 先生のQRを読む（番号・名前の修正）</button>
+      ${(typeof Move !== "undefined") ? `<button class="back" id="mvq" style="margin-top:8px;font-size:14px">📦 引っ越し（ほかの端末へ移す・受けとる）</button>` : ""}</div>
     <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　著作権と利用について</a></div>`);
   $("fixq").onclick = showFixRead;
+  if ($("mvq")) $("mvq").onclick = () => Move.menu();
   $("rec").onclick = () => Practice.startRecommend();
   $("prac").onclick = () => Practice.menu();
   $("coin").onclick = () => Play.menu();

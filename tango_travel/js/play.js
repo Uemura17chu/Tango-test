@@ -33,8 +33,9 @@ const Play = (() => {
       return Object.assign({k: i, title: g.ic + " " + g.name, desc: g.desc, img: G + g.bg + ".webp", hiTxt: "ハイスコア " + hi(g.id)}, x);
     }).filter(Boolean);
   }
-  const owns = (s, x) => TT.isTester() ? x.type !== "game" : x.type === "music" ? !!(s.music || {})[x.id] : x.type === "book" ? !!((x.manga ? s.manga : s.books) || {})[x.id] : false;
-  function price(x) { const C = TT.C; return x.type === "game" ? (C.GAME_COST || 120) : x.type === "music" ? (C.MUSIC_COST || 50) : (C.BOOK_COST || 30); }
+  const RWok = x => x.rw && window.RW && RW.ITEMS[x.rw];
+  const owns = (s, x) => RWok(x) ? (RW.ITEMS[x.rw].kind === "own" && RW.owns(x.rw)) : TT.isTester() ? x.type !== "game" : x.type === "music" ? !!(s.music || {})[x.id] : x.type === "book" ? !!((x.manga ? s.manga : s.books) || {})[x.id] : false;
+  function price(x) { const C = TT.C; if (RWok(x)) return RW.ITEMS[x.rw].cost; return x.type === "game" ? (C.GAME_COST || 120) : x.type === "music" ? (C.MUSIC_COST || 50) : (C.BOOK_COST || 30); }
   function menu(t) {
     stop(); stopMusic(); SND.play("title");
     if (typeof t === "string") tab = t;
@@ -45,9 +46,10 @@ const Play = (() => {
     const card = x => {
       const isNew = !x.soon && dayDiff(x.added, today) >= 0 && dayDiff(x.added, today) < 14;
       const own = owns(s, x);
-      const tag = x.soon ? "" : own ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${x.type === "music" ? "聞ける" : "読める"}</span>`
+      const left = RWok(x) && RW.ITEMS[x.rw].kind === "plays" ? (TT.isTester() ? 99 : RW.plays(x.rw)) : -1;
+      const tag = x.soon ? "" : left > 0 ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${TT.isTester() ? "遊べる" : "のこり" + left + "回"}</span>` : left === 0 ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">5回</small></span>` : own ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${x.type === "music" ? "聞ける" : "読める"}</span>`
         : x.ticket ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">5回</small></span>` : coin(price(x));
-      const sub = x.soon ? "準備中" : x.hiTxt ? x.hiTxt : x.type === "game" ? (x.ticket ? "1回の交換で5回" : "1回ごと") : own ? "" : "1回買えば何回でも";
+      const sub = x.soon ? "準備中" : x.hiTxt ? x.hiTxt : left >= 0 ? (left > 0 ? "" : "1回買うと5回遊べる") : x.type === "game" ? (x.ticket ? "1回の交換で5回" : "1回ごと") : own ? "" : "1回買えば何回でも";
       return `<button class="pcard${x.soon ? " soon" : ""}" data-c="${x.k}" style="background-image:url(${esc(x.img)})">${tag}
         ${isNew ? `<span class="newtag">NEW</span>` : ""}
         <span class="pt">${x.kind ? `<small style="font-weight:800">${esc(x.kind)}</small>` : ""}<b>${esc(x.title)}</b><small>${esc(x.desc || "")}</small>${sub ? `<i>${esc(sub)}</i>` : ""}</span></button>`;
@@ -74,6 +76,7 @@ const Play = (() => {
   function use(x) {
     if (!x || x.soon) return;
     const s = TT.get();
+    if (RWok(x)) return useRW(x);
     if (x.builtin) {
       const g = LIST.find(y => y.id === x.id);
       if (!TT.spend(price(x), "ゲーム：" + g.name)) return short();
@@ -100,6 +103,23 @@ const Play = (() => {
       const box = x.type === "music" ? "music" : x.manga ? "manga" : "books";
       st[box] = st[box] || {}; st[box][x.id] = TT.today(); TT.save();
       open();
+    });
+  }
+  /* ---------- ごほうび作品（街に明かりをつける・なくしもの博物館・87階の展望室） ---------- */
+  let rwBusy = false;
+  function useRW(x) {
+    const it = RW.ITEMS[x.rw], name = x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, "");
+    const go = () => { location.href = x.href; };
+    if (it.kind === "own" && RW.owns(x.rw)) return go();
+    if (it.kind === "plays" && (RW.plays(x.rw) > 0 || TT.isTester())) return go();
+    const text = it.kind === "plays"
+      ? `${it.cost}コインで<br>「${esc(name)}」を<b>${it.n}回</b>遊べます。買いますか？<div class="hint" style="margin-top:6px">回数は、ゲームを始めたときに1回ずつへります。</div>`
+      : `${it.cost}コインを使って<br>「${esc(name)}」を開きますか？<div class="hint" style="margin-top:6px">1回買えば、何回でも${x.kind === "特別な体験" ? "入れます" : "読めます"}。</div>`;
+    ask(text, () => {
+      if (rwBusy) return; rwBusy = true;
+      const r = RW.buy(x.rw); rwBusy = false;
+      if (!r.ok) { pop(/足りません/.test(r.msg || "") ? "コインが足りません" : r.msg, "#e04f4f"); return menu(); }
+      go();
     });
   }
   /* ---------- 音楽プレーヤー（買った曲だけ） ---------- */

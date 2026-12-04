@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>なくしもの博物館</title>
+<link rel="stylesheet" href="../base.css?v=2.21">
+<style>
+.frame>img{transition:opacity .9s ease}
+.note{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;opacity:0;transition:opacity 1s ease}
+.note.on{opacity:1}
+.card{background:#fffdf6;color:#5a3b1c;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.35);font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:clamp(18px,3.2vw,34px);line-height:1.35;padding:4% 5%}
+.memo{color:#4a3a2a;font-family:"Klee","Hiragino Maru Gothic ProN","Yu Mincho",serif;font-size:clamp(12px,2vw,22px);line-height:1.5;transform:rotate(-6deg)}
+.half{position:absolute;top:0;bottom:0;width:50%;background-size:200% 100%;transition:transform 2.4s ease}
+.half.l{left:0;background-position:0 0;transform:translateX(-5%)}.half.r{right:0;background-position:100% 0;transform:translateX(5%)}
+.half.go{transform:none}
+.photo{inset:4% 9% !important;width:82% !important;height:92% !important;border:10px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.45);transform:rotate(-1.2deg)}
+.count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-weight:900;font-size:clamp(60px,14vw,150px);color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.6);pointer-events:none}
+.labels{position:absolute;left:0;right:0;bottom:6%;display:flex;justify-content:space-around;pointer-events:none}
+.labels span{background:rgba(255,250,236,.92);color:#5a3b1c;border-radius:999px;padding:6px 12px;font-weight:800;font-size:clamp(12px,1.8vw,17px)}
+.cap .mean{display:none}.cap .mean.on{display:block}
+.mb{border:0;background:none;color:#9fc3ff;font-size:13px;text-decoration:underline;padding:4px}
+@media (prefers-reduced-motion:reduce){.half{transition:none}.half.l,.half.r{transform:none}}
+</style></head><body>
+<div class="top"><span style="display:flex;gap:6px;pointer-events:auto"><a class="pill" id="back" href="../../index.html">← もどる</a><a class="pill" href="../../about.html" style="font-size:11px;padding:9px 12px">© 豊中市立第十七中学校</a></span><span class="pill" id="ttl">なくしもの博物館</span></div>
+<div class="rot">📱 横向きにすると、大きく見られます</div>
+<div class="stage"><div class="frame" id="fr"></div></div>
+<div class="cap" id="cap"></div>
+<div class="center" id="lock" style="display:none"></div>
+<script src="../../js/config.js?v=2.21"></script><script src="../../js/core.js?v=2.21"></script><script src="../rw.js?v=2.21"></script>
+<script>
+if (!RW.registered()) { document.body.insertAdjacentHTML("beforeend", `<div class="center" style="display:flex;z-index:99"><div class="panel"><h2>まだ登録されていません</h2><p>先に単語トラベルで、出席番号を登録してね。</p><a class="btn" href="../../index.html" style="display:inline-block;text-decoration:none">単語トラベルへ</a></div></div>`); throw new Error("not registered"); }
+const $ = id => document.getElementById(id);
+const fr = $("fr");
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const READ_KEY = "tt_museum_read";
+const readSet = () => { try { return JSON.parse(localStorage.getItem(READ_KEY)) || {}; } catch (e) { return {}; } };
+const markRead = id => { const r = readSet(); r[id] = 1; try { localStorage.setItem(READ_KEY, JSON.stringify(r)); } catch (e) {} };
+const I = n => "img/" + n + ".webp";
+// 絵の中の場所は％（左, 上, 右, 下）
+const STORIES = {
+  umbrella: {title: "赤い傘", steps: [
+    {img: "umbrella-01-station", ja: "雨の駅。ベンチに、赤い傘が置いてある。", en: "Tap the red umbrella.", hot: [5, 30, 43, 94]},
+    {img: "umbrella-02-note", ja: "だれかの忘れ物かな？ 持ち手に、小さな札がついている。", en: "Tap the tag.", hot: [17, 55, 33, 86]},
+    {img: "umbrella-02-note", note: {cls: "card", html: "This umbrella<br>is for you.", at: [33, 18, 72, 52]}, ja: "札には、そう書いてあった。", mean: "この傘は、あなたのために。"},
+    {img: "umbrella-02-note", ja: "忘れ物じゃなかった。<br>雨にぬれないように、だれかが残してくれた傘だった。"},
+    {img: "umbrella-01-station", ja: "赤い傘をさして、雨の中を帰ろう。", end: true}]},
+  textbook: {title: "名前のない教科書", steps: [
+    {img: "textbook-01-classroom", ja: "雨の放課後。英語の教科書が見つからない。<br>となりの席に、名前のない本が1冊のこっている。", en: "Open the book.", hot: [66, 47, 92, 73]},
+    {img: "textbook-02-open", note: {cls: "memo", html: "明日、<br>一緒に読もう", at: [47, 53, 69, 73]}, ja: "ページの間に、メモがはさまっていた。"},
+    {img: "textbook-01-classroom", ja: "ふと見ると、自分の教科書は、<br>左の机の下に落ちていた。", en: "Find your book.", hot: [2, 78, 30, 100]},
+    {img: "textbook-03-together", split: true, ja: "次の朝。今度は、自分から声をかけた。", en: "“Let's read together.”", mean: "いっしょに読もう。"},
+    {img: "textbook-03-together", ja: "二つの机が、近づいた。", end: true}]},
+  mio: {title: "写真にいない子", steps: [
+    {img: "mio-01-camera", ja: "文化祭。車いすを使うミオは、写真をとるのが大好き。", en: "Tap the camera.", hot: [30, 20, 77, 82]},
+    {img: "mio-02-sign", photo: true, ja: "看板を、さかさまに持っている友だち。", en: "Next photo.", tapAny: true},
+    {img: "mio-03-dance", photo: true, ja: "片付けの途中で、おどりだした友だち。"},
+    {img: "mio-03-dance", photo: true, ja: "たくさんの写真。<br>でも、撮ったミオは、どの写真にもいない。"},
+    {img: "mio-01-camera", who: "ミオ", en: "I took all these pictures. But I'm not in any of them. This time, I want to be in the picture with you.", mean: "写真は全部、わたしが撮ったの。でも、どの写真にもわたしはいない。今度は、みんなと一緒に写りたい。"},
+    {img: "mio-01-camera", ja: "ミオは、カメラのタイマーをセットした。", en: "Set the timer.", hot: [30, 20, 77, 82], timer: true},
+    {img: "mio-04-together", ja: "そして、自分で友だちのとなりに入った。", end: true}]}
+};
+const ORDER = ["umbrella", "textbook", "mio"];   // 入口の絵の左から：傘・教科書・カメラ
+
+function setImg(name, opt) {
+  opt = opt || {};
+  const old = fr.querySelector("img.cur");
+  const im = new Image(); im.src = I(name); im.className = "cur" + (opt.photo ? " photo" : ""); im.alt = ""; im.style.opacity = 0;
+  fr.appendChild(im);
+  requestAnimationFrame(() => requestAnimationFrame(() => { im.style.opacity = 1; }));
+  if (old) { old.classList.remove("cur"); setTimeout(() => old.remove(), 1000); }
+  fr.querySelectorAll(".hot,.note,.half,.labels,.count").forEach(e => e.remove());
+}
+function caption(s, btns) {
+  let h = "";
+  if (s.who) h += `<span class="small">${s.who}</span>`;
+  if (s.ja) h += `<span class="ja">${s.ja}</span>`;
+  if (s.en) h += `<span class="en">${s.en}</span>`;
+  if (s.mean) h += `<span class="mean" id="mean">${s.mean}</span><button class="mb" id="mb">日本語の意味</button>`;
+  if (btns) h += `<span class="btns">${btns}</span>`;
+  $("cap").innerHTML = `<div>${h}</div>`;
+  if ($("mb")) $("mb").onclick = () => { $("mean").classList.add("on"); $("mb").remove(); };
+}
+function hot(rect, onTap) {
+  const b = document.createElement("button"); b.className = "hot"; b.setAttribute("aria-label", "ここをタップ");
+  Object.assign(b.style, {left: rect[0] + "%", top: rect[1] + "%", width: (rect[2] - rect[0]) + "%", height: (rect[3] - rect[1]) + "%"});
+  fr.appendChild(b);
+  let miss = 0;
+  fr.onclick = e => { if (e.target === b) return; if (++miss >= 1) b.classList.add("hint"); };   // ちがう所をさわったら、場所を光らせる
+  setTimeout(() => b.classList.add("hint"), 6000);
+  b.onclick = e => { e.stopPropagation(); fr.onclick = null; b.remove(); fr.classList.remove("wig"); void fr.offsetWidth; fr.classList.add("wig"); setTimeout(onTap, 650); };
+}
+
+/* ---------- 入口 ---------- */
+function entrance() {
+  $("ttl").textContent = "なくしもの博物館";
+  setImg("00-entrance");
+  const r = readSet();
+  const L = document.createElement("div"); L.className = "labels";
+  L.innerHTML = ORDER.map(k => `<span>${r[k] ? "✓ " : ""}${STORIES[k].title}</span>`).join(""); fr.appendChild(L);
+  const RECT = {umbrella: [2, 25, 27, 80], textbook: [34, 30, 63, 80], mio: [64, 30, 93, 80]};
+  ORDER.forEach(k => { const b = document.createElement("button"); b.className = "hot"; b.setAttribute("aria-label", STORIES[k].title);
+    const q = RECT[k]; Object.assign(b.style, {left: q[0] + "%", top: q[1] + "%", width: (q[2] - q[0]) + "%", height: (q[3] - q[1]) + "%"});
+    b.onclick = () => story(k, 0); fr.appendChild(b); });
+  fr.onclick = null;
+  caption({ja: "見たい展示を、えらんでね。", en: "Choose a lost item."});
+  setTimeout(() => fr.querySelectorAll(".hot").forEach(b => b.classList.add("hint")), 4000);
+}
+
+/* ---------- お話 ---------- */
+function story(k, i) {
+  const S = STORIES[k], s = S.steps[i];
+  $("ttl").textContent = S.title;
+  setImg(s.img, s);
+  if (s.note) { const n = document.createElement("div"); n.className = "note"; const q = s.note.at;
+    Object.assign(n.style, {left: q[0] + "%", top: q[1] + "%", width: (q[2] - q[0]) + "%", height: (q[3] - q[1]) + "%"});
+    n.innerHTML = `<div class="${s.note.cls}">${s.note.html}</div>`; fr.appendChild(n); setTimeout(() => n.classList.add("on"), 500); }
+  if (s.split && !RM) {   // 二つの机が近づく
+    ["l", "r"].forEach(c => { const h = document.createElement("div"); h.className = "half " + c; h.style.backgroundImage = `url(${I(s.img)})`; fr.appendChild(h); });
+    setTimeout(() => fr.querySelectorAll(".half").forEach(h => h.classList.add("go")), 700);
+  }
+  const next = () => story(k, i + 1);
+  if (s.end) {
+    markRead(k);
+    caption(s, `<span class="small" style="width:100%">おしまい</span><button class="btn" id="more">ほかの展示を見る</button><a class="btn sub" href="../../index.html" style="text-decoration:none">もどる</a>`);
+    $("more").onclick = entrance; fr.onclick = null; return;
+  }
+  if (s.hot) {
+    caption(s);
+    hot(s.hot, () => s.timer ? countdown(next) : next());
+  } else {
+    caption(s, `<button class="btn" id="nx">${s.tapAny ? "つぎの写真" : "つぎへ"}</button>`);
+    $("nx").onclick = next; fr.onclick = next;
+  }
+}
+// タイマー：3・2・1（光らせない）
+function countdown(then) {
+  $("cap").innerHTML = "";
+  const c = document.createElement("div"); c.className = "count"; fr.appendChild(c);
+  let n = 3; const tick = () => { if (n === 0) { c.remove(); return then(); } c.textContent = n--; setTimeout(tick, 900); }; tick();
+}
+
+/* ---------- 入る前：持っているか ---------- */
+if (!RW.owns("museum")) {
+  $("lock").style.display = "flex";
+  $("lock").innerHTML = `<div class="panel"><h2>なくしもの博物館</h2><p>この本は、まだ開いていません。<br>単語トラベルの「コインで使えるもの」から、ポイントで開いてね。</p><a class="btn" href="../../index.html" style="display:inline-block;text-decoration:none">もどる</a></div>`;
+} else entrance();
+</script>
+</body></html>

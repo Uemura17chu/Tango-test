@@ -4,9 +4,29 @@
    ・added（入れた日）が新しいものほど左上に並び、入れてから14日間「NEW」が付く。
    ・値段は config.js の GAME_COST / BOOK_COST / MUSIC_COST で決まる。
    type:  game＝ゲーム　music＝音楽　book＝本・漫画・絵本
+   rw:    ごほうび作品（rewards/rw.js で値段・回数・持っているかを管理。値段は config.js の REWARD_COSTS）
    ========================================================= */
 window.TT_CATALOG = [
+  // ---- ごほうび作品（2026年12月） ----
+  {id: "rw_town", rw: "town", type: "game", title: "🏮 街に明かりをつける", desc: "夜の街をなぞって、明かりをつけよう", img: "rewards/town/img/02-lit-town.webp", href: "rewards/town/index.html", added: "2026-12-05"},
+  {id: "rw_museum", rw: "museum", type: "book", kind: "体験型の読み物", title: "なくしもの博物館", desc: "絵にさわって進む、3つの短いお話", img: "rewards/museum/img/00-entrance.webp", href: "rewards/museum/index.html", added: "2026-12-05"},
+  {id: "rw_f87", rw: "f87", type: "book", kind: "特別な体験", title: "87階の展望室", desc: "招待状から始まる、遠い空への旅", img: "rewards/f87/img/01-opening-approved.webp", href: "rewards/f87/index.html", added: "2026-12-05"},
   // ---- 本 ----
+  {id: "ai_robot_future", type: "book", kind: "好奇心の本棚", title: "AIとロボットの未来", desc: "全14章", img: "books/ai_robot_future/images/scene-01.webp", href: "books/ai_robot_future/index.html", added: "2026-12-04"},
+  {id: "animals", type: "book", kind: "好奇心の本棚", title: "世界の珍しい動物", desc: "全10章", img: "books/animals/images/scene-01.webp", href: "books/animals/index.html", added: "2026-12-04"},
+  {id: "architecture", type: "book", kind: "好奇心の本棚", title: "世界の不思議な建築物", desc: "全10章", img: "books/architecture/images/01.webp", href: "books/architecture/index.html", added: "2026-12-04"},
+  {id: "deep_sea", type: "book", kind: "好奇心の本棚", title: "深海生物図鑑", desc: "全10章", img: "books/deep_sea/images/scene-20.webp", href: "books/deep_sea/index.html", added: "2026-12-04"},
+  {id: "illusions", type: "book", kind: "好奇心の本棚", title: "錯視と脳の不思議", desc: "全10章", img: "books/illusions/images/scene-02.webp", href: "books/illusions/index.html", added: "2026-12-04"},
+  {id: "invention_history", type: "book", kind: "好奇心の本棚", title: "人類の発明と失敗の歴史", desc: "全10章", img: "books/invention_history/images/scene-02.webp", href: "books/invention_history/index.html", added: "2026-12-04"},
+  {id: "island", type: "book", kind: "好奇心の本棚", title: "無人島で生き抜く方法", desc: "全10章", img: "books/island/images/scene-02.webp", href: "books/island/index.html", added: "2026-12-04"},
+  {id: "languages", type: "book", kind: "好奇心の本棚", title: "世界の言語と文字", desc: "全10章", img: "books/languages/images/scene-03.webp", href: "books/languages/index.html", added: "2026-12-04"},
+  {id: "law", type: "book", kind: "好奇心の本棚", title: "身近な犯罪と法律", desc: "全10章", img: "books/law/images/scene-01.webp", href: "books/law/index.html", added: "2026-12-04"},
+  {id: "money", type: "book", kind: "好奇心の本棚", title: "お金と経済のしくみ", desc: "全10章", img: "books/money/images/scene-02.webp", href: "books/money/index.html", added: "2026-12-04"},
+  {id: "psychology", type: "book", kind: "好奇心の本棚", title: "心を動かす心理学", desc: "全10章", img: "books/psychology/images/scene-01.webp", href: "books/psychology/index.html", added: "2026-12-04"},
+  {id: "railway", type: "book", kind: "好奇心の本棚", title: "鉄道と乗り物の進化", desc: "全10章", img: "books/railway/images/scene-01.webp", href: "books/railway/index.html", added: "2026-12-04"},
+  {id: "sports", type: "book", kind: "好奇心の本棚", title: "世界のスポーツ図鑑", desc: "全10章", img: "books/sports/images/scene-01.webp", href: "books/sports/index.html", added: "2026-12-04"},
+  {id: "universe", type: "book", kind: "好奇心の本棚", title: "宇宙の果てには何がある？", desc: "全10章", img: "books/universe/images/scene-02.webp", href: "books/universe/index.html", added: "2026-12-04"},
+  {id: "world_myths", type: "book", kind: "好奇心の本棚", title: "世界の神話と伝説", desc: "全10章", img: "books/world_myths/images/scene-01.webp", href: "books/world_myths/index.html", added: "2026-12-04"},
   {id: "konchu", type: "book", kind: "本", title: "エンサイクロペディア 昆虫百科事典", desc: "そうなんだ！びっくり昆虫10", img: "books/konchu/images/cover.webp", href: "books/konchu/index.html", added: "2026-12-04"},
   {id: "rekishi", type: "book", kind: "本", title: "流れでつかむ 日本の歴史", desc: "旧石器時代から現代まで", img: "books/rekishi/images/hist_cover.webp", href: "books/rekishi/index.html", added: "2026-12-04"},
   {id: "chiri", type: "book", kind: "本", title: "地形でつながる 47都道府県", desc: "山脈・川・平野から、日本の暮らしを読む", img: "books/chiri/images/geo_cover.webp", href: "books/chiri/index.html", added: "2026-12-04"},
