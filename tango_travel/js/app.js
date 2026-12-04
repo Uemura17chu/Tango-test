@@ -465,10 +465,41 @@ function showReport() {
       <div class="card center"><div class="hint">${esc(numLabel())}　${g}年生の記録（No.${s.serial[g]}）</div>
       <div class="qrwrap" style="margin:12px 0">${qr.createSvgTag({cellSize: 6, margin: 2, scalable: true})}</div>
       ${parts.length > 1 ? `<div class="h1">${i + 1} / ${parts.length} 枚目</div><button class="btn" id="nx">${i + 1 < parts.length ? "次のQRへ" : "最初のQRへ"}</button>` : ""}
-      <div class="hint">先生のタブレットで読みとってもらおう。同じQRを2回読んでも大丈夫です。</div></div>`);
+      <div class="hint">先生のタブレットで読みとってもらおう。同じQRを2回読んでも大丈夫です。</div>${formBox(parts.length)}</div>`);
     if ($("nx")) $("nx").onclick = () => { i = (i + 1) % parts.length; draw(); };
+    bindForm();
   };
   draw();
+}
+// 自分でFormsで送る（QRのスクリーンショットを送る）。URLが設定されているときだけ出す
+const formURL = () => { const u = String(TT.C.REPORT_FORM_URL || "").trim(); return /^https:\/\//.test(u) ? u : ""; };
+let formReach = null;  // null：まだ確かめていない / true：つながる / false：つながらない
+function formBox(n) {
+  if (!formURL()) return "";
+  return `<a class="btn green" id="form" href="${esc(formURL())}" target="_blank" rel="noopener" style="display:block;text-decoration:none;margin-top:14px">📨 自分でFormsで送る</a>
+    <div class="hint" style="font-size:14px">（学校を休んだときや、先生のスキャンができなかったときなどは、この画面をスクリーンショットして、自分で送ることもできます${n > 1 ? "。QRが" + n + "枚あるときは、全部の画面をスクリーンショットしてね" : ""}）</div>
+    <div class="msg ng hide" id="formng">今はインターネットにつながっていないため、Formsを開けません。スクリーンショットを撮っておいて、つながったときに、もう一度ここから送ってね。</div>`;
+}
+function bindForm() {
+  const a = $("form"); if (!a) return;
+  // 画面を出したときに、Formsにつながるか先に確かめておく（ボタンを押したときにすぐ開けるように）
+  const check = () => {
+    formReach = null;
+    try {
+      const ctl = window.AbortController ? new AbortController() : null;
+      const t = setTimeout(() => { if (ctl) ctl.abort(); if (formReach === null) formReach = false; }, 8000);
+      fetch(formURL(), {mode: "no-cors", cache: "no-store", signal: ctl ? ctl.signal : undefined})
+        .then(() => { clearTimeout(t); formReach = true; if ($("formng")) $("formng").classList.add("hide"); })
+        .catch(() => { clearTimeout(t); formReach = false; });
+    } catch (e) { formReach = null; }
+  };
+  check();
+  a.onclick = e => {
+    // つながらないときは開かずに知らせ、もう一度確かめておく（つながれば、次に押したときに開く）
+    if (navigator.onLine === false || formReach === false) { e.preventDefault(); $("formng").classList.remove("hide"); check(); }
+  };
+  // つながらない間は、この画面を開いているあいだ数秒ごとに確かめ直す（つながったら案内を消す）
+  const tm = setInterval(() => { if (!$("form") || $("form") !== a) return clearInterval(tm); if (formReach === false) check(); }, 4000);
 }
 
 /* ---------- 先生の修正QRを読む ---------- */

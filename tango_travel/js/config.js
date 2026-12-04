@@ -57,6 +57,10 @@ window.TT_CONFIG = {
     {grade: 1, program: 7, until: "2027-04-07"}
   ],
 
+  // 「先生に報告」の画面に出す「自分でFormsで送る」ボタンの行き先（Microsoft Forms のURL）。
+  // "" のあいだはボタンを出さない。https:// で始まるURLだけ使える
+  REPORT_FORM_URL: "",
+
   // 報告QR 1枚あたりの最大文字数（大きいと読み取りにくい）
   QR_CHUNK: 600
 };
