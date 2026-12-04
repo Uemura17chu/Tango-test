@@ -133,6 +133,8 @@ input{font:inherit}
 /* 結果・演出 */
 #fx{position:fixed;inset:0;pointer-events:none;z-index:100}
 .pop{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);font-size:64px;font-weight:900;animation:pop .9s ease-out forwards;pointer-events:none}
+.pop.note{top:24%;font-size:24px;font-weight:800;color:#2b8a57;background:#fff;border-radius:16px;padding:12px 20px;box-shadow:0 4px 16px rgba(0,0,0,.15);max-width:90vw;text-align:center;animation:popslow 3.2s ease-out forwards}
+@keyframes popslow{0%{opacity:0;transform:translate(-50%,-40%)}15%,75%{opacity:1;transform:translate(-50%,-50%)}100%{opacity:0;transform:translate(-50%,-60%)}}
 @keyframes pop{0%{opacity:0;transform:translate(-50%,-30%) scale(.5)}30%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}100%{opacity:0;transform:translate(-50%,-80%) scale(1)}}
 .overlay{position:fixed;inset:0;background:rgba(10,20,40,.7);z-index:80;display:flex;align-items:center;justify-content:center;padding:18px}
 .overlay .card{max-width:620px;width:100%;text-align:center}

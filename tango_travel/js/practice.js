@@ -126,6 +126,7 @@ const Practice = (() => {
       ${kind === "game" ? "" : `<div class="area">練習（ポイントがたまる）</div><div class="grid">${MODES.map(M).join("")}</div>`}
       <div class="area">単語ゲームで練習（ポイントがたまる）</div><div class="grid">${GAMES.map(M).join("")}</div>
       ${kind === "game" ? "" : `<button class="btn gray" id="list">単語の一覧を見る</button>`}`);
+    showBonus();
     $("bk").onclick = () => set.t === "basic" ? basicMenu(!!set.first, kind) : menu(kind);
     if ($("list")) $("list").onclick = () => wordList(set, kind);
     document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
@@ -150,7 +151,13 @@ const Practice = (() => {
   /* ---------- 答えの記録（ゲームからも呼ぶ） ---------- */
   let sessionSteps = 0;
   function answer(w, ok, kind) {
+    const was = ok && TT.mastered(w);
     TT.record(w, ok, kind);
+    // Programの単語を初めて全部覚えたら、そのProgramのボーナス（表示はあとでまとめて）
+    if (ok && !was && w.req && w.prog && TT.mastered(w)) {
+      const ws = progWords(w.grade, w.prog);
+      if (ws.length && ws.every(x => TT.mastered(x))) TT.programDone(w.grade + "-" + w.prog, "Program " + w.prog);
+    }
     if (ok) { TT.earn(kind === "G" ? .5 : 1, kind === "G" ? "ゲームで正解" : "練習で正解"); sessionSteps++; }
   }
   function finishSession(back, extraHTML) {
@@ -185,7 +192,7 @@ const Practice = (() => {
         <div class="hint">正解した数だけ旅が進みます。</div>
         <button class="btn gold" id="again">もう一度</button><button class="btn" id="home">トップへ</button></div>`);
       if (okn === items.length && items.length >= 5) { TT.addPoints(5, "全問正解ボーナス"); pop("全問正解 +5", "#f0a919"); }
-      SND.ok();
+      SND.ok(); showBonus();
       $("again").onclick = () => finishSession(() => title === "おすすめ練習" ? startRecommend() : run(set, items.map(x => x).sort(() => Math.random() - .5), title));
       $("home").onclick = () => finishSession(() => showHome());
     };
@@ -225,7 +232,8 @@ const Practice = (() => {
     let hints = 0, lock = false;
     $("in").focus();
     $("hint").onclick = () => { hints = Math.min(w.en.length, hints + 1); $("fb").className = "feedback"; $("fb").textContent = w.en.slice(0, hints) + "…"; };
-    const go = () => { if (lock || !$("in").value.trim()) return; lock = true; const ok = isRight(w, $("in").value); if (!ok || listen) say(w.en); judge(w, ok, listen ? "LW" : "W", done, $("fb")); if (listen && window.Phonics) Phonics.after(w, $("fb")); };
+    const go = () => { if (lock || !$("in").value.trim()) return; lock = true; const ok = isRight(w, $("in").value); if (!ok || listen) say(w.en); judge(w, ok, listen ? "LW" : "W", done, $("fb")); if (listen && window.Phonics) Phonics.after(w, $("fb"));
+      const bn = TT.typeResult(w, ok); if (bn) note("前にまちがえた単語、今日は書けたね！ ＋" + bn + "ポイント"); };
     $("ok").onclick = go; $("in").onkeydown = e => { if (e.key === "Enter") go(); };
   }
   function tilesQ(w, head, done) {

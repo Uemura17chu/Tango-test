@@ -112,6 +112,40 @@
     s.points -= n; s.book.unshift({d: today(), t: why, n: -n, b: s.points}); save(); return true;
   }
 
+  /* ---------- ボーナス（学習ポイントに足す。QRには新しい項目を入れない） ---------- */
+  // 日本時間の今日（端末の時計を使い、時差だけ日本に合わせる）
+  function jstToday() { const d = new Date(Date.now() + 9 * 3600e3); return d.getUTCFullYear() + "-" + pad(d.getUTCMonth() + 1) + "-" + pad(d.getUTCDate()); }
+  function bonusBox() { const s = get(); return s.bonus || (s.bonus = {pc: {}, ev: {}, q: []}); }
+  // 決まった日のプレゼント。その年に1回だけ
+  function dayBonus(dateOverride) {
+    const s = get(); if (!s || !s.entryYear) return [];
+    const t = dateOverride || jstToday(); const md = t.slice(5); const b = bonusBox(); const got = [];
+    (C.BONUS_DAYS || []).forEach(e => {
+      if (!e.pts || md < e.from || md > e.to) return;
+      if (e.grades && e.grades.indexOf(grade()) < 0) return;
+      const key = e.id + t.slice(0, 4); if (b.ev[key]) return;
+      b.ev[key] = t; b.q.push({h: e.text, n: e.pts});
+      addPoints(e.pts, e.text.replace(/！$/, "")); got.push(e);
+    });
+    return got;
+  }
+  // Programの単語が初めて全部「覚えた」になったとき。1人・1Programにつき1回
+  function programDone(key, title) {
+    const n = C.BONUS_PROGRAM || 0; if (!n) return 0;
+    const b = bonusBox(); if (b.pc[key]) return 0;
+    b.pc[key] = today(); b.q.push({h: title + " コンプリート！", n});
+    return addPoints(n, title + " コンプリート");
+  }
+  // 書く練習（キーボードで書く問題）の結果。まちがいを数え、規定回数以上まちがえた単語が初めて書けたら1回だけ
+  function typeResult(word, ok) {
+    const s = get(); const w = s && s.words[word.id]; if (!w || w.tb) return 0;
+    if (!ok) { w.tw = (w.tw || 0) + 1; save(); return 0; }
+    if ((w.tw || 0) < (C.BONUS_RECOVER_MISS || 5) || !C.BONUS_RECOVER) return 0;
+    w.tb = today();
+    return addPoints(C.BONUS_RECOVER, "前にまちがえた単語が書けた");
+  }
+  function takeBonusQueue() { const s = get(); if (!s || !s.bonus || !s.bonus.q.length) return []; const q = s.bonus.q.splice(0); save(); return q; }
+
   /* ---------- 旅した日・会員カード ---------- */
   function activeDays30() {
     const s = get(); const now = new Date(); let n = 0;
@@ -298,6 +332,6 @@
     get, save, reset, clearAll, grade, curNum, isTester, name, needNumber, register, setGradeNumber,
     addPoints, earn, spend, rate, activeDays30, totalDays, rankInfo, checkRank, nextRankInfo,
     makeFix, parseFix, checkFix, applyFix, b64e, b64d,
-    record, mastered, masteredCount, step, missionDay, missionData, missionComplete, reportText, chunks, lifecycle
+    record, mastered, masteredCount, step, jstToday, dayBonus, programDone, typeResult, takeBonusQueue, missionDay, missionData, missionComplete, reportText, chunks, lifecycle
   };
 })();

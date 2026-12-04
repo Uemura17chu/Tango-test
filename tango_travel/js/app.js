@@ -90,6 +90,21 @@ function pop(text, color) {
   const d = document.createElement("div"); d.className = "pop"; d.textContent = text; d.style.color = color || "#2fae66";
   $("fx").appendChild(d); setTimeout(() => d.remove(), 950);
 }
+// 小さめの文字で、ゆっくり出して消す（音なし）
+function note(text) {
+  const d = document.createElement("div"); d.className = "pop note"; d.textContent = text;
+  $("fx").appendChild(d); setTimeout(() => d.remove(), 3300);
+}
+// ボーナスのお祝い（Programコンプリート・クリスマス・お年玉）を1つずつ出す
+function showBonus() {
+  const q = TT.takeBonusQueue(); if (!q.length) return;
+  const one = () => {
+    const x = q.shift(); if (!x) return;
+    const o = overlay(`<div class="center"><img src="img/ui/ui_trophy.webp" style="width:110px"><div class="h1" style="font-size:30px">${esc(x.h)}</div><div class="big">＋${x.n}ポイント</div><button class="btn gold" id="bnok">やったね！</button></div>`);
+    o.querySelector("#bnok").onclick = () => { o.remove(); one(); };
+  };
+  one();
+}
 function overlay(html) {
   const d = document.createElement("div"); d.className = "overlay"; d.innerHTML = `<div class="card">${html}</div>`;
   document.body.appendChild(d); return d;
@@ -270,6 +285,9 @@ function showHome(first) {
   let canSave = false;
   try { localStorage.setItem("tt_check", "1"); canSave = localStorage.getItem("tt_check") === "1"; localStorage.removeItem("tt_check"); } catch (e) {}
   if (!canSave) return showNoStorage();
+  // 決まった日のプレゼント（先生の確認用番号の端末だけ、?bonusdate=2026-12-24 のように日付をためせる）
+  let bd = ""; try { const q = new URLSearchParams(location.search).get("bonusdate"); if (q && TT.isTester() && /^\d{4}-\d{2}-\d{2}$/.test(q)) bd = q; } catch (e) {}
+  TT.dayBonus(bd);
   const lc = TT.lifecycle(); const g = TT.grade();
   const ms = (window.TT_MISSIONS || []).filter(m => { const t = TT.today(); return (!m.from || t >= m.from) && (!m.to || t <= m.to) && (!m.grades || m.grades.indexOf(TT.grade()) >= 0) && m.ready !== false; });
   const basicTop = g === 1 && TT.today() <= (s.entryYear + "-" + (TT.C.BASIC_TOP_UNTIL || "05-31"));
@@ -311,6 +329,7 @@ function showHome(first) {
   document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { location.href = ms[+b.dataset.m].url; });
   if (rk.change === "up" && r) setTimeout(() => { if ($("rec")) cardUp(r); else TT.get().rank = ""; }, 400);
   else if (rk.change === "down") { const n = TT.nextRankInfo(); if (n) setTimeout(() => pop("あと" + n.need + "日旅すると" + n.rank.name.replace("カード", "") + "に戻れます", "#7a4b00"), 400); }
+  showBonus();
 }
 function numLabel() { const n = TT.curNum(); const r = TT.checkNumber(n); return r.ok ? r.label : ""; }
 
