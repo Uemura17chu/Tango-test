@@ -192,7 +192,7 @@ function showTitle(msg) {
 function numberForm(title, sub, onok, needGrade, askName) {
   show(`<div class="bar"><div class="t">${title}</div>${sndBtn()}</div>
     <div class="card center"><div class="hint">${sub}</div>
-      <input class="tinput" id="num" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="例 1415" autocomplete="off">
+      <input class="tinput" id="num" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="例 1801" autocomplete="off">
       ${askName ? `<div class="hint" style="margin-top:12px">名前（フルネーム）　※宿題ミッションの報告に使います。この端末の中だけに入ります</div><input class="tinput" id="nm" placeholder="豊中 太郎" autocomplete="off" style="font-size:24px">` : ""}
       <div class="msg ng hide" id="err"></div>
       <button class="btn" id="ok">つぎへ</button></div>`);
@@ -210,13 +210,13 @@ function numberForm(title, sub, onok, needGrade, askName) {
   };
 }
 function showRegister() {
-  numberForm("はじめての登録", "出席番号を4けたで入れてください。<br>（学年・組・番号　例：1年4組15番 → 1415）", (num, nm) => {
+  numberForm("はじめての登録", "出席番号を4けたで入れてください。<br>（学年・組・番号　例：1年8組1番 → 1801）", (num, nm) => {
     const r = TT.register(num); if (!r.ok) return showRegister(); TT.get().name = nm; TT.save(); showAvatar();
   }, 0, true);
 }
 function showGradeNumber() {
   const g = TT.grade();
-  numberForm(`${g}年生になりました！`, `${g}年生の出席番号を入れてください。<br>（${g}から始まる4けた。例：${g}315）<br>これまでの記録はそのまま続きます。`, num => {
+  numberForm(`${g}年生になりました！`, `${g}年生の出席番号を入れてください。<br>（${g}から始まる4けた。例：${g}801）<br>これまでの記録はそのまま続きます。`, num => {
     const r = TT.setGradeNumber(num); if (!r.ok) return showGradeNumber();
     const s = TT.get(); s.avatar ? showHome() : showAvatar();
   }, g);
@@ -278,7 +278,6 @@ function showHome(first) {
       <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
-    ${teacherMsg()}
     ${lc === "final" ? `<div class="msg warn">🎓 3年間の旅もあと少し。「先生に報告」から最後の報告をしよう。</div>` : ""}
     <div class="homegrid"><div class="homeL">
     ${sceneHTML(s.city, first ? "jump" : "wave")}
@@ -290,6 +289,7 @@ function showHome(first) {
     <button class="btn green" id="prac">📚 練習する<small style="display:block;font-size:13px;font-weight:700;opacity:.9">Program・カテゴリ・単語ゲーム</small></button>
     ${basicTop ? `<button class="btn gold" id="basic">🎒 小学校で出会った単語で遊ぼう</button>` : ""}
     ${ms.map((m, i) => `<button class="btn gold" data-m="${i}">${esc(m.icon || "⭐")} ${esc(m.title)}</button>`).join("")}
+    ${teacherMsg()}
     </div></div>
     <div class="grid">
       <button class="tile" id="card"><span class="ic">💳</span>会員カード</button>

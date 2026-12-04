@@ -265,7 +265,7 @@ input{font:inherit}
 .tab{font:inherit;font-weight:800;font-size:16px;border:0;border-radius:999px;padding:10px 18px;min-height:44px;background:#fff;color:#24303f;box-shadow:var(--sh);cursor:pointer}
 .tab.on{background:#2f7fd8;color:#fff}
 .newtag{position:absolute;left:8px;top:8px;background:#e8453c;color:#fff;font-weight:900;font-size:12px;letter-spacing:.06em;border-radius:6px;padding:3px 8px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
-.tmsg{background:#fff7d6;border:2px solid #f0c94a;border-radius:16px;padding:10px 14px;margin:8px 0;box-shadow:var(--sh)}
+.tmsg{background:#fff7d6;border:2px solid #f0c94a;border-radius:16px;padding:10px 14px;margin:10px 0 0;box-shadow:var(--sh)}
 .tmsg b{display:block;font-size:13px;color:#8a6400;margin-bottom:2px}
 .tmsg span{font-size:16px;line-height:1.7;white-space:pre-line}
 
