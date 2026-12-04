@@ -39,11 +39,11 @@
   // 4けた：学年・組・番号2けた（例 1415 = 1年4組15番）
   function checkNumber(s, needGrade) {
     s = String(s || "").replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 65248)).trim();
-    if (!/^\d{4}$/.test(s)) return {ok: false, msg: "4けたの数字で入れてください（例：1415 → 1年4組15番）"};
+    if (!/^\d{4}$/.test(s)) return {ok: false, msg: "4けたの数字で入れてください（例：1801 → 1年8組1番）"};
     const g = +s[0], k = +s[1], n = +s.slice(2);
     if (g < 1 || g > 3) return {ok: false, msg: "最初の数字は学年（1〜3）です"};
     if (k < 1) return {ok: false, msg: "2けため（組）が0になっています"};
-    if (n < 1 || n > 45) return {ok: false, msg: "番号（下2けた）は01〜45です"};
+    if (n < 1 || n > 99) return {ok: false, msg: "番号（下2けた）は01〜99です"};
     if (needGrade && g !== needGrade) return {ok: false, msg: `今は${needGrade}年生の番号（${needGrade}から始まる番号）を入れてください`};
     return {ok: true, num: s, g, k, n, label: `${g}年${k}組${n}番`};
   }
