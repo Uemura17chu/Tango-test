@@ -4,6 +4,7 @@
    ・added（入れた日）が新しいものほど左上に並び、入れてから14日間「NEW」が付く。
    ・値段は config.js の GAME_COST / BOOK_COST / MUSIC_COST で決まる。
    type:  game＝ゲーム　music＝音楽　book＝本・漫画・絵本
+   bg:    カードの絵の位置の調整（なくてもよい。絵の上下に余白がある表紙だけ）
    rw:    ごほうび作品（rewards/rw.js で値段・回数・持っているかを管理。値段は config.js の REWARD_COSTS）
    ========================================================= */
 window.TT_CATALOG = [
@@ -32,8 +33,8 @@ window.TT_CATALOG = [
   {id: "chiri", type: "book", kind: "本", title: "地形でつながる 47都道府県", desc: "山脈・川・平野から、日本の暮らしを読む", img: "books/chiri/images/geo_cover.webp", href: "books/chiri/index.html", added: "2026-12-04"},
   {id: "manabi", type: "book", kind: "本", title: "学びの扉", desc: "勉強が少し楽になる、心理学の12の秘密", img: "books/manabi/diagrams/cover.svg", href: "books/manabi/index.html", added: "2026-12-04"},
   {id: "drawing", type: "book", kind: "本", title: "君でも描ける！イラストの描き方", desc: "丸・三角・四角から始める12のレッスン", img: "books/drawing/diagrams/cover.svg", href: "books/drawing/index.html", added: "2026-12-04"},
-  {id: "chinese", type: "book", kind: "本", title: "你好！超かんたん中国語", desc: "ひとことで、世界が広がる小さな旅", img: "books/chinese/images/cover.svg", href: "books/chinese/index.html", added: "2026-12-04"},
-  {id: "recipe", type: "book", kind: "本", title: "君でも作れる！はじめての料理", desc: "自分で作ると、もっとおいしい！", img: "books/recipe/images/cover.svg", href: "books/recipe/index.html", added: "2026-12-04"},
+  {id: "chinese", type: "book", kind: "本", title: "你好！超かんたん中国語", desc: "ひとことで、世界が広がる小さな旅", img: "books/chinese/images/cover.webp", bg: "background-size:auto 212%;background-position:center 50%", href: "books/chinese/index.html", added: "2026-12-04"},
+  {id: "recipe", type: "book", kind: "本", title: "君でも作れる！はじめての料理", desc: "自分で作ると、もっとおいしい！", img: "books/recipe/images/cover.webp", href: "books/recipe/index.html", added: "2026-12-04"},
   {id: "koe", type: "book", kind: "絵本", title: "絵本「声が見えるまち」", desc: "きみの声は、ここにある。", img: "books/koe/images/cover.webp", href: "books/koe/index.html", added: "2026-12-02"},
   {id: "ep01", type: "book", kind: "漫画", manga: true, title: "漫画「ケシゴム団をやっつけろ！」", desc: "第1話「消えた Thank you」　京都編", img: "img/cities/city002.webp", added: "2026-11-29"},
   {id: "ep02", type: "book", kind: "漫画", soon: true, title: "漫画「ケシゴム団をやっつけろ！」", desc: "第2話　準備中（台北編）", img: "img/cities/city013.webp", added: "2000-01-01"},

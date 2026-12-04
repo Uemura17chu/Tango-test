@@ -50,7 +50,7 @@ const Play = (() => {
       const tag = x.soon ? "" : left > 0 ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${TT.isTester() ? "遊べる" : "のこり" + left + "回"}</span>` : left === 0 ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">5回</small></span>` : own ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${x.type === "music" ? "聞ける" : "読める"}</span>`
         : x.ticket ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">5回</small></span>` : coin(price(x));
       const sub = x.soon ? "準備中" : x.hiTxt ? x.hiTxt : left >= 0 ? (left > 0 ? "" : "1回買うと5回遊べる") : x.type === "game" ? (x.ticket ? "1回の交換で5回" : "1回ごと") : own ? "" : "1回買えば何回でも";
-      return `<button class="pcard${x.soon ? " soon" : ""}" data-c="${x.k}" style="background-image:url(${esc(x.img)})">${tag}
+      return `<button class="pcard${x.soon ? " soon" : ""}" data-c="${x.k}" style="background-image:url(${esc(x.img)})${x.bg ? ";" + esc(x.bg) : ""}">${tag}
         ${isNew ? `<span class="newtag">NEW</span>` : ""}
         <span class="pt">${x.kind ? `<small style="font-weight:800">${esc(x.kind)}</small>` : ""}<b>${esc(x.title)}</b><small>${esc(x.desc || "")}</small>${sub ? `<i>${esc(sub)}</i>` : ""}</span></button>`;
     };

@@ -52,11 +52,35 @@ const Move = (() => {
       rk: s.rank || "", rs: s.rankSince || "", se: s.serial || {}, ms, hi: s.hi || {},
       bk: Object.keys(s.books || {}), mu: Object.keys(s.music || {}), mg: Object.keys(s.manga || {}),
       fx: s.fixUsed || [], ls: s.lastSet || null, bo: {pc: (s.bonus || {}).pc || {}, ev: (s.bonus || {}).ev || {}},
-      mv: s.mv || {out: [], in: []},
+      mv: {out: ((s.mv || {}).out || []).slice(-20), in: ((s.mv || {}).in || []).slice(-20)},
       fy: fy && fy.v === 2 ? {num: fy.num, nm: fy.nm, co: fy.course || 0, pre: fy.pre, post: fy.post, d: Object.keys(fy.d).map(i => { const x = fy.d[i]; return [x.c, x.l, x.k, x.s, x.r, x.b, x.w]; }), yes: fy.yes, tp: fy.tp || 0} : null,
       rw: (() => { const r = getJSON(RW_KEY); return r && r.v === 1 ? {own: r.own || {}, plays: r.plays || {}} : null; })(),
       au: (() => { const a = getJSON(AU_KEY); return a && a.version === 1 ? {u: a.unlocked ? 1 : 0, n: a.used || 0, al: a.album || []} : null; })()
     };
+  }
+
+  /* ---------- 引っ越しのときの「その時点の記録」をおぼえておく ----------
+     2台を何回行き来しても同じ記録を2回数えないように、送ったとき・受けとったときの
+     足し算する項目（ポイント・練習の合計・日ごとの記録・ミッションの日・ボーナス）をしまっておき、
+     次に同じ相手と合わせるときは「そのあと増えた分」だけを足す。 */
+  function snapOf(m) {
+    const tb = []; for (let i = 0; i < m.w.length / 2; i++) if (B64.indexOf(m.w[i * 2 + 1]) & 4) tb.push(i);
+    m = JSON.parse(JSON.stringify(m));   // その時点の写し（あとで記録が変わっても、写しは変わらない）
+    return {t: m.t, pt: m.pt, st: m.st, dy: m.dy, ms: Object.fromEntries(Object.entries(m.ms || {}).map(([k, v]) => [k, {d: v.d, c: v.c}])),
+      bo: m.bo, tb, rp: (m.rw && m.rw.plays) || {}, au: m.au ? m.au.u : 0};
+  }
+  function keepSnap(s, id, m) {
+    s.mv = s.mv || {out: [], in: [], snap: {}}; s.mv.snap = s.mv.snap || {};
+    s.mv.snap[id] = snapOf(m);
+    const ids = Object.keys(s.mv.snap).sort((a, b) => s.mv.snap[b].t - s.mv.snap[a].t);
+    ids.slice(6).forEach(k => delete s.mv.snap[k]);   // 新しい6回分だけ
+  }
+  // 相手との「いちばん新しい共通の引っ越し」
+  function common(s, m) {
+    const mv = s.mv || {}, snap = mv.snap || {};
+    const ids = [].concat((m.mv.out || []).filter(x => (mv.in || []).indexOf(x) >= 0), (m.mv.in || []).filter(x => (mv.out || []).indexOf(x) >= 0))
+      .filter(x => snap[x]).sort((a, b) => snap[b].t - snap[a].t);
+    return ids.length ? snap[ids[0]] : null;
   }
 
   /* ---------- QRにする（TTM1|id|i/n|番号|チェック|中身） ---------- */
@@ -66,6 +90,8 @@ const Move = (() => {
     m.id = id;
     const data = b64(pako.deflateRaw(new TextEncoder().encode(JSON.stringify(m)), {level: 9}));
     const sum = fnv(data), n = Math.max(1, Math.ceil(data.length / CHUNK)), num = TT.curNum();
+    // 送った時点の記録をおぼえる（次にこの端末と合わせるとき、2回数えないため）
+    s.mv = s.mv || {out: [], in: [], snap: {}}; s.mv.out.push(id); keepSnap(s, id, m); TT.save();
     const parts = []; for (let i = 0; i < n; i++) parts.push([HEAD, id, (i + 1) + "/" + n, num, sum, data.slice(i * CHUNK, (i + 1) * CHUNK)].join("|"));
     return {id, parts, bytes: data.length};
   }
@@ -121,7 +147,6 @@ const Move = (() => {
       if (mine && theirs && mine !== theirs) return `出席番号がちがうので取りこめません（このQR：${theirs}　この端末：${mine}）。`;
       const mv = s.mv || {in: [], out: []};
       if (mv.in.indexOf(m.id) >= 0) return "この引っ越しQRは、この端末でもう取りこみました。";
-      if ((m.mv.out || []).some(x => mv.in.indexOf(x) >= 0)) return "この端末には、前にもその端末から引っ越しています。前の分と重なるので取りこめません。前の端末の記録を消してから使ってください。";
       if (mv.out.indexOf(m.id) >= 0) return "これは、この端末で出した引っ越しQRです。";
     }
     return "";
@@ -132,8 +157,10 @@ const Move = (() => {
     const C0 = C(); let s = TT.get(); const fresh = !s || !s.entryYear;
     if (fresh) { s = TT.reset(); s.entryYear = m.e; s.nums = {}; [1, 2, 3].forEach(g => { if (m.nums[g - 1]) s.nums[g] = m.nums[g - 1]; }); s.name = m.nm; s.avatar = m.av; s.created = m.cr || TT.today(); s.points = 0; s.book = []; }
     let dup = 0; const why = [];
-    // はじめての登録ボーナスは2台とももらっている
-    if (!fresh) { dup += C0.WELCOME_POINTS || 0; why.push("はじめての登録"); }
+    const cm = fresh ? null : common(s, m);   // 前にこの相手と引っ越ししたときの記録
+    const inSnap = {pc: (cm && cm.bo.pc) || {}, ev: (cm && cm.bo.ev) || {}, ms: (cm && cm.ms) || {}, tb: new Set((cm && cm.tb) || [])};
+    // はじめての登録ボーナスは2台とももらっている（前に合わせたことがあれば、もう調整ずみ）
+    if (!fresh && !cm) { dup += C0.WELCOME_POINTS || 0; why.push("はじめての登録"); }
     if (!s.name && m.nm) s.name = m.nm;
     if (!s.avatar && m.av) s.avatar = m.av;
     [1, 2, 3].forEach(g => { if (!s.nums[g] && m.nums[g - 1]) s.nums[g] = m.nums[g - 1]; });
@@ -145,15 +172,20 @@ const Move = (() => {
       if (ok <= 0 && fl <= 0) return;
       const r = s.words[x.id] || (s.words[x.id] = {d: [], L: 0, W: 0, ok: 0, ng: 0});
       const tb = fl & 4, tw = fl >> 3;
-      if (tb && r.tb) recDup++;
+      if (tb && r.tb && !inSnap.tb.has(i)) recDup++;
       r.ok = Math.max(r.ok || 0, ok); if (fl & 1) r.L = 1; if (fl & 2) r.W = 1;
       r.tw = Math.max(r.tw || 0, tw); if (tb && !r.tb) r.tb = TT.today();
     });
     if (recDup) { dup += recDup * (C0.BONUS_RECOVER || 0); why.push("つまずいた単語 " + recDup + "語"); }
     // 練習の合計（学年ごと）・日ごとの記録：足す
-    Object.entries(m.st || {}).forEach(([g, v]) => { const t = s.stat[g] || (s.stat[g] = {L: 0, S: 0, W: 0, R: 0, G: 0, q: 0, ok: 0, sess: 0}); Object.keys(v).forEach(k => { t[k] = (t[k] || 0) + (v[k] || 0); }); });
+    // （前に合わせた時点の分は、もう入っているので引く）
+    const cst = (cm && cm.st) || {}, cdy = {}; ((cm && cm.dy) || []).forEach(([n, q, ok, mm]) => { cdy[n] = [q, ok, mm]; });
+    Object.entries(m.st || {}).forEach(([g, v]) => { const t = s.stat[g] || (s.stat[g] = {L: 0, S: 0, W: 0, R: 0, G: 0, q: 0, ok: 0, sess: 0}); const c0 = cst[g] || {};
+      Object.keys(v).forEach(k => { t[k] = Math.max(0, (t[k] || 0) + Math.max(0, (v[k] || 0) - (c0[k] || 0))); }); });
     s.dok = s.dok || {}; s.dm = s.dm || {};
-    (m.dy || []).forEach(([n, q, ok, mm]) => { const k = ds(n); s.days[k] = (s.days[k] || 0) + q; if (ok) s.dok[k] = (s.dok[k] || 0) + ok; if (mm) s.dm[k] = (s.dm[k] || 0) + mm; });
+    (m.dy || []).forEach(([n, q, ok, mm]) => { const k = ds(n), c0 = cdy[n] || [0, 0, 0];
+      const dq = Math.max(0, q - c0[0]), dok = Math.max(0, ok - c0[1]), dmm = Math.max(0, mm - c0[2]);
+      if (dq) s.days[k] = (s.days[k] || 0) + dq; if (dok) s.dok[k] = (s.dok[k] || 0) + dok; if (dmm) s.dm[k] = (s.dm[k] || 0) + dmm; });
     (m.old || []).forEach(n => { const k = ds(n); s.days[k] = Math.max(s.days[k] || 0, C0.ACTIVE_DAY_MIN || 5); });
     // 旅の進み：進んでいるほう
     if (m.ci > s.city || (m.ci === s.city && m.sp > s.step)) { s.city = m.ci; s.step = m.sp; s.stamps = (m.sm || []).map(([no, n]) => ({no, d: ds(n)})); }
@@ -169,16 +201,18 @@ const Move = (() => {
     // ミッション：日を合わせる。2台ともで終えた日・完走はポイントが重なっている
     Object.entries(m.ms || {}).forEach(([k, v]) => {
       const t = s.missions[k] || (s.missions[k] = {days: [], done: 0});
-      v.d.forEach(d => { if (t.days.indexOf(d) >= 0) { dup += 30; why.push("ミッション " + d); } else t.days.push(d); });
-      if (v.c && t.done) { dup += 300; why.push("ミッション完走"); }
+      const c0 = inSnap.ms[k] || {d: [], c: 0};
+      v.d.forEach(d => { if (t.days.indexOf(d) >= 0) { if (c0.d.indexOf(d) < 0) { dup += 30; why.push("ミッション " + d); } } else t.days.push(d); });
+      if (v.c && t.done && !c0.c) { dup += 300; why.push("ミッション完走"); }
       if (v.c && (!t.done || v.c < t.done)) t.done = v.c;
       if (!t.g && v.g) t.g = v.g;
       if (!t.p && v.p) t.p = v.p;
     });
     // ボーナス（Programコンプリート・決まった日）
     s.bonus = s.bonus || {pc: {}, ev: {}, q: []};
-    Object.entries(m.bo.pc || {}).forEach(([k, v]) => { if (s.bonus.pc[k]) { dup += C0.BONUS_PROGRAM || 0; why.push("Program " + k.split("-")[1] + " コンプリート"); } else s.bonus.pc[k] = v; });
+    Object.entries(m.bo.pc || {}).forEach(([k, v]) => { if (s.bonus.pc[k]) { if (!inSnap.pc[k]) { dup += C0.BONUS_PROGRAM || 0; why.push("Program " + k.split("-")[1] + " コンプリート"); } } else s.bonus.pc[k] = v; });
     Object.entries(m.bo.ev || {}).forEach(([k, v]) => {
+      if (s.bonus.ev[k] && inSnap.ev[k]) return;
       if (s.bonus.ev[k]) { const e = (C0.BONUS_DAYS || []).find(x => k.indexOf(x.id) === 0); if (e) { dup += e.pts; why.push(e.text.replace(/！$/, "")); } }
       else s.bonus.ev[k] = v;
     });
@@ -192,26 +226,27 @@ const Move = (() => {
     // ごほうび作品・夜明けまで
     if (m.rw) { const r = getJSON(RW_KEY); const x = r && r.v === 1 ? r : {v: 1, points: 0, own: {}, plays: {}, active: {}};
       Object.keys(m.rw.own || {}).forEach(k => { if (!x.own[k]) x.own[k] = m.rw.own[k]; });
-      Object.entries(m.rw.plays || {}).forEach(([k, v]) => { x.plays[k] = (x.plays[k] || 0) + v; });
+      const rp = (cm && cm.rp) || {};
+      Object.entries(m.rw.plays || {}).forEach(([k, v]) => { x.plays[k] = Math.max(0, (x.plays[k] || 0) + v - (rp[k] || 0)); });
       x.active = {}; setJSON(RW_KEY, x); }
-    if (m.au) { const a = getJSON(AU_KEY); const x = a && a.version === 1 ? a : {version: 1, unlocked: false, used: 0, active: null, album: []};
+    if (m.au && !(cm && cm.au)) { const a = getJSON(AU_KEY); const x = a && a.version === 1 ? a : {version: 1, unlocked: false, used: 0, active: null, album: []};
       const left = (x.unlocked ? 5 - x.used : 0) + (m.au.u ? 5 - m.au.n : 0);
       if (m.au.u) x.unlocked = true; if (x.unlocked) x.used = Math.max(0, 5 - Math.min(5, left));
       (m.au.al || []).forEach(e => { const f = x.album.find(y => y.ending === e.ending); if (f) f.echo = f.echo || e.echo; else x.album.push(e); });
       x.active = null; setJSON(AU_KEY, x); }
     // ポイント：足して、重なったボーナスを引く（0より下にはしない）
-    const before = s.points || 0, add = m.pt || 0, total = Math.max(0, before + add - dup);
+    const before = s.points || 0, add = (m.pt || 0) - ((cm && cm.pt) || 0), total = Math.max(0, before + add - dup);
     s.pend = Math.max(s.pend || 0, m.pe || 0);
     s.points = total;
-    s.book.unshift({d: TT.today(), t: "引っ越し：もう1台のポイントを合わせた", n: add, b: before + add});
+    s.book.unshift({d: TT.today(), t: cm ? "引っ越し：前に合わせたあと、もう1台で増えたポイント" : "引っ越し：もう1台のポイントを合わせた", n: add, b: before + add});
     if (dup) s.book.unshift({d: TT.today(), t: "引っ越し：2台で重なったボーナスを調整", n: total - (before + add), b: total});
     if (s.book.length > 300) s.book.length = 300;
     // 同じQRをもう一度取りこまないための記録
-    s.mv = s.mv || {out: [], in: []};
-    s.mv.in = [...new Set(s.mv.in.concat([m.id], m.mv.in || []))];
-    s.mv.out = [...new Set(s.mv.out.concat(m.mv.out || []))];
+    s.mv = s.mv || {out: [], in: [], snap: {}};
+    s.mv.in = [...new Set(s.mv.in.concat([m.id]))].slice(-40);
+    keepSnap(s, m.id, m);   // 受けとった時点の記録をおぼえる
     TT.save();
-    return {fresh, add, dup, why, total};
+    return {fresh, add, dup, why, total, again: !!cm};
   }
 
   /* ---------- 古い端末を消す ---------- */
@@ -228,9 +263,11 @@ const Move = (() => {
       覚えた単語・旅・ポイント・冬休みミッション・買ったものも一緒に移ります。ネットは使いません。</div>
       ${reg ? `<button class="btn gold" id="send">この端末から送る（QRを出す）</button>` : ""}
       <button class="btn ${reg ? "gray" : "gold"}" id="recv">この端末で受けとる（QRを写す）</button>
-      <div class="hint" style="margin-top:10px">・両方の端末に記録があるときは、2台分を合わせます（覚えた単語は良いほう、練習の記録とポイントは合計）。<br>・2台ともでもらった同じボーナスは、1回分だけ引きます。</div></div>`);
+      <div class="hint" style="margin-top:10px">・送ったあとも、この端末の記録は残ります（スマホの記録が消えたときの控えになります）。<br>・両方の端末に記録があるときは、2台分を合わせます（覚えた単語は良いほう、練習の記録とポイントは合計）。何回行き来しても、同じ記録を2回数えません。<br>・2台ともでもらった同じボーナスは、1回分だけ引きます。</div>
+      ${reg ? `<button class="back" id="wipe" style="margin-top:14px;font-size:13px">この端末の記録を消す（もう使わないとき）</button>` : ""}</div>`);
     $("mb").onclick = () => reg ? showHome() : showTitle();
     if ($("send")) $("send").onclick = send;
+    if ($("wipe")) $("wipe").onclick = confirmWipe;
     $("recv").onclick = recv;
   }
   let out = null;
@@ -246,20 +283,20 @@ const Move = (() => {
         <div class="qrwrap" style="margin:10px 0">${q.createSvgTag({cellSize: 6, margin: 2, scalable: true})}</div>
         <div class="hint">新しい端末の「📦 引っ越し」→「この端末で受けとる」で、このQRを写してね。</div>
         ${out.parts.length > 1 ? `<button class="btn" id="nx">${i + 1 < out.parts.length ? "新しい端末で読めたら → 次のQRへ" : "最初のQRにもどる"}</button>` : ""}
-        <button class="btn gray" id="done">新しい端末で「引っ越しできました」と出た</button></div>`);
+        <button class="btn gray" id="done">おわる</button>
+        <div class="hint" style="margin-top:8px">この端末の記録は、そのまま残ります。両方で続けても、次に引っ越すときに同じ記録を2回数えることはありません。</div></div>`);
       $("mb").onclick = () => { out = null; showHome(); };
       if ($("nx")) $("nx").onclick = () => { i = (i + 1) % out.parts.length; draw(); };
-      $("done").onclick = confirmWipe;
+      $("done").onclick = () => { out = null; showHome(); };
     };
     draw();
   }
   function confirmWipe() {
     const o = overlay(`<div class="h1" style="font-size:20px">この端末の記録を消しますか？</div>
-      <div class="hint" style="text-align:left;line-height:1.8">新しい端末に記録が移ったのを確かめてから消してください。<br>消さずに両方で続けると、次に引っ越すときに同じ記録が2回数えられてしまいます。<br><b>消した記録は、もどせません。</b></div>
+      <div class="hint" style="text-align:left;line-height:1.8">この端末を使わなくなったときだけ消してください。<br>新しい端末に記録が移ったのを、先に確かめてね。<br><b>消した記録は、もどせません。</b></div>
       <button class="btn" id="w1" style="background:#d64545">はい、この端末の記録を消す</button><button class="btn gray" id="w0">まだ消さない</button>`);
     o.querySelector("#w0").onclick = () => o.remove();
     o.querySelector("#w1").onclick = () => {
-      const s = TT.get(); if (s && out) { s.mv = s.mv || {out: [], in: []}; s.mv.out.push(out.id); TT.save(); }
       wipe(); o.remove(); out = null; showTitle("この端末の記録を消しました。新しい端末で続きをどうぞ。");
     };
   }
@@ -306,7 +343,7 @@ const Move = (() => {
       o.remove(); const r = merge(m); got = [];
       show(`<div class="card center"><img src="img/ui/ui_trophy.webp" style="width:100px"><div class="h1">引っ越しできました</div>
         <div class="hint" style="font-size:16px;line-height:1.8">ポイント：${r.total}${r.dup ? `<br><small>2台で重なったボーナス（${esc([...new Set(r.why)].slice(0, 6).join("・"))}${r.why.length > 6 ? " など" : ""}）の分、${r.dup}ポイントを調整しました。</small>` : ""}<br><br>
-        古い端末で「新しい端末で『引っ越しできました』と出た」を押して、古い端末の記録を消してね。</div>
+        古い端末の記録は、そのまま残しておいて大丈夫です（控えになります）。</div>
         <button class="btn" id="go">旅を続ける</button></div>`);
       $("go").onclick = () => { const s2 = TT.get(); if (TT.needNumber()) return showGradeNumber(); if (!s2.name) return showNameOnce(); if (!s2.avatar) return showAvatar(); showHome(); };
     };
