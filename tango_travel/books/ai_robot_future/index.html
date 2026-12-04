@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja">
+<head>
+  <meta charset="utf-8" /><meta name="robots" content="noindex,nofollow"><script src="../../js/config.js?v=2.18"></script><script src="../../js/core.js?v=2.18"></script><script src="../lib/gate.js?v=2"></script><script>TTGate("ai_robot_future");</script>
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AIとロボットの未来</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{max-width:48rem;margin:auto;padding:1.1rem 1.2rem 3rem;font:17px/1.95 system-ui,sans-serif;color:#24332e;background:#fffdf8}h1{font-size:clamp(1.8rem,7vw,3rem);line-height:1.25}h2{color:#075a50;border-bottom:1px solid #c8d8d0;padding-bottom:.3em;margin-top:2.3em}h3{font-size:1.08em}a{color:#075d64;overflow-wrap:anywhere}figure{margin:1em 0}img{max-width:100%;height:auto}figcaption{color:#4a6058;font-size:.9em}nav{padding:1em;background:#edf4ee}nav ul{padding-left:1.4em}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.gallery>p{display:contents}.gallery img{display:block;width:100%;border-radius:4px}.top{font-size:.86em}#title-block-header{display:none}</style></head>
+<body><div style="display:flex;justify-content:space-between;align-items:center;background:#3B5B7A;font-family:sans-serif"><a href="../../index.html" style="color:#fff;text-decoration:none;font-size:14px;padding:10px 14px">← 単語トラベルにもどる</a><a href="../../about.html" style="color:#dfe8f2;font-size:11px;padding:10px 12px">© 豊中市立第十七中学校</a></div><div style="background:#FFF7DA;color:#5a4a1a;font-size:12px;line-height:1.6;padding:6px 14px;font-family:sans-serif">この本の写真のような絵は、AIで作ったイメージです。実在の人物・場所を写した写真ではありません。</div>
+
+<h1 id="aiとロボットの未来">AIとロボットの未来</h1>
+<p>人と見分けがつかないロボットが、君の隣にいたら？</p>
+<figure>
+<img src="images/scene-01.webp"
+alt="教室と図書室のアンドロイド（未来の想像図）" />
+<figcaption
+aria-hidden="true">教室と図書室のアンドロイド（未来の想像図）</figcaption>
+</figure>
+<p>普通の服を着ている未来の案内役は、自然な肌と髪をもつアンドロイドとして描いた。実在する機体は、各章の開発元の資料で見比べよう。</p>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#aiとロボットの未来"
+id="toc-aiとロボットの未来">AIとロボットの未来</a>
+<ul>
+<li><a href="#未来の教室へ"
+id="toc-未来の教室へ">01　未来の教室へ</a></li>
+<li><a href="#人にそっくりなロボット"
+id="toc-人にそっくりなロボット">02　人にそっくりなロボット</a></li>
+<li><a href="#人型ロボットの世界大会"
+id="toc-人型ロボットの世界大会">03　人型ロボットの世界大会？</a></li>
+<li><a href="#aiはロボットの頭脳"
+id="toc-aiはロボットの頭脳">04　AIはロボットの頭脳？</a></li>
+<li><a href="#家庭のロボット"
+id="toc-家庭のロボット">05　家庭のロボット</a></li>
+<li><a href="#介護と医療を助ける"
+id="toc-介護と医療を助ける">06　介護と医療を助ける</a></li>
+<li><a href="#工場と物流のロボット"
+id="toc-工場と物流のロボット">07　工場と物流のロボット</a></li>
+<li><a href="#農業のロボット"
+id="toc-農業のロボット">08　農業のロボット</a></li>
+<li><a href="#危険な場所を調べる"
+id="toc-危険な場所を調べる">09　危険な場所を調べる</a></li>
+<li><a href="#火星を旅するロボット"
+id="toc-火星を旅するロボット">10　火星を旅するロボット</a></li>
+<li><a href="#未来の学校をデザインする"
+id="toc-未来の学校をデザインする">11　未来の学校をデザインする</a></li>
+<li><a href="#未来は君が決める"
+id="toc-未来は君が決める">12　未来は君が決める</a></li>
+<li><a href="#人に見える受付で"
+id="toc-人に見える受付で">13　人に見える受付で</a></li>
+<li><a href="#失敗した場面をデザインする"
+id="toc-失敗した場面をデザインする">14　失敗した場面をデザインする</a></li>
+<li><a href="#挿絵でふり返る"
+id="toc-挿絵でふり返る">挿絵でふり返る</a></li>
+<li><a href="#出典と資料" id="toc-出典と資料">出典と資料</a></li>
+</ul></li>
+</ul>
+</nav><h2 id="未来の教室へ">01　未来の教室へ</h2>
+<p><strong>区分：未来の想像図</strong></p>
+<p>ある朝、教室に新しい学習サポート役が来た。普通の服を着て、自然な表情で話す。実はロボットだった！
+これは未来を想像した物語で、今の学校の実際の写真ではない。</p>
+<p>「人間に似ている」と「人間と同じように考えたり何でもできたりする」は別のこと。見た目・会話・動き・安全性をそれぞれ調べてみよう。</p>
+<h3 id="本物を見に行こう">本物を見に行こう</h3>
+<p>この章は想像・考察が中心。</p>
+<h3 id="君ならどうする">君ならどうする？</h3>
+<p>もし先生の隣にロボットがいたら、何を助けてもらいたい？</p>
+<figure>
+<img src="images/scene-02.webp"
+alt="暮らしの中のアンドロイド（未来の想像図）" />
+<figcaption
+aria-hidden="true">暮らしの中のアンドロイド（未来の想像図）</figcaption>
+</figure>
+<h2 id="人にそっくりなロボット">02　人にそっくりなロボット</h2>
+<p><strong>区分：実在・研究</strong></p>
+<p>アンドロイドは、人間の外見に似せたロボットを指す言葉。日本では大阪大学などの研究グループが、人間に似た対話研究用のERICAを2015年に発表した。<a
+href="https://www.jst.go.jp/pr/announce/20150803-2/">[S01]</a>
+声や身ぶり、視線などを組み合わせて、人との自然なやり取りを研究している。<a
+href="https://eng.irl.sys.es.osaka-u.ac.jp/projects/erica">[S02]</a>
+英国のEngineered
+Artsが開発するAmecaは、豊かな表情や身ぶりを表現する仕組みを備える。<a
+href="https://www.engineeredarts.com/robot/ameca">[S03]</a></p>
+<p>研究用の人間らしい顔と、歩いて自由に家事を行える能力は同じではない。ERICAが家庭で何でもこなせるという情報は確認できず。画像は実機ではなく、人間に近い外見をもつ架空のアンドロイド。</p>
+<h3 id="本物を見に行こう-1">本物を見に行こう</h3>
+<p><a
+href="https://www.jst.go.jp/pr/announce/20150803-2/">研究基盤アンドロイドERICA（2015）</a>
+<a href="https://www.jst.go.jp/pr/announce/20150803-2/">[S01]</a> | <a
+href="https://eng.irl.sys.es.osaka-u.ac.jp/projects/erica">ERICA</a> <a
+href="https://eng.irl.sys.es.osaka-u.ac.jp/projects/erica">[S02]</a> |
+<a href="https://www.engineeredarts.com/robot/ameca">Ameca</a> <a
+href="https://www.engineeredarts.com/robot/ameca">[S03]</a></p>
+<h3 id="君ならどうする-1">君ならどうする？</h3>
+<p>人間らしい表情があれば、相手の気持ちを本当に理解しているといえる？</p>
+<h2 id="人型ロボットの世界大会">03　人型ロボットの世界大会？</h2>
+<p><strong>区分：実在・開発／商用</strong></p>
+<p>米国のFigureは2025年10月にFigure
+03を発表し、家庭などで使える汎用型（いろいろな用途を目指す）ロボットの開発を進めている。<a
+href="https://www.figure.ai/news/introducing-figure-03">[S04]</a>
+HelixというAIを用いる。<a href="https://www.figure.ai/helix">[S05]</a>
+2026年9月には家庭環境での応用研究を公表した。<a
+href="https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization">[S22]</a>
+一般家庭への広い販売と価格は確認できず。</p>
+<p>米国のAgility
+RoboticsのDigitは物流・製造などで商用導入されていると開発元が報告している。<a
+href="https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-and-churchill-capital-corp-xi-complete-business">[S06]</a>
+中国のUnitree G1は公式サイトに13,500米ドルからと表示されている。<a
+href="https://www.unitree.com/g1/">[S07]</a>
+輸送費、税、追加機能、購入時の価格は別途確認が必要。米国のBoston
+DynamicsのAtlasは商用化の初期段階とされる。<a
+href="https://bostondynamics.com/products/atlas">[S08]</a><a
+href="https://bostondynamics.com/faq/">[S09]</a></p>
+<p>それぞれ形も得意な仕事も異なる。値段が高いほど賢いというわけではない。</p>
+<h3 id="本物を見に行こう-2">本物を見に行こう</h3>
+<p><a
+href="https://www.figure.ai/news/introducing-figure-03">Introducing
+Figure 03（2025-10-09）</a> <a
+href="https://www.figure.ai/news/introducing-figure-03">[S04]</a> | <a
+href="https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-and-churchill-capital-corp-xi-complete-business">Digit
+商用導入（2026-11-04）</a> <a
+href="https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-and-churchill-capital-corp-xi-complete-business">[S06]</a>
+| <a href="https://www.unitree.com/g1/">G1 製品情報・開始価格</a> <a
+href="https://www.unitree.com/g1/">[S07]</a> | <a
+href="https://bostondynamics.com/products/atlas">Atlas</a> <a
+href="https://bostondynamics.com/products/atlas">[S08]</a></p>
+<h3 id="君ならどうする-2">君ならどうする？</h3>
+<p>倉庫で働くロボットと家庭で働くロボットでは、何が違うと便利？</p>
+<h2 id="aiはロボットの頭脳">04　AIはロボットの頭脳？</h2>
+<p><strong>区分：しくみ</strong></p>
+<p>AI（人工知能）とロボットは同じものではない。ロボットは体や機械の仕組みを持つ。AIは情報から判断したり、出力を作ったりする仕組みに使われる。ロボット研究では、周囲の情報を受け取る知覚（ちかく）や、行動を選ぶ判断、学習を扱う。<a
+href="https://iprl.stanford.edu/">[S21]</a></p>
+<p>たとえば机のコップを取るには、どこにあるかを知り、手を伸ばし、つぶさないように持つ必要がある。これはしくみを考えるための例で、すべてのロボットが同じ方法を使うという意味ではない。</p>
+<p>カメラやセンサー（状態を測る装置）、モーター（動きを作る装置）の組み合わせを考えてみよう。</p>
+<h3 id="本物を見に行こう-3">本物を見に行こう</h3>
+<p>この章は想像・考察が中心。</p>
+<h3 id="君ならどうする-3">君ならどうする？</h3>
+<p>目を閉じてコップを取ると難しくなる理由は？</p>
+<h2 id="家庭のロボット">05　家庭のロボット</h2>
+<p><strong>区分：実在・商用／未来の想像</strong></p>
+<p>ロボット掃除機Roombaのように、床掃除を助ける製品がある。<a
+href="https://www.irobot.com/en_US/roomba.html">[S17]</a> Figure
+03のように多様な家庭作業を目指す開発も進む。<a
+href="https://www.figure.ai/news/introducing-figure-03">[S04]</a><a
+href="https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization">[S22]</a>
+ただし、家の中の物はいつも同じ場所にあるわけではない。</p>
+<p>【未来の想像】普通の服を着たアンドロイドが、宿題のヒントを出し、食器を片付ける。危ない調理や子どもの見守りを任せるには、安全性を確かめる必要がある。今できると断定してはいけない。</p>
+<h3 id="本物を見に行こう-4">本物を見に行こう</h3>
+<p><a href="https://www.irobot.com/en_US/roomba.html">Roomba</a> <a
+href="https://www.irobot.com/en_US/roomba.html">[S17]</a></p>
+<h3 id="君ならどうする-4">君ならどうする？</h3>
+<p>家事を任せるなら、絶対に失敗してほしくない仕事は何？</p>
+<figure>
+<img src="images/scene-06.webp"
+alt="暮らしの中のアンドロイド（未来の想像図）" />
+<figcaption
+aria-hidden="true">暮らしの中のアンドロイド（未来の想像図）</figcaption>
+</figure>
+<h2 id="介護と医療を助ける">06　介護と医療を助ける</h2>
+<p><strong>区分：実在・医療／未来の想像</strong></p>
+<p>医療用HALは、人の体に装着して下肢の関節の動きを助ける装置で、体から得られる信号などを利用する。<a
+href="https://www.cyberdyne.jp/products/hal-lowerlimb-medical">[S12]</a>
+da
+Vinci手術システムは、医師が操作する装置とロボットアームなどを組み合わせて手術を支援する。<a
+href="https://manuals.intuitive.com/systems_i_a/standard">[S11]</a>
+自分で診断して何でも治す機械ではない。</p>
+<p>【未来の想像】人間そっくりのアンドロイドが高齢者の話し相手になる。ただし治療や介助を勝手に行わず、本人の希望と専門職の判断を尊重する。</p>
+<h3 id="本物を見に行こう-5">本物を見に行こう</h3>
+<p><a href="https://manuals.intuitive.com/systems_i_a/standard">da
+Vinci：Standard</a> <a
+href="https://manuals.intuitive.com/systems_i_a/standard">[S11]</a> | <a
+href="https://www.cyberdyne.jp/products/hal-lowerlimb-medical">医療用HAL下肢タイプ</a>
+<a
+href="https://www.cyberdyne.jp/products/hal-lowerlimb-medical">[S12]</a></p>
+<h3 id="君ならどうする-5">君ならどうする？</h3>
+<p>体を動かす支援と、心を支える会話では、何に注意が必要？</p>
+<h2 id="工場と物流のロボット">07　工場と物流のロボット</h2>
+<p><strong>区分：実在・商用</strong></p>
+<p>国際ロボット連盟の2026年報告によると、2025年に世界の工場で稼働していた産業用ロボットは約500万台。<a
+href="https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally">[S18]</a>
+これは工場などで使われる産業用ロボットの数であり、人型ロボットだけの数ではない。</p>
+<p>腕だけの形、車輪で動く形、人型など、仕事に合う形を選ぶという発想が大切だ。Digitの物流用途は開発元が報告している。<a
+href="https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-and-churchill-capital-corp-xi-complete-business">[S06]</a>
+箱を運ぶ作業を考えると、速さだけでなく、人のそばで安全に動けることも重要になる。</p>
+<h3 id="本物を見に行こう-6">本物を見に行こう</h3>
+<p><a
+href="https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-and-churchill-capital-corp-xi-complete-business">Digit
+商用導入（2026-11-04）</a> <a
+href="https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-and-churchill-capital-corp-xi-complete-business">[S06]</a>
+| <a
+href="https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally">World
+Robotics 2026（2026-09-24）</a> <a
+href="https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally">[S18]</a></p>
+<h3 id="君ならどうする-6">君ならどうする？</h3>
+<p>工場のロボットに人間の顔は必要？ なぜ？</p>
+<h2 id="農業のロボット">08　農業のロボット</h2>
+<p><strong>区分：実在・技術</strong></p>
+<p>John
+Deereは自動運転を用いた耕うん（畑の土を耕す作業）の仕組みを紹介している。<a
+href="https://www.deere.com/en-us/products-solutions/tractors/autonomous-tractor/">[S13]</a>
+畑の情報と機械を組み合わせ、作業を助ける技術だ。</p>
+<p>農業の仕事を考えてみよう。土を耕す、種をまく、草を取る、野菜を収穫する。それぞれ必要な動きは違う。柔らかいイチゴを傷つけない手を設計するなら、どんな工夫が必要だろう。イチゴ収穫の完全自動化がどこまで普及しているかは、本書の調査では確認できず。</p>
+<h3 id="本物を見に行こう-7">本物を見に行こう</h3>
+<p><a
+href="https://www.deere.com/en-us/products-solutions/tractors/autonomous-tractor/">Autonomous
+Tractor</a> <a
+href="https://www.deere.com/en-us/products-solutions/tractors/autonomous-tractor/">[S13]</a></p>
+<h3 id="君ならどうする-7">君ならどうする？</h3>
+<p>イチゴをつかむ機械の手は、硬い方がいい？ 柔らかい方がいい？</p>
+<h2 id="危険な場所を調べる">09　危険な場所を調べる</h2>
+<p><strong>区分：実在・活用実績</strong></p>
+<p>千葉工業大学などが開発した災害対応ロボットQuinceは、福島第一原子力発電所の建物内の調査に使われた。<a
+href="https://www.furo.org/en/works/quince/quince.html">[S14]</a><a
+href="https://www.tohoku.ac.jp/en/research/research_highlights/research_highlight_14.html">[S15]</a>
+段差や荒れた場所に対応する移動能力が重要だった。<a
+href="https://www.tohoku.ac.jp/en/research/research_highlights/research_highlight_14.html">[S15]</a>
+Boston
+Dynamicsの四足ロボットSpotは工場などの点検用途にも使われる製品だ。<a
+href="https://bostondynamics.com/faq/">[S09]</a><a
+href="https://bostondynamics.com/products/spot">[S10]</a></p>
+<p>人が危険な場所へ入らずに情報を得るため、通信や遠隔操作（離れた場所から操作すること）も大切になる。</p>
+<h3 id="本物を見に行こう-8">本物を見に行こう</h3>
+<p><a href="https://bostondynamics.com/products/spot">Spot</a> <a
+href="https://bostondynamics.com/products/spot">[S10]</a> | <a
+href="https://www.furo.org/en/works/quince/quince.html">Quince</a> <a
+href="https://www.furo.org/en/works/quince/quince.html">[S14]</a> | <a
+href="https://www.tohoku.ac.jp/en/research/research_highlights/research_highlight_14.html">Robo
+Rescue!</a> <a
+href="https://www.tohoku.ac.jp/en/research/research_highlights/research_highlight_14.html">[S15]</a></p>
+<h3 id="君ならどうする-8">君ならどうする？</h3>
+<p>階段の多い場所なら、車輪・キャタピラー・脚のどれを選ぶ？</p>
+<h2 id="火星を旅するロボット">10　火星を旅するロボット</h2>
+<p><strong>区分：実在・宇宙探査</strong></p>
+<p>NASAの探査車Perseveranceは2021年に火星に着陸し、昔の生命の痕跡（あと）を探すための調査などを行ってきた。<a
+href="https://science.nasa.gov/mission/mars-2020-perseverance/">[S16]</a>
+2026年11月19日には通信などの技術的な問題を調べているとNASAが発表した。<a
+href="https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/">[S23]</a>
+本書ではその後の運用状態を確認できず。</p>
+<p>宇宙では機械の故障にすぐ人が駆けつけられるわけではない。遠くから情報を得ること、電力、修理しやすさを考えて設計する必要がある。</p>
+<h3 id="本物を見に行こう-9">本物を見に行こう</h3>
+<p><a
+href="https://science.nasa.gov/mission/mars-2020-perseverance/">Mars
+2020: Perseverance</a> <a
+href="https://science.nasa.gov/mission/mars-2020-perseverance/">[S16]</a></p>
+<h3 id="君ならどうする-9">君ならどうする？</h3>
+<p>火星に持っていける機械が一つだけなら、どんな機能を選ぶ？</p>
+<h2 id="未来の学校をデザインする">11　未来の学校をデザインする</h2>
+<p><strong>区分：未来の想像図</strong></p>
+<p>【想像の物語】授業中、アンドロイドが君の英語の発音練習を手伝う。わからないときには別の例を出してくれる。先生はクラスの様子を見ながら、誰にどんな支援が必要かを考える。</p>
+<p>でもAIの答えが正しいとは限らない。NISTはAIを信頼できるものにするため、安全性・透明性・プライバシー（個人の情報を守ること）などを重視している。<a
+href="https://www.nist.gov/itl/ai-risk-management-framework">[S19]</a><a
+href="https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/">[S20]</a>
+成績や顔の情報を、本人に知らせず集めないというルールも考えてみよう。</p>
+<h3 id="本物を見に行こう-10">本物を見に行こう</h3>
+<p>この章は想像・考察が中心。</p>
+<h3 id="君ならどうする-10">君ならどうする？</h3>
+<p>AIが先生と違う答えを言ったら、どう確かめる？</p>
+<figure>
+<img src="images/scene-14.webp"
+alt="暮らしの中のアンドロイド（未来の想像図）" />
+<figcaption
+aria-hidden="true">暮らしの中のアンドロイド（未来の想像図）</figcaption>
+</figure>
+<h2 id="未来は君が決める">12　未来は君が決める</h2>
+<p><strong>区分：未来の想像・考察</strong></p>
+<p>2030年代、2040年代、さらに先。どの時期にどの技術が広がるかを正確に予測することはできない。ここでは年を約束せず、三つの可能性を考える。</p>
+<p>A：決まった仕事を得意とするロボットが増える。B：人と同じ空間で、さまざまな仕事を手伝うロボットが増える。C：外見も会話も人間に近いアンドロイドが暮らしに加わる。どれも想像のシナリオで、実現時期は確認できず。</p>
+<p>大事なのは、人がロボットに何を任せ、何を自分で決めるか。便利さと安全、仕事や生活の変化、個人情報を守ることを一緒に考えよう。<a
+href="https://www.nist.gov/itl/ai-risk-management-framework">[S19]</a><a
+href="https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/">[S20]</a></p>
+<h3 id="本物を見に行こう-11">本物を見に行こう</h3>
+<p>この章は想像・考察が中心。</p>
+<h3 id="君ならどうする-11">君ならどうする？</h3>
+<p>君なら、どんなロボットを作る？
+名前・得意なこと・守るルールを考えよう。</p>
+<figure>
+<img src="images/scene-19.webp"
+alt="暮らしの中のアンドロイド（未来の想像図）" />
+<figcaption
+aria-hidden="true">暮らしの中のアンドロイド（未来の想像図）</figcaption>
+</figure>
+<h2 id="人に見える受付で">13　人に見える受付で</h2>
+<p>【未来の想像】学校の玄関で、普段着の大人が来客を迎えた。肌も髪も声も自然なアンドロイドだ。「私は学校の案内ロボットです。先生とも話せます」と最初に名乗る。顔だけで見分けられないとき、訪問者が安心して相手を選べるようにするには、何をいつ知らせるとよいだろう。</p>
+<figure>
+<img src="images/scene-04.webp"
+alt="暮らしの中のアンドロイド（未来の想像図）" />
+<figcaption
+aria-hidden="true">暮らしの中のアンドロイド（未来の想像図）</figcaption>
+</figure>
+<h2 id="失敗した場面をデザインする">14　失敗した場面をデザインする</h2>
+<p>【設計課題】机の端の透明なコップを取り損ねたアンドロイドが、そのまま腕を伸ばし続けたら困る。「分からなければ止まる」「人に聞く」「もう一度見る」という三つの動作を、どの順番で使おう。成功した動画に映らない失敗時の動きを描くと、本当に欲しい機能が見えてくる。</p>
+<h2 id="挿絵でふり返る">挿絵でふり返る</h2>
+<p>以下は未来の想像図。実物・史料・観測データは巻末の出典から確認できます。</p>
+<h3 id="教室と図書室のアンドロイド">教室と図書室のアンドロイド</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-01.webp" alt="教室と図書室のアンドロイド・場面1"><img loading="lazy" src="images/scene-02.webp" alt="教室と図書室のアンドロイド・場面2"><img loading="lazy" src="images/scene-03.webp" alt="教室と図書室のアンドロイド・場面3"><img loading="lazy" src="images/scene-04.webp" alt="教室と図書室のアンドロイド・場面4"></p>
+</div>
+<h3 id="暮らしを手伝う未来">暮らしを手伝う未来</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-05.webp" alt="暮らしを手伝う未来・場面5"><img loading="lazy" src="images/scene-06.webp" alt="暮らしを手伝う未来・場面6"><img loading="lazy" src="images/scene-07.webp" alt="暮らしを手伝う未来・場面7"><img loading="lazy" src="images/scene-08.webp" alt="暮らしを手伝う未来・場面8"></p>
+</div>
+<h3 id="学ぶ人と支える人">学ぶ人と支える人</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-09.webp" alt="学ぶ人と支える人・場面9"><img loading="lazy" src="images/scene-10.webp" alt="学ぶ人と支える人・場面10"><img loading="lazy" src="images/scene-11.webp" alt="学ぶ人と支える人・場面11"><img loading="lazy" src="images/scene-12.webp" alt="学ぶ人と支える人・場面12"></p>
+</div>
+<h3 id="相談する場面">相談する場面</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-13.webp" alt="相談する場面・場面13"><img loading="lazy" src="images/scene-14.webp" alt="相談する場面・場面14"><img loading="lazy" src="images/scene-15.webp" alt="相談する場面・場面15"><img loading="lazy" src="images/scene-16.webp" alt="相談する場面・場面16"></p>
+</div>
+<h3 id="人と協力する未来">人と協力する未来</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-17.webp" alt="人と協力する未来・場面17"><img loading="lazy" src="images/scene-18.webp" alt="人と協力する未来・場面18"><img loading="lazy" src="images/scene-19.webp" alt="人と協力する未来・場面19"><img loading="lazy" src="images/scene-20.webp" alt="人と協力する未来・場面20"></p>
+</div>
+<h2 id="出典と資料">出典と資料</h2>
+<ul>
+<li>S01　<a
+href="https://www.jst.go.jp/pr/announce/20150803-2/">大阪大学・京都大学・ATR・JST
+— 研究基盤アンドロイドERICA（2015）</a></li>
+<li>S02　<a
+href="https://eng.irl.sys.es.osaka-u.ac.jp/projects/erica">大阪大学
+石黒研究室 — ERICA</a></li>
+<li>S03　<a href="https://www.engineeredarts.com/robot/ameca">Engineered
+Arts（開発元） — Ameca</a></li>
+<li>S04　<a
+href="https://www.figure.ai/news/introducing-figure-03">Figure（開発元）
+— Introducing Figure 03（2025-10-09）</a></li>
+<li>S05　<a href="https://www.figure.ai/helix">Figure（開発元） —
+Helix</a></li>
+<li>S06　<a
+href="https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-and-churchill-capital-corp-xi-complete-business">Agility
+Robotics（開発元） — Digit 商用導入（2026-11-04）</a></li>
+<li>S07　<a href="https://www.unitree.com/g1/">Unitree（開発元） — G1
+製品情報・開始価格</a></li>
+<li>S08　<a href="https://bostondynamics.com/products/atlas">Boston
+Dynamics（開発元） — Atlas</a></li>
+<li>S09　<a href="https://bostondynamics.com/faq/">Boston
+Dynamics（開発元） — FAQ：製品化の段階</a></li>
+<li>S10　<a href="https://bostondynamics.com/products/spot">Boston
+Dynamics（開発元） — Spot</a></li>
+<li>S11　<a
+href="https://manuals.intuitive.com/systems_i_a/standard">Intuitive（開発元）
+— da Vinci：Standard</a></li>
+<li>S12　<a
+href="https://www.cyberdyne.jp/products/hal-lowerlimb-medical">CYBERDYNE（開発元）
+— 医療用HAL下肢タイプ</a></li>
+<li>S13　<a
+href="https://www.deere.com/en-us/products-solutions/tractors/autonomous-tractor/">John
+Deere（開発元） — Autonomous Tractor</a></li>
+<li>S14　<a
+href="https://www.furo.org/en/works/quince/quince.html">千葉工業大学
+fuRo — Quince</a></li>
+<li>S15　<a
+href="https://www.tohoku.ac.jp/en/research/research_highlights/research_highlight_14.html">東北大学
+— Robo Rescue!</a></li>
+<li>S16　<a
+href="https://science.nasa.gov/mission/mars-2020-perseverance/">NASA —
+Mars 2020: Perseverance</a></li>
+<li>S17　<a
+href="https://www.irobot.com/en_US/roomba.html">iRobot（開発元） —
+Roomba</a></li>
+<li>S18　<a
+href="https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally">国際ロボット連盟
+IFR — World Robotics 2026（2026-09-24）</a></li>
+<li>S19　<a
+href="https://www.nist.gov/itl/ai-risk-management-framework">米国国立標準技術研究所
+NIST — AI Risk Management Framework</a></li>
+<li>S20　<a
+href="https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/">NIST
+— AI Risks and Trustworthiness</a></li>
+<li>S21　<a href="https://iprl.stanford.edu/">スタンフォード大学 —
+Interactive Perception and Robot Learning Lab</a></li>
+<li>S22　<a
+href="https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization">Figure（開発元）
+— Helix 2.5: Zero-Shot 30-Home Generalization（2026-09-17）</a></li>
+<li>S23　<a
+href="https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/">NASA
+— 2026-11-19の通信・技術状況</a></li>
+</ul>
+</body>
+</html>

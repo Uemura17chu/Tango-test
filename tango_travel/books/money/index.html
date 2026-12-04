@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja">
+<head>
+  <meta charset="utf-8" /><meta name="robots" content="noindex,nofollow"><script src="../../js/config.js?v=2.18"></script><script src="../../js/core.js?v=2.18"></script><script src="../lib/gate.js?v=2"></script><script>TTGate("money");</script>
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>お金と経済のしくみ</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{max-width:48rem;margin:auto;padding:1.1rem 1.2rem 3rem;font:17px/1.95 system-ui,sans-serif;color:#24332e;background:#fffdf8}h1{font-size:clamp(1.8rem,7vw,3rem);line-height:1.25}h2{color:#075a50;border-bottom:1px solid #c8d8d0;padding-bottom:.3em;margin-top:2.3em}h3{font-size:1.08em}a{color:#075d64;overflow-wrap:anywhere}figure{margin:1em 0}img{max-width:100%;height:auto}figcaption{color:#4a6058;font-size:.9em}nav{padding:1em;background:#edf4ee}nav ul{padding-left:1.4em}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.gallery>p{display:contents}.gallery img{display:block;width:100%;border-radius:4px}.top{font-size:.86em}#title-block-header{display:none}</style></head>
+<body><div style="display:flex;justify-content:space-between;align-items:center;background:#3B5B7A;font-family:sans-serif"><a href="../../index.html" style="color:#fff;text-decoration:none;font-size:14px;padding:10px 14px">← 単語トラベルにもどる</a><a href="../../about.html" style="color:#dfe8f2;font-size:11px;padding:10px 12px">© 豊中市立第十七中学校</a></div><div style="background:#FFF7DA;color:#5a4a1a;font-size:12px;line-height:1.6;padding:6px 14px;font-family:sans-serif">この本の写真のような絵は、AIで作ったイメージです。実在の人物・場所を写した写真ではありません。</div>
+
+<h1 id="お金と経済のしくみ">お金と経済のしくみ</h1>
+<figure>
+<img src="images/scene-02.webp"
+alt="市場に並ぶ商品（AIによる場面の再構成）" />
+<figcaption
+aria-hidden="true">市場に並ぶ商品（AIによる場面の再構成）</figcaption>
+</figure>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#お金と経済のしくみ"
+id="toc-お金と経済のしくみ">お金と経済のしくみ</a>
+<ul>
+<li><a href="#お金って何のため"
+id="toc-お金って何のため">01　お金って何のため？</a></li>
+<li><a href="#見えないお金"
+id="toc-見えないお金">02　見えないお金</a></li>
+<li><a href="#値段が上がると"
+id="toc-値段が上がると">03　値段が上がると？</a></li>
+<li><a href="#自分のお金の計画"
+id="toc-自分のお金の計画">04　自分のお金の計画</a></li>
+<li><a href="#交換相手を探せ"
+id="toc-交換相手を探せ">05　交換相手を探せ</a></li>
+<li><a href="#同じ五百円の別の顔"
+id="toc-同じ五百円の別の顔">06　同じ五百円の別の顔</a></li>
+<li><a href="#どの残高が動いた"
+id="toc-どの残高が動いた">07　どの残高が動いた？</a></li>
+<li><a href="#一個いくらのからくり"
+id="toc-一個いくらのからくり">08　一個いくらのからくり</a></li>
+<li><a href="#お店の一日" id="toc-お店の一日">09　お店の一日</a></li>
+<li><a href="#予算に余白をつくる"
+id="toc-予算に余白をつくる">10　予算に余白をつくる</a></li>
+<li><a href="#挿絵でふり返る"
+id="toc-挿絵でふり返る">挿絵でふり返る</a></li>
+<li><a href="#出典と資料" id="toc-出典と資料">出典と資料</a></li>
+</ul></li>
+</ul>
+</nav><h2 id="お金って何のため">01　お金って何のため？</h2>
+<p>お金には交換の手段、価値を測るもの、価値を保存するものという役割がある。<a
+href="https://www.boj.or.jp/about/press/koen_2026/ko260516a.htm">[S1]</a></p>
+<p>同じ百円玉を、今日は消しゴムを買うため、明日は価格を比べるため、来週のためには貯金箱に使う。一枚がいつも同じ役だけをしているわけではない。</p>
+<p><strong>考えてみよう：</strong> 物々交換だけの店では何が大変？</p>
+<h2 id="見えないお金">02　見えないお金</h2>
+<p>銀行預金も広い意味でのお金として使われ、振込や引落しで支払いが行われる。<a
+href="https://www.boj.or.jp/about/education/oshiete/kess/i02.htm">[S2]</a></p>
+<p>お店でスマホをかざす一秒の裏で、支払いがどの残高と結び付いているかは仕組みによる。画面の動きだけでお金の流れを決めつけず、例にした支払方法を明記しよう。</p>
+<p><strong>考えてみよう：</strong>
+スマホで払ったとき、何が減ったか確かめられる？</p>
+<h2 id="値段が上がると">03　値段が上がると？</h2>
+<p>日本銀行は物価の安定を目指す金融政策（お金や金利に関わる政策）を行っている。<a
+href="https://www.boj.or.jp/about/press/koen_2026/ko260516a.htm">[S1]</a><a
+href="https://www.boj.or.jp/about/education/tantei.htm">[S3]</a>
+例題：100円だった物が125円になったら、500円で買える数はどう変わる？</p>
+<p>同じ五百円でも必要な品が何個買えるかに注目すると、数字の変化を生活の場面に置き換えられる。価格が戻った場合も逆に考えてみよう。</p>
+<p><strong>考えてみよう：</strong> 例題の答えは5個から4個。</p>
+<h2 id="自分のお金の計画">04　自分のお金の計画</h2>
+<p>架空の500円を使うゲーム。必要な物と欲しい物を分け、残したい金額も決めてみよう。実際の投資や課金をすすめる内容ではない。</p>
+<p>友達と結果を比べるときは、残高の多さだけを競わず、何を優先したかを聞いてみよう。今日必要な物と、後で必要になる物のどちらにも理由がある。</p>
+<p><strong>考えてみよう：</strong> 友達と違う計画でもよい理由は？</p>
+<h2 id="交換相手を探せ">05　交換相手を探せ</h2>
+<p>消しゴムを持つユイはノートが欲しい。ノートを持つケンは鉛筆が欲しい。二人とも品物を持っているのに交換が成立しない。第三の人を加えて交換の輪を描こう。みんなが受け取るお金があれば、ユイは消しゴムを渡す人とノートを買う人を別々に探せる。<a
+href="https://www.boj.or.jp/about/press/koen_2026/ko260516a.htm">[S1]</a></p>
+<h2 id="同じ五百円の別の顔">06　同じ五百円の別の顔</h2>
+<p>財布にある五百円を数えたあと、そのお金で買えるりんごを数える。値上がりしても硬貨は消えないのに、買える量は減る。一品だけ値上がりした店と、多くの品物が値上がりした町とでは、暮らしへの影響はどう違う？　買い物かごを描いて説明しよう。</p>
+<h2 id="どの残高が動いた">07　どの残高が動いた？</h2>
+<p>架空の交通カードに千円を入れ、二百円の運賃を払った。チャージ直後と乗車直後、財布とカードを二列にして記録してみよう。移した金額と、買い物に使った金額を二重に数えないのがこつ。あと払いなら「後日払う額」の列も必要になる。</p>
+<h2 id="一個いくらのからくり">08　一個いくらのからくり</h2>
+<p>三個で二百四十円のパンと、一個九十円のパン。一個あたりは前者が八十円だが、今日一個しか食べず残りを使えない人にも得だろうか。比べる単位を「買った一個」から「実際に食べた一個」に変え、どの条件で答えが変わるか説明しよう。</p>
+<h2 id="お店の一日">09　お店の一日</h2>
+<p>学園祭の架空の店で、材料一個六十円のおやつを百円で十個売った。売上千円から材料代六百円を引くと四百円。さらに看板代百円を使えば残りは三百円になる。「入ってきたお金」と「最後に残るお金」のどちらを尋ねられているか、店長の報告を書き分けよう。</p>
+<h2 id="予算に余白をつくる">10　予算に余白をつくる</h2>
+<p>遠足の予算は七百円。往復の交通費四百円、飲み物百円、記念品二百円の案ができた。帰りだけ運賃が五十円高いと分かったらどう直す？　使う前なら選び直せる。人によって譲れない支出が違うので、自分が残した項目には理由を一つ添えよう。</p>
+<h2 id="挿絵でふり返る">挿絵でふり返る</h2>
+<p>以下は学習用に制作した写真風のイラスト。実物・史料・観測データは巻末の出典から確認できます。</p>
+<h3 id="市場に並ぶ商品">市場に並ぶ商品</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-01.webp" alt="市場に並ぶ商品・場面1"><img loading="lazy" src="images/scene-02.webp" alt="市場に並ぶ商品・場面2"><img loading="lazy" src="images/scene-03.webp" alt="市場に並ぶ商品・場面3"><img loading="lazy" src="images/scene-04.webp" alt="市場に並ぶ商品・場面4"></p>
+</div>
+<h3 id="支払いの場面">支払いの場面</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-05.webp" alt="支払いの場面・場面5"><img loading="lazy" src="images/scene-06.webp" alt="支払いの場面・場面6"><img loading="lazy" src="images/scene-07.webp" alt="支払いの場面・場面7"><img loading="lazy" src="images/scene-08.webp" alt="支払いの場面・場面8"></p>
+</div>
+<h3 id="買い物と予算">買い物と予算</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-09.webp" alt="買い物と予算・場面9"><img loading="lazy" src="images/scene-10.webp" alt="買い物と予算・場面10"><img loading="lazy" src="images/scene-11.webp" alt="買い物と予算・場面11"><img loading="lazy" src="images/scene-12.webp" alt="買い物と予算・場面12"></p>
+</div>
+<h3 id="流通と働く人">流通と働く人</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-13.webp" alt="流通と働く人・場面13"><img loading="lazy" src="images/scene-14.webp" alt="流通と働く人・場面14"><img loading="lazy" src="images/scene-15.webp" alt="流通と働く人・場面15"><img loading="lazy" src="images/scene-16.webp" alt="流通と働く人・場面16"></p>
+</div>
+<h3 id="町の中をめぐるお金">町の中をめぐるお金</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-17.webp" alt="町の中をめぐるお金・場面17"><img loading="lazy" src="images/scene-18.webp" alt="町の中をめぐるお金・場面18"><img loading="lazy" src="images/scene-19.webp" alt="町の中をめぐるお金・場面19"><img loading="lazy" src="images/scene-20.webp" alt="町の中をめぐるお金・場面20"></p>
+</div>
+<h2 id="出典と資料">出典と資料</h2>
+<ul>
+<li>S1　<a
+href="https://www.boj.or.jp/about/press/koen_2026/ko260516a.htm">日本銀行・お金の機能</a></li>
+<li>S2　<a
+href="https://www.boj.or.jp/about/education/oshiete/kess/i02.htm">日本銀行・決済手段</a></li>
+<li>S3　<a
+href="https://www.boj.or.jp/about/education/tantei.htm">日本銀行・中学生向け経済探偵MIRAI</a></li>
+</ul>
+</body>
+</html>

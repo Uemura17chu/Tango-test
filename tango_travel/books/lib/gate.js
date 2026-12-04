@@ -5,7 +5,7 @@ window.TTGate = function (id, kind) {
   try {
     var s = (window.TT && TT.get) ? TT.get() : null;
     var box = s ? (kind === "manga" ? s.manga : s.books) : null;
-    ok = !!(box && box[id]);
+    ok = !!(box && box[id]) || !!(window.TT && TT.isTester && TT.isTester());
   } catch (e) { ok = false; }
   if (ok) return true;
   document.addEventListener("DOMContentLoaded", function () {

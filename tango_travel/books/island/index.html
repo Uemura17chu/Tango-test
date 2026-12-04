@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja">
+<head>
+  <meta charset="utf-8" /><meta name="robots" content="noindex,nofollow"><script src="../../js/config.js?v=2.18"></script><script src="../../js/core.js?v=2.18"></script><script src="../lib/gate.js?v=2"></script><script>TTGate("island");</script>
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>無人島で生き抜く方法</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{max-width:48rem;margin:auto;padding:1.1rem 1.2rem 3rem;font:17px/1.95 system-ui,sans-serif;color:#24332e;background:#fffdf8}h1{font-size:clamp(1.8rem,7vw,3rem);line-height:1.25}h2{color:#075a50;border-bottom:1px solid #c8d8d0;padding-bottom:.3em;margin-top:2.3em}h3{font-size:1.08em}a{color:#075d64;overflow-wrap:anywhere}figure{margin:1em 0}img{max-width:100%;height:auto}figcaption{color:#4a6058;font-size:.9em}nav{padding:1em;background:#edf4ee}nav ul{padding-left:1.4em}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.gallery>p{display:contents}.gallery img{display:block;width:100%;border-radius:4px}.top{font-size:.86em}#title-block-header{display:none}</style></head>
+<body><div style="display:flex;justify-content:space-between;align-items:center;background:#3B5B7A;font-family:sans-serif"><a href="../../index.html" style="color:#fff;text-decoration:none;font-size:14px;padding:10px 14px">← 単語トラベルにもどる</a><a href="../../about.html" style="color:#dfe8f2;font-size:11px;padding:10px 12px">© 豊中市立第十七中学校</a></div><div style="background:#FFF7DA;color:#5a4a1a;font-size:12px;line-height:1.6;padding:6px 14px;font-family:sans-serif">この本の写真のような絵は、AIで作ったイメージです。実在の人物・場所を写した写真ではありません。</div>
+
+<h1 id="無人島で生き抜く方法">無人島で生き抜く方法</h1>
+<figure>
+<img src="images/scene-02.webp"
+alt="海へ出る前の確認（AIによる場面の再構成）" />
+<figcaption
+aria-hidden="true">海へ出る前の確認（AIによる場面の再構成）</figcaption>
+</figure>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#無人島で生き抜く方法"
+id="toc-無人島で生き抜く方法">無人島で生き抜く方法</a>
+<ul>
+<li><a href="#冒険より安全が先"
+id="toc-冒険より安全が先">01　冒険より安全が先</a></li>
+<li><a href="#助けを呼ぶ" id="toc-助けを呼ぶ">02　助けを呼ぶ</a></li>
+<li><a href="#暑さから身を守る"
+id="toc-暑さから身を守る">03　暑さから身を守る</a></li>
+<li><a href="#帰るための作戦"
+id="toc-帰るための作戦">04　帰るための作戦</a></li>
+<li><a href="#出発前に戻る時刻を決める"
+id="toc-出発前に戻る時刻を決める">05　出発前に戻る時刻を決める</a></li>
+<li><a href="#装備は誰の体に合う"
+id="toc-装備は誰の体に合う">06　装備は誰の体に合う？</a></li>
+<li><a href="#場所を伝える練習"
+id="toc-場所を伝える練習">07　場所を伝える練習</a></li>
+<li><a href="#日陰も予定の一部"
+id="toc-日陰も予定の一部">08　日陰も予定の一部</a></li>
+<li><a href="#目の前の船遠くの船"
+id="toc-目の前の船遠くの船">09　目の前の船、遠くの船</a></li>
+<li><a href="#帰ってから描く地図"
+id="toc-帰ってから描く地図">10　帰ってから描く地図</a></li>
+<li><a href="#挿絵でふり返る"
+id="toc-挿絵でふり返る">挿絵でふり返る</a></li>
+<li><a href="#出典と資料" id="toc-出典と資料">出典と資料</a></li>
+</ul></li>
+</ul>
+</nav><h2 id="冒険より安全が先">01　冒険より安全が先</h2>
+<p>海での活動では救命胴衣（体を浮かせるための道具）を正しく着用し、連絡手段を用意することが大切だ。<a
+href="https://www.kaiho.mlit.go.jp/mission/kainan/anzensuishin/marine-3tu.html">[S1]</a>
+無人島への単独行動をすすめる本ではない。</p>
+<p>一番大事な判断は船に乗る前にもできる。参加者全員の装備や連絡方法が整わないなら、出発を延期できる計画にしておこう。</p>
+<p><strong>考えてみよう：</strong> 出かける前に大人と何を確認する？</p>
+<h2 id="助けを呼ぶ">02　助けを呼ぶ</h2>
+<p>日本の海の事故では海上保安庁への緊急通報は118番。場所や何が起きたかを伝える。<a
+href="https://www.kaiho.mlit.go.jp/doc/tel118.html">[S2]</a>
+電波が届くとは限らない。</p>
+<p>地図にある島の名前、近くの目印、班の人数。伝える人が焦ってもほかの人が補えるよう、情報を分担する場面を教室で演じてみよう。</p>
+<p><strong>考えてみよう：</strong> 通報で伝えるべき情報は？</p>
+<h2 id="暑さから身を守る">03　暑さから身を守る</h2>
+<p>暑いときは日陰など涼しい場所を利用し、こまめに安全な飲み水をとることが熱中症予防につながる。<a
+href="https://www.wbgt.env.go.jp/sp/heatillness_three_points.php">[S3]</a>
+海水や正体不明の水・植物を口にしない。</p>
+<p>暑い日の予定表には移動時間だけでなく休む場所も書く。飲み物が足りないと分かったときは、活動を短くする選択も班で共有しよう。</p>
+<p><strong>考えてみよう：</strong> 安全に準備した飲料水はなぜ大切？</p>
+<h2 id="帰るための作戦">04　帰るための作戦</h2>
+<p>架空の島で救助を待つシナリオ。危険な崖や海に入らず、仲間と状況を確認して助けを求める判断を考えよう。実地で試さない。</p>
+<p>「先に一人で見てくる」と仲間が言った。人数を確かめられる場所で相談を続ける案と比べ、引率者に伝える情報がどう変わるか考えよう。</p>
+<p><strong>考えてみよう：</strong> 勇気とは危険に近づくこと？</p>
+<h2 id="出発前に戻る時刻を決める">05　出発前に戻る時刻を決める</h2>
+<p>これは教室で行う机上の活動。島へ向かう絵地図を広げたら、まず帰りの船と集合場所を書き込もう。引率者が天候を見て中止を決めたとき、全員に知らせる方法も決める。予定通り進んだ回だけでなく、出発を取りやめて全員が無事だった回も成功として記録しよう。</p>
+<h2 id="装備は誰の体に合う">06　装備は誰の体に合う？</h2>
+<p>架空の班には体格の異なる参加者がいる。救命胴衣が人数分あっても、サイズが合わず正しく着用できないなら出発の準備は終わらない。海上保安庁の自己救命策を開き、着用・連絡手段・通報を、出発前の役割分担に直してみよう。<a
+href="https://www.kaiho.mlit.go.jp/mission/kainan/anzensuishin/marine-3tu.html">[S1]</a></p>
+<h2 id="場所を伝える練習">07　場所を伝える練習</h2>
+<p>「海にいます」だけでは、地図のどこを探せばいいか分からない。「どこで、いつ、何があったか」を、教室の架空の地図で一人が読み上げ、もう一人が指で示そう。日本の海の事故・事件は118番。練習では実際に電話をかけず、相手役の生徒に伝える。<a
+href="https://www.kaiho.mlit.go.jp/doc/tel118.html">[S2]</a></p>
+<h2 id="日陰も予定の一部">08　日陰も予定の一部</h2>
+<p>午前は木陰だった場所が、昼には日なたになった。休憩場所を一つしか決めていない計画を直そう。持参した飲み水、日陰で休む時間、大人に体調を知らせる合図を予定表に入れる。暑さの感じ方は人によって違うので、班の一番元気な人を基準にしない。<a
+href="https://www.wbgt.env.go.jp/sp/heatillness_three_points.php">[S3]</a></p>
+<h2 id="目の前の船遠くの船">09　目の前の船、遠くの船</h2>
+<p>遠くに船が見えて、一人が「泳いで知らせよう」と言った。班は安全な陸の場所にとどまり、大人と一緒に連絡手段と現在地を確認する。新たな危険を作らずに助けを呼ぶには何ができるか、持ち物カードから選ぼう。海へ入ることを試す活動ではない。</p>
+<h2 id="帰ってから描く地図">10　帰ってから描く地図</h2>
+<p>振り返りでは、冒険の名場面に加えて「予定を変えた地点」に星を付けよう。天気を確認した、元気のない仲間に気づいた、連絡がつく場所を確かめた。星の一つを選び、その判断がなかった場合と比べよう。安全な帰着に役立った人は、目立つ行動をした人だけだろうか。</p>
+<h2 id="挿絵でふり返る">挿絵でふり返る</h2>
+<p>以下は学習用に制作した写真風のイラスト。実物・史料・観測データは巻末の出典から確認できます。</p>
+<h3 id="海へ出る前の確認">海へ出る前の確認</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-01.webp" alt="海へ出る前の確認・場面1"><img loading="lazy" src="images/scene-02.webp" alt="海へ出る前の確認・場面2"><img loading="lazy" src="images/scene-03.webp" alt="海へ出る前の確認・場面3"><img loading="lazy" src="images/scene-04.webp" alt="海へ出る前の確認・場面4"></p>
+</div>
+<h3 id="救命胴衣と班の準備">救命胴衣と班の準備</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-05.webp" alt="救命胴衣と班の準備・場面5"><img loading="lazy" src="images/scene-06.webp" alt="救命胴衣と班の準備・場面6"><img loading="lazy" src="images/scene-07.webp" alt="救命胴衣と班の準備・場面7"><img loading="lazy" src="images/scene-08.webp" alt="救命胴衣と班の準備・場面8"></p>
+</div>
+<h3 id="水辺で人を支える装備">水辺で人を支える装備</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-09.webp" alt="水辺で人を支える装備・場面9"><img loading="lazy" src="images/scene-10.webp" alt="水辺で人を支える装備・場面10"><img loading="lazy" src="images/scene-11.webp" alt="水辺で人を支える装備・場面11"><img loading="lazy" src="images/scene-12.webp" alt="水辺で人を支える装備・場面12"></p>
+</div>
+<h3 id="連絡手段と位置の確認">連絡手段と位置の確認</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-13.webp" alt="連絡手段と位置の確認・場面13"><img loading="lazy" src="images/scene-14.webp" alt="連絡手段と位置の確認・場面14"><img loading="lazy" src="images/scene-15.webp" alt="連絡手段と位置の確認・場面15"><img loading="lazy" src="images/scene-16.webp" alt="連絡手段と位置の確認・場面16"></p>
+</div>
+<h3 id="集合と帰着の場面">集合と帰着の場面</h3>
+<div class="gallery">
+<p><img loading="lazy" src="images/scene-17.webp" alt="集合と帰着の場面・場面17"><img loading="lazy" src="images/scene-18.webp" alt="集合と帰着の場面・場面18"><img loading="lazy" src="images/scene-19.webp" alt="集合と帰着の場面・場面19"><img loading="lazy" src="images/scene-20.webp" alt="集合と帰着の場面・場面20"></p>
+</div>
+<h2 id="出典と資料">出典と資料</h2>
+<ul>
+<li>S1　<a
+href="https://www.kaiho.mlit.go.jp/mission/kainan/anzensuishin/marine-3tu.html">海上保安庁・自己救命策</a></li>
+<li>S2　<a
+href="https://www.kaiho.mlit.go.jp/doc/tel118.html">海上保安庁・118番</a></li>
+<li>S3　<a
+href="https://www.wbgt.env.go.jp/sp/heatillness_three_points.php">環境省・熱中症予防</a></li>
+</ul>
+</body>
+</html>

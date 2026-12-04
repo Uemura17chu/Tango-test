@@ -104,7 +104,10 @@
     } else save();
     return n;
   }
+  // 先生の確認用の番号（config.js の TEST_NUM）で登録した端末は、コインを減らさずに使える
+  function isTester() { return !!(C.TEST_NUM && curNum() === String(C.TEST_NUM)); }
   function spend(n, why) {
+    if (isTester()) return true;
     const s = get(); if (s.points < n) return false;
     s.points -= n; s.book.unshift({d: today(), t: why, n: -n, b: s.points}); save(); return true;
   }
@@ -292,7 +295,7 @@
 
   window.TT = {
     C, KEY: TT_KEY, today, ymd, parseYmd, jpDate, gradeOf, entryYearFor, checkNumber,
-    get, save, reset, clearAll, grade, curNum, name, needNumber, register, setGradeNumber,
+    get, save, reset, clearAll, grade, curNum, isTester, name, needNumber, register, setGradeNumber,
     addPoints, earn, spend, rate, activeDays30, totalDays, rankInfo, checkRank, nextRankInfo,
     makeFix, parseFix, checkFix, applyFix, b64e, b64d,
     record, mastered, masteredCount, step, missionDay, missionData, missionComplete, reportText, chunks, lifecycle
