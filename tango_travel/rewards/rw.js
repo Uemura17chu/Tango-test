@@ -13,6 +13,14 @@
     town:   {title: "街に明かりをつける", kind: "plays", cost: COST.town || 120, n: 5},
     yorimichi: {title: "より道の旅", kind: "plays", cost: COST.yorimichi || 120, n: 5},
     gakki:  {title: "にじいろ木琴",       kind: "own",   cost: COST.gakki || 100},
+    film01: {title: "The Lost Umbrella", kind: "own", cost: COST.film || 200},
+    film02: {title: "My Robot Friend", kind: "own", cost: COST.film || 200},
+    film03: {title: "The Night Train to the Stars", kind: "own", cost: COST.film || 200},
+    mini_clock: {title: "時計あわせ", kind: "plays", cost: COST.mini_clock || 50, n: 5},
+    mini_bingo: {title: "単語ビンゴ", kind: "plays", cost: COST.mini_bingo || 50, n: 5},
+    mini_puzzle: {title: "英語パズル", kind: "plays", cost: COST.mini_puzzle || 50, n: 5},
+    mini_weather: {title: "天気予報キャスター", kind: "plays", cost: COST.mini_weather || 50, n: 5},
+    mini_ten: {title: "10秒ダッシュ", kind: "plays", cost: COST.mini_ten || 50, n: 5},
     museum: {title: "なくしもの博物館",   kind: "own",   cost: COST.museum || 200},
     f87:    {title: "87階の展望室",       kind: "own",   cost: COST.f87 || 500}
   };
