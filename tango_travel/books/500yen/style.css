@@ -3,3 +3,4 @@
 .panel img{aspect-ratio:2/1}
 /* 各ルートの回想を絵で見せる。500円玉は新しい回想絵そのものに描かれている。 */
 .echo figure{max-width:100%;aspect-ratio:2/1}.echo figure img{filter:none}
+.ttback{color:var(--gold);text-decoration:none;font-weight:800;font-size:.9rem;white-space:nowrap;margin-right:.6rem}.top{flex-wrap:wrap}
