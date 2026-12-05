@@ -12,6 +12,7 @@
   var ITEMS = {
     town:   {title: "街に明かりをつける", kind: "plays", cost: COST.town || 120, n: 5},
     yorimichi: {title: "より道の旅", kind: "plays", cost: COST.yorimichi || 120, n: 5},
+    gakki:  {title: "にじいろ木琴",       kind: "own",   cost: COST.gakki || 100},
     museum: {title: "なくしもの博物館",   kind: "own",   cost: COST.museum || 200},
     f87:    {title: "87階の展望室",       kind: "own",   cost: COST.f87 || 500}
   };
@@ -36,6 +37,8 @@
   var RW = {
     PROTO: PROTO, ITEMS: ITEMS,
     points: points,
+    // コインを直接使う（恐竜のおせわなど、回数ではなく1回ごとに払うもの）。足りなければ false
+    pay: function (n, why) { return pay(n, why); },
     registered: function () { return PROTO || !!(TT.get() && TT.get().entryYear); },
     isTester: tester,
     owns: function (id) { return tester() || !!load().own[id]; },

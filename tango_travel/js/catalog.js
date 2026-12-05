@@ -52,6 +52,8 @@ window.TT_CATALOG = [
   {id: "cities", type: "game", builtin: true, added: "2026-11-01"},
   {id: "s_rest", type: "game", soon: true, title: "🍽️ レストラン", desc: "準備中", img: "img/game/game_hanabi_bg2.webp", added: "2000-01-01"},
   {id: "s_movie", type: "game", soon: true, title: "🎬 映画館", desc: "準備中", img: "img/game/game_rocket_bg6.webp", added: "2000-01-01"},
+  {id: "dino", type: "game", free: true, freeTxt: "卵は無料・おせわ1回10コイン", title: "🥚 ひとりぼっちの卵", desc: "卵を育てて、仲間の島へ帰そう。恐竜図鑑つき", img: "rewards/dino/img/forest.webp", href: "rewards/dino/index.html", added: "2026-12-05"},
+  {id: "rw_gakki", rw: "gakki", type: "game", kind: "楽器", title: "🎵 にじいろ木琴", desc: "タップでドレミ。木琴・ピアノ・ふえ・ベル", img: "rewards/gakki/img/thumb.webp", href: "rewards/gakki/index.html", added: "2026-12-05"},
   {id: "rw_yorimichi", rw: "yorimichi", type: "game", title: "🧳 より道の旅", desc: "英語の看板をたよりに、地図にない町へ", img: "rewards/yorimichi/img/map-0.webp", href: "rewards/yorimichi/index.html", added: "2026-12-05"},
 
   // ---- 音楽（1回買えば、何回でも聞ける） ----

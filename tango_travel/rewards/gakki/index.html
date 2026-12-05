@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>にじいろ木琴</title>
+<style>
+/* VOICE: やさしくて楽しい、子どものおもちゃ
+   IDEA: 木の台にならんだ、にじいろの木琴
+   PICTURE: 左から右へ短くなる8本の音板。たたくと光ってはねる
+   COLOUR and TYPE: 木の茶色の台、虹の7色、M PLUS Rounded 1c
+   LAYOUT: 上に小さな題名、まんなかに木琴、下に音色と自動演奏 */
+:root{color-scheme:light dark;--bg:light-dark(#fff6e6,#1d1712);--ink:light-dark(#3a2615,#f6e8d4);--wood:light-dark(#b9773e,#8a5428);--wood2:light-dark(#8f5524,#5e3615);--card:light-dark(#fffdf8,#2a2119)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Yu Gothic",system-ui,sans-serif;overflow-x:clip;-webkit-user-select:none;user-select:none}
+button{font:inherit;min-height:44px;border-radius:14px;border:2px solid var(--wood2);background:var(--card);color:var(--ink);padding:8px 16px;font-weight:800;cursor:pointer}
+button:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+</head>
+<body>
+<style>
+header{max-width:1100px;margin:auto;padding:18px max(4vw,14px) 6px;display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:8px}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.05;margin:0}
+header p{margin:0;opacity:.8}
+.tt{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border-radius:12px;border:2px solid var(--wood2);color:var(--ink);text-decoration:none;font-weight:800;opacity:1}
+.lock{position:fixed;inset:0;background:#0008;display:grid;place-items:center;z-index:9;padding:16px}.lock div{background:var(--card);border-radius:20px;padding:24px;max-width:420px;text-align:center}
+</style>
+<header><div><p style="margin:0 0 6px;display:flex;gap:8px;flex-wrap:wrap"><a class="tt" href="../../index.html">← もどる</a><a class="tt" href="../../about.html" style="font-size:12px">© 豊中市立第十七中学校</a></p><h1>にじいろ木琴</h1><p>音板をタップすると音が鳴るよ。</p></div><p id="now" aria-live="polite" style="font-size:22px;font-weight:800;min-height:1.5em"></p></header>
+
+<style>
+.stage{max-width:1100px;margin:auto;padding:10px max(3vw,10px)}
+.xylo{position:relative;background:linear-gradient(var(--wood),var(--wood2));border-radius:28px;padding:clamp(14px,3vw,28px) clamp(10px,2.5vw,26px);box-shadow:0 14px 0 -4px var(--wood2),0 22px 30px #0003}
+.rails{position:absolute;left:4%;right:4%;height:10px;background:#0003;border-radius:6px}
+.bars{position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(5px,1.4vw,14px);align-items:center;height:clamp(240px,46vh,380px)}
+.bar{position:relative;border:0;border-radius:16px;padding:0;color:#fff;display:flex;flex-direction:column;justify-content:space-between;align-items:center;font-weight:800;touch-action:none;box-shadow:inset 0 -8px 0 #0002,inset 0 6px 0 #fff5,0 5px 0 #0003;transition:transform .08s,filter .08s;padding:12px 0}
+.bar .nail{width:12px;height:12px;border-radius:50%;background:#d7d2c8;box-shadow:inset 0 -2px 0 #0004}
+.bar b{font-size:clamp(17px,3.6vw,30px);text-shadow:0 2px 0 #0003;line-height:1}
+.bar small{font-size:clamp(12px,2vw,16px);opacity:.95}
+.bar.hit{transform:translateY(5px) scale(.98);filter:brightness(1.25)}
+@media(max-width:600px){.bars{height:clamp(220px,52vh,360px)}.bar{border-radius:11px}.bar .nail{width:9px;height:9px}}
+</style>
+<section class="stage">
+ <div class="xylo"><div class="rails" style="top:30%"></div><div class="rails" style="bottom:30%"></div>
+  <div class="bars" id="bars"></div>
+ </div>
+</section>
+
+<style>
+.ctrl{max-width:1100px;margin:auto;padding:22px max(4vw,14px) 30px;display:grid;gap:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row span{font-weight:800;margin-right:4px}
+button[aria-pressed=true]{background:var(--wood2);color:#fff}
+.hint{font-size:14px;opacity:.75;margin:0}
+</style>
+<section class="ctrl">
+ <div class="row"><span>音色</span>
+  <button data-tone="mokkin" aria-pressed="true">木琴</button>
+  <button data-tone="piano" aria-pressed="false">ピアノ</button>
+  <button data-tone="flute" aria-pressed="false">ふえ</button>
+  <button data-tone="bell" aria-pressed="false">ベル</button>
+ </div>
+ <div class="row"><span>自動演奏</span>
+  <button id="scale">🎵 ドレミファソラシド シラソファミレド</button>
+  <button id="stop">■ とめる</button>
+ </div>
+ <p class="hint">パソコンのキーボードでは A S D F G H J K でも鳴らせます。いくつか同時に押すと和音になります。</p>
+</section>
+
+<script src="../../js/config.js?v=2.25"></script><script src="../../js/core.js?v=2.25"></script><script src="../rw.js?v=2.27"></script>
+<script>
+{
+const lockMsg=!RW.registered()?"先に単語トラベルで、出席番号を登録してね。":!RW.owns("gakki")?"この楽器は、まだ開いていません。<br>単語トラベルの「コインで使えるもの」から、コインで開いてね。":"";
+if(lockMsg)document.body.insertAdjacentHTML("beforeend",`<div class="lock"><div><h2 style="margin-top:0">にじいろ木琴</h2><p>${lockMsg}</p><a class="tt" href="../../index.html">単語トラベルへ</a></div></div>`);
+const N=[["ド","C",261.63,"#e8453c"],["レ","D",293.66,"#f28a1e"],["ミ","E",329.63,"#f2c21b"],["ファ","F",349.23,"#4cb648"],["ソ","G",392.00,"#20a6c9"],["ラ","A",440.00,"#2f6fd6"],["シ","B",493.88,"#7b4fc9"],["ド","C",523.25,"#e8458f"]];
+const KEYS="asdfghjk";
+const bars=document.getElementById("bars"), now=document.getElementById("now");
+bars.innerHTML=N.map((n,i)=>`<button class="bar" data-i="${i}" aria-label="${n[0]}（${n[1]}）" style="background:${n[3]};height:${100-i*6.5}%"><span class="nail"></span><span style="display:grid;justify-items:center;gap:4px"><b>${n[0]}</b><small>${n[1]}</small></span><span class="nail"></span></button>`).join("");
+let ctx=null, tone="mokkin", timer=[];
+function ac(){if(!ctx){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ctx=new A();}if(ctx.state==="suspended")ctx.resume();return ctx;}
+function voice(f,t,type,gainPeak,dur,attack=.005){const c=ctx,o=c.createOscillator(),g=c.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(gainPeak,t+attack);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(out);o.start(t);o.stop(t+dur+.05);}
+let out=null;
+function play(i){
+ const c=ac();if(!c)return;if(!out){out=c.createGain();out.gain.value=.6;out.connect(c.destination);}
+ const f=N[i][2],t=c.currentTime+.01;
+ if(tone==="mokkin"){voice(f,t,"sine",.7,.9);voice(f*4,t,"sine",.18,.18);voice(f*10,t,"sine",.05,.05);}
+ else if(tone==="piano"){voice(f,t,"triangle",.55,1.6);voice(f*2,t,"sine",.18,1.0);voice(f*3,t,"sine",.06,.6);}
+ else if(tone==="flute"){voice(f,t,"sine",.5,1.1,.06);voice(f*2,t,"sine",.06,.9,.08);}
+ else {voice(f*2,t,"sine",.45,2.2);voice(f*5.4,t,"sine",.12,1.2);voice(f*8.9,t,"sine",.05,.6);}
+ const b=bars.children[i];b.classList.remove("hit");void b.offsetWidth;b.classList.add("hit");setTimeout(()=>b.classList.remove("hit"),140);
+ now.textContent=N[i][0]+"（"+N[i][1]+"）";
+}
+bars.addEventListener("pointerdown",e=>{const b=e.target.closest(".bar");if(!b)return;e.preventDefault();play(+b.dataset.i);});
+bars.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.closest(".bar")){e.preventDefault();play(+e.target.closest(".bar").dataset.i);}});
+document.addEventListener("keydown",e=>{if(e.repeat||e.metaKey||e.ctrlKey)return;const k=KEYS.indexOf(e.key.toLowerCase());if(k>=0)play(k);});
+document.querySelectorAll("[data-tone]").forEach(b=>b.addEventListener("click",()=>{tone=b.dataset.tone;document.querySelectorAll("[data-tone]").forEach(x=>x.setAttribute("aria-pressed",x===b));play(0);}));
+function stop(){timer.forEach(clearTimeout);timer=[];}
+document.getElementById("scale").addEventListener("click",()=>{stop();ac();const seq=[0,1,2,3,4,5,6,7,6,5,4,3,2,1,0];seq.forEach((n,k)=>timer.push(setTimeout(()=>play(n),k*380)));});
+document.getElementById("stop").addEventListener("click",stop);
+}
+</script>
+</body>
+</html>
