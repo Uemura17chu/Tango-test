@@ -11,6 +11,7 @@
   // 作品の一覧（値段は config.js の REWARD_COSTS があればそちらを使う）
   var ITEMS = {
     town:   {title: "街に明かりをつける", kind: "plays", cost: COST.town || 120, n: 5},
+    yorimichi: {title: "より道の旅", kind: "plays", cost: COST.yorimichi || 120, n: 5},
     museum: {title: "なくしもの博物館",   kind: "own",   cost: COST.museum || 200},
     f87:    {title: "87階の展望室",       kind: "own",   cost: COST.f87 || 500}
   };
