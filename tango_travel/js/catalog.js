@@ -37,7 +37,6 @@ window.TT_CATALOG = [
   {id: "recipe", type: "book", kind: "本", title: "君でも作れる！はじめての料理", desc: "自分で作ると、もっとおいしい！", img: "books/recipe/images/cover.webp", href: "books/recipe/index.html", added: "2026-12-04"},
   {id: "koe", type: "book", kind: "絵本", title: "絵本「声が見えるまち」", desc: "きみの声は、ここにある。", img: "books/koe/images/cover.webp", href: "books/koe/index.html", added: "2026-12-02"},
   {id: "ep01", type: "book", kind: "漫画", manga: true, title: "漫画「ケシゴム団をやっつけろ！」", desc: "第1話「消えた Thank you」　京都編", img: "img/cities/city002.webp", added: "2026-11-29"},
-  {id: "ep02", type: "book", kind: "漫画", soon: true, title: "漫画「ケシゴム団をやっつけろ！」", desc: "第2話　準備中（台北編）", img: "img/cities/city013.webp", added: "2000-01-01"},
 
   // ---- ゲーム（外のページ） ----
   {id: "solar", type: "game", title: "🚀 ソーラーダッシュ", desc: "光の輪をくぐって、太陽系を横断しよう", img: "games/solar/cover.webp", href: "games/solar/index.html", added: "2026-12-04"},

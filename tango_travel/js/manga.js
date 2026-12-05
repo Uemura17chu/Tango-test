@@ -87,7 +87,7 @@ const Manga = (() => {
         {size: "S", bg: {src: KYOTO, pos: "50% 75%", zoom: 1.5},
          sp: [{src: CH(6, "jump"), x: 22, b: 6, h: 76}, {src: CH(1, "jump"), x: 50, b: 6, h: 76}, {src: CH(7, "jump"), x: 78, b: 6, h: 74}],
          tx: [{x: 3, y: 4, w: 30, en: "Yes!", who: "ハヤト"}, {x: 36, y: 4, w: 30, en: "Let's go!", who: "アオイ"}, {x: 66, y: 4, w: 32, ja: "…今の、ちゃんと写真とれた。", who: "ユウ"}]},
-        {size: "L", next: {text: "次回、台北の夜市から『Delicious』が消える!?", sub: "おなかペコペコ大ピンチ！"}}
+        {size: "L", next: {text: "おしまい", sub: "京都に、ことばと色がもどった。"}}
       ]}
     ]
   };
@@ -102,8 +102,7 @@ const Manga = (() => {
       <div class="playgrid">${EPISODES.map(e => `<button class="pcard" data-e="${e.id}" style="background-image:url(${KYOTO})">
         ${owned(e.id) ? `<span class="cost" style="color:#1d6b40">読める</span>` : `<span class="cost"><img src="img/ui/ui_coin.webp">${cost}</span>`}
         <span class="pt"><b>漫画「ケシゴム団をやっつけろ！」</b><small>第${e.no}話「${esc(e.title)}」　${esc(e.city)}編</small></span></button>`).join("")}
-        <a class="pcard" href="books/koe/index.html" style="background-image:url(books/koe/images/cover.webp);text-decoration:none;color:inherit"><span class="cost" style="color:#1d6b40">無料</span><span class="pt"><b>絵本「声が見えるまち」</b><small>きみの声は、ここにある。</small></span></a>
-        <div class="pcard soon" style="background-image:url(img/cities/city013.webp)"><span class="pt"><b>漫画「ケシゴム団をやっつけろ！」</b><small>第2話　準備中（台北編）</small></span></div></div>`);
+        <a class="pcard" href="books/koe/index.html" style="background-image:url(books/koe/images/cover.webp);text-decoration:none;color:inherit"><span class="cost" style="color:#1d6b40">無料</span><span class="pt"><b>絵本「声が見えるまち」</b><small>きみの声は、ここにある。</small></span></a></div>`);
     document.querySelectorAll("[data-e]").forEach(b => b.onclick = () => {
       const e = EPISODES.find(x => x.id === b.dataset.e);
       if (!owned(e.id)) { if (!TT.spend(cost, "漫画：第" + e.no + "話")) { pop("ポイントが足りません", "#e04f4f"); return; } const st = TT.get(); st.manga = st.manga || {}; st.manga[e.id] = TT.today(); TT.save(); }
