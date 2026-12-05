@@ -36,6 +36,7 @@ window.TT_CATALOG = [
   {id: "chinese", type: "book", kind: "本", title: "你好！超かんたん中国語", desc: "ひとことで、世界が広がる小さな旅", img: "books/chinese/images/cover.webp", bg: "background-size:auto 212%;background-position:center 50%", href: "books/chinese/index.html", added: "2026-12-04"},
   {id: "recipe", type: "book", kind: "本", title: "君でも作れる！はじめての料理", desc: "自分で作ると、もっとおいしい！", img: "books/recipe/images/cover.webp", href: "books/recipe/index.html", added: "2026-12-04"},
   {id: "koe", type: "book", kind: "絵本", title: "絵本「声が見えるまち」", desc: "きみの声は、ここにある。", img: "books/koe/images/cover.webp", href: "books/koe/index.html", added: "2026-12-02"},
+  {id: "500-yen-four-futures", type: "book", kind: "漫画", title: "漫画「500円の、その先。」", desc: "選べる4つの未来（4話セット）", img: "books/500yen/art/kaito-1.webp", href: "books/500yen/index.html", added: "2026-12-05"},
   {id: "ep01", type: "book", kind: "漫画", manga: true, title: "漫画「ケシゴム団をやっつけろ！」", desc: "第1話「消えた Thank you」　京都編", img: "img/cities/city002.webp", added: "2026-11-29"},
 
   // ---- ゲーム（外のページ） ----
