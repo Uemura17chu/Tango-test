@@ -74,15 +74,84 @@ function pickVoice() {
   VOICE = vs.find(v => /en[-_]US/i.test(v.lang) && /Samantha|Google US|Aaron|Nicky|Allison/i.test(v.name)) || vs.find(v => /en[-_]US/i.test(v.lang)) || vs[0] || null;
 }
 try { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; } catch (e) {}
-function say(text, rate, tries) {
+/* 音読さんの音声：audio/w/w_xxxxxxxxxx.mp3（英語のSHA-1の先頭10けた）があればそれを鳴らす。
+   ないとき・鳴らないときは、これまでどおり端末の声で読む。 */
+function sha1hex(str) {
+  const b = unescape(encodeURIComponent(str)), n = b.length, w = [];
+  for (let i = 0; i < n; i++) w[i >> 2] |= b.charCodeAt(i) << (24 - (i % 4) * 8);
+  w[n >> 2] |= 0x80 << (24 - (n % 4) * 8); w[(((n + 8) >> 6) << 4) + 15] = n * 8;
+  let h0 = 0x67452301, h1 = 0xEFCDAB89, h2 = 0x98BADCFE, h3 = 0x10325476, h4 = 0xC3D2E1F0;
+  const rol = (x, c) => (x << c) | (x >>> (32 - c)), W = new Array(80);
+  for (let i = 0; i < w.length; i += 16) {
+    let a = h0, b2 = h1, c = h2, d = h3, e = h4;
+    for (let t = 0; t < 80; t++) {
+      W[t] = t < 16 ? (w[i + t] | 0) : rol(W[t - 3] ^ W[t - 8] ^ W[t - 14] ^ W[t - 16], 1);
+      const f = t < 20 ? ((b2 & c) | (~b2 & d)) + 0x5A827999 : t < 40 ? (b2 ^ c ^ d) + 0x6ED9EBA1 : t < 60 ? ((b2 & c) | (b2 & d) | (c & d)) + 0x8F1BBCDC : (b2 ^ c ^ d) + 0xCA62C1D6;
+      const tmp = (rol(a, 5) + f + e + W[t]) | 0; e = d; d = c; c = rol(b2, 30); b2 = a; a = tmp;
+    }
+    h0 = (h0 + a) | 0; h1 = (h1 + b2) | 0; h2 = (h2 + c) | 0; h3 = (h3 + d) | 0; h4 = (h4 + e) | 0;
+  }
+  return [h0, h1, h2, h3, h4].map(x => (x >>> 0).toString(16).padStart(8, "0")).join("");
+}
+const SAY_AUDIO = new Audio(), SAY_FAIL = new Set();
+const SAY_INTONATION = {
+  "Thsomething Thsomething?": "Th... Th...?",
+  "Umsomething Isomething I can't say it!": "Um... I... I can't say it!",
+  "Whosomething are they?": "Who... are they?"
+};
+let sayToken = 0, sayTimer = 0;
+function sayTTS(t, rate, token, tries = 0) {
+  if (token !== sayToken) return;
   try {
-    // 英語の声がまだ読みこまれていないときは少し待つ（日本語の声で読まれるのを防ぐ）
-    if (!VOICE) { pickVoice(); if (!VOICE && (tries || 0) < 15) return setTimeout(() => say(text, rate, (tries || 0) + 1), 100); }
+    if (!VOICE) {
+      pickVoice();
+      if (!VOICE && tries < 15) {
+        sayTimer = setTimeout(() => sayTTS(t, rate, token, tries + 1), 100);
+        return;
+      }
+    }
     speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(String(text).replace(/~|〜|～/g, "something").replace(/\.\.\./g, "something"));
+    const u = new SpeechSynthesisUtterance(t);
     u.lang = "en-US"; if (VOICE) u.voice = VOICE; u.rate = rate || .9;
     speechSynthesis.speak(u);
   } catch (e) {}
+}
+function say(text, rate) {
+  const token = ++sayToken;
+  const t = String(text).replace(/~|〜|～/g, "something").replace(/\.\.\./g, "something").trim();
+  clearTimeout(sayTimer);
+  SAY_AUDIO.onplaying = SAY_AUDIO.onerror = SAY_AUDIO.onended = null;
+  try { speechSynthesis.cancel(); } catch (e) {}
+  try { SAY_AUDIO.pause(); } catch (e) {}
+  if (!t) return;
+  const file = "audio/w/w_" + sha1hex(t).slice(0, 10) + ".mp3";
+  const words = Object.prototype.hasOwnProperty.call(SAY_INTONATION, t) ? SAY_INTONATION[t] : t;
+  if (SAY_FAIL.has(file)) return sayTTS(words, rate, token);
+  let finished = false;
+  const finish = (fallback, missing = false) => {
+    if (finished || token !== sayToken) return;
+    finished = true; clearTimeout(sayTimer);
+    SAY_AUDIO.onplaying = SAY_AUDIO.onerror = SAY_AUDIO.onended = null;
+    if (fallback) {
+      try { SAY_AUDIO.pause(); } catch (e) {}
+      if (missing) SAY_FAIL.add(file);
+      sayTTS(words, rate, token);
+    }
+  };
+  SAY_AUDIO.onplaying = () => {
+    clearTimeout(sayTimer);
+    sayTimer = setTimeout(() => finish(true), Math.max(7000, 4500 + t.length * 150));
+  };
+  SAY_AUDIO.onended = () => finish(false);
+  SAY_AUDIO.onerror = () => finish(true, SAY_AUDIO.error?.code === 4);
+  sayTimer = setTimeout(() => finish(true), 3000);
+  try {
+    SAY_AUDIO.src = file;
+    SAY_AUDIO.playbackRate = rate ? Math.max(.6, rate / .9) : 1;
+    SAY_AUDIO.preservesPitch = true;
+    const p = SAY_AUDIO.play();
+    if (p && p.catch) p.catch(e => finish(true, e?.name === "NotSupportedError"));
+  } catch (e) { finish(true); }
 }
 
 /* ---------- 効果 ---------- */
