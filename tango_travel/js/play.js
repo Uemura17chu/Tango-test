@@ -24,6 +24,8 @@ const Play = (() => {
 
   /* ---------- コインで使えるもの（ぜんぶ・ゲーム・音楽・本） ---------- */
   let tab = "all", mus = null, musId = null;
+  // 作品へ行く前に、もどったらこの一覧に帰れるよう印をつけておく
+  function leave(href) { try { sessionStorage.setItem("tt_back", "play:" + tab); } catch (e) {} location.href = href; }
   const TABS = [["all", "ぜんぶ"], ["game", "🎮 ゲーム"], ["music", "🎵 音楽"], ["book", "📚 本"]];
   const dayDiff = (a, b) => Math.round((new Date(b + "T00:00:00") - new Date(a + "T00:00:00")) / 864e5);
   function items() {
@@ -83,16 +85,16 @@ const Play = (() => {
       return start(g);
     }
     if (x.type === "game") {
-      if (x.ticket || x.free) { location.href = x.href; return; }   // 夜明けまで：ゲームの中で交換する
+      if (x.ticket || x.free) { leave(x.href); return; }   // 夜明けまで：ゲームの中で交換する
       return ask(`${price(x)}コインを使って<br>「${esc(x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))}」で遊びますか？`, () => {
         if (!TT.spend(price(x), "ゲーム：" + x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))) return short();
-        location.href = x.href;
+        leave(x.href);
       });
     }
     const open = () => {
       if (x.type === "music") return player(x.id);
       if (x.manga) { const e = Manga.EPISODES.find(e => e.id === x.id); if (e) Manga.read(e); return; }
-      location.href = x.href;
+      leave(x.href);
     };
     if (owns(s, x)) return open();
     const what = x.type === "music" ? "音楽" : x.kind || "本";
@@ -109,7 +111,7 @@ const Play = (() => {
   let rwBusy = false;
   function useRW(x) {
     const it = RW.ITEMS[x.rw], name = x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, "");
-    const go = () => { location.href = x.href; };
+    const go = () => { leave(x.href); };
     if (it.kind === "own" && RW.owns(x.rw)) return go();
     if (it.kind === "plays" && (RW.plays(x.rw) > 0 || TT.isTester())) return go();
     const text = it.kind === "plays"

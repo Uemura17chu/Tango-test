@@ -237,6 +237,13 @@ async function boot() {
   const lc = TT.lifecycle();
   if (lc === "fresh") { TT.clearAll(); return showTitle("新しい旅を始めます"); }
   if (lc === "farewell") return showFarewell();
+  // 作品やミッションから「もどる」で帰ってきたときは、最初の画面ではなく元の画面へ
+  let bk = ""; try { bk = sessionStorage.getItem("tt_back") || ""; sessionStorage.removeItem("tt_back"); } catch (e) {}
+  const s0 = TT.get();
+  if (bk && s0 && s0.entryYear && !TT.needNumber() && s0.name && s0.avatar) {
+    if (bk.indexOf("play:") === 0) return Play.menu(bk.slice(5) || undefined);
+    return showHome();
+  }
   showTitle();
 }
 function showNoStorage() {
@@ -390,6 +397,7 @@ function showHome(first) {
     <div class="hint center" style="margin-top:16px">${esc(TT.C.SCHOOL_NAME || "")}　${esc(numLabel())}　${esc(s.name || "")}</div>
     <div class="center"><button class="back" id="fixq" style="margin-top:8px;font-size:14px">🔧 先生のQRを読む（番号・名前の修正）</button>
       ${(typeof Move !== "undefined") ? `<button class="back" id="mvq" style="margin-top:8px;font-size:14px">📦 引っ越し（ほかの端末へ移す・受けとる）</button>` : ""}</div>
+    <div class="center"><a class="back" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=XAOYFsFhPEKzm9cxCnYU2k8mXNtKdMdCvBv4jfAeObRUQVdLTjE3UUU1Uk5RMU85UFBSOU1PWlhQVC4u" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-size:14px;color:inherit;text-decoration:none">✉️ 質問・エラー報告</a></div>
     <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　著作権と利用について</a></div>`);
   $("fixq").onclick = showFixRead;
   if ($("mvq")) $("mvq").onclick = () => Move.menu();
@@ -399,7 +407,7 @@ function showHome(first) {
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
   $("book").onclick = showBook; $("rep").onclick = showReport;
   if (basicTop) $("basic").onclick = () => Practice.basicMenu(true);
-  document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { location.href = ms[+b.dataset.m].url; });
+  document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { try { sessionStorage.setItem("tt_back", "home"); } catch (e) {} location.href = ms[+b.dataset.m].url; });
   if (rk.change === "up" && r) setTimeout(() => { if ($("rec")) cardUp(r); else TT.get().rank = ""; }, 400);
   else if (rk.change === "down") { const n = TT.nextRankInfo(); if (n) setTimeout(() => pop("あと" + n.need + "日旅すると" + n.rank.name.replace("カード", "") + "に戻れます", "#7a4b00"), 400); }
   showBonus();
