@@ -12557,11 +12557,13 @@ function pickVoice() { const vs = speechSynthesis.getVoices().filter(v => /^en[-
 // 英語の声が読みこまれるまで少し待つ（iPadで日本語の声で読まれるのを防ぐ）
 function waitVoice() { return new Promise(r => { if (voice) return r(); let n = 0; const t = setInterval(() => { pickVoice(); if (voice || ++n > 20) { clearInterval(t); r(); } }, 100); }); }
 if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-function speak(lines) {
+function speak(lines, no) {
   // 英語の声がもうあるときは、すぐ読む（タップした瞬間に読まないとiPadが止めることがある）
   if (!voice) pickVoice();
   const go = () => new Promise(res => {
     speechSynthesis.cancel();
+    // 本番と同じく、問題の前に「No. 1」などと読む
+    if (no) { const h = new SpeechSynthesisUtterance("No. " + no + "."); h.lang = "en-US"; if (voice) h.voice = voice; h.rate = 0.85; h.pitch = 0.9; speechSynthesis.speak(h); }
     lines.forEach((t, i) => {
       const u = new SpeechSynthesisUtterance(t); u.lang = "en-US"; if (voice) u.voice = voice;
       u.rate = 0.85; u.pitch = i % 2 === 0 ? 1.0 : 1.45;
@@ -12711,7 +12713,7 @@ function runTest(type) {
   const play = $("play");
   play.onclick = async () => {
     if (plays >= MAX_PLAY) return; plays++; play.disabled = true;
-    await speak(item.s);
+    await speak(item.s, pr.i + 1);
     play.textContent = plays >= MAX_PLAY ? "再生は終わりです" : `▶ もう一度聞く（あと${MAX_PLAY - plays}回）`;
     play.disabled = plays >= MAX_PLAY;
     document.querySelectorAll(".choice").forEach(b => b.disabled = false);
@@ -12931,7 +12933,7 @@ function runDay(d) {
       <button class="ghost" id="quit">中断する（続きから再開できます）</button></div>`);
     const play = $("play");
     play.onclick = async () => {
-      if (plays >= MAX_PLAY) return; plays++; play.disabled = true; await speak(item.s);
+      if (plays >= MAX_PLAY) return; plays++; play.disabled = true; await speak(item.s, i + 1);
       play.textContent = plays >= MAX_PLAY ? "再生は終わりです" : `▶ もう一度聞く（あと${MAX_PLAY - plays}回）`;
       play.disabled = plays >= MAX_PLAY;
       document.querySelectorAll(".choice").forEach(b => { if (!b.dataset.done) b.disabled = false; });
