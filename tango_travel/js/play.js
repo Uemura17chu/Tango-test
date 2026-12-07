@@ -29,24 +29,34 @@ const Play = (() => {
   const TABS = [["all", "ぜんぶ"], ["game", "🎮 ゲーム"], ["music", "🎵 音楽"], ["book", "📚 本"]];
   const dayDiff = (a, b) => Math.round((new Date(b + "T00:00:00") - new Date(a + "T00:00:00")) / 864e5);
   function items() {
-    return (window.TT_CATALOG || []).map((x, i) => {
+    const catalog = window.TT_CATALOG || [];
+    const legacyDates = new Map(catalog.filter(x => x.type === "music" && x.src).map(x => [x.id, x.added]));
+    const base = catalog.map((x, i) => {
+      if (x.type === "music") return null; // 音楽は曲の一覧だけを使い、入口や旧カードを重ねない。
       if (!x.builtin) return Object.assign({k: i}, x);
       const g = LIST.find(y => y.id === x.id); if (!g) return null;
       return Object.assign({k: i, title: g.ic + " " + g.name, desc: g.desc, img: G + g.bg + ".webp", hiTxt: "ハイスコア " + hi(g.id)}, x);
     }).filter(Boolean);
+    const songs = Array.isArray(window.SONGS) ? window.SONGS : [];
+    return base.concat(songs.map((s, i) => {
+      if (!s || !s.id || !s.title || !s.file || !s.img) return null;
+      return {k: catalog.length + i, id: s.id, type: "music", song: true,
+        legacy: !!s.legacy, rw: s.legacy ? null : s.id, kind: "音楽", title: "🎵 " + s.title,
+        img: "rewards/music/" + s.img, added: s.added || legacyDates.get(s.id) || "2026-12-07"};
+    }).filter(Boolean));
   }
   const RWok = x => x.rw && window.RW && RW.ITEMS[x.rw];
   const owns = (s, x) => RWok(x) ? (RW.ITEMS[x.rw].kind === "own" && RW.owns(x.rw)) : TT.isTester() ? x.type !== "game" : x.type === "music" ? !!(s.music || {})[x.id] : x.type === "book" ? !!((x.manga ? s.manga : s.books) || {})[x.id] : false;
-  function price(x) { const C = TT.C; if (RWok(x)) return RW.ITEMS[x.rw].cost; return x.type === "game" ? (C.GAME_COST || 120) : x.type === "music" ? (C.MUSIC_COST || 50) : (C.BOOK_COST || 30); }
+  function price(x) { const C = TT.C; if (RWok(x)) return RW.ITEMS[x.rw].cost; if (x.song && !x.legacy) return 100; return x.type === "game" ? (C.GAME_COST || 120) : x.type === "music" ? (C.MUSIC_COST || 50) : (C.BOOK_COST || 30); }
   function menu(t) {
     stop(); stopMusic(); SND.play("title");
     if (typeof t === "string") tab = t;
     if (tab === "music") {
       tab = "all"; // 音楽ページから戻ったときに同じページへ再移動しない
-      return leave("rewards/music/index.html?deck=20261208");
+      return leave("rewards/music/index.html?deck=morning-20261208-all");
     }
     const s = TT.get(); const today = TT.today();
-    const list = items().filter(x => x.type !== "music" && (tab === "all" || x.type === tab))
+    const list = items().filter(x => tab === "all" || x.type === tab)
       .sort((a, b) => (a.soon ? 1 : 0) - (b.soon ? 1 : 0) || (a.added < b.added ? 1 : a.added > b.added ? -1 : a.k - b.k));
     const coin = n => `<span class="cost"><img src="img/ui/ui_coin.webp">${n}</span>`;
     const card = x => {
@@ -81,6 +91,7 @@ const Play = (() => {
   const short = () => pop("コインが足りません", "#e04f4f");
   function use(x) {
     if (!x || x.soon) return;
+    if (x.song) return leave("rewards/music/index.html?deck=morning-20261208-all&song=" + encodeURIComponent(x.id));
     const s = TT.get();
     if (RWok(x)) return useRW(x);
     if (x.builtin) {
