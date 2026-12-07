@@ -59,7 +59,7 @@ window.TT_CATALOG = [
   {id: "rw_yorimichi", rw: "yorimichi", type: "game", title: "🧳 より道の旅", desc: "英語の看板をたよりに、地図にない町へ", img: "rewards/yorimichi/img/map-0.webp", href: "rewards/yorimichi/index.html", added: "2026-12-05"},
 
   // ---- 音楽（1回買えば、何回でも聞ける） ----
-  {id: "m_humming", type: "music", title: "🎵 Humming Calluses", desc: "約1分10秒", src: "games/solar/audio/humming-calluses.m4a", img: "rewards/music/art/humming.webp", added: "2026-12-04"},
+  {id: "m_humming", type: "music", title: "🎵 Humming Calluses", desc: "約1分10秒", src: "rewards/music/audio/humming-calluses.mp3", img: "rewards/music/art/humming.webp", added: "2026-12-04"},
   {id: "m_semi", type: "music", title: "🎵 半導体", desc: "約1分10秒", src: "games/solar/audio/semiconductor.mp3", img: "rewards/music/art/semiconductor.webp", added: "2026-12-04"},
-  {id: "m_cobalt", type: "music", title: "🎵 Cobalt Thunder", desc: "約2分", src: "games/solar/audio/cobalt-thunder.m4a", img: "rewards/music/art/cobalt.webp", added: "2026-12-04"}
+  {id: "m_cobalt", type: "music", title: "🎵 Cobalt Thunder", desc: "約2分", src: "rewards/music/audio/cobalt-thunder.mp3", img: "rewards/music/art/cobalt.webp", added: "2026-12-04"}
 ];
