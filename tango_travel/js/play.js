@@ -41,8 +41,12 @@ const Play = (() => {
   function menu(t) {
     stop(); stopMusic(); SND.play("title");
     if (typeof t === "string") tab = t;
+    if (tab === "music") {
+      tab = "all"; // 音楽ページから戻ったときに同じページへ再移動しない
+      return leave("rewards/music/index.html?deck=20261208");
+    }
     const s = TT.get(); const today = TT.today();
-    const list = items().filter(x => tab === "all" || x.type === tab)
+    const list = items().filter(x => x.type !== "music" && (tab === "all" || x.type === tab))
       .sort((a, b) => (a.soon ? 1 : 0) - (b.soon ? 1 : 0) || (a.added < b.added ? 1 : a.added > b.added ? -1 : a.k - b.k));
     const coin = n => `<span class="cost"><img src="img/ui/ui_coin.webp">${n}</span>`;
     const card = x => {
