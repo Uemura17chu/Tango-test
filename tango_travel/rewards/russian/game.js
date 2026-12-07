@@ -2,6 +2,24 @@
 const KEY='tt_russian_v1',main=document.getElementById('main'),starlink=document.getElementById('starlink');
 const ids=W.map(w=>w[0]), readStars=()=>{try{const x=JSON.parse(localStorage.getItem(KEY));return Array.isArray(x)?x.filter(a=>ids.includes(a)):[]}catch{return []}};
 let seen=new Set(readStars()),view='home',deck='num',index=0,quiz=[],pos=0,right=0,answer=null,opts=[],sound=null,touch=null,origin='home';
+// ---------- 単語トラベルのコイン（級別英語練習・中国語の3倍。記録は別の名前 tt_russian_coin_v1 に置き、単語トラベルにはコインを足すだけ） ----------
+const COIN_KEY='tt_russian_coin_v1',SET_COIN=15,REPEAT_MAX=30,PERFECT_BONUS=30;
+const ttOK=()=>{try{const s=window.TT&&TT.get();return !!(s&&s.entryYear)}catch(e){return false}};
+const jday=()=>{try{return TT.today()}catch(e){return new Date().toISOString().slice(0,10)}};
+const crec=()=>{try{return JSON.parse(localStorage.getItem(COIN_KEY))||{}}catch(e){return {}}};
+const csave=r=>{try{localStorage.setItem(COIN_KEY,JSON.stringify(r))}catch(e){}};
+let newAtStart=0,lastCoin=null;
+function giveCoins(g){
+ lastCoin=null;if(!ttOK())return;
+ const r=crec();let n=0,rp=false;
+ if(newAtStart*2>=5)n=SET_COIN;
+ else{const d=jday();const x=r.rep&&r.rep.d===d?r.rep:{d,n:0};n=Math.max(0,Math.min(SET_COIN,REPEAT_MAX-x.n));x.n+=n;r.rep=x;rp=true}
+ let bonus=0;r.perfect=r.perfect||{};if(right===5&&!r.perfect[g]){r.perfect[g]=jday();bonus=PERFECT_BONUS}
+ csave(r);const got=n+bonus;
+ if(got){try{TT.addPoints(got,'はじめてのロシア語：'+labels[g])}catch(e){}}
+ lastCoin={n,bonus,rp};
+}
+let lastDeck='mix';
 const groups={num:[0,10],hi:[10,20],mix:[0,20]},labels={num:'かず（1〜10）',hi:'あいさつ',mix:'かずとあいさつ'};
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
 const button=(attr,txt,cls='')=>'<button '+attr+(cls?' class="'+cls+'"':'')+'>'+txt+'</button>';
@@ -33,7 +51,7 @@ function quizOptions(){
 function launch(g){
  const a=scope(g);if(view!=='quiz'&&view!=='result')origin=view;
  const un=pick(a.filter(x=>!seen.has(x[0]))), old=pick(a.filter(x=>seen.has(x[0])));
- quiz=[...un,...old].slice(0,5);pos=0;right=0;answer=null;quizOptions();go('quiz');gameSound(quiz[0][0],false);
+ quiz=[...un,...old].slice(0,5);newAtStart=quiz.filter(x=>!seen.has(x[0])).length;lastDeck=g;pos=0;right=0;answer=null;quizOptions();go('quiz');gameSound(quiz[0][0],false);
 }
 function question(){
  const target=quiz[pos], correct=answer===target[0];
@@ -44,6 +62,7 @@ function question(){
 function result(){
  return '<section class="shell deck"><p class="kicker">5問おつかれさま</p><h1 tabindex="-1">'+(right===5?'ぜんぶ正解！':'また聞いてみよう')+'</h1><p>5問中 '+right+' 問正解。おぼえたカードは '+seen.size+'／20 枚。</p>'+
  (right===5?'<div class="nest reveal" aria-label="小さなマトリョーシカが出てきた"><div class="outer">'+doll(0,'lid')+doll(0,'base')+'</div>'+doll(2,'pop')+'</div><p>中から、ちいさなマトリョーシカが出てきたよ。</p>':'')+
+ (lastCoin?'<p style="font-weight:800">🪙 単語トラベルのコイン　＋'+(lastCoin.n+lastCoin.bonus)+(lastCoin.bonus?'（全問正解ボーナス ＋'+lastCoin.bonus+'）':'')+(lastCoin.rp&&!lastCoin.n?'　※やり直しのコインは1日'+REPEAT_MAX+'まで':'')+'</p>':'')+
  '<div class="row center">'+button('data-quiz="mix"','もう一度ためす','go')+button('data-go="stars"','おぼえたカード')+button('data-home','入口へ')+'</div></section>';
 }
 function stars(){
@@ -72,7 +91,7 @@ document.addEventListener('click',e=>{
  if('answer'in d&&!answer&&view==='quiz'){
   answer=d.answer;if(answer===quiz[pos][0]){right++;save(answer)}render();main.querySelector('[data-quiznext]')?.focus();return;
  }
- if('quiznext'in d&&answer){pos++;answer=null;if(pos===5)return go('result');quizOptions();render(true);gameSound(quiz[pos][0],false);return;}
+ if('quiznext'in d&&answer){pos++;answer=null;if(pos===5){giveCoins(lastDeck);return go('result');}quizOptions();render(true);gameSound(quiz[pos][0],false);return;}
  if('back'in d)return go(origin==='cards'?'cards':'home');
  if('open'in d&&seen.has(d.open)){index=ids.indexOf(d.open);deck=index<10?'num':'hi';return go('cards');}
 });
