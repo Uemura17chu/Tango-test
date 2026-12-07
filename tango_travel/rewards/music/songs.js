@@ -138,7 +138,7 @@ window.SONGS = [
   {
     "id": "m_humming",
     "title": "Humming Calluses",
-    "file": "../../games/solar/audio/humming-calluses.m4a",
+    "file": "audio/humming-calluses.mp3",
     "img": "art/humming.webp",
     "legacy": true
   },
@@ -152,7 +152,7 @@ window.SONGS = [
   {
     "id": "m_cobalt",
     "title": "Cobalt Thunder",
-    "file": "../../games/solar/audio/cobalt-thunder.m4a",
+    "file": "audio/cobalt-thunder.mp3",
     "img": "art/cobalt.webp",
     "legacy": true
   }
