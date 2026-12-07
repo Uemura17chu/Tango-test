@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>全都市アルバム｜単語トラベル</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--ink:#163151;--muted:#49637e;--line:#cadbe6;--blue:#205487;--bg:#f0f6fa;--card:#fff;font-family:system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.55}main{width:min(1110px,100%);margin:auto;padding:20px clamp(14px,4vw,38px) 48px}a{color:var(--blue)}button,input{font:inherit}.back{display:inline-block;padding:8px 0}.hero{margin:10px 0 18px;padding:clamp(17px,4vw,28px);border-radius:20px;background:linear-gradient(145deg,#13385a,#205487);color:white}.hero h1{margin:3px 0;font-size:clamp(1.65rem,4vw,2.55rem)}.hero p{margin:.3em 0;color:#e8f3fd}.kicker{font-weight:650;letter-spacing:.1em;font-size:.85rem}.toolbar{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}.find{flex:1 1 230px}.find label{display:block;font-size:.9rem;font-weight:650;margin-bottom:3px}.find input{width:100%;height:45px;padding:6px 12px;border:1px solid #9cb6ca;border-radius:10px;background:white;color:var(--ink)}.button{min-height:45px;padding:7px 13px;border-radius:10px;border:1px solid var(--blue);color:#fff;background:var(--blue);font-weight:650;cursor:pointer}.button.light{background:#fff;color:var(--blue)}.button:disabled{opacity:.45;cursor:default}.summary{min-height:1.5em;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));gap:12px}.city{width:100%;display:block;overflow:hidden;text-align:left;color:var(--ink);background:var(--card);padding:0;border:1px solid var(--line);border-radius:13px;cursor:pointer}.city:hover{border-color:var(--blue)}.city-copy{padding:8px 10px;display:block}.city-copy strong{display:block}.city-copy small{font-size:.82rem;color:var(--muted);display:block}.id{color:var(--blue);margin-right:5px;font-variant-numeric:tabular-nums}.image{display:grid;place-items:center;aspect-ratio:3/2;overflow:hidden;background:linear-gradient(140deg,#e4f0f5,#d1e5ed);color:#365770;text-align:center}.image img{width:100%;height:100%;object-fit:cover}.image span{font-weight:650;font-size:.91rem}.empty{background:white;border:1px solid var(--line);padding:15px;border-radius:12px}.note{color:var(--muted);font-size:.88rem;margin:18px 0}
+dialog{width:min(790px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:18px;color:var(--ink);background:#fff;overflow:auto}dialog::backdrop{background:#091e32bf}.dialog-top{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:11px 14px}.dialog-top h2{margin:0;font-size:clamp(1.15rem,4vw,1.55rem)}.dialog-top p{margin:1px 0;color:var(--muted);font-size:.88rem}.big{min-height:135px;max-height:min(57dvh,470px);aspect-ratio:16/9;background:#d8eaf3}.big img{object-fit:contain;background:#e3eef3}.buttons{display:flex;flex-wrap:wrap;gap:7px;padding:11px 13px;justify-content:center}::selection{background:#aad8ff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e28624;outline-offset:2px}@media(max-width:440px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dialog-top{align-items:flex-start}.back{font-size:.95rem}}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="./">単語トラベルのトップへ</a>
+<header class="hero"><div class="kicker">単語トラベル ［公開プレビュー］</div><h1>全都市アルバム</h1><p>旅の順番に、都市名とイラストを見られます。</p><p>閲覧専用です。訪問記録やコインは変わりません。</p></header>
+<div class="toolbar"><div class="find"><label for="search">都市名・国名・番号で探す</label><input id="search" type="search" placeholder="例：ハノイ、韓国、22" disabled></div><button id="start" class="button" type="button" disabled>最初からスライドショー</button></div>
+<p id="summary" class="summary" role="status">ルートを読み込んでいます…</p>
+<section id="grid" class="grid" aria-label="都市一覧"></section>
+<noscript><p>このアルバムを見るには、ブラウザーでJavaScriptを有効にしてください。</p></noscript>
+<p class="note">各都市のイラストは、風景や名所をもとにAIを使って制作したものです。</p>
+</main>
+<dialog id="viewer" aria-labelledby="city-name"><div class="dialog-top"><div><h2 id="city-name"></h2><p id="city-meta"></p></div><button id="close" class="button light" type="button" autofocus>閉じる</button></div><div id="full" class="image big"></div><div class="buttons"><button id="prev" class="button light" type="button">前の都市</button><button id="play" class="button" type="button" aria-pressed="false">自動で見る</button><button id="next" class="button light" type="button">次の都市</button></div></dialog>
+<script>
+'use strict';
+function parseRoute(text) {
+  const src=text.replace(/^\uFEFF/,''); const rows=[];let cells=[],cell='',quoted=false;
+  for(let i=0;i<src.length;i++){const c=src[i];
+    if(c==='"'){if(quoted&&src[i+1]==='"'){cell+='"';i++;}else quoted=!quoted;}
+    else if(c===','&&!quoted){cells.push(cell);cell='';}
+    else if((c==='\n'||c==='\r')&&!quoted){if(c==='\r'&&src[i+1]==='\n')i++;cells.push(cell);rows.push(cells);cells=[];cell='';}
+    else cell+=c;
+  }if(cell||cells.length){cells.push(cell);rows.push(cells);}
+  if(quoted)throw new Error('route quote');
+  const h=rows.shift()||[];const ix=['no','city','city_en','country'].map(k=>h.indexOf(k));if(ix.includes(-1))throw new Error('route headers');
+  const result=rows.filter(r=>r.some(Boolean)).map(r=>({no:Number(r[ix[0]]),city:r[ix[1]],en:r[ix[2]],country:r[ix[3]]})).sort((a,b)=>a.no-b.no);
+  if(result.length!==217||result.some((r,i)=>r.no!==i+1||!r.city||!r.country))throw new Error('route invalid');
+  return result;
+}
+function publishedThrough(data,total){return Number.isInteger(data?.through)&&data.through>=21&&data.through<=total?data.through:21;}
+function terms(value){return value.normalize('NFKC').toLowerCase().trim();}
+(() => {
+const $=id=>document.getElementById(id), grid=$('grid'), summary=$('summary'), search=$('search'), viewer=$('viewer');
+let route=[],through=21,current=0,timer=null,returnFocus=null;
+function el(name,text,cl){const e=document.createElement(name);if(text!==undefined)e.textContent=text;if(cl)e.className=cl;return e;}
+function picture(box,r,lazy){const fallback=()=>box.replaceChildren(el('span','イラスト準備中'));if(r.no>through){fallback();return;}box.replaceChildren();const pic=el('img');pic.alt=r.city+'のイラスト';pic.decoding='async';if(lazy)pic.loading='lazy';pic.addEventListener('error',()=>{if(pic.parentNode===box)fallback();},{once:true});pic.src='img/cities/city'+String(r.no).padStart(3,'0')+'.webp';box.append(pic);}
+function render(){const q=terms(search.value),found=route.filter(r=>!q||terms([r.no,r.city,r.en,r.country].join(' ')).includes(q));summary.textContent='全'+route.length+'都市・イラスト'+through+'都市公開済み'+(q?'｜検索結果 '+found.length+'件':'');grid.replaceChildren();if(!found.length){grid.append(el('p','該当する都市はありません。','empty'));return;}
+const frag=document.createDocumentFragment();for(const r of found){const b=el('button',undefined,'city');b.type='button';b.setAttribute('aria-label',r.no+'都市目 '+r.city+'を見る');const img=el('span',undefined,'image');picture(img,r,true);const copy=el('span',undefined,'city-copy');const title=el('strong');title.append(el('span',String(r.no),'id'),document.createTextNode(r.city));copy.append(title,el('small',r.country));b.append(img,copy);b.addEventListener('click',()=>open(r.no-1,false,b));frag.append(b);}grid.append(frag);}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;$('play').setAttribute('aria-pressed','false');$('play').textContent='自動で見る';}
+function move(index){current=index;const r=route[index];$('city-name').textContent=r.city;$('city-meta').textContent=r.country+'｜'+r.no+' / '+route.length;picture($('full'),r,false);$('prev').disabled=index===0;$('next').disabled=index===route.length-1;}
+function autoplay(){stop();if(current>=route.length-1)return;$('play').setAttribute('aria-pressed','true');$('play').textContent='自動表示を止める';timer=setInterval(()=>{if(current>=route.length-1){stop();return;}move(current+1);if(current>=route.length-1)stop();},4500);}
+function open(i,auto,origin){returnFocus=origin;move(i);viewer.showModal();if(auto)autoplay();}
+function relative(n){stop();const i=current+n;if(i>=0&&i<route.length)move(i);}
+$('close').addEventListener('click',()=>viewer.close());viewer.addEventListener('close',()=>{stop();returnFocus?.focus();});viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();relative(e.key==='ArrowLeft'?-1:1);}});$('prev').onclick=()=>relative(-1);$('next').onclick=()=>relative(1);$('play').onclick=()=>timer===null?autoplay():stop();$('start').onclick=()=>open(0,true,$('start'));search.addEventListener('input',render);
+Promise.all([fetch('data/route.csv').then(x=>{if(!x.ok)throw Error('route');return x.text();}),fetch('img/cities/city-art.json',{cache:'no-cache'}).then(x=>x.ok?x.json():null).catch(()=>null)]).then(([csv,art])=>{route=parseRoute(csv);through=publishedThrough(art,route.length);search.disabled=false;$('start').disabled=false;render();}).catch(()=>{summary.textContent='旅のルートを読み込めませんでした。時間をおいてページを開き直してください。';});
+})();
+</script>
+</body>
+</html>
