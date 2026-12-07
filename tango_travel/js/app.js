@@ -399,6 +399,7 @@ function showHome(first) {
       <button class="tile" id="card"><span class="ic">💳</span>会員カード</button>
       <button class="tile" id="map"><span class="ic">🗺️</span>旅の地図<small>${s.city} / 217都市</small></button>
       <button class="tile" id="alb"><span class="ic">📸</span>旅のアルバム</button>
+      ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>公開プレビュー</small></a>` : ""}
       <button class="tile" id="book"><span class="ic">📒</span>ポイント通帳</button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
