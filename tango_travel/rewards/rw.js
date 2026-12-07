@@ -24,6 +24,8 @@
     museum: {title: "なくしもの博物館",   kind: "own",   cost: COST.museum || 200},
     f87:    {title: "87階の展望室",       kind: "own",   cost: COST.f87 || 500}
   };
+  // ミュージックルームの曲（song01〜song10）。曲名は rewards/music/songs.js
+  for (var si = 1; si <= 10; si++) ITEMS["song" + (si < 10 ? "0" : "") + si] = {title: "曲" + si, kind: "own", cost: COST.song || 100};
   var PROTO = !window.TT;   // 単語トラベル本体の外（試作ページ）だけ、試作用ポイントを使う
   var PLAY_KEY = PROTO ? "proto_rw_v1" : "tt_rewards_v1";
   var RUN_MS = 3 * 60 * 1000;   // 1回のゲームとみなす時間
@@ -57,7 +59,7 @@
       var x = load();
       if (it.kind === "own" && (x.own[id] || tester())) return {ok: true, already: true};
       if (it.kind === "plays" && (x.plays[id] || 0) > 0) return {ok: false, msg: "まだ " + x.plays[id] + " 回のこっています。使い切ってから買い直してね。"};
-      if (!pay(it.cost, (it.kind === "plays" ? "ゲーム：" : "本：") + it.title)) return {ok: false, msg: "ポイントが足りません（" + it.cost + "ポイント必要）"};
+      if (!pay(it.cost, (it.kind === "plays" ? "ゲーム：" : /^song/.test(id) ? "音楽：" : "本：") + it.title)) return {ok: false, msg: "ポイントが足りません（" + it.cost + "ポイント必要）"};
       x = load();   // pay で書きかわった試作ポイントを読み直す
       if (it.kind === "own") x.own[id] = Date.now(); else x.plays[id] = it.n;
       keep(x); return {ok: true};
