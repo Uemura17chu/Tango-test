@@ -8,7 +8,7 @@ h1{font-size:1.15rem;margin:0}#wallet{font-weight:700;color:var(--acc);white-spa
 .intro{text-align:center;color:var(--sub);margin:6px 16px 14px;font-size:.95rem}
 .list{max-width:720px;margin:0 auto;padding:0 14px 120px;display:grid;gap:10px}
 .song{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:16px;padding:12px 14px;border:2px solid transparent}
-.song.now{border-color:var(--acc)}
+.song.now,.song.arrival{border-color:var(--acc)}
 .no{position:relative;width:84px;height:56px;border-radius:10px;background:#ffffff14 center/cover no-repeat;flex:none}.no b{position:absolute;left:4px;top:4px;background:#000a;border-radius:8px;padding:0 7px;font-size:.85rem}.locked .no{filter:grayscale(.7) brightness(.7)}
 .meta{flex:1;min-width:0}.t{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.a{color:var(--sub);font-size:.85rem;margin-top:2px}.c{color:var(--sub);font-size:.72rem;margin-top:2px;opacity:.8}
 .song button{border:0;border-radius:999px;padding:10px 16px;font-weight:800;font-size:.95rem;flex:none;-webkit-tap-highlight-color:transparent}
@@ -32,17 +32,19 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
 @media(max-width:620px){.list{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding-inline:11px}.list.owned{grid-template-columns:1fr}}
 </style></head><body>
 <header><a id="back" href="../../index.html">← もどる</a><h1>🎵 音楽</h1><span id="wallet"></span></header>
-<p class="intro">コインで曲を手に入れると、何度でも聞けます。新作17曲は100コイン、これまでの3曲は50コインです。</p>
+<p class="intro">コインで曲を手に入れると、何度でも聞けます。新作18曲は100コイン、これまでの3曲は50コインです。</p>
 <nav class="switch" aria-label="音楽の表示"><button type="button" id="seeAll" aria-pressed="true">すべての曲</button><button type="button" id="seeOwned" aria-pressed="false">🎧 買った音楽を聞く</button></nav>
 <main class="list" id="list" aria-label="曲一覧"></main>
 <div id="bar"><div class="row"><button id="pp" aria-label="再生・一時停止">⏸</button><div class="nm" id="nm"></div></div><input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"></div>
 <p id="notice" role="status" aria-live="polite"></p>
 <footer><a href="../../index.html">← 単語トラベルへもどる</a>　<a href="../../about.html">© 豊中市立第十七中学校 英語科</a></footer>
-<script src="../../js/config.js?v=2.29"></script><script src="../../js/core.js?v=2.29"></script><script src="../rw.js?v=2.32"></script><script src="songs.js?v=4"></script>
+<script src="../../js/config.js?v=2.29"></script><script src="../../js/core.js?v=2.29"></script><script src="../rw.js?v=2.33-morning"></script><script src="songs.js?v=5-morning"></script>
 <script>
 (function(){
   var $=function(s){return document.querySelector(s)}, list=$('#list'), au=new Audio(), cur=-1;
-  var ownedMode=new URLSearchParams(location.search).get('view')==='owned';
+  var params=new URLSearchParams(location.search), targetSong=params.get('song');
+  var targetIndex=targetSong?SONGS.findIndex(function(s){return s.id===targetSong&&!!s.title;}):-1;
+  var ownedMode=targetIndex<0&&params.get('view')==='owned';
   $('#seeAll').onclick=function(){ownedMode=false;render();};
   $('#seeOwned').onclick=function(){ownedMode=true;render();};
   $('#back').onclick=function(){try{sessionStorage.setItem('tt_back','play:all');}catch(e){}};
@@ -61,7 +63,7 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
       var ready=!!s.title, own=ready&&owns(s);
       if(ownedMode&&!own)return '';
       var btn=!ready?'<button class="action soon" disabled>準備中</button>':own?'<button class="action play" data-play="'+i+'">'+(cur===i&&!au.paused?'⏸ とめる':'▶ きく')+'</button>':'<button class="action buy" data-buy="'+i+'">'+price(s)+'コイン</button>';
-      return '<div class="song'+(own?'':' locked')+(cur===i?' now':'')+'"><button type="button" class="no" aria-label="曲のイラスト：'+esc(s.title)+'" data-art="'+i+'" style="background-image:url(\''+esc(s.img)+'\')"><b>'+(i+1)+'</b></button><div class="meta"><div class="t">'+(ready?esc(s.title):'？？？')+'</div>'+(ready&&s.artist?'<div class="a">'+esc(s.artist)+'</div>':'')+(ready&&s.credit?'<div class="c">音源：'+esc(s.credit)+'</div>':'')+'</div>'+btn+'</div>';
+      return '<div class="song'+(own?'':' locked')+(cur===i?' now':'')+(targetIndex===i?' arrival':'')+'"><button type="button" class="no" aria-label="曲のイラスト：'+esc(s.title)+'" data-art="'+i+'" style="background-image:url(\''+esc(s.img)+'\')"><b>'+(i+1)+'</b></button><div class="meta"><div class="t">'+(ready?esc(s.title):'？？？')+'</div>'+(ready&&s.artist?'<div class="a">'+esc(s.artist)+'</div>':'')+(ready&&s.credit?'<div class="c">音源：'+esc(s.credit)+'</div>':'')+'</div>'+btn+'</div>';
     }).join('') || '<p class="empty">買った曲はまだありません。<br>「すべての曲」から選べます。</p>';
   }
   function play(i){
@@ -93,5 +95,13 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
   window.addEventListener('pagehide',function(){au.pause();});
   document.addEventListener('visibilitychange',function(){if(document.hidden)au.pause();});
   render();
+  if(targetIndex>=0){
+    requestAnimationFrame(function(){
+      var button=list.querySelector('[data-play="'+targetIndex+'"],[data-buy="'+targetIndex+'"]');
+      if(!button)return;
+      if(button.focus){try{button.focus({preventScroll:true});}catch(e){button.focus();}}
+      var card=button.closest('.song');if(card&&card.scrollIntoView)card.scrollIntoView({block:'center'});
+    });
+  }
 })();
 </script></body></html>

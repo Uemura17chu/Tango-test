@@ -1,5 +1,13 @@
 window.SONGS = [
   {
+    "id": "song18",
+    "title": "窓をひらく朝",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "audio/morning-window.mp3",
+    "img": "art/morning-window.webp"
+  },
+  {
     "id": "song01",
     "title": "ミラクルは、これから",
     "artist": "単語トラベル",
