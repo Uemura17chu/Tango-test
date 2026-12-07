@@ -25,7 +25,14 @@ function parseCSV(t) {
   return rows.filter(r => r.length > 1).map(r => Object.fromEntries(h.map((k, i) => [k, r[i] || ""])));
 }
 async function loadData() {
-  const [w, r] = await Promise.all([fetch("data/words.csv").then(x => x.text()), fetch("data/route.csv").then(x => x.text())]);
+  const [w, r, art] = await Promise.all([
+    fetch("data/words.csv").then(x => x.text()),
+    fetch("data/route.csv").then(x => x.text()),
+    fetch("img/cities/city-art.json", {cache: "no-cache"})
+      .then(x => x.ok ? x.json() : null)
+      .catch(() => null)
+  ]);
+  if (Number.isInteger(art?.through) && art.through >= 21 && art.through <= 217) cityArtThrough = art.through;
   DB.words = parseCSV(w).map(x => ({
     id: +x.id, grade: +x.grade || 0, prog: +x.program || 0, sec: x.section, en: x.english, ja: x.japanese,
     type: x.type, spell: x.spell === "1", req: x.required === "1", cat: x.category, region: x.region,
@@ -212,7 +219,8 @@ function groupHTML(av, pose, baseH) {
 }
 
 /* ---------- 都市の場面 ---------- */
-const cityImg = no => no <= 21 ? `img/cities/city${String(no).padStart(3, "0")}.webp` : "";
+let cityArtThrough = 21;
+const cityImg = no => no <= cityArtThrough ? `img/cities/city${String(no).padStart(3, "0")}.webp` : "";
 function sceneHTML(no, pose) {
   const c = DB.route[no - 1] || DB.route[0]; const s = TT.get();
   const img = cityImg(no);
