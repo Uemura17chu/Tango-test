@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>ミュージックルーム</title>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="robots" content="noindex,nofollow"><title>音楽｜単語トラベル</title>
 <style>
 :root{--bg:#141626;--card:#20233a;--ink:#f4f1ff;--sub:#a9a6c9;--acc:#ffb84d;--ok:#5fd3a0}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 0%,#2b2f55,var(--bg) 60%);color:var(--ink);font-family:-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;min-height:100vh}
@@ -22,10 +22,19 @@ h1{font-size:1.15rem;margin:0}#wallet{font-weight:700;color:var(--acc);white-spa
 #notice{position:fixed;left:50%;top:70px;transform:translateX(-50%);background:#000c;padding:10px 16px;border-radius:12px;display:none;z-index:9;max-width:90%}
 @media(max-width:480px){h1{font-size:.95rem;white-space:nowrap}}
 footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}footer a{color:inherit}
+
+.switch{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:12px auto 16px;padding:0 14px}.switch button{border:1px solid #ffffff47;border-radius:999px;padding:10px 14px;color:var(--ink);background:#262a43;cursor:pointer;font-size:.93rem;font-weight:800}.switch button[aria-pressed=true]{background:var(--acc);color:#2a1a00;border-color:var(--acc)}
+.list{max-width:940px;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;padding-bottom:24px}
+.song{min-width:0;display:grid;grid-template-rows:auto 1fr auto;align-items:stretch;padding:0;overflow:hidden;gap:0}.song .no{width:100%;height:auto;border-radius:0;aspect-ratio:16/10;border:0}.song .no b{top:7px;left:7px}.no:focus-visible,.song button:focus-visible,.switch button:focus-visible{outline:3px solid white;outline-offset:-4px}
+.song .meta{padding:10px 10px 7px}.song .t{white-space:normal;overflow-wrap:anywhere;line-height:1.35}.song .a{font-size:.74rem}.song .c{font-size:.68rem}.song .action{margin:0 9px 10px;min-height:41px;font-size:.94rem;padding:8px 5px}
+.list.owned{max-width:710px;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.owned .song{display:flex;align-items:center;gap:7px;padding:6px;border-radius:12px}.owned .song .no{width:57px;height:42px;border-radius:7px}.owned .song .no b{display:none}.owned .meta{padding:0}.owned .t{font-size:.88rem}.owned .a,.owned .c{display:none}.owned .song .action{margin:0;min-height:37px;font-size:.82rem;padding:6px 9px}
+.empty{grid-column:1/-1;text-align:center;padding:24px 12px;line-height:1.7;color:var(--sub)}body.playing .list{padding-bottom:112px}#bar{padding-bottom:max(14px,env(safe-area-inset-bottom))}
+@media(max-width:620px){.list{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding-inline:11px}.list.owned{grid-template-columns:1fr}}
 </style></head><body>
-<header><a href="../../index.html">← もどる</a><h1>🎧 ミュージックルーム</h1><span id="wallet"></span></header>
+<header><a id="back" href="../../index.html">← もどる</a><h1>🎵 音楽</h1><span id="wallet"></span></header>
 <p class="intro">コインで曲を手に入れると、何度でも聞けます。新作17曲は100コイン、これまでの3曲は50コインです。</p>
-<main class="list" id="list"></main>
+<nav class="switch" aria-label="音楽の表示"><button type="button" id="seeAll" aria-pressed="true">すべての曲</button><button type="button" id="seeOwned" aria-pressed="false">🎧 買った音楽を聞く</button></nav>
+<main class="list" id="list" aria-label="曲一覧"></main>
 <div id="bar"><div class="row"><button id="pp" aria-label="再生・一時停止">⏸</button><div class="nm" id="nm"></div></div><input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"></div>
 <p id="notice" role="status" aria-live="polite"></p>
 <footer><a href="../../index.html">← 単語トラベルへもどる</a>　<a href="../../about.html">© 豊中市立第十七中学校 英語科</a></footer>
@@ -33,24 +42,33 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
 <script>
 (function(){
   var $=function(s){return document.querySelector(s)}, list=$('#list'), au=new Audio(), cur=-1;
+  var ownedMode=new URLSearchParams(location.search).get('view')==='owned';
+  $('#seeAll').onclick=function(){ownedMode=false;render();};
+  $('#seeOwned').onclick=function(){ownedMode=true;render();};
+  $('#back').onclick=function(){try{sessionStorage.setItem('tt_back','play:all');}catch(e){}};
   var esc=function(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
   var price=function(s){return s.legacy?(TT.C.MUSIC_COST||50):((window.RW&&RW.ITEMS[s.id]&&RW.ITEMS[s.id].cost)||100)};
-  var owns=function(s){return s.legacy?(TT.isTester()||!!(TT.get().music||{})[s.id]):!!(window.RW&&RW.owns(s.id))};
+  var owns=function(s){return s.legacy?(TT.isTester()||!!((TT.get()||{}).music||{})[s.id]):!!(window.RW&&RW.owns(s.id))};
   function wallet(){$('#wallet').textContent=window.RW?(RW.PROTO?'試作用 ':'')+RW.points()+' コイン':'';}
   function notice(t){var n=$('#notice');n.textContent=t;n.style.display='block';clearTimeout(n._t);n._t=setTimeout(function(){n.style.display='none'},2600);}
   function render(){
     wallet();
+    list.classList.toggle('owned',ownedMode);
+    $('#seeAll').setAttribute('aria-pressed',String(!ownedMode));
+    $('#seeOwned').setAttribute('aria-pressed',String(ownedMode));
+    list.setAttribute('aria-label',ownedMode?'買った曲の一覧':'すべての曲');
     list.innerHTML=SONGS.map(function(s,i){
       var ready=!!s.title, own=ready&&owns(s);
-      var btn=!ready?'<button class="soon" disabled>準備中</button>':own?'<button class="play" data-play="'+i+'">'+(cur===i&&!au.paused?'⏸ とめる':'▶ きく')+'</button>':'<button class="buy" data-buy="'+i+'">'+price(s)+'コイン</button>';
+      if(ownedMode&&!own)return '';
+      var btn=!ready?'<button class="action soon" disabled>準備中</button>':own?'<button class="action play" data-play="'+i+'">'+(cur===i&&!au.paused?'⏸ とめる':'▶ きく')+'</button>':'<button class="action buy" data-buy="'+i+'">'+price(s)+'コイン</button>';
       return '<div class="song'+(own?'':' locked')+(cur===i?' now':'')+'"><button type="button" class="no" aria-label="曲のイラスト：'+esc(s.title)+'" data-art="'+i+'" style="background-image:url(\''+esc(s.img)+'\')"><b>'+(i+1)+'</b></button><div class="meta"><div class="t">'+(ready?esc(s.title):'？？？')+'</div>'+(ready&&s.artist?'<div class="a">'+esc(s.artist)+'</div>':'')+(ready&&s.credit?'<div class="c">音源：'+esc(s.credit)+'</div>':'')+'</div>'+btn+'</div>';
-    }).join('');
+    }).join('') || '<p class="empty">買った曲はまだありません。<br>「すべての曲」から選べます。</p>';
   }
   function play(i){
     var s=SONGS[i]; if(!s||!s.title||!owns(s))return;
     if(cur===i){ if(au.paused)au.play().catch(function(){}); else au.pause(); return; }
     cur=i; au.src=s.file; au.play().catch(function(){notice('音が出ないときは、もう一度押してね。');});
-    $('#nm').textContent=s.title+(s.artist?'　/ '+s.artist:''); $('#bar').style.display='block'; render();
+    $('#nm').textContent=s.title+(s.artist?'　/ '+s.artist:''); $('#bar').style.display='block'; document.body.classList.add('playing'); render();
   }
   function buy(i){
     var s=SONGS[i]; if(!window.RW){notice('単語トラベルから開いてください。');return;}
