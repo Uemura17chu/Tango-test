@@ -60,7 +60,7 @@ const Play = (() => {
     show(`${TT.isTester() ? `<div class="msg" style="background:#e6f7ee;color:#1d6b40;font-weight:800;margin-bottom:6px">先生の確認用の番号（${esc(String(TT.C.TEST_NUM))}）です。コインを使わずに、全部ためせます。</div>` : ""}<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">コインで使えるもの</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span>${sndBtn()}</div>
       <div class="tabs">${TABS.map(([id, name]) => `<button class="tab${tab === id ? " on" : ""}" data-tab="${id}" aria-pressed="${tab === id}">${name}</button>`).join("")}</div>
       <div class="hint">${hint}</div>
-      ${tab === "music" && items().some(x => x.type === "music" && owns(s, x)) ? `<button class="btn green" id="player" style="margin:8px 0 0">🎧 買った曲を聞く</button>` : ""}
+      ${tab === "music" && items().some(x => x.type === "music" && x.src && owns(s, x)) ? `<button class="btn green" id="player" style="margin:8px 0 0">🎧 買った曲を聞く</button>` : ""}
       <div class="playgrid">${list.map(card).join("")}</div>
       <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　作品の著作権と利用について</a></div>`);
     document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => menu(b.dataset.tab));
@@ -84,6 +84,7 @@ const Play = (() => {
       if (!TT.spend(price(x), "ゲーム：" + g.name)) return short();
       return start(g);
     }
+    if (x.type === "music" && x.free && x.href) return leave(x.href);
     if (x.type === "game") {
       if (x.ticket || x.free) { leave(x.href); return; }   // 夜明けまで：ゲームの中で交換する
       return ask(`${price(x)}コインを使って<br>「${esc(x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))}」で遊びますか？`, () => {
@@ -128,7 +129,7 @@ const Play = (() => {
   function stopMusic() { if (mus) { mus.pause(); mus = null; } musId = null; }
   function player(first) {
     stop(); SND.stop(); stopMusic();
-    const s = TT.get(); const mine = items().filter(x => x.type === "music" && owns(s, x));
+    const s = TT.get(); const mine = items().filter(x => x.type === "music" && x.src && owns(s, x));
     show(`<div class="bar"><button class="back" id="mback">← もどる</button><div class="t">🎧 音楽</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
       <div class="hint">曲を押すと流れます。もう一度押すと止まります。</div>
       <div class="playgrid">${mine.map(x => `<button class="pcard" data-m="${x.id}" style="background-image:url(${esc(x.img)})"><span class="cost" style="padding:3px 10px" id="st_${x.id}">▶</span>
