@@ -80,6 +80,62 @@ window.SONGS = [
     "img": "art/song10.webp"
   },
   {
+    "id": "song11",
+    "title": "最初のひとこと",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "audio/song11.mp3",
+    "img": "art/song11.webp"
+  },
+  {
+    "id": "song12",
+    "title": "くつひもを結び直す",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "audio/song12.mp3",
+    "img": "art/song12.webp"
+  },
+  {
+    "id": "song13",
+    "title": "雨音の図書室",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "audio/song13.mp3",
+    "img": "art/song13.webp"
+  },
+  {
+    "id": "song14",
+    "title": "拾ったあとの海",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "audio/song14.mp3",
+    "img": "art/song14.webp"
+  },
+  {
+    "id": "song15",
+    "title": "バトンの温度",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "audio/song15.mp3",
+    "img": "art/song15.webp"
+  },
+  {
+    "id": "song16",
+    "title": "改札でハロー",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "audio/song16.mp3",
+    "img": "art/song16.webp"
+  },
+  {
+    "id": "song17",
+    "title": "紙の舟を見送る",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "audio/song17.mp3",
+    "img": "art/song17.webp"
+  },
+  {
     "id": "m_humming",
     "title": "Humming Calluses",
     "file": "../../games/solar/audio/humming-calluses.m4a",
