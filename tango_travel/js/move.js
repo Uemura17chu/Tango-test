@@ -348,5 +348,5 @@ const Move = (() => {
       $("go").onclick = () => { const s2 = TT.get(); if (TT.needNumber()) return showGradeNumber(); if (!s2.name) return showNameOnce(); if (!s2.avatar) return showAvatar(); showHome(); };
     };
   }
-  return {menu, pack, makeQR, parseChunk, assemble, merge, check, wipe, take, fuyuPayload, fuyuMerge};
+  return {menu, send, pack, makeQR, parseChunk, assemble, merge, check, wipe, take, fuyuPayload, fuyuMerge};
 })();

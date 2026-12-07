@@ -263,9 +263,119 @@ function showNoStorage() {
       <li><b>TeamsやLINEなど、ほかのアプリの中で開いている</b><br>右上の「…」や共有ボタンから「Safariで開く」を選んでください。</li>
       <li><b>Cookieをすべてブロックする設定になっている</b><br>「設定」→「アプリ」→「Safari」→「すべてのCookieをブロック」をオフにしてください。</li>
     </ol>
-    <div class="msg ok">開き直せたら、Safariの共有ボタン（□↑）→「ホーム画面に追加」をして、次からはホーム画面のアイコンから開いてください。</div></div>`);
+    <div class="msg ok">開き直せたら、Safariの共有ボタン（四角から上向きの矢印が出ているボタン）→「ホーム画面に追加」をして、次からはホーム画面のアイコンから開いてください。</div></div>`);
+}
+/* ---------- ホーム画面のアイコンへのお引っ越し（臨時のお知らせ） ---------- */
+const isIOSdev = () => /iPad|iPhone/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const isIcon = () => !!(window.navigator.standalone || matchMedia("(display-mode: standalone)").matches);
+const isIPad = () => /iPad/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const isIPhone = () => /iPhone/.test(navigator.userAgent);
+// 止めるのはiPadだけ（学校のiPad）。iPhoneのSafariは今までどおり使え、小さい案内だけ出す
+const needIcon = () => isIPad() && !isIcon();
+const phoneHint = () => isIPhone() && !isIcon() ? `<div class="card hint" style="max-width:520px;margin:10px auto;text-align:left">📌 記録を消さないために、Safariの共有ボタン → 「ホーム画面に追加」から開くと安心です。</div>` : "";
+// iPadのSafari（Teamsから開いたときも）では練習に進めない（iPhoneは止めない）。先生の確認用番号の端末だけは進める
+// 2026年12月10日（木）午前3時（日本時間）から、iPadのSafariでは練習に進めない。それまでは「まもなく」のお知らせだけ出す
+const ICON_GATE_AT = Date.UTC(2026, 11, 9, 18, 0, 0);   // = 日本時間 12/10 03:00
+const ICON_GATE_LABEL = "12月10日（木）";
+const gateOn = () => Date.now() >= ICON_GATE_AT;
+const iconGate = () => needIcon() && gateOn() && !(TT.isTester && TT.isTester());
+// 全部「覚えた」になっているのに、まだコンプリートのボーナスをもらっていないProgram
+function retroPrograms() {
+  const s = TT.get(); if (!s || !s.entryYear) return [];
+  const got = (s.bonus && s.bonus.pc) || {}, seen = {}, out = [];
+  DB.words.forEach(w => { if (w.req && w.prog) seen[w.grade + "-" + w.prog] = [w.grade, w.prog]; });
+  Object.keys(seen).forEach(k => {
+    if (got[k]) return;
+    const [g, p] = seen[k]; const ws = DB.words.filter(w => w.req && w.grade === g && w.prog === p);
+    if (ws.length && ws.every(x => TT.mastered(x))) out.push({k, p});
+  });
+  return out;
+}
+// さかのぼりボーナス：ホーム画面のアイコンから開いたとき（iPad以外の端末はそのまま）に、1Programにつき1回だけ
+function retroGrant() {
+  if (needIcon()) return;
+  retroPrograms().forEach(x => TT.programDone(x.k, "Program " + x.p + "（さかのぼり）"));
+}
+function iconNoteHTML(big) {
+  const reg = !!(TT.get() && TT.get().entryYear);
+  const rp = reg ? retroPrograms().length : 0, bonus = rp * (TT.C.BONUS_PROGRAM || 0);
+  const on = gateOn();
+  return `<div class="card" style="border:4px solid ${on ? "#d64545" : "#e0a400"};background:${on ? "#fff4f4" : "#fffbe8"};text-align:left;${big ? "" : "margin:10px 0"}">
+    <div style="font-size:${big ? 24 : 20}px;font-weight:900;color:${on ? "#b42323" : "#7a5200"}">${on ? "⚠️ まだホーム画面にアイコンを作っていない人へ" : `📢 ${ICON_GATE_LABEL}から、Teamsより練習することができなくなります`}</div>
+    <div style="font-size:${big ? 20 : 16}px;font-weight:900;margin:6px 0">${on ? "この作業をしないと、ここから先へは進めません。" : "今のうちに、ホーム画面のアイコンに引っ越してください。"}</div>
+    <div class="hint" style="font-size:15px;line-height:1.7">TeamsやSafariから開くと、記録が消えてしまうことがあります。ホーム画面のアイコンから開けば安心です。${reg ? "今までの記録も、そのまま引っ越せます。" : ""}${bonus ? `<br><b style="color:#1d6b40">🎁 アイコンから開くと、さかのぼりボーナス ${bonus} コインがもらえます！</b>` : ""}</div>
+    <button class="btn gold" id="icg">📱 やり方を見る（${reg ? 4 : 1}つの手順）</button>
+    <div style="margin-top:10px;padding:8px 12px;border-radius:10px;background:#eef6ff;font-size:17px;font-weight:800;line-height:1.7">🙋 よくわからない人は、知っている友だちに聞いてください。<br>それでもよくわからない人は、<b>12月14日（月）のお昼休み</b>に<b>4階学習室</b>に来てください。</div>
+    ${reg ? `<div style="margin-top:10px;font-size:17px;font-weight:800;line-height:1.7">古い単語トラベルの引っ越しQRを保存したら、ホーム画面のアイコンから開いて、記録があるか確認してね。</div>
+    <button class="btn gray" id="mvagain" style="font-size:15px">📦 古い単語トラベルの引っ越しQRを出す（もう一度出すときも、ここ）</button>` : ""}</div>`;
+}
+const SHARE_ICON = `<svg viewBox="0 0 24 28" width="1.1em" height="1.3em" style="vertical-align:-0.25em" fill="none" stroke="#2f7fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11H5v15h14V11h-3"/><path d="M12 18V2"/><path d="M7.5 6.5L12 2l4.5 4.5"/></svg>`;
+// 手順の絵（SVG）
+const ICON_ART = {
+  send: `<svg viewBox="0 0 300 190" width="100%" style="max-width:320px"><rect x="20" y="8" width="260" height="174" rx="16" fill="#222"/><rect x="30" y="18" width="240" height="154" rx="8" fill="#f3f7fb"/>
+    <text x="150" y="48" text-anchor="middle" font-size="12" font-weight="900" fill="#333">📱 ホーム画面のアイコンから開こう</text>
+    <rect x="40" y="72" width="220" height="44" rx="12" fill="#f5b21b"/><text x="150" y="99" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">📦 古い単語トラベルの引っ越しQRを出す</text>
+    <text x="205" y="150" font-size="40">👆</text></svg>`,
+  shot: `<svg viewBox="0 0 340 240" width="100%" style="max-width:400px">
+    <rect x="40" y="44" width="270" height="180" rx="16" fill="#222"/><rect x="50" y="54" width="250" height="160" rx="8" fill="#fff"/>
+    <rect x="150" y="94" width="56" height="56" fill="#fff" stroke="#000" stroke-width="3"/><rect x="157" y="101" width="13" height="13"/><rect x="186" y="101" width="13" height="13"/><rect x="157" y="130" width="13" height="13"/><rect x="176" y="116" width="8" height="8"/><rect x="188" y="132" width="8" height="8"/>
+    <rect x="32" y="62" width="9" height="34" rx="3" fill="#e33"/>
+    <rect x="62" y="36" width="40" height="9" rx="3" fill="#e33"/>
+    <circle cx="36" cy="79" r="16" fill="none" stroke="#e33" stroke-width="3"/><circle cx="82" cy="40" r="16" fill="none" stroke="#e33" stroke-width="3"/>
+    <text x="106" y="26" font-size="13" font-weight="900" fill="#b42323">左上の赤いボタン2つを、同時に押す</text>
+    <text x="175" y="238" text-anchor="middle" font-size="12" font-weight="800" fill="#555">（iPadを横にして持ったとき）</text></svg>`,
+  add: `<svg viewBox="0 0 300 232" width="100%" style="max-width:330px"><rect x="20" y="4" width="260" height="224" rx="14" fill="#eef1f5" stroke="#c8d0da" stroke-width="2"/>
+    <rect x="128" y="12" width="44" height="30" rx="7" fill="#fff" stroke="#2f7fd8" stroke-width="3"/><g transform="translate(141,14) scale(.78)" fill="none" stroke="#2f7fd8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11H5v15h14V11h-3"/><path d="M12 18V2"/><path d="M7.5 6.5L12 2l4.5 4.5"/></g>
+    <g font-size="14" font-weight="800">
+      <rect x="34" y="52" width="232" height="30" rx="8" fill="#fff"/><text x="46" y="72" fill="#555">リーディングリストに追加</text><text x="246" y="74" text-anchor="middle" font-size="20" fill="#d33">✕</text>
+      <rect x="34" y="88" width="232" height="30" rx="8" fill="#fff"/><text x="46" y="108" fill="#555">ブックマークを追加</text><text x="246" y="110" text-anchor="middle" font-size="20" fill="#d33">✕</text>
+      <rect x="34" y="124" width="232" height="30" rx="8" fill="#fff"/><text x="46" y="144" fill="#555">お気に入りに追加</text><text x="246" y="146" text-anchor="middle" font-size="20" fill="#d33">✕</text>
+      <rect x="34" y="162" width="232" height="38" rx="8" fill="#fff6d6" stroke="#1d9b50" stroke-width="4"/><text x="46" y="187" font-size="16" font-weight="900" fill="#1d6b40">ホーム画面に追加</text><text x="246" y="190" text-anchor="middle" font-size="24" fill="#1d9b50">◯</text>
+    </g><text x="150" y="222" text-anchor="middle" font-size="12" font-weight="900" fill="#1d6b40">下にずらすと出てきます</text></svg>`,
+  add2: `<div style="font-size:20px;font-weight:900;color:#b42323;margin:14px 0 4px">次に出る画面で、最後に<span style="font-size:26px">右上の小さい「追加」</span>を押す！</div>
+    <svg viewBox="0 0 340 210" width="100%" style="max-width:380px"><rect x="10" y="6" width="320" height="196" rx="14" fill="#f2f2f7" stroke="#c8d0da" stroke-width="2"/>
+    <rect x="10" y="6" width="320" height="44" rx="14" fill="#fff"/><rect x="10" y="36" width="320" height="14" fill="#fff"/><line x1="10" y1="50" x2="330" y2="50" stroke="#d5d9e0"/>
+    <text x="26" y="34" font-size="15" fill="#2f7fd8">キャンセル</text>
+    <text x="170" y="34" text-anchor="middle" font-size="15" font-weight="800" fill="#222">ホーム画面に追加</text>
+    <text x="300" y="34" text-anchor="middle" font-size="16" font-weight="900" fill="#2f7fd8">追加</text>
+    <circle cx="300" cy="29" r="22" fill="none" stroke="#e33" stroke-width="4"/>
+    <rect x="26" y="66" width="288" height="70" rx="10" fill="#fff"/>
+    <rect x="38" y="76" width="50" height="50" rx="11" fill="#fff" stroke="#ddd"/><image href="img/ui/ui_coin.webp" x="42" y="80" width="42" height="42"/>
+    <text x="102" y="98" font-size="15" font-weight="800" fill="#222">単語トラベル</text><line x1="102" y1="106" x2="300" y2="106" stroke="#e3e3e3"/>
+    <text x="102" y="124" font-size="11" fill="#888">uemura17chu.github.io</text>
+    <path d="M240 186 C 270 170, 292 120, 298 62" fill="none" stroke="#e33" stroke-width="5" stroke-linecap="round"/>
+    <path d="M286 74 L298 56 L308 76" fill="none" stroke="#e33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="120" y="176" text-anchor="middle" font-size="14" font-weight="900" fill="#b42323">名前は変えなくてOK</text>
+    <text x="120" y="196" text-anchor="middle" font-size="14" font-weight="900" fill="#b42323">ここを押す →</text></svg>`,
+  open: `<svg viewBox="0 0 300 190" width="100%" style="max-width:320px"><rect x="20" y="8" width="260" height="174" rx="16" fill="#222"/><rect x="30" y="18" width="240" height="154" rx="8" fill="#7fb3e8"/>
+    ${[0,1,2,3].map(c => [0,1].map(r => (c === 2 && r === 1) ? "" : `<rect x="${52 + c * 54}" y="${36 + r * 62}" width="38" height="38" rx="9" fill="#fff" opacity=".85"/>`).join("")).join("")}
+    <rect x="156" y="94" width="42" height="42" rx="10" fill="#fff" stroke="#f5b21b" stroke-width="4"/><image href="img/ui/ui_coin.webp" x="161" y="99" width="32" height="32"/>
+    <text x="177" y="152" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">単語トラベル</text><text x="186" y="176" font-size="34">👆</text></svg>`
+};
+const ICON_RECV_NOTE = `<div class="hint" style="max-width:560px;margin:8px auto 0;text-align:left;font-size:15px;line-height:1.7;background:#fff;border-radius:12px;padding:8px 12px">前のポイントや都市が見えない人は、Teamsのリンクから単語トラベルを開いて引っ越しQRを保存し、アイコンに戻って「この端末で受けとる」から取り込んでね。<br>記録が見えている人は何もしなくて大丈夫です。</div>`;
+function showIconGuide(back) {
+  const reg = !!(TT.get() && TT.get().entryYear);
+  const share = `<span style="display:inline-block;border:2px solid #2f7fd8;border-radius:6px;padding:0 5px;background:#fff">${SHARE_ICON}</span>`;
+  const steps = reg ? [
+    {a: "send", t: "古い単語トラベルの記録を送るQRを出す", d: `このまま「📦 古い単語トラベルの引っ越しQRを出す」を押してください。<br>（ホームの「📦 引っ越し」→「この端末から送る」と同じです）`, b: "mvsend"},
+    {a: "shot", t: "QRをスクリーンショットで撮る", d: `QRが出たら、2つのボタンを<b>同時に</b>押して写真に撮ります。<br>iPadを横にして持つと、<b>左上の角の近く</b>にボタンが2つあります。<br>（<b>左のふちの上の方に1つ</b>、<b>上のふちの左の方に1つ</b>）この2つを同時に押します。<br>QRが何枚か出たときは、「次のQRへ」を押して<b>全部</b>撮ってください。<br>全部撮ったら「おわる」を押して、3へ進んでね。`},
+    {a: "add", t: "ホーム画面に追加する", d: `<span style="font-size:22px;font-weight:900">この画面の右上にある共有ボタン ${share} を押し、「ホーム画面に追加」→「追加」を押します。</span><br>ホーム画面に「単語トラベル」のアイコンができます。<div style="margin-top:8px;padding:8px 12px;border-radius:10px;background:#fff0f0;color:#b42323;font-weight:900;font-size:27px;line-height:1.5">❌「ブックマークを追加」「お気に入りに追加」「リーディングリストに追加」はダメ！<br>⭕ 押すのは「ホーム画面に追加」だけです。</div>`},
+    {a: "open", t: "アイコンから開いて、記録を受けとる", d: `ホーム画面の「単語トラベル」のアイコンから開きます。<br>「📦 別の端末から引っ越してきた人」→「この端末で受けとる」→「QRを写す・選ぶ」で、さっき撮ったスクリーンショットを選び、「取りこむ」を押します。<br><b>これで完了。このあとは、必ずアイコンから開いてください。</b>`}
+  ] : [
+    {a: "add", t: "ホーム画面に追加する", d: `<span style="font-size:22px;font-weight:900">この画面の右上にある共有ボタン ${share} を押し、「ホーム画面に追加」→「追加」を押します。</span><div style="margin-top:8px;padding:8px 12px;border-radius:10px;background:#fff0f0;color:#b42323;font-weight:900;font-size:27px;line-height:1.5">❌「ブックマークを追加」「お気に入りに追加」「リーディングリストに追加」はダメ！<br>⭕ 押すのは「ホーム画面に追加」だけです。</div>ホーム画面にできた「単語トラベル」のアイコンから開いて、はじめてください。<br><b>このあとは、必ずアイコンから開いてください。</b>`}
+  ];
+  show(`<div class="bar"><button class="back" id="igb">← もどる</button><div class="t">📱 ホーム画面のアイコンから開こう</div></div>
+    ${steps.map((x, i) => `<div class="card" style="text-align:left"><div style="display:flex;gap:12px;align-items:flex-start">
+      <div style="flex:none;width:44px;height:44px;border-radius:50%;background:#2f7fd8;color:#fff;font-size:24px;font-weight:900;display:flex;align-items:center;justify-content:center">${i + 1}</div>
+      <div><div style="font-size:20px;font-weight:900;margin-bottom:4px">${x.t}</div><div style="font-size:16px;line-height:1.8">${x.d}</div>
+      <div style="margin-top:8px;text-align:center">${ICON_ART[x.a] || ""}${x.a === "add" ? ICON_ART.add2 : ""}</div>
+      ${x.b === "mvsend" ? `<button class="btn gold" id="mvsend" style="margin-top:8px">📦 古い単語トラベルの引っ越しQRを出す</button>` : ""}</div></div></div>`).join("")}
+    <div class="card" style="text-align:left"><div style="margin-top:10px;padding:8px 12px;border-radius:10px;background:#eef6ff;font-size:17px;font-weight:800;line-height:1.7">🙋 よくわからない人は、知っている友だちに聞いてください。<br>それでもよくわからない人は、<b>12月14日（月）のお昼休み</b>に<b>4階学習室</b>に来てください。</div></div>`);
+  $("igb").onclick = () => back ? back() : (reg && !iconGate() ? showHome() : showTitle());
+  if ($("mvsend")) $("mvsend").onclick = () => Move.send();
 }
 function showTitle(msg) {
+  const gate = iconGate();
   const isIOS = /iPad|iPhone/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
   const standalone = window.navigator.standalone || matchMedia("(display-mode: standalone)").matches;
   show(`<div class="title"><div class="bgimg" style="background-image:url(img/cities/city001.webp)"></div>
@@ -273,13 +383,15 @@ function showTitle(msg) {
     <div class="logo"><div class="en">TANGO <span>TRAVEL</span></div><div class="ja">単語トラベル</div>
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
-    <div style="width:min(420px,90%);margin-top:26px"><button class="btn gold" id="go">✈ 旅に出る</button>
-      ${!(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>` : ""}</div>
-    ${isIOS && !standalone ? `<div class="card hint" style="max-width:520px;text-align:left">📌 記録を消さないために、Safariの共有ボタン（□↑）→「ホーム画面に追加」から開いてください。</div>` : ""}
+    <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
+      ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
+    ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
   </div>`);
+  if ($("icg")) $("icg").onclick = () => showIconGuide(showTitle);
+  if ($("mvagain")) $("mvagain").onclick = () => Move.send();
   SND.play("title");
   if ($("mvin")) $("mvin").onclick = () => Move.menu();
-  $("go").onclick = () => {
+  if ($("go")) $("go").onclick = () => {
     const s = TT.get();
     if (!s || !s.entryYear) return showRegister();
     if (TT.needNumber()) return showGradeNumber();
@@ -363,6 +475,7 @@ function teacherMsg() {
   return `<div class="tmsg"><b>📣 ${esc(m.from || "先生より")}</b><span>${esc(m.text)}</span></div>`;
 }
 function showHome(first) {
+  if (iconGate()) return showTitle();
   SND.play("title");
   const s = TT.get(); const c = DB.route[s.city - 1]; const nx = DB.route[s.city];
   const per = TT.C.STEPS_PER_CITY || 40;
@@ -382,6 +495,7 @@ function showHome(first) {
       <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
+    ${needIcon() ? iconNoteHTML(false) : phoneHint()}
     ${lc === "final" ? `<div class="msg warn">🎓 3年間の旅もあと少し。「先生に報告」から最後の報告をしよう。</div>` : ""}
     <div class="homegrid"><div class="homeL">
     ${sceneHTML(s.city, first ? "jump" : "wave")}
@@ -400,12 +514,13 @@ function showHome(first) {
       <button class="tile" id="map"><span class="ic">🗺️</span>旅の地図<small>${s.city} / 217都市</small></button>
       <button class="tile" id="alb"><span class="ic">📸</span>旅のアルバム</button>
       ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>公開プレビュー</small></a>` : ""}
+      <button class="tile" id="kotoba"><span class="ic">🌏</span>ことばの部屋<small>英語の級・中国語・ロシア語</small></button>
       <button class="tile" id="book"><span class="ic">📒</span>ポイント通帳</button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
     <div class="hint center" style="margin-top:16px">${esc(TT.C.SCHOOL_NAME || "")}　${esc(numLabel())}　${esc(s.name || "")}</div>
     <div class="center"><button class="back" id="fixq" style="margin-top:8px;font-size:14px">🔧 先生のQRを読む（番号・名前の修正）</button>
-      ${(typeof Move !== "undefined") ? `<button class="back" id="mvq" style="margin-top:8px;font-size:14px">📦 引っ越し（ほかの端末へ移す・受けとる）</button>` : ""}</div>
+      ${(typeof Move !== "undefined") ? `<button class="back" id="mvq" style="margin-top:8px;font-size:14px">📦 引っ越し（ほかの端末へ移す・受けとる）</button>` : ""}${isIcon() ? ICON_RECV_NOTE : ""}</div>
     <div class="center"><a class="back" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=XAOYFsFhPEKzm9cxCnYU2k8mXNtKdMdCvBv4jfAeObRUQVdLTjE3UUU1Uk5RMU85UFBSOU1PWlhQVC4u" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-size:14px;color:inherit;text-decoration:none">✉️ 質問・エラー報告</a></div>
     <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　著作権と利用について</a></div>`);
   $("fixq").onclick = showFixRead;
@@ -415,10 +530,14 @@ function showHome(first) {
   $("coin").onclick = () => Play.menu();
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
   $("book").onclick = showBook; $("rep").onclick = showReport;
+  $("kotoba").onclick = () => { location.href = "kotoba.html"; };
+  if ($("icg")) $("icg").onclick = () => showIconGuide();
+  if ($("mvagain")) $("mvagain").onclick = () => Move.send();
   if (basicTop) $("basic").onclick = () => Practice.basicMenu(true);
   document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { try { sessionStorage.setItem("tt_back", "home"); } catch (e) {} location.href = ms[+b.dataset.m].url; });
   if (rk.change === "up" && r) setTimeout(() => { if ($("rec")) cardUp(r); else TT.get().rank = ""; }, 400);
   else if (rk.change === "down") { const n = TT.nextRankInfo(); if (n) setTimeout(() => pop("あと" + n.need + "日旅すると" + n.rank.name.replace("カード", "") + "に戻れます", "#7a4b00"), 400); }
+  retroGrant();
   showBonus();
 }
 function numLabel() { const n = TT.curNum(); const r = TT.checkNumber(n); return r.ok ? r.label : ""; }
