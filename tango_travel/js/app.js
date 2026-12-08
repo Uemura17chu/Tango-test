@@ -503,7 +503,7 @@ function showHome(first) {
       <div class="prog" style="margin-top:8px"><i style="width:${nx ? s.step / per * 100 : 100}%"></i></div>
       <div class="hint" style="margin-top:6px">🧭 ${esc(rec.text)}</div></div>
     </div><div class="homeR">
-    <button class="btn" id="rec" style="margin-top:0">▶ おすすめ練習<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${esc(rec.short)}</small></button>
+    ${Practice.testFocus() ? `<button class="btn" id="rec" style="margin-top:0">📝 ${esc(Practice.testFocus().label)}<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${esc(Practice.testFocus().sub)}・タイルで全部</small></button>` : `<button class="btn" id="rec" style="margin-top:0">▶ おすすめ練習<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${esc(rec.short)}</small></button>`}
     <button class="btn green" id="prac">📚 練習する<small style="display:block;font-size:13px;font-weight:700;opacity:.9">Program・カテゴリ・単語ゲーム</small></button>
     ${basicTop ? `<button class="btn gold" id="basic">🎒 小学校で出会った単語で遊ぼう</button>` : ""}
     ${ms.map((m, i) => `<button class="btn gold" data-m="${i}">${esc(m.icon || "⭐")} ${esc(m.title)}</button>`).join("")}
@@ -525,7 +525,7 @@ function showHome(first) {
     <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　著作権と利用について</a></div>`);
   $("fixq").onclick = showFixRead;
   if ($("mvq")) $("mvq").onclick = () => Move.menu();
-  $("rec").onclick = () => Practice.startRecommend();
+  $("rec").onclick = () => Practice.testFocus() ? Practice.startTest() : Practice.startRecommend();
   $("prac").onclick = () => Practice.menu();
   $("coin").onclick = () => Play.menu();
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;

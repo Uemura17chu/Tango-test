@@ -42,6 +42,32 @@ const Practice = (() => {
     text += left === 0 ? "全部覚えた！ ほかのProgramやカテゴリにも挑戦しよう。" : due ? `あと1回正解すると覚えられる単語が ${due} 語あります。` : `あと ${left} 語。どの練習でも、5回正解で覚えたになるよ。`;
     return {set, text, short: setName(set)};
   }
+  /* ---------- 単語テスト練習（期間限定。1年生だけ。おすすめ練習のボタンと入れかわる） ----------
+     英語のパートナー ミニ p.40〜46（教科書 p.81〜88・Program 7 本文）の New Words。固有名詞（Sydney・quokka）は外した33語。
+     2026年12月11日（木）午後2時（日本時間）までホームに出す。そのあとは自動でいつものおすすめ練習にもどる。 */
+  const TEST = {grade: 1, until: Date.UTC(2026, 11, 11, 5, 0, 0), label: "単語テスト Program 7 特別練習", sub: "英語のパートナー ミニ p.40〜46",
+    ids: [203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 216, 217, 218, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237]};
+  function testFocus() { return (TT.grade() || 1) === TEST.grade && Date.now() < TEST.until ? TEST : null; }
+  /* 単語テスト練習の最後に出す「予想得点」（この練習のときだけ出す）。本番は16問・13問正解が合格ライン。
+     1回目で正解した割合 × 16（切り捨て）。やり直しの問題は数えない。 */
+  function predictImg(fok, n) { const sc = Math.floor(fok / n * 16 + 1e-9); return sc >= 12 ? "test_" + sc : "test_low"; }
+  function predictBox(fok, n) {
+    const sc = Math.floor(fok / n * 16 + 1e-9);
+    const m = sc >= 16 ? ["🏆", "完ぺき！あなたは16点満点の可能性があります。", "#c48a00"]
+      : sc >= 15 ? ["🌟", "かなりいい成績を取っています。", "#1f8a4c"]
+      : sc >= 14 ? ["⭕", "合格ラインに入っています。", "#1f8a4c"]
+      : sc >= 13 ? ["⚠️", "合格ラインギリギリです。", "#2f7fd8"]
+      : sc >= 12 ? ["💪", "合格ラインまであと少し！", "#d98a00"]
+      : ["📚", "合格ライン（13点）に到達するまでがんばろう！", "#c0392b"];
+    return `<div style="margin:10px auto;padding:10px 14px;border-radius:14px;background:#fff;border:3px solid ${m[2]};max-width:520px">
+      <div style="font-size:17px;font-weight:800">1回目で正解：${fok} / ${n}</div>
+      <div style="font-size:24px;font-weight:900;color:${m[2]}">あなたの予想得点は <span style="font-size:40px">${sc}</span> 点（16点満点）</div>
+      <div style="font-size:19px;font-weight:800">${m[0]} ${m[1]}</div></div>`;
+  }
+  function startTest() {
+    const ws = DB.words.filter(w => TEST.ids.indexOf(w.id) >= 0);
+    run({t: "prog", g: 1, p: 7}, shuffle(ws).map(w => ({w, m: w.spell ? "tiles" : "listen"})), TEST.label, {retry: 1, predict: 1, sandbox: 1, again: startTest});
+  }
   function startRecommend() {
     const set = defaultSet(); const ws = setWords(set); const today = TT.today(); const S = TT.get();
     const score = w => { const r = S.words[w.id]; if (!r) return 0; if (TT.mastered(w)) return 99; return r.ok; };
@@ -133,7 +159,7 @@ const Practice = (() => {
       const id = b.dataset.m; const mo = MODES.find(m => m.id === id);
       if (mo) { const pool = mo.spell ? sp : ws; const pick = pickWords(pool, SESSION); return run(set, pick.map(w => ({w, m: id})), mo.name); }
       const g = GAMES.find(x => x.id === id);
-      Games.start(id, g.spell ? sp : ws, set, () => modes(set, kind));
+      live = null; Games.start(id, g.spell ? sp : ws, set, () => modes(set, kind));
     });
   }
   function pickWords(pool, n) {
@@ -150,7 +176,13 @@ const Practice = (() => {
 
   /* ---------- 答えの記録（ゲームからも呼ぶ） ---------- */
   let sessionSteps = 0;
+  /* いま動いている練習（run）の印。特別練習（単語テスト練習）は sb: true。
+     sb の練習のあいだと、終わってから次の練習・ゲームが始まるまでは、答え・コイン・旅・ボーナスを一切保存しない。
+     予想得点と解き直しは run() の中の数（okn・fok）だけで数える。成績QRが読む記録は変わらない。 */
+  let live = null;
+  const isSandbox = () => !!(live && live.sb);
   function answer(w, ok, kind) {
+    if (isSandbox()) return;
     const was = ok && TT.mastered(w);
     TT.record(w, ok, kind);
     // Programの単語を初めて全部覚えたら、そのProgramのボーナス（表示はあとでまとめて）
@@ -161,7 +193,8 @@ const Practice = (() => {
     if (ok) { TT.earn(kind === "G" ? .5 : 1, kind === "G" ? "ゲームで正解" : "練習で正解"); sessionSteps++; }
   }
   function finishSession(back, extraHTML) {
-    const arrived = TT.step(sessionSteps); sessionSteps = 0;
+    const sb = isSandbox(); if (live) live.ended = true;
+    const arrived = sb ? [] : TT.step(sessionSteps); sessionSteps = 0;
     arrive(arrived, () => back());
   }
 
@@ -174,26 +207,30 @@ const Practice = (() => {
     return shuffle(pool).slice(0, n);
   }
   let curPool = [];
-  function run(set, items, title) {
+  function run(set, items, title, opt) {
+    opt = opt || {}; items = items.slice();
+    const me = {sb: !!opt.sandbox, ended: false}; live = me; let timer = 0;   // この練習だけの印（特別練習かどうかもここで固定）
     curPool = setWords(set);
-    let i = 0, okn = 0; sessionSteps = 0;
+    let i = 0, okn = 0, fok = 0; const n0 = items.length; sessionSteps = 0;
     const next = () => {
       if (i >= items.length) return result();
       const it = items[i];
       const head = `<div class="bar"><button class="back" id="quit">× やめる</button><div class="t">${esc(title)}</div><span class="chip">${i + 1} / ${items.length}</span></div>
         <div class="prog" style="margin-bottom:12px"><i style="width:${i / items.length * 100}%"></i></div>`;
-      Q[it.m](it.w, head, ok => { if (ok !== null) { if (ok) okn++; } i++; setTimeout(next, ok === null ? 0 : (ok ? 650 : 1500)); });
+      Q[it.m](it.w, head, ok => { if (me.ended || live !== me) return; if (ok !== null) { if (ok) { okn++; if (!it.re) fok++; } else if (opt.retry && !it.re) items.push({w: it.w, m: it.m, re: 1}); } i++; timer = setTimeout(() => { if (!me.ended && live === me) next(); }, ok === null ? 0 : (ok ? 650 : 1500)); });
       $("quit").onclick = () => result(true);
     };
     const result = quit => {
+      if (me.ended) return; me.ended = true; clearTimeout(timer);   // 終わった練習の「次の問題」の予約を取り消す
       const s = TT.get();
-      show(`<div class="card center"><img src="img/ui/ui_${okn >= items.length * .8 ? "trophy" : "star"}.webp" style="width:120px">
+      const pimg = opt.predict && !quit ? predictImg(fok, n0) : "";
+      show(`<div class="card center">${pimg ? `<img src="img/ui/${pimg}.webp" style="width:200px">` : `<img src="img/ui/ui_${okn >= items.length * .8 ? "trophy" : "star"}.webp" style="width:120px">`}
         <div class="h1">${quit ? "おつかれさま" : "練習おわり！"}</div><div class="big">${okn} / ${items.length}</div>
-        <div class="hint">正解した数だけ旅が進みます。</div>
+        ${opt.predict && !quit ? predictBox(fok, n0) : ""}<div class="hint">${me.sb ? "この特別練習は、練習の記録・コイン・旅には入りません。" : "正解した数だけ旅が進みます。"}</div>
         <button class="btn gold" id="again">もう一度</button><button class="btn" id="home">トップへ</button></div>`);
-      if (okn === items.length && items.length >= 5) { TT.addPoints(5, "全問正解ボーナス"); pop("全問正解 +5", "#f0a919"); }
-      SND.ok(); showBonus();
-      $("again").onclick = () => finishSession(() => title === "おすすめ練習" ? startRecommend() : run(set, items.map(x => x).sort(() => Math.random() - .5), title));
+      if (!me.sb && okn === items.length && items.length >= 5) { TT.addPoints(5, "全問正解ボーナス"); pop("全問正解 +5", "#f0a919"); }
+      SND.ok(); if (!me.sb) showBonus();
+      $("again").onclick = () => finishSession(() => opt.again ? opt.again() : title === "おすすめ練習" ? startRecommend() : run(set, items.map(x => x).sort(() => Math.random() - .5), title));
       $("home").onclick = () => finishSession(() => showHome());
     };
     next();
@@ -233,7 +270,7 @@ const Practice = (() => {
     $("in").focus();
     $("hint").onclick = () => { hints = Math.min(w.en.length, hints + 1); $("fb").className = "feedback"; $("fb").textContent = w.en.slice(0, hints) + "…"; };
     const go = () => { if (lock || !$("in").value.trim()) return; lock = true; const ok = isRight(w, $("in").value); if (!ok || listen) say(w.en); judge(w, ok, listen ? "LW" : "W", done, $("fb")); if (listen && window.Phonics) Phonics.after(w, $("fb"));
-      const bn = TT.typeResult(w, ok); if (bn) note("前にまちがえた単語、今日は書けたね！ ＋" + bn + "ポイント"); };
+      const bn = isSandbox() ? 0 : TT.typeResult(w, ok); if (bn) note("前にまちがえた単語、今日は書けたね！ ＋" + bn + "ポイント"); };
     $("ok").onclick = go; $("in").onkeydown = e => { if (e.key === "Enter") go(); };
   }
   function tilesQ(w, head, done) {
@@ -299,5 +336,5 @@ const Practice = (() => {
     tiles: tilesQ, speak: speakQ
   };
 
-  return {menu, basicMenu, recommend, startRecommend, answer, finishSession, distractors, isRight, setName, setWords};
+  return {menu, basicMenu, recommend, startRecommend, testFocus, startTest, answer, finishSession, distractors, isRight, setName, setWords};
 })();
