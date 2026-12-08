@@ -177,10 +177,10 @@ const Practice = (() => {
   /* ---------- 答えの記録（ゲームからも呼ぶ） ---------- */
   let sessionSteps = 0;
   /* いま動いている練習（run）の印。特別練習（単語テスト練習）は sb: true。
-     sb の練習のあいだと、終わってから次の練習・ゲームが始まるまでは、答え・コイン・旅・ボーナスを一切保存しない。
-     予想得点と解き直しは run() の中の数（okn・fok）だけで数える。成績QRが読む記録は変わらない。 */
+     特別練習の1回目の答えは、ふつうの練習とまったく同じに記録する（問題数・正解数・覚えた単語・コイン・旅）。
+     答えを見たあとの解き直し（re）と、終わった特別練習からの答えは記録しない（mute）。完走の5ポイントは result() で別につける。 */
   let live = null;
-  const isSandbox = () => !!(live && live.sb);
+  const isSandbox = () => !!(live && live.sb && (live.mute || live.ended));
   function answer(w, ok, kind) {
     if (isSandbox()) return;
     const was = ok && TT.mastered(w);
@@ -193,8 +193,8 @@ const Practice = (() => {
     if (ok) { TT.earn(kind === "G" ? .5 : 1, kind === "G" ? "ゲームで正解" : "練習で正解"); sessionSteps++; }
   }
   function finishSession(back, extraHTML) {
-    const sb = isSandbox(); if (live) live.ended = true;
-    const arrived = sb ? [] : TT.step(sessionSteps); sessionSteps = 0;
+    if (live) live.ended = true;
+    const arrived = TT.step(sessionSteps); sessionSteps = 0;
     arrive(arrived, () => back());
   }
 
@@ -214,7 +214,7 @@ const Practice = (() => {
     let i = 0, okn = 0, fok = 0; const n0 = items.length; sessionSteps = 0;
     const next = () => {
       if (i >= items.length) return result();
-      const it = items[i];
+      const it = items[i]; me.mute = !!it.re;   // 解き直しの問題だけ記録しない
       const head = `<div class="bar"><button class="back" id="quit">× やめる</button><div class="t">${esc(title)}</div><span class="chip">${i + 1} / ${items.length}</span></div>
         <div class="prog" style="margin-bottom:12px"><i style="width:${i / items.length * 100}%"></i></div>`;
       Q[it.m](it.w, head, ok => { if (me.ended || live !== me) return; if (ok !== null) { if (ok) { okn++; if (!it.re) fok++; } else if (opt.retry && !it.re) items.push({w: it.w, m: it.m, re: 1}); } i++; timer = setTimeout(() => { if (!me.ended && live === me) next(); }, ok === null ? 0 : (ok ? 650 : 1500)); });
@@ -224,12 +224,16 @@ const Practice = (() => {
       if (me.ended) return; me.ended = true; clearTimeout(timer);   // 終わった練習の「次の問題」の予約を取り消す
       const s = TT.get();
       const pimg = opt.predict && !quit ? predictImg(fok, n0) : "";
+      // 特別練習を最後まで解いたら、得点に関係なく1回の完走につき5ポイント（コインだけ。学習記録・旅は変えない）。
+      // この練習（me）につき1回だけ。中断（quit）ではつかない。「もう一度」は新しい練習なので、また完走すればもう1回。
+      let fin = 0;
+      if (me.sb && opt.predict && !quit && !me.paid) { me.paid = true; fin = TT.addPoints(5, "単語テスト特別練習を完走"); }
       show(`<div class="card center">${pimg ? `<img src="img/ui/${pimg}.webp" style="width:200px">` : `<img src="img/ui/ui_${okn >= items.length * .8 ? "trophy" : "star"}.webp" style="width:120px">`}
         <div class="h1">${quit ? "おつかれさま" : "練習おわり！"}</div><div class="big">${okn} / ${items.length}</div>
-        ${opt.predict && !quit ? predictBox(fok, n0) : ""}<div class="hint">${me.sb ? "この特別練習は、練習の記録・コイン・旅には入りません。" : "正解した数だけ旅が進みます。"}</div>
+        ${opt.predict && !quit ? predictBox(fok, n0) : ""}${fin ? `<div style="font-size:21px;font-weight:900;color:#c48a00;margin:6px 0">最後までがんばったね！ ＋5ポイント</div>` : ""}<div class="hint">${me.sb ? "1回目で正解した数だけ旅が進みます（解き直しは数えません）。" : "正解した数だけ旅が進みます。"}</div>
         <button class="btn gold" id="again">もう一度</button><button class="btn" id="home">トップへ</button></div>`);
-      if (!me.sb && okn === items.length && items.length >= 5) { TT.addPoints(5, "全問正解ボーナス"); pop("全問正解 +5", "#f0a919"); }
-      SND.ok(); if (!me.sb) showBonus();
+      if (okn === items.length && items.length >= 5) { TT.addPoints(5, "全問正解ボーナス"); pop("全問正解 +5", "#f0a919"); }
+      SND.ok(); showBonus();
       $("again").onclick = () => finishSession(() => opt.again ? opt.again() : title === "おすすめ練習" ? startRecommend() : run(set, items.map(x => x).sort(() => Math.random() - .5), title));
       $("home").onclick = () => finishSession(() => showHome());
     };
