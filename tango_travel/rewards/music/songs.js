@@ -1,5 +1,13 @@
 window.SONGS = [
   {
+    "id": "song19",
+    "title": "ほどける夜",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "audio/quiet-night.mp3",
+    "img": "art/quiet-night.webp"
+  },
+  {
     "id": "song18",
     "title": "窓をひらく朝",
     "artist": "単語トラベル",
