@@ -32,7 +32,7 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
 @media(max-width:620px){.list{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding-inline:11px}.list.owned{grid-template-columns:1fr}}
 </style></head><body>
 <header><a id="back" href="../../index.html">← もどる</a><h1>🎵 音楽</h1><span id="wallet"></span></header>
-<p class="intro">コインで曲を手に入れると、何度でも聞けます。新作19曲は100コイン、これまでの3曲は50コインです。</p>
+<p class="intro">コインで音楽を交換すると、何度でも聞けます。新作19曲は100コイン、これまでの3曲は50コインです。</p>
 <nav class="switch" aria-label="音楽の表示"><button type="button" id="seeAll" aria-pressed="true">すべての曲</button><button type="button" id="seeOwned" aria-pressed="false">コインで交換した音楽を聴く</button></nav>
 <main class="list" id="list" aria-label="曲一覧"></main>
 <div id="bar"><div class="row"><button id="pp" aria-label="再生・一時停止">⏸</button><div class="nm" id="nm"></div></div><input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"></div>
@@ -64,7 +64,7 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
       if(ownedMode&&!own)return '';
       var btn=!ready?'<button class="action soon" disabled>準備中</button>':own?'<button class="action play" data-play="'+i+'">'+(cur===i&&!au.paused?'⏸ とめる':'▶ きく')+'</button>':'<button class="action buy" data-buy="'+i+'">'+price(s)+'コイン</button>';
       return '<div class="song'+(own?'':' locked')+(cur===i?' now':'')+(targetIndex===i?' arrival':'')+'"><button type="button" class="no" aria-label="曲のイラスト：'+esc(s.title)+'" data-art="'+i+'" style="background-image:url(\''+esc(s.img)+'\')"><b>'+(i+1)+'</b></button><div class="meta"><div class="t">'+(ready?esc(s.title):'？？？')+'</div>'+(ready&&s.artist?'<div class="a">'+esc(s.artist)+'</div>':'')+(ready&&s.credit?'<div class="c">音源：'+esc(s.credit)+'</div>':'')+'</div>'+btn+'</div>';
-    }).join('') || '<p class="empty">買った曲はまだありません。<br>「すべての曲」から選べます。</p>';
+    }).join('') || '<p class="empty">交換した音楽はまだありません。<br>「すべての曲」から選べます。</p>';
   }
   function play(i){
     var s=SONGS[i]; if(!s||!s.title||!owns(s))return;
