@@ -59,7 +59,7 @@
       var it = ITEMS[id]; if (!it) return {ok: false, msg: "見つかりません"};
       var x = load();
       if (it.kind === "own" && (x.own[id] || tester())) return {ok: true, already: true};
-      if (it.kind === "plays" && (x.plays[id] || 0) > 0) return {ok: false, msg: "まだ " + x.plays[id] + " 回のこっています。使い切ってから買い直してね。"};
+      if (it.kind === "plays" && (x.plays[id] || 0) > 0) return {ok: false, msg: "まだ " + x.plays[id] + " 回のこっています。使い切ってから、もう一度コインで交換してね。"};
       if (!pay(it.cost, (it.kind === "plays" ? "ゲーム：" : /^song/.test(id) ? "音楽：" : "本：") + it.title)) return {ok: false, msg: "ポイントが足りません（" + it.cost + "ポイント必要）"};
       x = load();   // pay で書きかわった試作ポイントを読み直す
       if (it.kind === "own") x.own[id] = Date.now(); else x.plays[id] = it.n;
