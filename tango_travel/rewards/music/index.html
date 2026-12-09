@@ -58,7 +58,7 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
     list.classList.toggle('owned',ownedMode);
     $('#seeAll').setAttribute('aria-pressed',String(!ownedMode));
     $('#seeOwned').setAttribute('aria-pressed',String(ownedMode));
-    list.setAttribute('aria-label',ownedMode?'買った曲の一覧':'すべての曲');
+    list.setAttribute('aria-label',ownedMode?'交換した音楽の一覧':'すべての曲');
     list.innerHTML=SONGS.map(function(s,i){
       var ready=!!s.title, own=ready&&owns(s);
       if(ownedMode&&!own)return '';
@@ -76,7 +76,7 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
     var s=SONGS[i]; if(!window.RW){notice('単語トラベルから開いてください。');return;}
     if(!RW.registered()){notice('先に単語トラベルで登録してください。');return;}
     if(!confirmBuy(s))return;
-    var r=s.legacy?buyLegacy(s):RW.buy(s.id); if(r&&r.ok){notice('「'+s.title+'」を手に入れました！');render();play(i);} else notice((r&&r.msg)||'コインが足りません。');
+    var r=s.legacy?buyLegacy(s):RW.buy(s.id); if(r&&r.ok){notice('「'+s.title+'」をコインで交換しました！');render();play(i);} else notice((r&&r.msg)||'コインが足りません。');
   }
   function buyLegacy(s){
     if(owns(s))return {ok:true,already:true};
@@ -84,7 +84,7 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
     var state=TT.get();state.music=state.music||{};state.music[s.id]=TT.today();TT.save();
     return {ok:true};
   }
-  function confirmBuy(s){ var b=list.querySelector('[data-buy="'+SONGS.indexOf(s)+'"]'); if(b&&!b.dataset.sure){b.dataset.sure='1';b.textContent='本当に買う？';setTimeout(function(){if(b.isConnected){delete b.dataset.sure;b.textContent=price(s)+'コイン';}},3000);return false;} return true; }
+  function confirmBuy(s){ var b=list.querySelector('[data-buy="'+SONGS.indexOf(s)+'"]'); if(b&&!b.dataset.sure){b.dataset.sure='1';b.textContent='コインで交換する？';setTimeout(function(){if(b.isConnected){delete b.dataset.sure;b.textContent=price(s)+'コイン';}},3000);return false;} return true; }
   list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.play)play(+b.dataset.play);else if(b.dataset.buy)buy(+b.dataset.buy);else if(b.dataset.art){var i=+b.dataset.art;if(owns(SONGS[i]))play(i);else buy(i);}});
   $('#pp').onclick=function(){if(cur<0)return;if(au.paused)au.play().catch(function(){});else au.pause();};
   au.onplay=au.onpause=function(){$('#pp').textContent=au.paused?'▶':'⏸';render();};
