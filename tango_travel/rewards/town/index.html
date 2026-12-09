@@ -43,7 +43,7 @@ function startPanel() {
   let body;
   if (resume) body = `<p>さっき始めた回が、まだ終わっていません。<br>つづきから遊べます（回数はへりません）。</p><button class="btn" id="go">つづきから遊ぶ</button>`;
   else if (n > 0 || RW.isTester()) body = `<p>のこり <b>${RW.isTester() ? "∞" : n}回</b>。「はじめる」を押すと1回使います。</p><button class="btn" id="go">はじめる</button>`;
-  else body = `<p>のこり <b>0回</b> です。<br>単語トラベルの「コインで使えるもの」で、${RW.ITEMS[ID].cost}ポイントで5回分を買い直せます。</p>`;
+  else body = `<p>のこり <b>0回</b> です。<br>単語トラベルの「コインで使えるもの」で、${RW.ITEMS[ID].cost}コインで5回分を交換できます。</p>`;
   $("start").innerHTML = `<div class="panel"><h2>街に明かりをつける</h2>
     <p style="font-family:Avenir Next,Arial,sans-serif;font-weight:800;font-size:24px;color:#9a5b00;margin:6px 0">Light up the town.</p>
     <p class="small" style="color:#5b6576">指でなぞるか、さわったところに明かりがつくよ。点数も失敗もありません。</p>${body}
@@ -117,7 +117,7 @@ function finish() {
   setTimeout(() => {
     const n = RW.plays(ID);
     cap(`<span class="en">The town is bright!</span><span class="ja">あなたが明るくした街です。</span>
-      <span class="btns">${n > 0 || RW.isTester() ? `<button class="btn" id="again">もう一度（のこり${RW.isTester() ? "∞" : n}回）</button>` : `<span class="small">のこり0回。単語トラベルの「コインで使えるもの」で買い直せます。</span>`}<a class="btn sub" href="../../index.html" style="text-decoration:none">もどる</a></span>`);
+      <span class="btns">${n > 0 || RW.isTester() ? `<button class="btn" id="again">もう一度（のこり${RW.isTester() ? "∞" : n}回）</button>` : `<span class="small">のこり0回。単語トラベルの「コインで使えるもの」で、コインと交換して回数を追加できます。</span>`}<a class="btn sub" href="../../index.html" style="text-decoration:none">もどる</a></span>`);
     if ($("again")) $("again").onclick = () => { cap(""); startPanel(); };
   }, RM ? 1600 : 3200);
 }
