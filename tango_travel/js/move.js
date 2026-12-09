@@ -260,7 +260,7 @@ const Move = (() => {
     const s = TT.get(), reg = s && s.entryYear;
     show(`<div class="bar"><button class="back" id="mb">← もどる</button><div class="t">📦 引っ越し</div></div>
       <div class="card"><div class="hint" style="font-size:16px;line-height:1.8">ほかの端末（iPad・スマホ）に、単語トラベルの記録をまとめて移します。<br>
-      覚えた単語・旅・ポイント・冬休みミッション・買ったものも一緒に移ります。ネットは使いません。</div>
+      覚えた単語・旅・ポイント・冬休みミッション・コインで交換したものも一緒に移ります。ネットは使いません。</div>
       ${reg ? `<button class="btn gold" id="send">この端末から送る（QRを出す）</button>` : ""}
       <button class="btn ${reg ? "gray" : "gold"}" id="recv">この端末で受けとる（QRを写す）</button>
       <div class="hint" style="margin-top:10px">・送ったあとも、この端末の記録は残ります（スマホの記録が消えたときの控えになります）。<br>・両方の端末に記録があるときは、2台分を合わせます（覚えた単語は良いほう、練習の記録とポイントは合計）。何回行き来しても、同じ記録を2回数えません。<br>・2台ともでもらった同じボーナスは、1回分だけ引きます。</div>
