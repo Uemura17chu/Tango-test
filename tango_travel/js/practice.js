@@ -277,7 +277,38 @@ const Practice = (() => {
       const bn = isSandbox() ? 0 : TT.typeResult(w, ok); if (bn) note("前にまちがえた単語、今日は書けたね！ ＋" + bn + "ポイント"); };
     $("ok").onclick = go; $("in").onkeydown = e => { if (e.key === "Enter") go(); };
   }
+  // 特別練習のときだけ、タイルのかわりにキーボードでも答えられる（えらんだ方式は次の問題にも引きつぐ）。
+  // 同じ問題・同じ正答判定（isRight）・同じ記録（"W"）。方式を切りかえても次の問題には進まない。正解の自動補完やヒントはなし。
+  let kbMode = false;
   function tilesQ(w, head, done) {
+    if (!(live && live.sb)) return tilesBody(w, head, done);
+    const sw = on => `<div class="row" style="justify-content:center;gap:8px;margin:2px 0 10px"><button class="btn small ${on ? "gray" : ""}" style="width:auto;padding:9px 16px" id="mTile">🔤 タイルで答える</button><button class="btn small ${on ? "" : "gray"}" style="width:auto;padding:9px 16px" id="mKey">⌨️ キーボードで答える</button></div>`;
+    let fin = false; const doneOnce = ok => { if (fin) return; fin = true; done(ok); };
+    const draw = () => {
+      const qh = $("quit") && $("quit").onclick;   // 切りかえで画面をかき直しても「× やめる」が効くように引きつぐ
+      if (kbMode) keyBody(w, head + sw(true), doneOnce); else tilesBody(w, head + sw(false), doneOnce);
+      if (qh && $("quit")) $("quit").onclick = qh;
+      const mt = $("mTile"), mk = $("mKey");
+      if (mt) mt.onclick = () => { if (fin || !kbMode) return; kbMode = false; draw(); };
+      if (mk) mk.onclick = () => { if (fin || kbMode) return; kbMode = true; draw(); };
+    };
+    draw();
+  }
+  function keyBody(w, head, done) {
+    show(head + `<div class="qbox"><div class="qjp">${esc(w.ja)}</div><button class="iconbtn" id="sp">🔈</button>
+      <label for="in" style="display:block;margin-top:12px;font-size:15px;font-weight:800">英語の答え</label>
+      <input class="tinput" id="in" type="text" inputmode="text" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="margin-top:4px">
+      <div class="hint" style="margin-top:6px">日本語キーボードが出たら、🌐（地球儀マーク）で英語に切りかえてね。</div>
+      <div class="row" style="justify-content:center;margin-top:10px"><button class="btn small" style="width:auto;padding:11px 26px" id="ok">こたえる</button></div>
+      <div class="feedback" id="fb"></div></div>`);
+    $("sp").onclick = () => say(w.en);
+    let lock = false;
+    const go = () => { const v = $("in").value; if (lock || !v.trim()) return; lock = true; $("in").disabled = true;
+      const ok = isRight(w, v); say(w.en); judge(w, ok, "W", done, $("fb")); };
+    $("ok").onclick = go; $("in").onkeydown = e => { if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); go(); } };
+    try { $("in").focus(); } catch (e) {}
+  }
+  function tilesBody(w, head, done) {
     const chars = [...w.en]; const fixed = c => /[^A-Za-z]/.test(c);
     const letters = shuffle(chars.map((c, k) => ({c, k})).filter(x => !fixed(x.c)));
     let typed = [];
