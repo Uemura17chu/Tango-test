@@ -274,9 +274,9 @@ const isIPhone = () => /iPhone/.test(navigator.userAgent);
 const needIcon = () => isIPad() && !isIcon();
 const phoneHint = () => isIPhone() && !isIcon() ? `<div class="card hint" style="max-width:520px;margin:10px auto;text-align:left">📌 記録を消さないために、Safariの共有ボタン → 「ホーム画面に追加」から開くと安心です。</div>` : "";
 // iPadのSafari（Teamsから開いたときも）では練習に進めない（iPhoneは止めない）。先生の確認用番号の端末だけは進める
-// 2026年12月10日（木）午前3時（日本時間）から、iPadのSafariでは練習に進めない。それまでは「まもなく」のお知らせだけ出す
-const ICON_GATE_AT = Date.UTC(2026, 11, 9, 18, 0, 0);   // = 日本時間 12/10 03:00
-const ICON_GATE_LABEL = "12月10日（木）";
+// 2026年12月15日（火）午前3時（日本時間）から、iPadのSafariでは練習に進めない。それまでは「まもなく」のお知らせだけ出す
+const ICON_GATE_AT = Date.UTC(2026, 11, 14, 18, 0, 0);   // = 日本時間 12/15 03:00
+const ICON_GATE_LABEL = "12月15日（火）";
 const gateOn = () => Date.now() >= ICON_GATE_AT;
 const iconGate = () => needIcon() && gateOn() && !(TT.isTester && TT.isTester());
 // 全部「覚えた」になっているのに、まだコンプリートのボーナスをもらっていないProgram
