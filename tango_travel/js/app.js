@@ -7,6 +7,23 @@ const app = $("app");
 const show = h => { app.innerHTML = h; window.scrollTo(0, 0); };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
+/* ---------- 旅の後半：次の都市までに必要な正解数（2026-12 変更） ----------
+   130都市目までは今までどおり40問。131都市目から1都市ごとに2問ずつ増やす（131=42, 132=44 …）。上限は100問（160都市目で100、それ以降も100）。
+   core.js・config.js は変えず、ここで TT.step（旅を進める処理）だけを同じ計算に差し替える。「あと○問」の表示も同じ stepsTo() を使う。
+   到着ずみの都市・スタンプ・ポイント・途中の歩数は減らさない（必要数は40以上にしかならないので、今の途中歩数で勝手に進んだり戻ったりしない）。
+   ゴール（217）のあとの歩数の上限は、今までどおり STEPS_PER_CITY（40）のまま。 */
+function stepsTo(no) { const base = TT.C.STEPS_PER_CITY || 40; return no <= 130 ? base : Math.min(100, base + 2 * (no - 130)); }
+TT.step = function (n) {
+  const s = TT.get(); const arrived = [];
+  s.step += n;
+  while (s.city < 217 && s.step >= stepsTo(s.city + 1)) {
+    s.step -= stepsTo(s.city + 1); s.city++; s.stamps.push({no: s.city, d: TT.today()}); arrived.push(s.city);
+    TT.addPoints(10, s.city + "都市目に到着");
+  }
+  if (s.city >= 217) s.step = Math.min(s.step, TT.C.STEPS_PER_CITY || 40);
+  TT.save(); return arrived;
+};
+
 /* ---------- データ ---------- */
 const DB = {words: [], route: [], ready: false};
 function parseCSV(t) {
@@ -478,7 +495,7 @@ function showHome(first) {
   if (iconGate()) return showTitle();
   SND.play("title");
   const s = TT.get(); const c = DB.route[s.city - 1]; const nx = DB.route[s.city];
-  const per = TT.C.STEPS_PER_CITY || 40;
+  const per = stepsTo(s.city + 1);   // 次の都市までに必要な正解数（旅を進める TT.step と同じ計算）
   const rk = TT.checkRank(); const r = rk.rank;
   // この開き方で記録が残せるか、先に確かめる
   let canSave = false;
@@ -507,6 +524,7 @@ function showHome(first) {
     <button class="btn green" id="prac">📚 練習する<small style="display:block;font-size:13px;font-weight:700;opacity:.9">Program・カテゴリ・単語ゲーム</small></button>
     ${basicTop ? `<button class="btn gold" id="basic">🎒 小学校で出会った単語で遊ぼう</button>` : ""}
     ${ms.map((m, i) => `<button class="btn gold" data-m="${i}">${esc(m.icon || "⭐")} ${esc(m.title)}</button>`).join("")}
+    ${coinTipHTML(s.points)}
     ${teacherMsg()}
     </div></div>
     <div class="grid">
@@ -527,6 +545,7 @@ function showHome(first) {
   if ($("mvq")) $("mvq").onclick = () => Move.menu();
   $("rec").onclick = () => Practice.testFocus() ? Practice.startTest() : Practice.startRecommend();
   $("prac").onclick = () => Practice.menu();
+  coinTipBind();
   $("coin").onclick = () => Play.menu();
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
   $("book").onclick = showBook; $("rep").onclick = showReport;
@@ -539,6 +558,29 @@ function showHome(first) {
   else if (rk.change === "down") { const n = TT.nextRankInfo(); if (n) setTimeout(() => pop("あと" + n.need + "日旅すると" + n.rank.name.replace("カード", "") + "に戻れます", "#7a4b00"), 400); }
   retroGrant();
   showBonus();
+}
+/* ---------- コインが2,000をこえたときの交換案内（2026-12） ----------
+   いま使えるコイン（s.points）が2,001以上のとき、ホームに閉じられる小さなカードを出す。累計ポイントは使わない。
+   閉じたことは学習記録とは別に、この端末の localStorage（tt_coinTip）だけにおぼえる。成績QR・引っ越しQRには入らない。
+   ホームを開いたとき残高が2,000以下なら、閉じた印を消す（もう一度2,000をこえたら、また出る）。
+   ボタンは既存の本・音楽の一覧を開くだけ。押してもコインは減らない。 */
+const COIN_TIP_KEY = "tt_coinTip";
+function coinTipHTML(pts) {
+  let closed = false;
+  try { if (pts <= 2000) localStorage.removeItem(COIN_TIP_KEY); else closed = localStorage.getItem(COIN_TIP_KEY) === "closed"; } catch (e) {}
+  if (pts <= 2000 || closed) return "";
+  return `<div class="card" id="coinTip" style="position:relative;margin:10px 0;padding:12px 14px;border:3px solid #f0a919;background:#fffaf0">
+    <button id="coinTipX" aria-label="閉じる" style="position:absolute;top:6px;right:8px;border:0;background:none;font-size:22px;font-weight:900;color:#8a6d2b;cursor:pointer">×</button>
+    <div style="font-size:18px;font-weight:900;line-height:1.6;padding-right:26px">🪙 コインがたまってきたね。気になる本や音楽と交換してみませんか？</div>
+    <div class="hint" style="margin-top:4px;line-height:1.7">コインの多さは成績には関係ありません。成績につながるのは、何に取り組み、どんなふうに練習を続けて、何ができるようになったかという学習の記録です。</div>
+    <div class="row" style="justify-content:center;gap:8px;margin-top:8px"><button class="btn small gold" style="width:auto;padding:10px 18px" id="coinTipBook">📖 本を見に行く</button><button class="btn small" style="width:auto;padding:10px 18px" id="coinTipMusic">🎵 音楽を見に行く</button></div>
+    <div class="hint" style="margin-top:6px;font-size:13px">見に行くだけではコインは減りません。交換しなくても、今までどおり練習できます。</div></div>`;
+}
+function coinTipBind() {
+  if (!$("coinTip")) return;
+  $("coinTipX").onclick = () => { try { localStorage.setItem(COIN_TIP_KEY, "closed"); } catch (e) {} $("coinTip").remove(); };
+  $("coinTipBook").onclick = () => Play.menu("book");
+  $("coinTipMusic").onclick = () => Play.menu("music");
 }
 function numLabel() { const n = TT.curNum(); const r = TT.checkNumber(n); return r.ok ? r.label : ""; }
 
