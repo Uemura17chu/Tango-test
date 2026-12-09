@@ -65,16 +65,16 @@ const Play = (() => {
       const left = RWok(x) && RW.ITEMS[x.rw].kind === "plays" ? (TT.isTester() ? 99 : RW.plays(x.rw)) : -1;
       const tag = x.soon ? "" : x.free ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">無料</span>` : left > 0 ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${TT.isTester() ? "遊べる" : "のこり" + left + "回"}</span>` : left === 0 ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">5回</small></span>` : own ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${x.type === "music" ? "聞ける" : x.kind === "楽器" ? "使える" : "読める"}</span>`
         : x.ticket ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">5回</small></span>` : coin(price(x));
-      const sub = x.soon ? "準備中" : x.freeTxt ? x.freeTxt : x.hiTxt ? x.hiTxt : left >= 0 ? (left > 0 ? "" : "1回買うと5回遊べる") : x.type === "game" ? (x.ticket ? "1回の交換で5回" : "1回ごと") : own ? "" : "1回買えば何回でも";
+      const sub = x.soon ? "準備中" : x.freeTxt ? x.freeTxt : x.hiTxt ? x.hiTxt : left >= 0 ? (left > 0 ? "" : "1回の交換で5回遊べる") : x.type === "game" ? (x.ticket ? "1回の交換で5回" : "1回ごと") : own ? "" : "1回交換すれば何回でも";
       return `<button class="pcard${x.soon ? " soon" : ""}" data-c="${x.k}" style="background-image:url(${esc(x.img)})${x.bg ? ";" + esc(x.bg) : ""}">${tag}
         ${isNew ? `<span class="newtag">NEW</span>` : ""}
         <span class="pt">${x.kind ? `<small style="font-weight:800">${esc(x.kind)}</small>` : ""}<b>${esc(x.title)}</b><small>${esc(x.desc || "")}</small>${sub ? `<i>${esc(sub)}</i>` : ""}</span></button>`;
     };
-    const hint = {all: "新しいものほど左上に並びます。", game: "ゲームは1回ごとにコインを使います。", music: "音楽は1回買えば、何回でも聞けます。", book: "本・漫画・絵本は1回買えば、何回でも読めます。"}[tab];
+    const hint = {all: "新しいものほど左上に並びます。", game: "ゲームは1回ごとにコインを使います。", music: "音楽は1回交換すれば、何回でも聞けます。", book: "本・漫画・絵本は1回交換すれば、何回でも読めます。"}[tab];
     show(`${TT.isTester() ? `<div class="msg" style="background:#e6f7ee;color:#1d6b40;font-weight:800;margin-bottom:6px">先生の確認用の番号（${esc(String(TT.C.TEST_NUM))}）です。コインを使わずに、全部ためせます。</div>` : ""}<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">コインで使えるもの</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span>${sndBtn()}</div>
       <div class="tabs">${TABS.map(([id, name]) => `<button class="tab${tab === id ? " on" : ""}" data-tab="${id}" aria-pressed="${tab === id}">${name}</button>`).join("")}</div>
       <div class="hint">${hint}</div>
-      ${tab === "music" && items().some(x => x.type === "music" && x.src && owns(s, x)) ? `<button class="btn green" id="player" style="margin:8px 0 0">🎧 買った曲を聞く</button>` : ""}
+      ${tab === "music" && items().some(x => x.type === "music" && x.src && owns(s, x)) ? `<button class="btn green" id="player" style="margin:8px 0 0">🎧 コインで交換した音楽を聴く</button>` : ""}
       <div class="playgrid">${list.map(card).join("")}</div>
       <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　作品の著作権と利用について</a></div>`);
     document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => menu(b.dataset.tab));
@@ -114,7 +114,7 @@ const Play = (() => {
     };
     if (owns(s, x)) return open();
     const what = x.type === "music" ? "音楽" : x.kind || "本";
-    ask(`${price(x)}コインを使って<br>${what}「${esc(x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, "").replace(/^(漫画|絵本)/, ""))}」を${x.type === "music" ? "買います" : "開きます"}か？<div class="hint" style="margin-top:6px">1回買えば、何回でも${x.type === "music" ? "聞けます" : "読めます"}。</div>`, () => {
+    ask(`${price(x)}コインを使って<br>${what}「${esc(x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, "").replace(/^(漫画|絵本)/, ""))}」を交換しますか？<div class="hint" style="margin-top:6px">1回交換すれば、何回でも${x.type === "music" ? "聞けます" : "読めます"}。</div>`, () => {
       const st = TT.get();
       if (owns(st, x)) return open();
       if (!TT.spend(price(x), (x.type === "music" ? "音楽：" : what + "：") + x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))) return short();
@@ -131,8 +131,8 @@ const Play = (() => {
     if (it.kind === "own" && RW.owns(x.rw)) return go();
     if (it.kind === "plays" && (RW.plays(x.rw) > 0 || TT.isTester())) return go();
     const text = it.kind === "plays"
-      ? `${it.cost}コインで<br>「${esc(name)}」を<b>${it.n}回</b>遊べます。買いますか？<div class="hint" style="margin-top:6px">回数は、ゲームを始めたときに1回ずつへります。</div>`
-      : `${it.cost}コインを使って<br>「${esc(name)}」を開きますか？<div class="hint" style="margin-top:6px">1回買えば、何回でも${x.kind === "特別な体験" ? "入れます" : x.kind === "楽器" ? "使えます" : "読めます"}。</div>`;
+      ? `${it.cost}コインで<br>「${esc(name)}」を<b>${it.n}回</b>遊べます。コインで交換しますか？<div class="hint" style="margin-top:6px">回数は、ゲームを始めたときに1回ずつへります。</div>`
+      : `${it.cost}コインを使って<br>「${esc(name)}」を交換しますか？<div class="hint" style="margin-top:6px">1回交換すれば、何回でも${x.kind === "特別な体験" ? "入れます" : x.kind === "楽器" ? "使えます" : "読めます"}。</div>`;
     ask(text, () => {
       if (rwBusy) return; rwBusy = true;
       const r = RW.buy(x.rw); rwBusy = false;
@@ -140,7 +140,7 @@ const Play = (() => {
       go();
     });
   }
-  /* ---------- 音楽プレーヤー（買った曲だけ） ---------- */
+  /* ---------- 音楽プレーヤー（交換した曲だけ） ---------- */
   function stopMusic() { if (mus) { mus.pause(); mus = null; } musId = null; }
   function player(first) {
     stop(); SND.stop(); stopMusic();
