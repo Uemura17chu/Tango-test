@@ -52,13 +52,13 @@ window.TT_CATALOG = [
   {id: "cities", type: "game", builtin: true, added: "2026-11-01"},
   {id: "s_rest", type: "game", soon: true, title: "🍽️ レストラン", desc: "準備中", img: "img/game/game_hanabi_bg2.webp", added: "2000-01-01"},
   {id: "theater", type: "game", free: true, kind: "映画館", freeTxt: "入場無料・映画1本200コイン", title: "🎬 シアター17", desc: "英語のショート映画3本（字幕つき）", img: "rewards/theater/img/stars-02.webp", href: "rewards/theater/index.html", added: "2026-12-05"},
-  {id: "music", type: "music", free: true, kind: "音楽", freeTxt: "入場無料・全20曲", title: "🎧 ミュージックルーム", desc: "新作17曲と既存3曲。購入後は何度でも聞ける", img: "rewards/music/art/song01.webp", href: "rewards/music/index.html", added: "2026-12-07"},
+  {id: "music", type: "music", free: true, kind: "音楽", freeTxt: "入場無料・全20曲", title: "🎧 ミュージックルーム", desc: "新作17曲と既存3曲。交換後は何度でも聞ける", img: "rewards/music/art/song01.webp", href: "rewards/music/index.html", added: "2026-12-07"},
   {id: "russian", type: "game", free: true, kind: "ことば", freeTxt: "無料・何度でも", title: "🪆 はじめてのロシア語", desc: "マトリョーシカといっしょに、かずとあいさつ", img: "rewards/russian/img/entrance.webp", href: "rewards/russian/index.html", added: "2026-12-05"},
   {id: "dino", type: "game", free: true, freeTxt: "卵は無料・おせわ1回10コイン", title: "🥚 ひとりぼっちの卵", desc: "卵を育てて、仲間の島へ帰そう。恐竜図鑑つき", img: "rewards/dino/img/forest.webp", href: "rewards/dino/index.html", added: "2026-12-05"},
   {id: "rw_gakki", rw: "gakki", type: "game", kind: "楽器", title: "🎵 にじいろ木琴", desc: "タップでドレミ。木琴・ピアノ・ふえ・ベル", img: "rewards/gakki/img/thumb.webp", href: "rewards/gakki/index.html", added: "2026-12-05"},
   {id: "rw_yorimichi", rw: "yorimichi", type: "game", title: "🧳 より道の旅", desc: "英語の看板をたよりに、地図にない町へ", img: "rewards/yorimichi/img/map-0.webp", href: "rewards/yorimichi/index.html", added: "2026-12-05"},
 
-  // ---- 音楽（1回買えば、何回でも聞ける） ----
+  // ---- 音楽（1回交換すれば、何回でも聞ける） ----
   {id: "m_humming", type: "music", title: "🎵 Humming Calluses", desc: "約1分10秒", src: "rewards/music/audio/humming-calluses.mp3", img: "rewards/music/art/humming.webp", added: "2026-12-04"},
   {id: "m_semi", type: "music", title: "🎵 半導体", desc: "約1分10秒", src: "games/solar/audio/semiconductor.mp3", img: "rewards/music/art/semiconductor.webp", added: "2026-12-04"},
   {id: "m_cobalt", type: "music", title: "🎵 Cobalt Thunder", desc: "約2分", src: "rewards/music/audio/cobalt-thunder.mp3", img: "rewards/music/art/cobalt.webp", added: "2026-12-04"}
