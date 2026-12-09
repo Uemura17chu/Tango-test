@@ -495,7 +495,7 @@ function showHome(first) {
       <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
-    ${needIcon() ? iconNoteHTML(false) : phoneHint()}
+    ${Date.now() >= Date.UTC(2026, 11, 13, 21, 0, 0) ? (needIcon() ? iconNoteHTML(false) : phoneHint()) : ""}
     ${lc === "final" ? `<div class="msg warn">🎓 3年間の旅もあと少し。「先生に報告」から最後の報告をしよう。</div>` : ""}
     <div class="homegrid"><div class="homeL">
     ${sceneHTML(s.city, first ? "jump" : "wave")}
