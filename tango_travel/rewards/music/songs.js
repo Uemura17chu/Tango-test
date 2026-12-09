@@ -1,5 +1,14 @@
 window.SONGS = [
   {
+    "id": "song20",
+    "title": "きっと負けない",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "kitto-makenai.mp3",
+    "img": "kitto-makenai.webp",
+    "added": "2026-12-10"
+  },
+  {
     "id": "song19",
     "title": "ほどける夜",
     "artist": "単語トラベル",
