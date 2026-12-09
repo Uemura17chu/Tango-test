@@ -157,9 +157,9 @@ const Practice = (() => {
     if ($("list")) $("list").onclick = () => wordList(set, kind);
     document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
       const id = b.dataset.m; const mo = MODES.find(m => m.id === id);
-      if (mo) { const pool = mo.spell ? sp : ws; const pick = pickWords(pool, SESSION); return run(set, pick.map(w => ({w, m: id})), mo.name); }
+      if (mo) { const pool = mo.spell ? sp : ws; const pick = pickWords(pool, SESSION); return run(set, pick.map(w => ({w, m: id})), mo.name, {back: () => modes(set, kind), backTo: setName(set) + "の練習を選ぶ"}); }
       const g = GAMES.find(x => x.id === id);
-      live = null; Games.start(id, g.spell ? sp : ws, set, () => modes(set, kind));
+      live = null; coinMode = id; Games.start(id, g.spell ? sp : ws, set, () => modes(set, kind));
     });
   }
   function pickWords(pool, n) {
@@ -172,6 +172,21 @@ const Practice = (() => {
       <div class="list">${ws.map(w => `<div class="it"><button class="iconbtn" style="width:36px;height:36px;font-size:16px" data-say="${esc(w.en)}">🔈</button><b style="flex:1">${esc(w.en)}</b><span style="flex:1.3">${esc(w.ja)}</span>${TT.mastered(w) ? "⭐" : ""}</div>`).join("")}</div>`);
     $("bk").onclick = () => modes(set, kind);
     document.querySelectorAll("[data-say]").forEach(b => b.onclick = () => say(b.dataset.say));
+  }
+
+  /* ---------- 1問正解でもらえるコイン（2026-12-09 上村先生が決めた配分） ----------
+     練習・ゲームの種類ごとに決める。端数は今までどおり TT.earn がためておき、1になったら1枚ふえる。会員カードの倍率もそのままかかる。
+     都市に着いた＋10、全問正解＋5、特別練習の完走＋5 など、ほかのコインは変えない。旅の歩数・学習記録・「覚えた」も変えない。 */
+  const COIN = {
+    listen: .1, listenType: 1, speak: .1, tiles: .2, type: 1.5, read: .1,
+    memory: .1, mole: .3, jigsaw: .1, hanabi: 3, meteor: 2, race: 2, rocket: 3, spell: .2
+  };
+  const COIN_TEST = 1;    // 単語テスト特別練習（タイルでもキーボードでも同じ。完走の＋5は result() で別につく）
+  let coinMode = "";      // いま答えている練習・ゲームの種類（run と modes で決める）
+  function coinFor(kind) {
+    if (live && live.sb) return COIN_TEST;
+    if (coinMode && COIN[coinMode] != null) return COIN[coinMode];
+    return kind === "G" ? .5 : 1;   // どれにも当てはまらないときは今までの数
   }
 
   /* ---------- 答えの記録（ゲームからも呼ぶ） ---------- */
@@ -190,7 +205,7 @@ const Practice = (() => {
       const ws = progWords(w.grade, w.prog);
       if (ws.length && ws.every(x => TT.mastered(x))) TT.programDone(w.grade + "-" + w.prog, "Program " + w.prog);
     }
-    if (ok) { TT.earn(kind === "G" ? .5 : 1, kind === "G" ? "ゲームで正解" : "練習で正解"); sessionSteps++; }
+    if (ok) { TT.earn(coinFor(kind), kind === "G" ? "ゲームで正解" : "練習で正解"); sessionSteps++; }
   }
   function finishSession(back, extraHTML) {
     if (live) live.ended = true;
@@ -217,6 +232,7 @@ const Practice = (() => {
       const it = items[i]; me.mute = !!it.re;   // 解き直しの問題だけ記録しない
       const head = `<div class="bar"><button class="back" id="quit">× やめる</button><div class="t">${esc(title)}</div><span class="chip">${i + 1} / ${items.length}</span></div>
         <div class="prog" style="margin-bottom:12px"><i style="width:${i / items.length * 100}%"></i></div>`;
+      coinMode = it.m;
       Q[it.m](it.w, head, ok => { if (me.ended || live !== me) return; if (ok !== null) { if (ok) { okn++; if (!it.re) fok++; } else if (opt.retry && !it.re) items.push({w: it.w, m: it.m, re: 1}); } i++; timer = setTimeout(() => { if (!me.ended && live === me) next(); }, ok === null ? 0 : (ok ? 650 : 1500)); });
       $("quit").onclick = () => result(true);
     };
@@ -231,11 +247,12 @@ const Practice = (() => {
       show(`<div class="card center">${pimg ? `<img src="img/ui/${pimg}.webp" style="width:200px">` : `<img src="img/ui/ui_${okn >= items.length * .8 ? "trophy" : "star"}.webp" style="width:120px">`}
         <div class="h1">${quit ? "おつかれさま" : "練習おわり！"}</div><div class="big">${okn} / ${items.length}</div>
         ${opt.predict && !quit ? predictBox(fok, n0) : ""}${fin ? `<div style="font-size:21px;font-weight:900;color:#c48a00;margin:6px 0">最後までがんばったね！ ＋5ポイント</div>` : ""}<div class="hint">${me.sb ? "1回目で正解した数だけ旅が進みます（解き直しは数えません）。" : "正解した数だけ旅が進みます。"}</div>
-        <button class="btn gold" id="again">もう一度</button><button class="btn" id="home">トップへ</button></div>`);
+        <button class="btn gold" id="again">もう一度</button><button class="btn" id="home">← 1つ前にもどる<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${esc(opt.backTo || "ホーム画面へ")}</small></button></div>`);
       if (okn === items.length && items.length >= 5) { TT.addPoints(5, "全問正解ボーナス"); pop("全問正解 +5", "#f0a919"); }
       SND.ok(); showBonus();
-      $("again").onclick = () => finishSession(() => opt.again ? opt.again() : title === "おすすめ練習" ? startRecommend() : run(set, items.map(x => x).sort(() => Math.random() - .5), title));
-      $("home").onclick = () => finishSession(() => showHome());
+      $("again").onclick = () => finishSession(() => opt.again ? opt.again() : title === "おすすめ練習" ? startRecommend() : run(set, items.map(x => x).sort(() => Math.random() - .5), title, opt));
+      // 結果画面のボタンは「1つ前にもどる」：練習を選んだ画面（Program・カテゴリ・基本の単語の練習メニュー）へ。ホームから始めた練習（おすすめ・単語テスト）はホームへ。
+      $("home").onclick = () => finishSession(() => opt.back ? opt.back() : showHome());
     };
     next();
   }
