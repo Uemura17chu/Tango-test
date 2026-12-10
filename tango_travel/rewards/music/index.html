@@ -31,18 +31,51 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
 .empty{grid-column:1/-1;text-align:center;padding:24px 12px;line-height:1.7;color:var(--sub)}body.playing .list{padding-bottom:112px}#bar{padding-bottom:max(14px,env(safe-area-inset-bottom))}
 @media(max-width:620px){.list{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding-inline:11px}.list.owned{grid-template-columns:1fr}}
 .song-versions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px 7px 8px}.song-versions .action,.owned .song-versions .action{margin:0;min-height:42px;padding:6px 4px;font-size:.78rem;white-space:nowrap}.locked-versions{grid-template-columns:1fr;text-align:center}.locked-versions span{color:var(--sub);font-size:.75rem}.owned .song-versions{flex:0 0 auto;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;padding:0}.owned .song-versions .action{min-height:38px;padding:6px}
+.lyrics-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;width:100%}.song-versions .lyrics-toggle{grid-column:1/-1;border:1px solid #ffffff50;background:#303653;color:var(--ink)}.owned .song-versions:not(.locked-versions){width:min(164px,45%)}.owned .lyrics-actions{width:100%}
+#lyricsPanel{position:fixed;z-index:7;inset:auto 12px 16px;margin:0 auto;width:auto;max-width:600px;max-height:min(72vh,560px);max-height:min(72dvh,560px);overflow:auto;overscroll-behavior:contain;background:#171a30;color:var(--ink);border:1px solid #ffffff59;border-radius:16px;box-shadow:0 12px 48px #000a}
+body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));max-height:min(69dvh,560px)}#lyricsPanel h2{font-size:1rem;margin:0;line-height:1.35}.lyrics-head{position:sticky;top:0;background:#20243c;border-bottom:1px solid #ffffff26;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}.lyrics-head button{min-height:42px;border:1px solid #ffffff50;border-radius:10px;background:#303653;color:var(--ink);font-weight:700;padding:6px 9px}.lyrics-controls{display:flex;flex-wrap:wrap;gap:5px;width:100%}.lyrics-controls button[aria-pressed=true]{background:var(--ok);color:#06281a}
+#lyricsText{padding:14px 15px 20px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:1rem;line-height:1.85;margin:0}
 </style></head><body>
 <header><a id="back" href="../../index.html">← もどる</a><h1>🎵 音楽</h1><span id="wallet"></span></header>
 <p class="intro">コインで音楽を交換すると、何度でも聞けます。新作21曲は100コイン、これまでの3曲は50コインです。</p>
 <nav class="switch" aria-label="音楽の表示"><button type="button" id="seeAll" aria-pressed="true">すべての曲</button><button type="button" id="seeOwned" aria-pressed="false">コインで交換した音楽を聴く</button></nav>
 <main class="list" id="list" aria-label="曲一覧"></main>
 <div id="bar"><div class="row"><button id="pp" aria-label="再生・一時停止">⏸</button><div class="nm" id="nm"></div></div><input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"></div>
+<section id="lyricsPanel" hidden role="region" aria-labelledby="lyricsTitle"><div class="lyrics-head"><h2 id="lyricsTitle">きっと負けないの歌詞</h2><button type="button" id="lyricsClose">閉じる</button><div class="lyrics-controls" aria-label="曲のバージョン"><button type="button" id="lyricsStandard" aria-pressed="false">▶ 標準語版</button><button type="button" id="lyricsKansai" aria-pressed="false">▶ 関西弁版</button></div></div><p id="lyricsText"></p></section>
 <p id="notice" role="status" aria-live="polite"></p>
 <footer><a href="../../index.html">← 単語トラベルへもどる</a>　<a href="../../about.html">© 豊中市立第十七中学校 英語科</a></footer>
 <script src="../../js/config.js?v=2.29"></script><script src="../../js/core.js?v=2.29"></script><script src="../rw.js?v=2.49-oneteam"></script><script src="songs.js?v=8-oneteam"></script>
 <script>
 (function(){
   var $=function(s){return document.querySelector(s)}, list=$('#list'), au=new Audio(), cur=-1, curVersion='standard';
+  var panel=$('#lyricsPanel'), lyricsIndex=-1, lyricsVersion='standard';
+  var kittoLyrics={standard:"放課後のチャイム　窓が鳴る\n消しかけの夢を　黒板に書く\n「無理かもな」って　笑った僕に\n「まだわからないじゃん」って　君が言う\n\nそのひとことで　ビビビときた\n僕も誰かに　返したくなった\nひとりぶんの声が　教室を跳ねて\nほら　となりの席で　歌になった\n\nきっと負けない　負けないって決めたから\nこの夢を　僕はきっと叶えるよ\n君の声が　僕の胸まで届くたび\n僕の夢が　僕らの夢になっていく\nせーの、で笑おう　今日の僕らで\n卒業の日まで　心はひとつ\n\nうまくいかずに　黙った日には\n何にも聞かずに　君が座った\n机を寄せた　それだけなのに\n明日もここへ　来たいと思った\n\n僕が生まれてきた　その理由は\nこの夢の先で　見つかる気がする\n君にも君の　行きたい場所がある\nその名前を呼んで　今度は僕が歌う\n\nきっと負けない　負けないって決めたから\nこの夢を　僕はきっと叶えるよ\n僕の声が　君の胸まで届いたら\n君の夢も　僕らの夢になっていく\nせーの、で歌おう　今日の僕らで\n卒業の日まで　心はひとつ\n\n席替えのあとも　変わらなかった\n目が合うだけで　吹き出すところ\nこの教室が　大好きなんだ\nまだ「さよなら」は　言わなくていい\n\nきっと負けない　負けないって決めたから\nこの夢を　僕はきっと叶えるよ\nビビビと響く　君と僕の声を\n窓の向こうの　明日まで飛ばそう\nせーの、で歌おう　今日の僕らで\n卒業の日まで　心はひとつ\n\nきっと負けない\nせーの、で　もう一回！",kansai:"放課後のチャイム 窓が鳴る\n消しかけの夢を 黒板に書く\n「無理かもな」って 笑った僕に\n「まだわからへんやん」って 君が言う\n\nそのひとことで ビビビときた\n僕も誰かに 返したくなった\nひとりぶんの声が 教室を跳ねて\nほら となりの席で 歌になった\n\nきっと負けない 負けないって決めたから\nこの夢を 僕はきっと叶えるよ\n君の声が 僕の胸まで届くたび\n僕の夢が 僕らの夢になっていく\nせーの、で笑おう 今日の僕らで\n卒業の日まで 心はひとつ\n\nうまくいかずに 黙った日には\n何にも聞かずに 君が座った\n机を寄せた それだけなのに\n明日もここへ 来たいと思った\n\n僕が生まれてきた その理由は\nこの夢の先で 見つかる気がする\n君にも君の 行きたい場所がある\nその名前を呼んで 今度は僕が歌う\n\nきっと負けない 負けないって決めたから\nこの夢を 僕はきっと叶えるよ\n僕の声が 君の胸まで届いたら\n君の夢も 僕らの夢になっていく\nせーの、で歌おう 今日の僕らで\n卒業の日まで 心はひとつ\n\n席替えのあとも 変わらなかった\n目が合うだけで 吹き出すところ\nこの教室が 大好きなんだ\nまだ「さよなら」は 言わなくていい\n\nきっと負けない 負けないって決めたから\nこの夢を 僕はきっと叶えるよ\nビビビと響く 君と僕の声を\n窓の向こうの 明日まで飛ばそう\nせーの、で歌おう 今日の僕らで\n卒業の日まで 心はひとつ\n\nきっと負けない\nせーの、で もう一回！"};
+  function syncLyrics(version){
+    var changed=lyricsVersion!==version||!$('#lyricsText').textContent;
+    lyricsVersion=version;
+    if(changed){
+      $('#lyricsTitle').textContent='きっと負けないの歌詞（'+(version==='kansai'?'関西弁版':'標準語版')+'）';
+      $('#lyricsText').textContent=kittoLyrics[version]; panel.scrollTop=0;
+    }
+    $('#lyricsStandard').setAttribute('aria-pressed',String(version==='standard'));
+    $('#lyricsKansai').setAttribute('aria-pressed',String(version==='kansai'));
+  }
+  function openLyrics(i){
+    if(!hasVersions(SONGS[i])||!owns(SONGS[i]))return;
+    lyricsIndex=i;panel.hidden=false;
+    syncLyrics(cur===i?curVersion:'standard');
+    panel.scrollTop=0;
+    $('#lyricsClose').focus({preventScroll:true});
+  }
+  function closeLyrics(restore){
+    var i=lyricsIndex;panel.hidden=true;lyricsIndex=-1;
+    var trigger=restore&&list.querySelector('[data-lyrics="'+i+'"]');
+    if(trigger)trigger.focus({preventScroll:true});
+  }
+  $('#lyricsClose').onclick=function(){closeLyrics(true);};
+  $('#lyricsStandard').onclick=function(){play(lyricsIndex,'standard');};
+  $('#lyricsKansai').onclick=function(){play(lyricsIndex,'kansai');};
+  panel.addEventListener('keydown',function(e){if(e.key==='Escape')closeLyrics(true);});
   var params=new URLSearchParams(location.search), targetSong=params.get('song');
   var targetIndex=targetSong?SONGS.findIndex(function(s){return s.id===targetSong&&!!s.title;}):-1;
   var ownedMode=targetIndex<0&&params.get('view')==='owned';
@@ -69,13 +102,14 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
       var ready=!!s.title, own=ready&&owns(s);
       if(ownedMode&&!own)return '';
       var btn=!ready?'<button class="action soon" disabled>準備中</button>':own?'<button class="action play" data-play="'+i+'">'+(cur===i&&!au.paused?'⏸ とめる':'▶ きく')+'</button>':'<button class="action buy" data-buy="'+i+'">'+price(s)+'コイン</button>';
-      if(hasVersions(s)){btn=own?'<div class="song-versions" aria-label="曲のバージョン">'+variantButton(i,'standard','標準語版')+variantButton(i,'kansai','関西弁版')+'</div>':'<div class="song-versions locked-versions"><span>標準語版・関西弁版が聴けます</span>'+btn+'</div>';}
+      if(hasVersions(s)){btn=own?'<div class="song-versions" aria-label="曲のバージョン">'+ '<div class="lyrics-actions">'+variantButton(i,'standard','標準語版')+variantButton(i,'kansai','関西弁版')+'<button type="button" class="action lyrics-toggle" aria-controls="lyricsPanel" data-lyrics="'+i+'">歌詞を見る</button></div></div>':'<div class="song-versions locked-versions"><span>標準語版・関西弁版が聴けます</span>'+btn+'</div>';}
       return '<div class="song'+(own?'':' locked')+(cur===i?' now':'')+(targetIndex===i?' arrival':'')+'"><button type="button" class="no" aria-label="曲のイラスト：'+esc(s.title)+'" data-art="'+i+'" style="background-image:url(\''+esc(s.img)+'\')"><b>'+(i+1)+'</b></button><div class="meta"><div class="t">'+(ready?esc(s.title):'？？？')+'</div>'+(ready&&s.artist?'<div class="a">'+esc(s.artist)+'</div>':'')+(ready&&s.credit?'<div class="c">音源：'+esc(s.credit)+'</div>':'')+'</div>'+btn+'</div>';
     }).join('') || '<p class="empty">交換した音楽はまだありません。<br>「すべての曲」から選べます。</p>';
   }
   function play(i,version){
     var s=SONGS[i]; if(!s||!s.title||!owns(s))return;
     version=hasVersions(s)&&version==='kansai'?'kansai':'standard';
+    if(!panel.hidden){if(lyricsIndex===i)syncLyrics(version);else closeLyrics(false);}
     if(cur===i&&curVersion===version){ if(au.paused)au.play().catch(function(){}); else au.pause(); return; }
     cur=i; curVersion=version; au.src=version==='kansai'?'kitto-makenai-kansai.mp3':s.file; au.play().catch(function(){notice('音が出ないときは、もう一度押してね。');});
     $('#nm').textContent=s.title+(hasVersions(s)?(version==='kansai'?'（関西弁版）':'（標準語版）'):'')+(s.artist?'　/ '+s.artist:''); $('#bar').style.display='block'; document.body.classList.add('playing'); render();
@@ -93,7 +127,7 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
     return {ok:true};
   }
   function confirmBuy(s){ var b=list.querySelector('[data-buy="'+SONGS.indexOf(s)+'"]'); if(b&&!b.dataset.sure){b.dataset.sure='1';b.textContent='コインで交換する？';setTimeout(function(){if(b.isConnected){delete b.dataset.sure;b.textContent=price(s)+'コイン';}},3000);return false;} return true; }
-  list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.play)play(+b.dataset.play,b.dataset.version);else if(b.dataset.buy)buy(+b.dataset.buy);else if(b.dataset.art){var i=+b.dataset.art;if(owns(SONGS[i]))play(i);else buy(i);}});
+  list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.lyrics!==undefined)openLyrics(+b.dataset.lyrics);else if(b.dataset.play)play(+b.dataset.play,b.dataset.version);else if(b.dataset.buy)buy(+b.dataset.buy);else if(b.dataset.art){var i=+b.dataset.art;if(owns(SONGS[i]))play(i);else buy(i);}});
   $('#pp').onclick=function(){if(cur<0)return;if(au.paused)au.play().catch(function(){});else au.pause();};
   au.onplay=au.onpause=function(){$('#pp').textContent=au.paused?'▶':'⏸';render();};
   au.ontimeupdate=function(){if(au.duration)$('#seek').value=Math.round(au.currentTime/au.duration*1000);};
