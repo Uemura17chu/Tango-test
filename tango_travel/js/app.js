@@ -391,6 +391,9 @@ function showIconGuide(back) {
   $("igb").onclick = () => back ? back() : (reg && !iconGate() ? showHome() : showTitle());
   if ($("mvsend")) $("mvsend").onclick = () => Move.send();
 }
+/* タイトル画面のお知らせ（12/10 夜の不具合について）。until を過ぎると自動で消える。 */
+const TITLE_NOTICE = {until: Date.UTC(2026, 11, 14, 15, 0, 0),   // 2026年12月15日（火）0:00（日本時間）まで出す
+  text: "12月10日21:33から30分ほど、最初の画面から前に進めなくなるエラーがありました。現在は復旧しました。何か他に問題があるときは、エラーの報告をしてください。"};
 function showTitle(msg) {
   const gate = iconGate();
   const isIOS = /iPad|iPhone/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
@@ -400,6 +403,7 @@ function showTitle(msg) {
     <div class="logo"><div class="en">TANGO <span>TRAVEL</span></div><div class="ja">単語トラベル</div>
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
+    ${Date.now() < TITLE_NOTICE.until ? `<div style="margin-top:16px;max-width:560px;width:92%;padding:10px 14px;border-radius:12px;background:#fff;border:3px solid #e07b00;color:#333;font-size:15px;font-weight:700;line-height:1.6;text-align:left">⚠️ ${esc(TITLE_NOTICE.text)}</div>` : ""}
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
