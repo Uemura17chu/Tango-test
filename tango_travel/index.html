@@ -48,8 +48,10 @@
   tick();
   const refresh = () => syncTitleBgm();
   document.addEventListener("click", event => {
-    const button = event.target.closest?.(".title .sndbtn");
-    if (!button || !syncTitleBgm()) return;
+    const button = event.target.closest?.(".sndbtn");
+    const bar = button?.parentElement;
+    const titleOrHome = button?.closest(".title") || (bar?.matches(".bar") && bar.querySelector("#coin.coinbtn"));
+    if (!titleOrHome || !syncTitleBgm()) return;
     event.preventDefault();
     event.stopImmediatePropagation();
     if (!document.getElementById("title-bgm-hours-note")) {
@@ -59,22 +61,3 @@
       note.style.cssText = "position:fixed;top:64px;left:50%;transform:translateX(-50%);z-index:1000;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;margin:0;padding:10px 14px;background:#17213b;color:#fff;border-radius:10px;box-shadow:0 2px 10px #0004;font:600 14px/1.5 system-ui,sans-serif;text-align:center;pointer-events:none";
       button.parentElement.appendChild(note);
       note.textContent = "授業時間帯は流せません";
-    }
-  }, true);
-  bgm.addEventListener("play", refresh);
-  document.addEventListener("visibilitychange", refresh);
-  window.addEventListener("pageshow", refresh);
-  window.addEventListener("focus", refresh);
-})();
-</script>
-<script src="js/pako.min.js?v=2.1.0"></script>
-<script src="js/move.js?v=2.47-koukan"></script>
-<script src="js/phonics.js?v=2.22"></script>
-<script src="js/practice.js?v=2.47-back1-coin"></script>
-<script src="js/games.js?v=2.22"></script>
-<script src="js/catalog.js?v=2.47-koukan"></script>
-<script src="rewards/music/songs.js?v=7-kitto"></script>
-<script src="js/play.js?v=2.47-koukan"></script>
-<script src="js/manga.js?v=2.23"></script>
-</body>
-</html>
