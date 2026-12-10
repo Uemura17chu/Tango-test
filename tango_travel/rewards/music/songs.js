@@ -1,5 +1,14 @@
 window.SONGS = [
   {
+    "id": "song21",
+    "title": "ONE TEAM! コートのビート",
+    "artist": "単語トラベル",
+    "credit": "オリジナル・バスケットボールビート",
+    "file": "one-team-basketball.mp3",
+    "img": "one-team-basketball.webp",
+    "added": "2026-12-10"
+  },
+  {
     "id": "song20",
     "title": "きっと負けない",
     "artist": "単語トラベル",
