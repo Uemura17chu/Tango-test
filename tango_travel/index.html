@@ -25,6 +25,48 @@
 <script>document.write('<script src="missions/missions.js?t=' + Date.now() + '"><\/script>');</script>
 <script>document.write('<script src="js/message.js?t=' + Date.now() + '"><\/script>');</script>
 <script src="js/app.js?v=2.46-route-coin"></script>
+<script id="title-bgm-school-hours">
+(() => {
+  if (typeof SND === "undefined" || !SND.title) return;
+  const bgm = SND.title;
+  const tokyo = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Tokyo", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  });
+  function syncTitleBgm(now = new Date()) {
+    const parts = Object.fromEntries(tokyo.formatToParts(now).map(part => [part.type, part.value]));
+    const minute = Number(parts.hour) * 60 + Number(parts.minute);
+    const silent = /^(Mon|Tue|Wed|Thu|Fri)$/.test(parts.weekday) && minute >= 510 && minute < 920;
+    bgm.muted = silent;
+    if (!silent) document.getElementById("title-bgm-hours-note")?.remove();
+    return silent;
+  }
+  function tick() {
+    const now = new Date();
+    syncTitleBgm(now);
+    setTimeout(tick, 60000 - now.getTime() % 60000);
+  }
+  tick();
+  const refresh = () => syncTitleBgm();
+  document.addEventListener("click", event => {
+    const button = event.target.closest?.(".title .sndbtn");
+    if (!button || !syncTitleBgm()) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    if (!document.getElementById("title-bgm-hours-note")) {
+      const note = document.createElement("p");
+      note.id = "title-bgm-hours-note";
+      note.setAttribute("role", "status");
+      note.style.cssText = "position:fixed;top:64px;left:50%;transform:translateX(-50%);z-index:1000;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;margin:0;padding:10px 14px;background:#17213b;color:#fff;border-radius:10px;box-shadow:0 2px 10px #0004;font:600 14px/1.5 system-ui,sans-serif;text-align:center;pointer-events:none";
+      button.parentElement.appendChild(note);
+      note.textContent = "授業時間帯は流せません";
+    }
+  }, true);
+  bgm.addEventListener("play", refresh);
+  document.addEventListener("visibilitychange", refresh);
+  window.addEventListener("pageshow", refresh);
+  window.addEventListener("focus", refresh);
+})();
+</script>
 <script src="js/pako.min.js?v=2.1.0"></script>
 <script src="js/move.js?v=2.47-koukan"></script>
 <script src="js/phonics.js?v=2.22"></script>
