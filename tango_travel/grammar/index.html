@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>文法トラベル</title>
+<meta name="theme-color" content="#7fd0f2">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="topbar">
+  
+  <a class="brand" href="#/" aria-label="タイトルへ">
+    <img src="assets/icons/icon.svg" alt="" width="40" height="40">
+    <span class="brand-title"><span>文法トラベル</span></span>
+  </a>
+  <div class="top-right">
+    <a class="to-tango" href="../index.html">🌏 単語トラベルへ</a>
+    <span id="bgmSlot"></span>
+    <div class="points" id="points" aria-live="polite"></div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="foot">
+  <p>級は学習の目安です。公式の対応表や認定ではありません。</p>
+  <p id="pointNote"></p>
+  <div class="demo" id="demoBar" hidden>
+    <span>確認用：</span>
+    <button type="button" data-demo="80">8割合格の表示</button>
+    <button type="button" data-demo="100">完全制覇の表示</button>
+    <button type="button" data-demo="reset">もとにもどす</button>
+  </div>
+</footer>
+
+<script src="../js/config.js?v=2.50"></script>
+<script src="../js/core.js?v=2.50"></script>
+<script src="assets/units.js"></script>
+<script src="assets/audio-map.js?v=20261211"></script>
+<script src="assets/runtime.js?v=20261211b"></script>
+<script src="assets/app.js?v=20261211c"></script>
+</body>
+</html>
