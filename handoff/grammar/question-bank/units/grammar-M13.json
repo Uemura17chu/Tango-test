@@ -1,0 +1,4027 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-001",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "English (　) in many countries.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is spoken"
+   },
+   {
+    "id": "b",
+    "text": "speaks"
+   },
+   {
+    "id": "c",
+    "text": "spoken"
+   },
+   {
+    "id": "d",
+    "text": "is speaking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "English is spoken in many countries.",
+  "explanationJa": "English は話される側なので is spoken。",
+  "translationJa": "英語は多くの国で話されています。",
+  "clueJa": "主語 English（話される側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② 主語 English（話される側）を見ましょう。③ 正しくは is spoken。English is spoken in many countries.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② 主語 English（話される側）を見ましょう。③ 正しくは is spoken。English is spoken in many countries.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② 主語 English（話される側）を見ましょう。③ 正しくは is spoken。English is spoken in many countries."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-002",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This room (　) every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is cleaned"
+   },
+   {
+    "id": "b",
+    "text": "cleans"
+   },
+   {
+    "id": "c",
+    "text": "cleaned"
+   },
+   {
+    "id": "d",
+    "text": "is cleaning"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This room is cleaned every day.",
+  "explanationJa": "is cleaned。",
+  "translationJa": "この部屋は毎日そうじされます。",
+  "clueJa": "主語 This room（そうじされる側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② 主語 This room（そうじされる側）を見ましょう。③ 正しくは is cleaned。This room is cleaned every day.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② 主語 This room（そうじされる側）を見ましょう。③ 正しくは is cleaned。This room is cleaned every day.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② 主語 This room（そうじされる側）を見ましょう。③ 正しくは is cleaned。This room is cleaned every day."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-003",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "These cars (　) in Japan.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are made"
+   },
+   {
+    "id": "b",
+    "text": "is made"
+   },
+   {
+    "id": "c",
+    "text": "made"
+   },
+   {
+    "id": "d",
+    "text": "are making"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These cars are made in Japan.",
+  "explanationJa": "are made。",
+  "translationJa": "これらの車は日本で作られています。",
+  "clueJa": "主語 These cars（複数・作られる側）",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。cars は複数です。 ② 主語 These cars（複数・作られる側）を見ましょう。③ 正しくは are made。These cars are made in Japan.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② 主語 These cars（複数・作られる側）を見ましょう。③ 正しくは are made。These cars are made in Japan.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② 主語 These cars（複数・作られる側）を見ましょう。③ 正しくは are made。These cars are made in Japan."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-004",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This song is (　) by many young people.",
+  "options": [
+   {
+    "id": "a",
+    "text": "loved"
+   },
+   {
+    "id": "b",
+    "text": "love"
+   },
+   {
+    "id": "c",
+    "text": "loves"
+   },
+   {
+    "id": "d",
+    "text": "loving"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This song is loved by many young people.",
+  "explanationJa": "is＋過去分詞 loved。",
+  "translationJa": "この歌は多くの若者に愛されています。",
+  "clueJa": "is と by many young people",
+  "feedbackByOptionId": {
+   "b": "① love は原形です。is のあとは過去分詞。 ② is と by many young peopleを見ましょう。③ 正しくは loved。This song is loved by many young people.",
+   "c": "① loves は現在形です。 ② is と by many young peopleを見ましょう。③ 正しくは loved。This song is loved by many young people.",
+   "d": "① loving は -ing 形です。 ② is と by many young peopleを見ましょう。③ 正しくは loved。This song is loved by many young people."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-005",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Rice is (　) in this area.",
+  "options": [
+   {
+    "id": "a",
+    "text": "grown"
+   },
+   {
+    "id": "b",
+    "text": "grow"
+   },
+   {
+    "id": "c",
+    "text": "grew"
+   },
+   {
+    "id": "d",
+    "text": "growed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Rice is grown in this area.",
+  "explanationJa": "grow の過去分詞は grown。",
+  "translationJa": "この地域では米が育てられています。",
+  "clueJa": "is と grow",
+  "feedbackByOptionId": {
+   "b": "① grow は原形です。 ② is と growを見ましょう。③ 正しくは grown。Rice is grown in this area.",
+   "c": "① grew は過去形です。過去分詞は grown。 ② is と growを見ましょう。③ 正しくは grown。Rice is grown in this area.",
+   "d": "① growed という形はありません。過去分詞は grown。 ② is と growを見ましょう。③ 正しくは grown。Rice is grown in this area."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-006",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Many stars can (　) from here.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be seen"
+   },
+   {
+    "id": "b",
+    "text": "see"
+   },
+   {
+    "id": "c",
+    "text": "seen"
+   },
+   {
+    "id": "d",
+    "text": "be saw"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many stars can be seen from here.",
+  "explanationJa": "助動詞のあとの受け身は be＋過去分詞。",
+  "translationJa": "ここからたくさんの星が見られます。",
+  "clueJa": "can と stars（見られる側）",
+  "feedbackByOptionId": {
+   "b": "① can see だと「星が見る」になります。 ② can と stars（見られる側）を見ましょう。③ 正しくは be seen。Many stars can be seen from here.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② can と stars（見られる側）を見ましょう。③ 正しくは be seen。Many stars can be seen from here.",
+   "d": "① saw は過去形です。過去分詞は seen。 ② can と stars（見られる側）を見ましょう。③ 正しくは be seen。Many stars can be seen from here."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-007",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The windows (　) by the students.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are washed"
+   },
+   {
+    "id": "b",
+    "text": "washes"
+   },
+   {
+    "id": "c",
+    "text": "is washed"
+   },
+   {
+    "id": "d",
+    "text": "washing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The windows are washed by the students.",
+  "explanationJa": "are washed。",
+  "translationJa": "窓は生徒たちによって洗われます。",
+  "clueJa": "The windows（複数）と by the students",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② The windows（複数）と by the studentsを見ましょう。③ 正しくは are washed。The windows are washed by the students.",
+   "c": "① is は単数のときです。windows は複数です。 ② The windows（複数）と by the studentsを見ましょう。③ 正しくは are washed。The windows are washed by the students.",
+   "d": "① washing だけでは文の動詞になりません。 ② The windows（複数）と by the studentsを見ましょう。③ 正しくは are washed。The windows are washed by the students."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-008",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Japanese (　) in this class.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is taught"
+   },
+   {
+    "id": "b",
+    "text": "teaches"
+   },
+   {
+    "id": "c",
+    "text": "taught"
+   },
+   {
+    "id": "d",
+    "text": "is teached"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Japanese is taught in this class.",
+  "explanationJa": "teach の過去分詞は taught。is taught。",
+  "translationJa": "このクラスでは日本語が教えられています。",
+  "clueJa": "主語 Japanese（教えられる側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② 主語 Japanese（教えられる側）を見ましょう。③ 正しくは is taught。Japanese is taught in this class.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② 主語 Japanese（教えられる側）を見ましょう。③ 正しくは is taught。Japanese is taught in this class.",
+   "d": "① teached という形はありません。過去分詞は taught。 ② 主語 Japanese（教えられる側）を見ましょう。③ 正しくは is taught。Japanese is taught in this class."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-009",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This bridge is (　) the Rainbow Bridge.",
+  "options": [
+   {
+    "id": "a",
+    "text": "called"
+   },
+   {
+    "id": "b",
+    "text": "call"
+   },
+   {
+    "id": "c",
+    "text": "calls"
+   },
+   {
+    "id": "d",
+    "text": "calling"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This bridge is called the Rainbow Bridge.",
+  "explanationJa": "be called ～で「～と呼ばれる」。",
+  "translationJa": "この橋はレインボーブリッジと呼ばれています。",
+  "clueJa": "is と the Rainbow Bridge（名前）",
+  "feedbackByOptionId": {
+   "b": "① call は原形です。 ② is と the Rainbow Bridge（名前）を見ましょう。③ 正しくは called。This bridge is called the Rainbow Bridge.",
+   "c": "① calls は現在形です。 ② is と the Rainbow Bridge（名前）を見ましょう。③ 正しくは called。This bridge is called the Rainbow Bridge.",
+   "d": "① calling は -ing 形です。 ② is と the Rainbow Bridge（名前）を見ましょう。③ 正しくは called。This bridge is called the Rainbow Bridge."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-010",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Our school lunch (　) by the staff here.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is cooked"
+   },
+   {
+    "id": "b",
+    "text": "cooks"
+   },
+   {
+    "id": "c",
+    "text": "cooked"
+   },
+   {
+    "id": "d",
+    "text": "is cook"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Our school lunch is cooked by the staff here.",
+  "explanationJa": "is cooked。",
+  "translationJa": "私たちの給食はここで職員の方が作っています。",
+  "clueJa": "lunch（作られる側）と by",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② lunch（作られる側）と byを見ましょう。③ 正しくは is cooked。Our school lunch is cooked by the staff here.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② lunch（作られる側）と byを見ましょう。③ 正しくは is cooked。Our school lunch is cooked by the staff here.",
+   "d": "① is のあとは過去分詞 cooked です。 ② lunch（作られる側）と byを見ましょう。③ 正しくは is cooked。Our school lunch is cooked by the staff here."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-011",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Plastic bottles (　) into new products.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are recycled"
+   },
+   {
+    "id": "b",
+    "text": "recycle"
+   },
+   {
+    "id": "c",
+    "text": "recycled"
+   },
+   {
+    "id": "d",
+    "text": "are recycling"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Plastic bottles are recycled into new products.",
+  "explanationJa": "are recycled。",
+  "translationJa": "ペットボトルはリサイクルされて新しい製品になります。",
+  "clueJa": "bottles（リサイクルされる側）",
+  "feedbackByOptionId": {
+   "b": "① recycle だと「ペットボトルがリサイクルする」になります。 ② bottles（リサイクルされる側）を見ましょう。③ 正しくは are recycled。Plastic bottles are recycled into new products.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② bottles（リサイクルされる側）を見ましょう。③ 正しくは are recycled。Plastic bottles are recycled into new products.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② bottles（リサイクルされる側）を見ましょう。③ 正しくは are recycled。Plastic bottles are recycled into new products."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-012",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The festival (　) every August.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is held"
+   },
+   {
+    "id": "b",
+    "text": "holds"
+   },
+   {
+    "id": "c",
+    "text": "held"
+   },
+   {
+    "id": "d",
+    "text": "is holding"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The festival is held every August.",
+  "explanationJa": "hold の過去分詞 held。is held。",
+  "translationJa": "そのお祭りは毎年8月に開かれます。",
+  "clueJa": "festival（開かれる側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② festival（開かれる側）を見ましょう。③ 正しくは is held。The festival is held every August.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② festival（開かれる側）を見ましょう。③ 正しくは is held。The festival is held every August.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② festival（開かれる側）を見ましょう。③ 正しくは is held。The festival is held every August."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-013",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "French and English (　) in Canada.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are spoken"
+   },
+   {
+    "id": "b",
+    "text": "is spoken"
+   },
+   {
+    "id": "c",
+    "text": "speak"
+   },
+   {
+    "id": "d",
+    "text": "spoke"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "French and English are spoken in Canada.",
+  "explanationJa": "複数なので are spoken。",
+  "translationJa": "カナダではフランス語と英語が話されています。",
+  "clueJa": "French and English（2つ）",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。主語は2つの言語です。 ② French and English（2つ）を見ましょう。③ 正しくは are spoken。French and English are spoken in Canada.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② French and English（2つ）を見ましょう。③ 正しくは are spoken。French and English are spoken in Canada.",
+   "d": "① spoke は過去形です。 ② French and English（2つ）を見ましょう。③ 正しくは are spoken。French and English are spoken in Canada."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-014",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This book (　) by Natsume Soseki.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was written"
+   },
+   {
+    "id": "b",
+    "text": "wrote"
+   },
+   {
+    "id": "c",
+    "text": "written"
+   },
+   {
+    "id": "d",
+    "text": "was writed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This book was written by Natsume Soseki.",
+  "explanationJa": "was written。",
+  "translationJa": "この本は夏目漱石によって書かれました。",
+  "clueJa": "book（書かれる側）と by",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② book（書かれる側）と byを見ましょう。③ 正しくは was written。This book was written by Natsume Soseki.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② book（書かれる側）と byを見ましょう。③ 正しくは was written。This book was written by Natsume Soseki.",
+   "d": "① writed という形はありません。過去分詞は written。 ② book（書かれる側）と byを見ましょう。③ 正しくは was written。This book was written by Natsume Soseki."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-015",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The window (　) by the wind.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was broken"
+   },
+   {
+    "id": "b",
+    "text": "breaks"
+   },
+   {
+    "id": "c",
+    "text": "broken"
+   },
+   {
+    "id": "d",
+    "text": "was broke"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The window was broken by the wind.",
+  "explanationJa": "break の過去分詞 broken。was broken。",
+  "translationJa": "窓は風でこわされました。",
+  "clueJa": "window（こわされる側）と by",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② window（こわされる側）と byを見ましょう。③ 正しくは was broken。The window was broken by the wind.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② window（こわされる側）と byを見ましょう。③ 正しくは was broken。The window was broken by the wind.",
+   "d": "① broke は過去形です。過去分詞は broken。 ② window（こわされる側）と byを見ましょう。③ 正しくは was broken。The window was broken by the wind."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-016",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "These pictures (　) in Kyoto last year.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were taken"
+   },
+   {
+    "id": "b",
+    "text": "was taken"
+   },
+   {
+    "id": "c",
+    "text": "took"
+   },
+   {
+    "id": "d",
+    "text": "taken"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These pictures were taken in Kyoto last year.",
+  "explanationJa": "were taken。",
+  "translationJa": "これらの写真は去年京都でとられました。",
+  "clueJa": "pictures（複数）と last year",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。pictures は複数です。 ② pictures（複数）と last yearを見ましょう。③ 正しくは were taken。These pictures were taken in Kyoto last year.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② pictures（複数）と last yearを見ましょう。③ 正しくは were taken。These pictures were taken in Kyoto last year.",
+   "d": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② pictures（複数）と last yearを見ましょう。③ 正しくは were taken。These pictures were taken in Kyoto last year."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-017",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The temple was (　) 800 years ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "built"
+   },
+   {
+    "id": "b",
+    "text": "build"
+   },
+   {
+    "id": "c",
+    "text": "builded"
+   },
+   {
+    "id": "d",
+    "text": "building"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The temple was built 800 years ago.",
+  "explanationJa": "build の過去分詞 built。",
+  "translationJa": "そのお寺は800年前に建てられました。",
+  "clueJa": "was と 800 years ago",
+  "feedbackByOptionId": {
+   "b": "① build は原形です。 ② was と 800 years agoを見ましょう。③ 正しくは built。The temple was built 800 years ago.",
+   "c": "① builded という形はありません。過去分詞は built。 ② was と 800 years agoを見ましょう。③ 正しくは built。The temple was built 800 years ago.",
+   "d": "① building は -ing 形です。 ② was と 800 years agoを見ましょう。③ 正しくは built。The temple was built 800 years ago."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-018",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) to the party by Ken.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was invited"
+   },
+   {
+    "id": "b",
+    "text": "invited"
+   },
+   {
+    "id": "c",
+    "text": "am invite"
+   },
+   {
+    "id": "d",
+    "text": "was inviting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was invited to the party by Ken.",
+  "explanationJa": "was invited。",
+  "translationJa": "私はケンにパーティーにまねかれました。",
+  "clueJa": "I（まねかれる側）と by Ken",
+  "feedbackByOptionId": {
+   "b": "① invited だけだと「私がまねいた」になります。 ② I（まねかれる側）と by Kenを見ましょう。③ 正しくは was invited。I was invited to the party by Ken.",
+   "c": "① am invite という形はありません。 ② I（まねかれる側）と by Kenを見ましょう。③ 正しくは was invited。I was invited to the party by Ken.",
+   "d": "① was inviting は進行形で「まねいていた」です。 ② I（まねかれる側）と by Kenを見ましょう。③ 正しくは was invited。I was invited to the party by Ken."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-019",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The letter (　) to the wrong address.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was sent"
+   },
+   {
+    "id": "b",
+    "text": "sent"
+   },
+   {
+    "id": "c",
+    "text": "was send"
+   },
+   {
+    "id": "d",
+    "text": "send"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The letter was sent to the wrong address.",
+  "explanationJa": "send の過去分詞 sent。was sent。",
+  "translationJa": "その手紙はまちがった住所に送られました。",
+  "clueJa": "letter（送られる側）",
+  "feedbackByOptionId": {
+   "b": "① sent だけだと「手紙が送った」になります。 ② letter（送られる側）を見ましょう。③ 正しくは was sent。The letter was sent to the wrong address.",
+   "c": "① send は原形です。was のあとは過去分詞。 ② letter（送られる側）を見ましょう。③ 正しくは was sent。The letter was sent to the wrong address.",
+   "d": "① send は原形で、主語 letter にも合いません。 ② letter（送られる側）を見ましょう。③ 正しくは was sent。The letter was sent to the wrong address."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-020",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The game (　) because of the rain.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was canceled"
+   },
+   {
+    "id": "b",
+    "text": "canceled"
+   },
+   {
+    "id": "c",
+    "text": "was cancel"
+   },
+   {
+    "id": "d",
+    "text": "canceling"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The game was canceled because of the rain.",
+  "explanationJa": "was canceled。",
+  "translationJa": "試合は雨のため中止されました。",
+  "clueJa": "game（中止される側）",
+  "feedbackByOptionId": {
+   "b": "① canceled だけだと「試合が中止した」になります。 ② game（中止される側）を見ましょう。③ 正しくは was canceled。The game was canceled because of the rain.",
+   "c": "① was のあとは過去分詞 canceled。 ② game（中止される側）を見ましょう。③ 正しくは was canceled。The game was canceled because of the rain.",
+   "d": "① canceling だけでは文の動詞になりません。 ② game（中止される側）を見ましょう。③ 正しくは was canceled。The game was canceled because of the rain."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-021",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Many houses (　) by the earthquake.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were destroyed"
+   },
+   {
+    "id": "b",
+    "text": "was destroyed"
+   },
+   {
+    "id": "c",
+    "text": "destroyed"
+   },
+   {
+    "id": "d",
+    "text": "destroying"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many houses were destroyed by the earthquake.",
+  "explanationJa": "were destroyed。",
+  "translationJa": "多くの家が地震でこわされました。",
+  "clueJa": "houses（複数）と by the earthquake",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。 ② houses（複数）と by the earthquakeを見ましょう。③ 正しくは were destroyed。Many houses were destroyed by the earthquake.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② houses（複数）と by the earthquakeを見ましょう。③ 正しくは were destroyed。Many houses were destroyed by the earthquake.",
+   "d": "① destroying だけでは文の動詞になりません。 ② houses（複数）と by the earthquakeを見ましょう。③ 正しくは were destroyed。Many houses were destroyed by the earthquake."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-022",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The Olympic Games (　) in Tokyo in 2021.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were held"
+   },
+   {
+    "id": "b",
+    "text": "held"
+   },
+   {
+    "id": "c",
+    "text": "was holding"
+   },
+   {
+    "id": "d",
+    "text": "holded"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The Olympic Games were held in Tokyo in 2021.",
+  "explanationJa": "were held。",
+  "translationJa": "オリンピックは2021年に東京で開かれました。",
+  "clueJa": "the Olympic Games（複数）と in 2021",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② the Olympic Games（複数）と in 2021を見ましょう。③ 正しくは were held。The Olympic Games were held in Tokyo in 2021.",
+   "c": "① was holding は進行形です。 ② the Olympic Games（複数）と in 2021を見ましょう。③ 正しくは were held。The Olympic Games were held in Tokyo in 2021.",
+   "d": "① holded という形はありません。過去分詞は held。 ② the Olympic Games（複数）と in 2021を見ましょう。③ 正しくは were held。The Olympic Games were held in Tokyo in 2021."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-023",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The thief (　) by the police yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was caught"
+   },
+   {
+    "id": "b",
+    "text": "caught"
+   },
+   {
+    "id": "c",
+    "text": "was catched"
+   },
+   {
+    "id": "d",
+    "text": "catches"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The thief was caught by the police yesterday.",
+  "explanationJa": "catch の過去分詞 caught。was caught。",
+  "translationJa": "どろぼうは昨日警察につかまえられました。",
+  "clueJa": "thief（つかまえられる側）と by the police",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② thief（つかまえられる側）と by the policeを見ましょう。③ 正しくは was caught。The thief was caught by the police yesterday.",
+   "c": "① catched という形はありません。過去分詞は caught。 ② thief（つかまえられる側）と by the policeを見ましょう。③ 正しくは was caught。The thief was caught by the police yesterday.",
+   "d": "① catches は現在形です。 ② thief（つかまえられる側）と by the policeを見ましょう。③ 正しくは was caught。The thief was caught by the police yesterday."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-024",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の過去 was／were＋過去分詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My bike (　) last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was stolen"
+   },
+   {
+    "id": "b",
+    "text": "stole"
+   },
+   {
+    "id": "c",
+    "text": "was stealed"
+   },
+   {
+    "id": "d",
+    "text": "stolen"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My bike was stolen last night.",
+  "explanationJa": "steal の過去分詞 stolen。was stolen。",
+  "translationJa": "昨夜、私の自転車がぬすまれました。",
+  "clueJa": "bike（ぬすまれる側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② bike（ぬすまれる側）を見ましょう。③ 正しくは was stolen。My bike was stolen last night.",
+   "c": "① stealed という形はありません。過去分詞は stolen。 ② bike（ぬすまれる側）を見ましょう。③ 正しくは was stolen。My bike was stolen last night.",
+   "d": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② bike（ぬすまれる側）を見ましょう。③ 正しくは was stolen。My bike was stolen last night."
+  },
+  "retryHintJa": "過去に「～された」は was／were＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-025",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の否定文・疑問文",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This room (　) used on Sundays.",
+  "options": [
+   {
+    "id": "a",
+    "text": "isn't"
+   },
+   {
+    "id": "b",
+    "text": "doesn't"
+   },
+   {
+    "id": "c",
+    "text": "not"
+   },
+   {
+    "id": "d",
+    "text": "don't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This room isn't used on Sundays.",
+  "explanationJa": "受け身の否定は isn't＋過去分詞。",
+  "translationJa": "この部屋は日曜日は使われません。",
+  "clueJa": "used（過去分詞）と room",
+  "feedbackByOptionId": {
+   "b": "① doesn't のあとに過去分詞 used は続けられません。 ② used（過去分詞）と roomを見ましょう。③ 正しくは isn't。This room isn't used on Sundays.",
+   "c": "① not だけでは be動詞がありません。 ② used（過去分詞）と roomを見ましょう。③ 正しくは isn't。This room isn't used on Sundays.",
+   "d": "① don't は一般動詞の否定です。 ② used（過去分詞）と roomを見ましょう。③ 正しくは isn't。This room isn't used on Sundays."
+  },
+  "retryHintJa": "否定は be動詞＋not＋過去分詞、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-026",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の否定文・疑問文",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) this cake made by your mother?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Was"
+   },
+   {
+    "id": "b",
+    "text": "Did"
+   },
+   {
+    "id": "c",
+    "text": "Does"
+   },
+   {
+    "id": "d",
+    "text": "Were"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Was this cake made by your mother?",
+  "explanationJa": "受け身の疑問は Was＋主語＋過去分詞。",
+  "translationJa": "このケーキはお母さんが作ったのですか。",
+  "clueJa": "made と cake（単数・作られる側）",
+  "feedbackByOptionId": {
+   "b": "① Did のあとに過去分詞 made は続けられません。 ② made と cake（単数・作られる側）を見ましょう。③ 正しくは Was。Was this cake made by your mother?",
+   "c": "① Does のあとに過去分詞は続けられません。 ② made と cake（単数・作られる側）を見ましょう。③ 正しくは Was。Was this cake made by your mother?",
+   "d": "① Were は複数や you のときです。 ② made と cake（単数・作られる側）を見ましょう。③ 正しくは Was。Was this cake made by your mother?"
+  },
+  "retryHintJa": "否定は be動詞＋not＋過去分詞、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-027",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の否定文・疑問文",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Is English taught at your school? — Yes, it (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "does"
+   },
+   {
+    "id": "c",
+    "text": "was"
+   },
+   {
+    "id": "d",
+    "text": "taught"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is English taught at your school? — Yes, it is.",
+  "explanationJa": "Is ～? には is で答える。",
+  "translationJa": "あなたの学校では英語が教えられていますか。— はい、教えられています。",
+  "clueJa": "質問の Is",
+  "feedbackByOptionId": {
+   "b": "① does は Does ～? への答え方です。 ② 質問の Isを見ましょう。③ 正しくは is。Is English taught at your school? — Yes, it is.",
+   "c": "① was は過去の答え方です。 ② 質問の Isを見ましょう。③ 正しくは is。Is English taught at your school? — Yes, it is.",
+   "d": "① Yes, it taught. とは答えません。 ② 質問の Isを見ましょう。③ 正しくは is。Is English taught at your school? — Yes, it is."
+  },
+  "retryHintJa": "否定は be動詞＋not＋過去分詞、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-028",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の否定文・疑問文",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The cookies (　) eaten by the children.",
+  "options": [
+   {
+    "id": "a",
+    "text": "weren't"
+   },
+   {
+    "id": "b",
+    "text": "didn't"
+   },
+   {
+    "id": "c",
+    "text": "wasn't"
+   },
+   {
+    "id": "d",
+    "text": "don't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The cookies weren't eaten by the children.",
+  "explanationJa": "複数の受け身の過去否定は weren't＋過去分詞。",
+  "translationJa": "そのクッキーは子どもたちに食べられませんでした。",
+  "clueJa": "eaten と cookies（複数）",
+  "feedbackByOptionId": {
+   "b": "① didn't のあとに過去分詞 eaten は続けられません。 ② eaten と cookies（複数）を見ましょう。③ 正しくは weren't。The cookies weren't eaten by the children.",
+   "c": "① wasn't は単数のときです。 ② eaten と cookies（複数）を見ましょう。③ 正しくは weren't。The cookies weren't eaten by the children.",
+   "d": "① don't は一般動詞の否定です。 ② eaten と cookies（複数）を見ましょう。③ 正しくは weren't。The cookies weren't eaten by the children."
+  },
+  "retryHintJa": "否定は be動詞＋not＋過去分詞、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-029",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の否定文・疑問文",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Where was this photo (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "taken"
+   },
+   {
+    "id": "b",
+    "text": "took"
+   },
+   {
+    "id": "c",
+    "text": "take"
+   },
+   {
+    "id": "d",
+    "text": "taking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Where was this photo taken?",
+  "explanationJa": "受け身の疑問。was＋主語＋過去分詞 taken。",
+  "translationJa": "この写真はどこでとられたのですか。",
+  "clueJa": "was this photo のあと",
+  "feedbackByOptionId": {
+   "b": "① took は過去形です。過去分詞は taken。 ② was this photo のあとを見ましょう。③ 正しくは taken。Where was this photo taken?",
+   "c": "① take は原形です。 ② was this photo のあとを見ましょう。③ 正しくは taken。Where was this photo taken?",
+   "d": "① taking は -ing 形です。 ② was this photo のあとを見ましょう。③ 正しくは taken。Where was this photo taken?"
+  },
+  "retryHintJa": "否定は be動詞＋not＋過去分詞、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-030",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の否定文・疑問文",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "When was this school (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "built"
+   },
+   {
+    "id": "b",
+    "text": "build"
+   },
+   {
+    "id": "c",
+    "text": "builded"
+   },
+   {
+    "id": "d",
+    "text": "building"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When was this school built?",
+  "explanationJa": "過去分詞 built。",
+  "translationJa": "この学校はいつ建てられたのですか。",
+  "clueJa": "was this school のあと",
+  "feedbackByOptionId": {
+   "b": "① build は原形です。 ② was this school のあとを見ましょう。③ 正しくは built。When was this school built?",
+   "c": "① builded という形はありません。過去分詞は built。 ② was this school のあとを見ましょう。③ 正しくは built。When was this school built?",
+   "d": "① building は -ing 形です。 ② was this school のあとを見ましょう。③ 正しくは built。When was this school built?"
+  },
+  "retryHintJa": "否定は be動詞＋not＋過去分詞、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-031",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の否定文・疑問文",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "What is this flower (　) in English?",
+  "options": [
+   {
+    "id": "a",
+    "text": "called"
+   },
+   {
+    "id": "b",
+    "text": "call"
+   },
+   {
+    "id": "c",
+    "text": "calls"
+   },
+   {
+    "id": "d",
+    "text": "calling"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What is this flower called in English?",
+  "explanationJa": "be called の疑問。",
+  "translationJa": "この花は英語で何と呼ばれていますか。",
+  "clueJa": "is this flower のあと",
+  "feedbackByOptionId": {
+   "b": "① call は原形です。 ② is this flower のあとを見ましょう。③ 正しくは called。What is this flower called in English?",
+   "c": "① calls は現在形です。 ② is this flower のあとを見ましょう。③ 正しくは called。What is this flower called in English?",
+   "d": "① calling は -ing 形です。 ② is this flower のあとを見ましょう。③ 正しくは called。What is this flower called in English?"
+  },
+  "retryHintJa": "否定は be動詞＋not＋過去分詞、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-032",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の否定文・疑問文",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Were you (　) by the noise last night?",
+  "options": [
+   {
+    "id": "a",
+    "text": "woken up"
+   },
+   {
+    "id": "b",
+    "text": "woke up"
+   },
+   {
+    "id": "c",
+    "text": "wake up"
+   },
+   {
+    "id": "d",
+    "text": "waking up"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Were you woken up by the noise last night?",
+  "explanationJa": "受け身なので過去分詞 woken。",
+  "translationJa": "昨夜、物音で起こされましたか。",
+  "clueJa": "Were you と by the noise",
+  "feedbackByOptionId": {
+   "b": "① woke は過去形です。過去分詞は woken。 ② Were you と by the noiseを見ましょう。③ 正しくは woken up。Were you woken up by the noise last night?",
+   "c": "① wake は原形です。 ② Were you と by the noiseを見ましょう。③ 正しくは woken up。Were you woken up by the noise last night?",
+   "d": "① waking は -ing 形です。 ② Were you と by the noiseを見ましょう。③ 正しくは woken up。Were you woken up by the noise last night?"
+  },
+  "retryHintJa": "否定は be動詞＋not＋過去分詞、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-033",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "by 以外の前置詞をとる受け身",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The mountain is covered (　) snow.",
+  "options": [
+   {
+    "id": "a",
+    "text": "with"
+   },
+   {
+    "id": "b",
+    "text": "of"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The mountain is covered with snow.",
+  "explanationJa": "be covered with ～で「～でおおわれている」。",
+  "translationJa": "山は雪でおおわれています。",
+  "clueJa": "covered",
+  "feedbackByOptionId": {
+   "b": "① covered of とは言いません。 ② coveredを見ましょう。③ 正しくは with。The mountain is covered with snow.",
+   "c": "① to snow とは言いません。 ② coveredを見ましょう。③ 正しくは with。The mountain is covered with snow.",
+   "d": "① at snow とは言いません。 ② coveredを見ましょう。③ 正しくは with。The mountain is covered with snow."
+  },
+  "retryHintJa": "be known to／be covered with／be made of など、決まった前置詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-034",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "by 以外の前置詞をとる受け身",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This singer is known (　) everyone in Japan.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to"
+   },
+   {
+    "id": "b",
+    "text": "of"
+   },
+   {
+    "id": "c",
+    "text": "with"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This singer is known to everyone in Japan.",
+  "explanationJa": "be known to ～で「～に知られている」。",
+  "translationJa": "この歌手は日本のみんなに知られています。",
+  "clueJa": "known と everyone",
+  "feedbackByOptionId": {
+   "b": "① known of とはここでは言いません。 ② known と everyoneを見ましょう。③ 正しくは to。This singer is known to everyone in Japan.",
+   "c": "① known with とは言いません。 ② known と everyoneを見ましょう。③ 正しくは to。This singer is known to everyone in Japan.",
+   "d": "① known at とは言いません。 ② known と everyoneを見ましょう。③ 正しくは to。This singer is known to everyone in Japan."
+  },
+  "retryHintJa": "be known to／be covered with／be made of など、決まった前置詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-035",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "by 以外の前置詞をとる受け身",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I was surprised (　) the news.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "with"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was surprised at the news.",
+  "explanationJa": "be surprised at ～で「～におどろく」。",
+  "translationJa": "私はその知らせにおどろきました。",
+  "clueJa": "surprised",
+  "feedbackByOptionId": {
+   "b": "① surprised with はふつう使いません。 ② surprisedを見ましょう。③ 正しくは at。I was surprised at the news.",
+   "c": "① surprised to のあとは動詞（to hear など）です。 ② surprisedを見ましょう。③ 正しくは at。I was surprised at the news.",
+   "d": "① surprised of とは言いません。 ② surprisedを見ましょう。③ 正しくは at。I was surprised at the news."
+  },
+  "retryHintJa": "be known to／be covered with／be made of など、決まった前置詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-036",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "by 以外の前置詞をとる受け身",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The box was filled (　) toys.",
+  "options": [
+   {
+    "id": "a",
+    "text": "with"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "of"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The box was filled with toys.",
+  "explanationJa": "be filled with ～で「～でいっぱい」。",
+  "translationJa": "箱はおもちゃでいっぱいでした。",
+  "clueJa": "filled",
+  "feedbackByOptionId": {
+   "b": "① filled by はふつう使いません。 ② filledを見ましょう。③ 正しくは with。The box was filled with toys.",
+   "c": "① filled of とは言いません。 ② filledを見ましょう。③ 正しくは with。The box was filled with toys.",
+   "d": "① filled to とは言いません。 ② filledを見ましょう。③ 正しくは with。The box was filled with toys."
+  },
+  "retryHintJa": "be known to／be covered with／be made of など、決まった前置詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-037",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "by 以外の前置詞をとる受け身",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This desk is made (　) wood.",
+  "options": [
+   {
+    "id": "a",
+    "text": "of"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This desk is made of wood.",
+  "explanationJa": "材料が見て分かるときは be made of。",
+  "translationJa": "この机は木でできています。",
+  "clueJa": "made と wood（見て分かる材料）",
+  "feedbackByOptionId": {
+   "b": "① made by のあとはふつう作った人です。 ② made と wood（見て分かる材料）を見ましょう。③ 正しくは of。This desk is made of wood.",
+   "c": "① made to とは言いません。 ② made と wood（見て分かる材料）を見ましょう。③ 正しくは of。This desk is made of wood.",
+   "d": "① made at とは言いません。 ② made と wood（見て分かる材料）を見ましょう。③ 正しくは of。This desk is made of wood."
+  },
+  "retryHintJa": "be known to／be covered with／be made of など、決まった前置詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-038",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "by 以外の前置詞をとる受け身",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Cheese is made (　) milk.",
+  "options": [
+   {
+    "id": "a",
+    "text": "from"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Cheese is made from milk.",
+  "explanationJa": "原料が見て分からないときは be made from。",
+  "translationJa": "チーズは牛乳から作られます。",
+  "clueJa": "made と milk（形が変わる原料）",
+  "feedbackByOptionId": {
+   "b": "① made by のあとはふつう作った人です。 ② made と milk（形が変わる原料）を見ましょう。③ 正しくは from。Cheese is made from milk.",
+   "c": "① made to とは言いません。 ② made と milk（形が変わる原料）を見ましょう。③ 正しくは from。Cheese is made from milk.",
+   "d": "① made at とは言いません。 ② made と milk（形が変わる原料）を見ましょう。③ 正しくは from。Cheese is made from milk."
+  },
+  "retryHintJa": "be known to／be covered with／be made of など、決まった前置詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-039",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "by 以外の前置詞をとる受け身",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm interested (　) Japanese history.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm interested in Japanese history.",
+  "explanationJa": "be interested in ～。",
+  "translationJa": "私は日本の歴史に興味があります。",
+  "clueJa": "interested",
+  "feedbackByOptionId": {
+   "b": "① interested at とは言いません。 ② interestedを見ましょう。③ 正しくは in。I'm interested in Japanese history.",
+   "c": "① interested on とは言いません。 ② interestedを見ましょう。③ 正しくは in。I'm interested in Japanese history.",
+   "d": "① interested to のあとは動詞です。 ② interestedを見ましょう。③ 正しくは in。I'm interested in Japanese history."
+  },
+  "retryHintJa": "be known to／be covered with／be made of など、決まった前置詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-040",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This park (　) by many people.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is visited"
+   },
+   {
+    "id": "b",
+    "text": "visits"
+   },
+   {
+    "id": "c",
+    "text": "visited"
+   },
+   {
+    "id": "d",
+    "text": "is visiting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This park is visited by many people.",
+  "explanationJa": "is visited。",
+  "translationJa": "この公園は多くの人がおとずれます。",
+  "clueJa": "park（おとずれられる側）と by",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② park（おとずれられる側）と byを見ましょう。③ 正しくは is visited。This park is visited by many people.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② park（おとずれられる側）と byを見ましょう。③ 正しくは is visited。This park is visited by many people.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② park（おとずれられる側）と byを見ましょう。③ 正しくは is visited。This park is visited by many people."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-041",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Soccer (　) all over the world.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is played"
+   },
+   {
+    "id": "b",
+    "text": "plays"
+   },
+   {
+    "id": "c",
+    "text": "played"
+   },
+   {
+    "id": "d",
+    "text": "is playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Soccer is played all over the world.",
+  "explanationJa": "is played。",
+  "translationJa": "サッカーは世界中で行われています。",
+  "clueJa": "Soccer（行われる側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② Soccer（行われる側）を見ましょう。③ 正しくは is played。Soccer is played all over the world.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② Soccer（行われる側）を見ましょう。③ 正しくは is played。Soccer is played all over the world.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② Soccer（行われる側）を見ましょう。③ 正しくは is played。Soccer is played all over the world."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-042",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The dishes are (　) after dinner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "washed"
+   },
+   {
+    "id": "b",
+    "text": "wash"
+   },
+   {
+    "id": "c",
+    "text": "washes"
+   },
+   {
+    "id": "d",
+    "text": "washing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The dishes are washed after dinner.",
+  "explanationJa": "are＋過去分詞。",
+  "translationJa": "お皿は夕食のあとに洗われます。",
+  "clueJa": "are のあと（受け身）",
+  "feedbackByOptionId": {
+   "b": "① wash は原形です。 ② are のあと（受け身）を見ましょう。③ 正しくは washed。The dishes are washed after dinner.",
+   "c": "① washes は現在形です。 ② are のあと（受け身）を見ましょう。③ 正しくは washed。The dishes are washed after dinner.",
+   "d": "① washing は -ing 形で、「お皿が洗っている」になります。 ② are のあと（受け身）を見ましょう。③ 正しくは washed。The dishes are washed after dinner."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-043",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Our classroom (　) on the third floor.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is located"
+   },
+   {
+    "id": "b",
+    "text": "locates"
+   },
+   {
+    "id": "c",
+    "text": "located"
+   },
+   {
+    "id": "d",
+    "text": "is locating"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Our classroom is located on the third floor.",
+  "explanationJa": "be located で「～に位置する」。",
+  "translationJa": "私たちの教室は3階にあります。",
+  "clueJa": "classroom と on the third floor",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② classroom と on the third floorを見ましょう。③ 正しくは is located。Our classroom is located on the third floor.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② classroom と on the third floorを見ましょう。③ 正しくは is located。Our classroom is located on the third floor.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② classroom と on the third floorを見ましょう。③ 正しくは is located。Our classroom is located on the third floor."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-044",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "These photos (　) by my father.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were taken"
+   },
+   {
+    "id": "b",
+    "text": "was taken"
+   },
+   {
+    "id": "c",
+    "text": "took"
+   },
+   {
+    "id": "d",
+    "text": "taking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These photos were taken by my father.",
+  "explanationJa": "were taken。",
+  "translationJa": "これらの写真は父がとりました。",
+  "clueJa": "photos（複数）と by my father",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。 ② photos（複数）と by my fatherを見ましょう。③ 正しくは were taken。These photos were taken by my father.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② photos（複数）と by my fatherを見ましょう。③ 正しくは were taken。These photos were taken by my father.",
+   "d": "① taking だけでは文の動詞になりません。 ② photos（複数）と by my fatherを見ましょう。③ 正しくは were taken。These photos were taken by my father."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-045",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This computer (　) every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is used"
+   },
+   {
+    "id": "b",
+    "text": "uses"
+   },
+   {
+    "id": "c",
+    "text": "used"
+   },
+   {
+    "id": "d",
+    "text": "is using"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This computer is used every day.",
+  "explanationJa": "is used。",
+  "translationJa": "このパソコンは毎日使われています。",
+  "clueJa": "computer（使われる側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② computer（使われる側）を見ましょう。③ 正しくは is used。This computer is used every day.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② computer（使われる側）を見ましょう。③ 正しくは is used。This computer is used every day.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② computer（使われる側）を見ましょう。③ 正しくは is used。This computer is used every day."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-046",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Many old toys (　) in this museum.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are shown"
+   },
+   {
+    "id": "b",
+    "text": "is shown"
+   },
+   {
+    "id": "c",
+    "text": "show"
+   },
+   {
+    "id": "d",
+    "text": "showed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many old toys are shown in this museum.",
+  "explanationJa": "are shown。",
+  "translationJa": "この博物館には古いおもちゃがたくさん展示されています。",
+  "clueJa": "toys（複数）",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。 ② toys（複数）を見ましょう。③ 正しくは are shown。Many old toys are shown in this museum.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② toys（複数）を見ましょう。③ 正しくは are shown。Many old toys are shown in this museum.",
+   "d": "① showed だと「おもちゃが見せた」になります。 ② toys（複数）を見ましょう。③ 正しくは are shown。Many old toys are shown in this museum."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-047",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This dish (　) with rice and eggs.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is made"
+   },
+   {
+    "id": "b",
+    "text": "makes"
+   },
+   {
+    "id": "c",
+    "text": "made"
+   },
+   {
+    "id": "d",
+    "text": "is making"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This dish is made with rice and eggs.",
+  "explanationJa": "is made。",
+  "translationJa": "この料理はご飯と卵で作られています。",
+  "clueJa": "dish（作られる側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② dish（作られる側）を見ましょう。③ 正しくは is made。This dish is made with rice and eggs.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② dish（作られる側）を見ましょう。③ 正しくは is made。This dish is made with rice and eggs.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② dish（作られる側）を見ましょう。③ 正しくは is made。This dish is made with rice and eggs."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-048",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Smartphones (　) by many students.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are used"
+   },
+   {
+    "id": "b",
+    "text": "is used"
+   },
+   {
+    "id": "c",
+    "text": "use"
+   },
+   {
+    "id": "d",
+    "text": "using"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Smartphones are used by many students.",
+  "explanationJa": "are used。",
+  "translationJa": "スマホは多くの生徒に使われています。",
+  "clueJa": "Smartphones（複数）と by",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。 ② Smartphones（複数）と byを見ましょう。③ 正しくは are used。Smartphones are used by many students.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② Smartphones（複数）と byを見ましょう。③ 正しくは are used。Smartphones are used by many students.",
+   "d": "① using だけでは文の動詞になりません。 ② Smartphones（複数）と byを見ましょう。③ 正しくは are used。Smartphones are used by many students."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-049",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The rules must (　) by everyone.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be followed"
+   },
+   {
+    "id": "b",
+    "text": "follow"
+   },
+   {
+    "id": "c",
+    "text": "followed"
+   },
+   {
+    "id": "d",
+    "text": "be follow"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The rules must be followed by everyone.",
+  "explanationJa": "助動詞の受け身は be＋過去分詞。",
+  "translationJa": "規則はみんなに守られなければなりません。",
+  "clueJa": "must と rules（守られる側）",
+  "feedbackByOptionId": {
+   "b": "① must follow だと「規則が守る」になります。 ② must と rules（守られる側）を見ましょう。③ 正しくは be followed。The rules must be followed by everyone.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② must と rules（守られる側）を見ましょう。③ 正しくは be followed。The rules must be followed by everyone.",
+   "d": "① be のあとは過去分詞 followed。 ② must と rules（守られる側）を見ましょう。③ 正しくは be followed。The rules must be followed by everyone."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-050",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The cake (　) by my sister yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was made"
+   },
+   {
+    "id": "b",
+    "text": "made"
+   },
+   {
+    "id": "c",
+    "text": "is made"
+   },
+   {
+    "id": "d",
+    "text": "was make"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The cake was made by my sister yesterday.",
+  "explanationJa": "過去の受け身 was made。",
+  "translationJa": "そのケーキは昨日姉が作りました。",
+  "clueJa": "cake と yesterday",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② cake と yesterdayを見ましょう。③ 正しくは was made。The cake was made by my sister yesterday.",
+   "c": "① is made は現在で、yesterday と合いません。 ② cake と yesterdayを見ましょう。③ 正しくは was made。The cake was made by my sister yesterday.",
+   "d": "① was のあとは過去分詞 made。 ② cake と yesterdayを見ましょう。③ 正しくは was made。The cake was made by my sister yesterday."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-051",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The letters (　) in English.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were written"
+   },
+   {
+    "id": "b",
+    "text": "was written"
+   },
+   {
+    "id": "c",
+    "text": "wrote"
+   },
+   {
+    "id": "d",
+    "text": "writing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The letters were written in English.",
+  "explanationJa": "were written。",
+  "translationJa": "手紙は英語で書かれていました。",
+  "clueJa": "letters（複数）",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。 ② letters（複数）を見ましょう。③ 正しくは were written。The letters were written in English.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② letters（複数）を見ましょう。③ 正しくは were written。The letters were written in English.",
+   "d": "① writing だけでは文の動詞になりません。 ② letters（複数）を見ましょう。③ 正しくは were written。The letters were written in English."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-052",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He (　) by a dog when he was a child.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was bitten"
+   },
+   {
+    "id": "b",
+    "text": "bit"
+   },
+   {
+    "id": "c",
+    "text": "was bited"
+   },
+   {
+    "id": "d",
+    "text": "bites"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He was bitten by a dog when he was a child.",
+  "explanationJa": "bite の過去分詞 bitten。was bitten。",
+  "translationJa": "彼は子どものころ犬にかまれました。",
+  "clueJa": "He（かまれる側）と by a dog",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② He（かまれる側）と by a dogを見ましょう。③ 正しくは was bitten。He was bitten by a dog when he was a child.",
+   "c": "① bited という形はありません。過去分詞は bitten。 ② He（かまれる側）と by a dogを見ましょう。③ 正しくは was bitten。He was bitten by a dog when he was a child.",
+   "d": "① bites は現在形です。 ② He（かまれる側）と by a dogを見ましょう。③ 正しくは was bitten。He was bitten by a dog when he was a child."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-053",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The vase (　) by my little brother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was broken"
+   },
+   {
+    "id": "b",
+    "text": "broke"
+   },
+   {
+    "id": "c",
+    "text": "was break"
+   },
+   {
+    "id": "d",
+    "text": "breaks"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The vase was broken by my little brother.",
+  "explanationJa": "was broken。",
+  "translationJa": "花びんは弟に割られました。",
+  "clueJa": "vase（割られる側）と by",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② vase（割られる側）と byを見ましょう。③ 正しくは was broken。The vase was broken by my little brother.",
+   "c": "① was のあとは過去分詞 broken。 ② vase（割られる側）と byを見ましょう。③ 正しくは was broken。The vase was broken by my little brother.",
+   "d": "① breaks は現在形です。 ② vase（割られる側）と byを見ましょう。③ 正しくは was broken。The vase was broken by my little brother."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-054",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The movie (　) by a lot of people last year.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was seen"
+   },
+   {
+    "id": "b",
+    "text": "saw"
+   },
+   {
+    "id": "c",
+    "text": "was saw"
+   },
+   {
+    "id": "d",
+    "text": "sees"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The movie was seen by a lot of people last year.",
+  "explanationJa": "see の過去分詞 seen。was seen。",
+  "translationJa": "その映画は去年たくさんの人に見られました。",
+  "clueJa": "movie と last year",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② movie と last yearを見ましょう。③ 正しくは was seen。The movie was seen by a lot of people last year.",
+   "c": "① saw は過去形です。過去分詞は seen。 ② movie と last yearを見ましょう。③ 正しくは was seen。The movie was seen by a lot of people last year.",
+   "d": "① sees は現在形です。 ② movie と last yearを見ましょう。③ 正しくは was seen。The movie was seen by a lot of people last year."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-055",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The museum (　) in 1950.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was opened"
+   },
+   {
+    "id": "b",
+    "text": "opened to"
+   },
+   {
+    "id": "c",
+    "text": "was open to"
+   },
+   {
+    "id": "d",
+    "text": "opens"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The museum was opened in 1950.",
+  "explanationJa": "was opened。",
+  "translationJa": "その博物館は1950年に開館しました（開かれました）。",
+  "clueJa": "museum と in 1950",
+  "feedbackByOptionId": {
+   "b": "① opened to のあとに何もなく、文がこわれます。 ② museum と in 1950を見ましょう。③ 正しくは was opened。The museum was opened in 1950.",
+   "c": "① was open to のあとに何もなく、文がこわれます。 ② museum と in 1950を見ましょう。③ 正しくは was opened。The museum was opened in 1950.",
+   "d": "① opens は現在形です。 ② museum と in 1950を見ましょう。③ 正しくは was opened。The museum was opened in 1950."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-056",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ten people (　) in the accident.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were hurt"
+   },
+   {
+    "id": "b",
+    "text": "was hurt"
+   },
+   {
+    "id": "c",
+    "text": "hurt themselves to"
+   },
+   {
+    "id": "d",
+    "text": "hurts"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ten people were hurt in the accident.",
+  "explanationJa": "were hurt で「けがをした」。",
+  "translationJa": "その事故で10人がけがをしました。",
+  "clueJa": "Ten people（複数）",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。 ② Ten people（複数）を見ましょう。③ 正しくは were hurt。Ten people were hurt in the accident.",
+   "c": "① hurt themselves to とは言いません。 ② Ten people（複数）を見ましょう。③ 正しくは were hurt。Ten people were hurt in the accident.",
+   "d": "① hurts は現在形で、people にも合いません。 ② Ten people（複数）を見ましょう。③ 正しくは were hurt。Ten people were hurt in the accident."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-057",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Is this song (　) by young people?",
+  "options": [
+   {
+    "id": "a",
+    "text": "liked"
+   },
+   {
+    "id": "b",
+    "text": "like"
+   },
+   {
+    "id": "c",
+    "text": "likes"
+   },
+   {
+    "id": "d",
+    "text": "liking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is this song liked by young people?",
+  "explanationJa": "Is＋主語＋過去分詞 ～?",
+  "translationJa": "この歌は若い人たちに好かれていますか。",
+  "clueJa": "Is this song のあと",
+  "feedbackByOptionId": {
+   "b": "① like は原形です。 ② Is this song のあとを見ましょう。③ 正しくは liked。Is this song liked by young people?",
+   "c": "① likes は現在形です。 ② Is this song のあとを見ましょう。③ 正しくは liked。Is this song liked by young people?",
+   "d": "① liking は -ing 形です。 ② Is this song のあとを見ましょう。③ 正しくは liked。Is this song liked by young people?"
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-058",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The door (　) locked last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wasn't"
+   },
+   {
+    "id": "b",
+    "text": "didn't"
+   },
+   {
+    "id": "c",
+    "text": "weren't"
+   },
+   {
+    "id": "d",
+    "text": "doesn't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The door wasn't locked last night.",
+  "explanationJa": "was not＋過去分詞。",
+  "translationJa": "昨夜ドアにかぎがかかっていませんでした。",
+  "clueJa": "locked と door（単数）と last night",
+  "feedbackByOptionId": {
+   "b": "① didn't のあとに過去分詞は続けられません。 ② locked と door（単数）と last nightを見ましょう。③ 正しくは wasn't。The door wasn't locked last night.",
+   "c": "① weren't は複数のときです。 ② locked と door（単数）と last nightを見ましょう。③ 正しくは wasn't。The door wasn't locked last night.",
+   "d": "① doesn't は現在の一般動詞の否定です。 ② locked と door（単数）と last nightを見ましょう。③ 正しくは wasn't。The door wasn't locked last night."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-059",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Were these clothes (　) in Japan?",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "make"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "making"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Were these clothes made in Japan?",
+  "explanationJa": "Were＋主語＋過去分詞 ～?",
+  "translationJa": "これらの服は日本で作られたのですか。",
+  "clueJa": "Were these clothes のあと",
+  "feedbackByOptionId": {
+   "b": "① make は原形です。 ② Were these clothes のあとを見ましょう。③ 正しくは made。Were these clothes made in Japan?",
+   "c": "① makes は現在形です。 ② Were these clothes のあとを見ましょう。③ 正しくは made。Were these clothes made in Japan?",
+   "d": "① making は -ing 形です。 ② Were these clothes のあとを見ましょう。③ 正しくは made。Were these clothes made in Japan?"
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-060",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身 be動詞＋過去分詞（現在）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The book will (　) next month.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be published"
+   },
+   {
+    "id": "b",
+    "text": "publish"
+   },
+   {
+    "id": "c",
+    "text": "published"
+   },
+   {
+    "id": "d",
+    "text": "be publish"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The book will be published next month.",
+  "explanationJa": "will be＋過去分詞。",
+  "translationJa": "その本は来月出版されます。",
+  "clueJa": "will と book（出版される側）",
+  "feedbackByOptionId": {
+   "b": "① will publish だと「本が出版する」になります。 ② will と book（出版される側）を見ましょう。③ 正しくは be published。The book will be published next month.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② will と book（出版される側）を見ましょう。③ 正しくは be published。The book will be published next month.",
+   "d": "① be のあとは過去分詞 published。 ② will と book（出版される側）を見ましょう。③ 正しくは be published。The book will be published next month."
+  },
+  "retryHintJa": "主語が「～される」ときは be動詞＋過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-061",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who wrote this book?\nB: It (　) by a famous writer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was written"
+   },
+   {
+    "id": "b",
+    "text": "wrote"
+   },
+   {
+    "id": "c",
+    "text": "is writing"
+   },
+   {
+    "id": "d",
+    "text": "writed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was written by a famous writer.",
+  "explanationJa": "was written。",
+  "translationJa": "A：この本はだれが書いたの？ B：有名な作家によって書かれたよ。",
+  "clueJa": "It（本）と by",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（本）と byを見ましょう。③ 正しくは was written。It was written by a famous writer.",
+   "c": "① is writing は進行形で、「本が書いている」になります。 ② It（本）と byを見ましょう。③ 正しくは was written。It was written by a famous writer.",
+   "d": "① writed という形はありません。過去分詞は written。 ② It（本）と byを見ましょう。③ 正しくは was written。It was written by a famous writer."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-062",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What language is spoken in Brazil?\nB: Portuguese (　) there.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is spoken"
+   },
+   {
+    "id": "b",
+    "text": "speaks"
+   },
+   {
+    "id": "c",
+    "text": "spoke"
+   },
+   {
+    "id": "d",
+    "text": "is speaking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Portuguese is spoken there.",
+  "explanationJa": "is spoken。",
+  "translationJa": "A：ブラジルでは何語が話されているの？ B：ポルトガル語が話されているよ。",
+  "clueJa": "Portuguese（話される側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② Portuguese（話される側）を見ましょう。③ 正しくは is spoken。Portuguese is spoken there.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② Portuguese（話される側）を見ましょう。③ 正しくは is spoken。Portuguese is spoken there.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② Portuguese（話される側）を見ましょう。③ 正しくは is spoken。Portuguese is spoken there."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-063",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is this cake homemade?\nB: Yes, it was (　) by my mother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "make"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "making"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, it was made by my mother.",
+  "explanationJa": "was＋過去分詞。",
+  "translationJa": "A：このケーキは手作り？ B：うん、母が作ったんだ。",
+  "clueJa": "was と by my mother",
+  "feedbackByOptionId": {
+   "b": "① make は原形です。 ② was と by my motherを見ましょう。③ 正しくは made。Yes, it was made by my mother.",
+   "c": "① makes は現在形です。 ② was と by my motherを見ましょう。③ 正しくは made。Yes, it was made by my mother.",
+   "d": "① making は -ing 形です。 ② was と by my motherを見ましょう。③ 正しくは made。Yes, it was made by my mother."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-064",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What is this fruit called?\nB: It's (　) a mango.",
+  "options": [
+   {
+    "id": "a",
+    "text": "called"
+   },
+   {
+    "id": "b",
+    "text": "call"
+   },
+   {
+    "id": "c",
+    "text": "calls"
+   },
+   {
+    "id": "d",
+    "text": "calling"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's called a mango.",
+  "explanationJa": "be called ～。",
+  "translationJa": "A：このくだものは何と呼ばれているの？ B：マンゴーだよ。",
+  "clueJa": "It's と a mango（名前）",
+  "feedbackByOptionId": {
+   "b": "① call は原形です。 ② It's と a mango（名前）を見ましょう。③ 正しくは called。It's called a mango.",
+   "c": "① calls は現在形です。 ② It's と a mango（名前）を見ましょう。③ 正しくは called。It's called a mango.",
+   "d": "① calling は -ing 形です。 ② It's と a mango（名前）を見ましょう。③ 正しくは called。It's called a mango."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-065",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: When was this temple built?\nB: It (　) about 500 years ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was built"
+   },
+   {
+    "id": "b",
+    "text": "built"
+   },
+   {
+    "id": "c",
+    "text": "is built"
+   },
+   {
+    "id": "d",
+    "text": "builded"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was built about 500 years ago.",
+  "explanationJa": "was built。",
+  "translationJa": "A：このお寺はいつ建てられたの？ B：約500年前に建てられたよ。",
+  "clueJa": "It と about 500 years ago",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It と about 500 years agoを見ましょう。③ 正しくは was built。It was built about 500 years ago.",
+   "c": "① is built は現在で、ago と合いません。 ② It と about 500 years agoを見ましょう。③ 正しくは was built。It was built about 500 years ago.",
+   "d": "① builded という形はありません。過去分詞は built。 ② It と about 500 years agoを見ましょう。③ 正しくは was built。It was built about 500 years ago."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-066",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Were you invited to the party?\nB: Yes, I (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "did"
+   },
+   {
+    "id": "c",
+    "text": "were"
+   },
+   {
+    "id": "d",
+    "text": "invited"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, I was.",
+  "explanationJa": "Were you ～? には I was で答える。",
+  "translationJa": "A：パーティーにまねかれた？ B：うん、まねかれたよ。",
+  "clueJa": "質問の Were you",
+  "feedbackByOptionId": {
+   "b": "① did は Did ～? への答え方です。 ② 質問の Were youを見ましょう。③ 正しくは was。Yes, I was.",
+   "c": "① were は you や複数のときです。 ② 質問の Were youを見ましょう。③ 正しくは was。Yes, I was.",
+   "d": "① Yes, I invited. とは答えません。 ② 質問の Were youを見ましょう。③ 正しくは was。Yes, I was."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-067",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is your school cleaned by students?\nB: Yes, it (　). We clean it every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "does"
+   },
+   {
+    "id": "c",
+    "text": "was"
+   },
+   {
+    "id": "d",
+    "text": "cleans"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, it is. We clean it every day.",
+  "explanationJa": "Is ～? には is で答える。",
+  "translationJa": "A：あなたの学校は生徒がそうじしているの？ B：うん。毎日そうじしているよ。",
+  "clueJa": "質問の Is",
+  "feedbackByOptionId": {
+   "b": "① does は Does ～? への答え方です。 ② 質問の Isを見ましょう。③ 正しくは is。Yes, it is. We clean it every day.",
+   "c": "① was は過去の答え方です。 ② 質問の Isを見ましょう。③ 正しくは is。Yes, it is. We clean it every day.",
+   "d": "① Yes, it cleans. とは答えません。 ② 質問の Isを見ましょう。③ 正しくは is。Yes, it is. We clean it every day."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-068",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where were these cups made?\nB: They (　) in Arita.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were made"
+   },
+   {
+    "id": "b",
+    "text": "made"
+   },
+   {
+    "id": "c",
+    "text": "was made"
+   },
+   {
+    "id": "d",
+    "text": "make"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They were made in Arita.",
+  "explanationJa": "were made。",
+  "translationJa": "A：これらのカップはどこで作られたの？ B：有田で作られたよ。",
+  "clueJa": "They（カップ・複数）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② They（カップ・複数）を見ましょう。③ 正しくは were made。They were made in Arita.",
+   "c": "① was は単数のときです。 ② They（カップ・複数）を見ましょう。③ 正しくは were made。They were made in Arita.",
+   "d": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② They（カップ・複数）を見ましょう。③ 正しくは were made。They were made in Arita."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-069",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Why are you so happy?\nB: I (　) a prize in the speech contest!",
+  "options": [
+   {
+    "id": "a",
+    "text": "was given"
+   },
+   {
+    "id": "b",
+    "text": "gave"
+   },
+   {
+    "id": "c",
+    "text": "was give"
+   },
+   {
+    "id": "d",
+    "text": "given"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was given a prize in the speech contest!",
+  "explanationJa": "was given。",
+  "translationJa": "A：なんでそんなにうれしそうなの？ B：スピーチコンテストで賞をもらったんだ！",
+  "clueJa": "I（賞を与えられた側）",
+  "feedbackByOptionId": {
+   "b": "① gave だと「私が賞を与えた」になります。 ② I（賞を与えられた側）を見ましょう。③ 正しくは was given。I was given a prize in the speech contest!",
+   "c": "① was のあとは過去分詞 given。 ② I（賞を与えられた側）を見ましょう。③ 正しくは was given。I was given a prize in the speech contest!",
+   "d": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② I（賞を与えられた側）を見ましょう。③ 正しくは was given。I was given a prize in the speech contest!"
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-070",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you see the news?\nB: Yes. Many trees (　) down by the storm.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were blown"
+   },
+   {
+    "id": "b",
+    "text": "was blown"
+   },
+   {
+    "id": "c",
+    "text": "blow"
+   },
+   {
+    "id": "d",
+    "text": "blowing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. Many trees were blown down by the storm.",
+  "explanationJa": "blow の過去分詞 blown。were blown。",
+  "translationJa": "A：ニュース見た？ B：うん。嵐でたくさんの木がたおされたね。",
+  "clueJa": "trees（複数）と by the storm",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。 ② trees（複数）と by the stormを見ましょう。③ 正しくは were blown。Yes. Many trees were blown down by the storm.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② trees（複数）と by the stormを見ましょう。③ 正しくは were blown。Yes. Many trees were blown down by the storm.",
+   "d": "① blowing だけでは文の動詞になりません。 ② trees（複数）と by the stormを見ましょう。③ 正しくは were blown。Yes. Many trees were blown down by the storm."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-071",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: This bag is really nice.\nB: Thanks. It (　) in Italy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was made"
+   },
+   {
+    "id": "b",
+    "text": "made"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "making"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Thanks. It was made in Italy.",
+  "explanationJa": "was made。",
+  "translationJa": "A：このかばん、すごくいいね。B：ありがとう。イタリアで作られたんだ。",
+  "clueJa": "It（かばん）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（かばん）を見ましょう。③ 正しくは was made。Thanks. It was made in Italy.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（かばん）を見ましょう。③ 正しくは was made。Thanks. It was made in Italy.",
+   "d": "① making だけでは文の動詞になりません。 ② It（かばん）を見ましょう。③ 正しくは was made。Thanks. It was made in Italy."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-072",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Was the game canceled?\nB: No, it (　). It just started late.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wasn't"
+   },
+   {
+    "id": "b",
+    "text": "didn't"
+   },
+   {
+    "id": "c",
+    "text": "isn't"
+   },
+   {
+    "id": "d",
+    "text": "weren't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, it wasn't. It just started late.",
+  "explanationJa": "Was ～? への No は wasn't。",
+  "translationJa": "A：試合は中止になった？ B：ううん。始まるのが遅れただけだよ。",
+  "clueJa": "質問の Was",
+  "feedbackByOptionId": {
+   "b": "① didn't は Did ～? への答え方です。 ② 質問の Wasを見ましょう。③ 正しくは wasn't。No, it wasn't. It just started late.",
+   "c": "① isn't は今のことです。 ② 質問の Wasを見ましょう。③ 正しくは wasn't。No, it wasn't. It just started late.",
+   "d": "① weren't は複数のときです。 ② 質問の Wasを見ましょう。③ 正しくは wasn't。No, it wasn't. It just started late."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-073",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How many people were (　) in the accident?\nB: Luckily, nobody.",
+  "options": [
+   {
+    "id": "a",
+    "text": "hurt"
+   },
+   {
+    "id": "b",
+    "text": "hurts"
+   },
+   {
+    "id": "c",
+    "text": "hurting"
+   },
+   {
+    "id": "d",
+    "text": "to hurt"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "How many people were hurt in the accident?",
+  "explanationJa": "受け身 were＋過去分詞 hurt。",
+  "translationJa": "A：事故で何人けがをしたの？ B：幸い、だれもしなかったよ。",
+  "clueJa": "were のあと",
+  "feedbackByOptionId": {
+   "b": "① hurts は現在形です。 ② were のあとを見ましょう。③ 正しくは hurt。How many people were hurt in the accident?",
+   "c": "① hurting は -ing 形です。 ② were のあとを見ましょう。③ 正しくは hurt。How many people were hurt in the accident?",
+   "d": "① to hurt は were のあとに置けません。 ② were のあとを見ましょう。③ 正しくは hurt。How many people were hurt in the accident?"
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-074",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who is this picture painted by?\nB: It's (　) by my grandfather.",
+  "options": [
+   {
+    "id": "a",
+    "text": "painted"
+   },
+   {
+    "id": "b",
+    "text": "paint"
+   },
+   {
+    "id": "c",
+    "text": "paints"
+   },
+   {
+    "id": "d",
+    "text": "painting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's painted by my grandfather.",
+  "explanationJa": "is＋過去分詞。",
+  "translationJa": "A：この絵はだれがかいたの？ B：祖父がかいたんだ。",
+  "clueJa": "It's と by",
+  "feedbackByOptionId": {
+   "b": "① paint は原形です。 ② It's と byを見ましょう。③ 正しくは painted。It's painted by my grandfather.",
+   "c": "① paints は現在形です。 ② It's と byを見ましょう。③ 正しくは painted。It's painted by my grandfather.",
+   "d": "① painting は -ing 形です。 ② It's と byを見ましょう。③ 正しくは painted。It's painted by my grandfather."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-075",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is English taught at your school?\nB: Yes. It's (　) by Ms. Green.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taught"
+   },
+   {
+    "id": "b",
+    "text": "teach"
+   },
+   {
+    "id": "c",
+    "text": "teached"
+   },
+   {
+    "id": "d",
+    "text": "teaching"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. It's taught by Ms. Green.",
+  "explanationJa": "teach の過去分詞 taught。",
+  "translationJa": "A：あなたの学校で英語は教えられているの？ B：うん。グリーン先生が教えているよ。",
+  "clueJa": "It's と by",
+  "feedbackByOptionId": {
+   "b": "① teach は原形です。 ② It's と byを見ましょう。③ 正しくは taught。Yes. It's taught by Ms. Green.",
+   "c": "① teached という形はありません。過去分詞は taught。 ② It's と byを見ましょう。③ 正しくは taught。Yes. It's taught by Ms. Green.",
+   "d": "① teaching は -ing 形です。 ② It's と byを見ましょう。③ 正しくは taught。Yes. It's taught by Ms. Green."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-076",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can this book be borrowed?\nB: Sorry, it (　). It's only for reading here.",
+  "options": [
+   {
+    "id": "a",
+    "text": "can't"
+   },
+   {
+    "id": "b",
+    "text": "doesn't"
+   },
+   {
+    "id": "c",
+    "text": "isn't"
+   },
+   {
+    "id": "d",
+    "text": "don't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sorry, it can't. It's only for reading here.",
+  "explanationJa": "Can ～? への No は can't。",
+  "translationJa": "A：この本は借りられますか。B：すみません、借りられません。ここで読むだけです。",
+  "clueJa": "質問の Can",
+  "feedbackByOptionId": {
+   "b": "① doesn't は Does ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can't。Sorry, it can't. It's only for reading here.",
+   "c": "① isn't は Is ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can't。Sorry, it can't. It's only for reading here.",
+   "d": "① don't は Do ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can't。Sorry, it can't. It's only for reading here."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-077",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Your room is so clean!\nB: Thanks. It (　) by me this morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was cleaned"
+   },
+   {
+    "id": "b",
+    "text": "cleaned"
+   },
+   {
+    "id": "c",
+    "text": "is cleaning"
+   },
+   {
+    "id": "d",
+    "text": "cleans"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Thanks. It was cleaned by me this morning.",
+  "explanationJa": "was cleaned。",
+  "translationJa": "A：部屋がとてもきれい！ B：ありがとう。今朝そうじしたんだ。",
+  "clueJa": "It（部屋）と by me と this morning",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（部屋）と by me と this morningを見ましょう。③ 正しくは was cleaned。Thanks. It was cleaned by me this morning.",
+   "c": "① is cleaning は進行形で、「部屋がそうじしている」になります。 ② It（部屋）と by me と this morningを見ましょう。③ 正しくは was cleaned。Thanks. It was cleaned by me this morning.",
+   "d": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（部屋）と by me と this morningを見ましょう。③ 正しくは was cleaned。Thanks. It was cleaned by me this morning."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-078",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know who invented the telephone?\nB: It (　) by Bell.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was invented"
+   },
+   {
+    "id": "b",
+    "text": "invented"
+   },
+   {
+    "id": "c",
+    "text": "invents"
+   },
+   {
+    "id": "d",
+    "text": "is inventing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was invented by Bell.",
+  "explanationJa": "was invented。",
+  "translationJa": "A：電話をだれが発明したか知ってる？ B：ベルが発明したんだよ。",
+  "clueJa": "It（電話）と by Bell",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（電話）と by Bellを見ましょう。③ 正しくは was invented。It was invented by Bell.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（電話）と by Bellを見ましょう。③ 正しくは was invented。It was invented by Bell.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② It（電話）と by Bellを見ましょう。③ 正しくは was invented。It was invented by Bell."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-079",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Was your wallet found?\nB: Yes. It (　) to the police station by a kind girl.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was taken"
+   },
+   {
+    "id": "b",
+    "text": "took"
+   },
+   {
+    "id": "c",
+    "text": "was took"
+   },
+   {
+    "id": "d",
+    "text": "takes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. It was taken to the police station by a kind girl.",
+  "explanationJa": "was taken。",
+  "translationJa": "A：財布は見つかった？ B：うん。親切な女の子が交番に届けてくれたんだ。",
+  "clueJa": "It（財布）と by a kind girl",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（財布）と by a kind girlを見ましょう。③ 正しくは was taken。Yes. It was taken to the police station by a kind girl.",
+   "c": "① took は過去形です。過去分詞は taken。 ② It（財布）と by a kind girlを見ましょう。③ 正しくは was taken。Yes. It was taken to the police station by a kind girl.",
+   "d": "① takes は現在形です。 ② It（財布）と by a kind girlを見ましょう。③ 正しくは was taken。Yes. It was taken to the police station by a kind girl."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-080",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "会話の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What is this made of?\nB: It's made (　) paper.",
+  "options": [
+   {
+    "id": "a",
+    "text": "of"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's made of paper.",
+  "explanationJa": "be made of。",
+  "translationJa": "A：これは何でできているの？ B：紙でできているよ。",
+  "clueJa": "made と paper（見て分かる材料）",
+  "feedbackByOptionId": {
+   "b": "① made by のあとはふつう作った人です。 ② made と paper（見て分かる材料）を見ましょう。③ 正しくは of。It's made of paper.",
+   "c": "① made to とは言いません。 ② made と paper（見て分かる材料）を見ましょう。③ 正しくは of。It's made of paper.",
+   "d": "① made at とは言いません。 ② made と paper（見て分かる材料）を見ましょう。③ 正しくは of。It's made of paper."
+  },
+  "retryHintJa": "「だれが・いつ・どこで～されたか」を聞く・答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-081",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "It (　) every year in July.",
+  "context": "The Gion Festival in Kyoto is a famous festival. It (　) every year in July.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is held"
+   },
+   {
+    "id": "b",
+    "text": "holds"
+   },
+   {
+    "id": "c",
+    "text": "held"
+   },
+   {
+    "id": "d",
+    "text": "is holding"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It is held every year in July.",
+  "explanationJa": "is held。",
+  "translationJa": "京都の祇園祭は有名なお祭りです。毎年7月に開かれます。",
+  "clueJa": "It（お祭り）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（お祭り）を見ましょう。③ 正しくは is held。It is held every year in July.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② It（お祭り）を見ましょう。③ 正しくは is held。It is held every year in July.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② It（お祭り）を見ましょう。③ 正しくは is held。It is held every year in July."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-082",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "It (　) by a famous artist.",
+  "context": "This museum has an old picture. It (　) by a famous artist.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was painted"
+   },
+   {
+    "id": "b",
+    "text": "painted"
+   },
+   {
+    "id": "c",
+    "text": "paints"
+   },
+   {
+    "id": "d",
+    "text": "is painting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was painted by a famous artist.",
+  "explanationJa": "was painted。",
+  "translationJa": "この美術館には古い絵があります。有名な画家によってかかれました。",
+  "clueJa": "It（絵）と by",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（絵）と byを見ましょう。③ 正しくは was painted。It was painted by a famous artist.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② It（絵）と byを見ましょう。③ 正しくは was painted。It was painted by a famous artist.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② It（絵）と byを見ましょう。③ 正しくは was painted。It was painted by a famous artist."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-083",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Now it (　) by many tourists.",
+  "context": "This castle was built 400 years ago. Now it (　) by many tourists.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is visited"
+   },
+   {
+    "id": "b",
+    "text": "visits"
+   },
+   {
+    "id": "c",
+    "text": "visited"
+   },
+   {
+    "id": "d",
+    "text": "is visiting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Now it is visited by many tourists.",
+  "explanationJa": "is visited。",
+  "translationJa": "この城は400年前に建てられました。今では多くの観光客がおとずれます。",
+  "clueJa": "it（城）と by many tourists",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② it（城）と by many touristsを見ましょう。③ 正しくは is visited。Now it is visited by many tourists.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② it（城）と by many touristsを見ましょう。③ 正しくは is visited。Now it is visited by many tourists.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② it（城）と by many touristsを見ましょう。③ 正しくは is visited。Now it is visited by many tourists."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-084",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The bottles (　) and made into new things.",
+  "context": "Our town recycles plastic bottles. The bottles (　) and made into new things.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are collected"
+   },
+   {
+    "id": "b",
+    "text": "collect"
+   },
+   {
+    "id": "c",
+    "text": "collected"
+   },
+   {
+    "id": "d",
+    "text": "are collecting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The bottles are collected and made into new things.",
+  "explanationJa": "are collected。and のあと made（are made）と並ぶ。",
+  "translationJa": "私たちの町ではペットボトルのリサイクルをしています。ボトルは集められて、新しい物に作りかえられます。",
+  "clueJa": "bottles（集められる側）と made into",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② bottles（集められる側）と made intoを見ましょう。③ 正しくは are collected。The bottles are collected and made into new things.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② bottles（集められる側）と made intoを見ましょう。③ 正しくは are collected。The bottles are collected and made into new things.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② bottles（集められる側）と made intoを見ましょう。③ 正しくは are collected。The bottles are collected and made into new things."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-085",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Unfortunately, it (　) on the train.",
+  "context": "Yesterday I lost my umbrella. Unfortunately, it (　) on the train.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was left"
+   },
+   {
+    "id": "b",
+    "text": "leave"
+   },
+   {
+    "id": "c",
+    "text": "is leaving"
+   },
+   {
+    "id": "d",
+    "text": "leaves"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Unfortunately, it was left on the train.",
+  "explanationJa": "was left（置き忘れられた）。",
+  "translationJa": "昨日、私のかさがなくなりました。残念ながら、電車に置き忘れられていました。",
+  "clueJa": "it（かさ）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② it（かさ）を見ましょう。③ 正しくは was left。Unfortunately, it was left on the train.",
+   "c": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② it（かさ）を見ましょう。③ 正しくは was left。Unfortunately, it was left on the train.",
+   "d": "① leaves は現在形です。 ② it（かさ）を見ましょう。③ 正しくは was left。Unfortunately, it was left on the train."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-086",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The house (　) by a big typhoon last year.",
+  "context": "My grandmother's house is near the sea. The house (　) by a big typhoon last year.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was damaged"
+   },
+   {
+    "id": "b",
+    "text": "damaged"
+   },
+   {
+    "id": "c",
+    "text": "is damaging"
+   },
+   {
+    "id": "d",
+    "text": "damages"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The house was damaged by a big typhoon last year.",
+  "explanationJa": "was damaged。",
+  "translationJa": "祖母の家は海の近くにあります。去年、大きな台風で被害を受けました。",
+  "clueJa": "house と by a big typhoon と last year",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② house と by a big typhoon と last yearを見ましょう。③ 正しくは was damaged。The house was damaged by a big typhoon last year.",
+   "c": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② house と by a big typhoon と last yearを見ましょう。③ 正しくは was damaged。The house was damaged by a big typhoon last year.",
+   "d": "① damages は現在形です。 ② house と by a big typhoon と last yearを見ましょう。③ 正しくは was damaged。The house was damaged by a big typhoon last year."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-087",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "These days, the language (　) by fewer people.",
+  "context": "Ainu is a language of Hokkaido. These days, the language (　) by fewer people.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is spoken"
+   },
+   {
+    "id": "b",
+    "text": "speaks"
+   },
+   {
+    "id": "c",
+    "text": "spoke"
+   },
+   {
+    "id": "d",
+    "text": "is speaking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These days, the language is spoken by fewer people.",
+  "explanationJa": "is spoken。",
+  "translationJa": "アイヌ語は北海道の言語です。最近は話す人が少なくなっています。",
+  "clueJa": "the language（話される側）と by fewer people",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② the language（話される側）と by fewer peopleを見ましょう。③ 正しくは is spoken。These days, the language is spoken by fewer people.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② the language（話される側）と by fewer peopleを見ましょう。③ 正しくは is spoken。These days, the language is spoken by fewer people.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② the language（話される側）と by fewer peopleを見ましょう。③ 正しくは is spoken。These days, the language is spoken by fewer people."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-088",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Many beautiful fish can (　) there.",
+  "context": "The sea in Okinawa is very clean. Many beautiful fish can (　) there.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be seen"
+   },
+   {
+    "id": "b",
+    "text": "see"
+   },
+   {
+    "id": "c",
+    "text": "seen"
+   },
+   {
+    "id": "d",
+    "text": "be saw"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many beautiful fish can be seen there.",
+  "explanationJa": "can be seen。",
+  "translationJa": "沖縄の海はとてもきれいです。そこではたくさんの美しい魚が見られます。",
+  "clueJa": "can と fish（見られる側）",
+  "feedbackByOptionId": {
+   "b": "① can see だと「魚が見る」になります。 ② can と fish（見られる側）を見ましょう。③ 正しくは be seen。Many beautiful fish can be seen there.",
+   "c": "① be動詞がありません。受け身は be動詞＋過去分詞です。 ② can と fish（見られる側）を見ましょう。③ 正しくは be seen。Many beautiful fish can be seen there.",
+   "d": "① saw は過去形です。過去分詞は seen。 ② can と fish（見られる側）を見ましょう。③ 正しくは be seen。Many beautiful fish can be seen there."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-089",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The first Shinkansen (　) in 1964.",
+  "context": "The Shinkansen is a famous train in Japan. The first Shinkansen (　) in 1964.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was introduced"
+   },
+   {
+    "id": "b",
+    "text": "introduced"
+   },
+   {
+    "id": "c",
+    "text": "is introduced"
+   },
+   {
+    "id": "d",
+    "text": "introduces"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The first Shinkansen was introduced in 1964.",
+  "explanationJa": "was introduced。",
+  "translationJa": "新幹線は日本の有名な電車です。最初の新幹線は1964年に導入されました。",
+  "clueJa": "Shinkansen（導入される側）と in 1964",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② Shinkansen（導入される側）と in 1964を見ましょう。③ 正しくは was introduced。The first Shinkansen was introduced in 1964.",
+   "c": "① is introduced は現在で、1964 と合いません。 ② Shinkansen（導入される側）と in 1964を見ましょう。③ 正しくは was introduced。The first Shinkansen was introduced in 1964.",
+   "d": "① introduces は現在形です。 ② Shinkansen（導入される側）と in 1964を見ましょう。③ 正しくは was introduced。The first Shinkansen was introduced in 1964."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-090",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "文脈の中の受け身",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Their names (　) on the wall of the school.",
+  "context": "Every year, students graduate from our school. Their names (　) on the wall of the school.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are written"
+   },
+   {
+    "id": "b",
+    "text": "write"
+   },
+   {
+    "id": "c",
+    "text": "wrote"
+   },
+   {
+    "id": "d",
+    "text": "are writing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Their names are written on the wall of the school.",
+  "explanationJa": "are written。",
+  "translationJa": "卒業生の名前は学校のかべに書かれています。だれでも見ることができます。",
+  "clueJa": "names（書かれる側）",
+  "feedbackByOptionId": {
+   "b": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② names（書かれる側）を見ましょう。③ 正しくは are written。Their names are written on the wall of the school.",
+   "c": "① これは「～する」という形（能動態）です。主語が「～される」側なので、be動詞＋過去分詞にします。 ② names（書かれる側）を見ましょう。③ 正しくは are written。Their names are written on the wall of the school.",
+   "d": "① -ing 形だと進行形になり、「～されている」の意味になりません。 ② names（書かれる側）を見ましょう。③ 正しくは are written。Their names are written on the wall of the school."
+  },
+  "retryHintJa": "文章の主語が「～される」側かどうかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-091",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "この部屋は毎日そうじされます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "This room"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "cleaned"
+   },
+   {
+    "id": "t4",
+    "text": "every day."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "This room is cleaned every day.",
+  "explanationJa": "This room → is → cleaned → every day。",
+  "translationJa": "この部屋は毎日そうじされます。",
+  "clueJa": "is cleaned",
+  "orderFeedbackJa": "まちがえやすい例：This room cleaned is every day.（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-092",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "この本は夏目漱石によって書かれました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "This book"
+   },
+   {
+    "id": "t2",
+    "text": "was"
+   },
+   {
+    "id": "t3",
+    "text": "written"
+   },
+   {
+    "id": "t4",
+    "text": "by Natsume Soseki."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "This book was written by Natsume Soseki.",
+  "explanationJa": "was → written → by ～。",
+  "translationJa": "この本は夏目漱石によって書かれました。",
+  "clueJa": "was written by",
+  "orderFeedbackJa": "まちがえやすい例：This book was wrote by ～（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-093",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "英語は多くの国で話されています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "English"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "spoken"
+   },
+   {
+    "id": "t4",
+    "text": "in many countries."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "English is spoken in many countries.",
+  "explanationJa": "English → is → spoken → in ～。",
+  "translationJa": "英語は多くの国で話されています。",
+  "clueJa": "is spoken",
+  "orderFeedbackJa": "まちがえやすい例：English speaks in many countries.（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-094",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "この橋はいつ建てられたのですか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "When"
+   },
+   {
+    "id": "t2",
+    "text": "was"
+   },
+   {
+    "id": "t3",
+    "text": "this bridge"
+   },
+   {
+    "id": "t4",
+    "text": "built?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "When was this bridge built?",
+  "explanationJa": "When → was → 主語 → built。",
+  "translationJa": "この橋はいつ建てられたのですか。",
+  "clueJa": "When was ～ built?",
+  "orderFeedbackJa": "まちがえやすい例：When did this bridge built?（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-095",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "その試合は雨のため中止されませんでした。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The game"
+   },
+   {
+    "id": "t2",
+    "text": "wasn't"
+   },
+   {
+    "id": "t3",
+    "text": "canceled"
+   },
+   {
+    "id": "t4",
+    "text": "because of the rain."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "The game wasn't canceled because of the rain.",
+  "explanationJa": "The game → wasn't → canceled → because of ～。",
+  "translationJa": "その試合は雨のため中止されませんでした。",
+  "clueJa": "wasn't＋過去分詞",
+  "orderFeedbackJa": "まちがえやすい例：The game didn't canceled ～（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-096",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "この花は英語で何と呼ばれていますか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "What"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "this flower"
+   },
+   {
+    "id": "t4",
+    "text": "called"
+   },
+   {
+    "id": "t5",
+    "text": "in English?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "What is this flower called in English?",
+  "explanationJa": "What → is → 主語 → called → in English。",
+  "translationJa": "この花は英語で何と呼ばれていますか。",
+  "clueJa": "What is ～ called?",
+  "orderFeedbackJa": "まちがえやすい例：What this flower is called ～（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-097",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私はケンにパーティーにまねかれました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "was invited"
+   },
+   {
+    "id": "t3",
+    "text": "to the party"
+   },
+   {
+    "id": "t4",
+    "text": "by Ken."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I was invited to the party by Ken.",
+  "explanationJa": "was invited → to the party → by Ken。",
+  "translationJa": "私はケンにパーティーにまねかれました。",
+  "clueJa": "was invited",
+  "orderFeedbackJa": "まちがえやすい例：I invited to the party by Ken.（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-098",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "星はここから見ることができます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Stars"
+   },
+   {
+    "id": "t2",
+    "text": "can"
+   },
+   {
+    "id": "t3",
+    "text": "be seen"
+   },
+   {
+    "id": "t4",
+    "text": "from here."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Stars can be seen from here.",
+  "explanationJa": "can → be seen → from here。",
+  "translationJa": "星はここから見ることができます。",
+  "clueJa": "can be＋過去分詞",
+  "orderFeedbackJa": "まちがえやすい例：Stars can seen from here.（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-099",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "山は雪でおおわれていました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The mountain"
+   },
+   {
+    "id": "t2",
+    "text": "was"
+   },
+   {
+    "id": "t3",
+    "text": "covered"
+   },
+   {
+    "id": "t4",
+    "text": "with snow."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "The mountain was covered with snow.",
+  "explanationJa": "was → covered → with snow。",
+  "translationJa": "山は雪でおおわれていました。",
+  "clueJa": "be covered with",
+  "orderFeedbackJa": "まちがえやすい例：The mountain covered with snow was.（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M13-100",
+  "level": "junior",
+  "unitId": "M13",
+  "subtopic": "受け身の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "これらの車は日本で作られています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "These cars"
+   },
+   {
+    "id": "t2",
+    "text": "are"
+   },
+   {
+    "id": "t3",
+    "text": "made"
+   },
+   {
+    "id": "t4",
+    "text": "in Japan."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "These cars are made in Japan.",
+  "explanationJa": "These cars → are → made → in Japan。",
+  "translationJa": "これらの車は日本で作られています。",
+  "clueJa": "are made",
+  "orderFeedbackJa": "まちがえやすい例：These cars is made ～（×）",
+  "retryHintJa": "主語 → be動詞 → 過去分詞 → by ～。"
+ }
+]

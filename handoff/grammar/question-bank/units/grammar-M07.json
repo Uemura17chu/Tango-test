@@ -1,0 +1,4017 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-001",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格（～は）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) is my friend, Ken.",
+  "options": [
+   {
+    "id": "a",
+    "text": "He"
+   },
+   {
+    "id": "b",
+    "text": "Him"
+   },
+   {
+    "id": "c",
+    "text": "His"
+   },
+   {
+    "id": "d",
+    "text": "Hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He is my friend, Ken.",
+  "explanationJa": "主語なので主格 He。",
+  "translationJa": "彼は私の友だちのケンです。",
+  "clueJa": "文の最初（主語）",
+  "feedbackByOptionId": {
+   "b": "① Him は主語になりません。 ② 文の最初（主語）を見ましょう。③ 正しくは He。He is my friend, Ken.",
+   "c": "① His は「彼の」で、ここでは主語の形ではありません。 ② 文の最初（主語）を見ましょう。③ 正しくは He。He is my friend, Ken.",
+   "d": "① Hes という形はありません。 ② 文の最初（主語）を見ましょう。③ 正しくは He。He is my friend, Ken."
+  },
+  "retryHintJa": "文の主語には I・he・she・we・they などの主格。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-002",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格（～は）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ms. Ono is our teacher. (　) teaches music.",
+  "options": [
+   {
+    "id": "a",
+    "text": "She"
+   },
+   {
+    "id": "b",
+    "text": "Her"
+   },
+   {
+    "id": "c",
+    "text": "Hers"
+   },
+   {
+    "id": "d",
+    "text": "Them"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ms. Ono is our teacher. She teaches music.",
+  "explanationJa": "主語なので She。",
+  "translationJa": "小野先生は私たちの先生です。彼女は音楽を教えています。",
+  "clueJa": "teaches の主語",
+  "feedbackByOptionId": {
+   "b": "① Her は「彼女の・彼女を」で、主語になりません。 ② teaches の主語を見ましょう。③ 正しくは She。Ms. Ono is our teacher. She teaches music.",
+   "c": "① Hers は「彼女のもの」で、あとに名詞を置かず、主語にもなりません（ここでは別の形が必要です）。 ② teaches の主語を見ましょう。③ 正しくは She。Ms. Ono is our teacher. She teaches music.",
+   "d": "① Them は主語になりません。 ② teaches の主語を見ましょう。③ 正しくは She。Ms. Ono is our teacher. She teaches music."
+  },
+  "retryHintJa": "文の主語には I・he・she・we・they などの主格。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-003",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格（～は）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Yuki and I are in the same club. (　) play tennis.",
+  "options": [
+   {
+    "id": "a",
+    "text": "We"
+   },
+   {
+    "id": "b",
+    "text": "Us"
+   },
+   {
+    "id": "c",
+    "text": "Our"
+   },
+   {
+    "id": "d",
+    "text": "Ours"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yuki and I are in the same club. We play tennis.",
+  "explanationJa": "Yuki and I は we。",
+  "translationJa": "ユキと私は同じ部です。私たちはテニスをします。",
+  "clueJa": "play の主語（Yuki and I）",
+  "feedbackByOptionId": {
+   "b": "① Us は主語になりません。 ② play の主語（Yuki and I）を見ましょう。③ 正しくは We。Yuki and I are in the same club. We play tennis.",
+   "c": "① Our は「私たちの」で、あとに名詞が必要です。 ② play の主語（Yuki and I）を見ましょう。③ 正しくは We。Yuki and I are in the same club. We play tennis.",
+   "d": "① Ours は「私たちのもの」で、あとに名詞を置きません。 ② play の主語（Yuki and I）を見ましょう。③ 正しくは We。Yuki and I are in the same club. We play tennis."
+  },
+  "retryHintJa": "文の主語には I・he・she・we・they などの主格。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-004",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格（～は）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Look at those birds. (　) are very small.",
+  "options": [
+   {
+    "id": "a",
+    "text": "They"
+   },
+   {
+    "id": "b",
+    "text": "Them"
+   },
+   {
+    "id": "c",
+    "text": "Their"
+   },
+   {
+    "id": "d",
+    "text": "Theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look at those birds. They are very small.",
+  "explanationJa": "those birds は they。",
+  "translationJa": "あの鳥たちを見て。とても小さいね。",
+  "clueJa": "are の主語（those birds）",
+  "feedbackByOptionId": {
+   "b": "① Them は主語になりません。 ② are の主語（those birds）を見ましょう。③ 正しくは They。Look at those birds. They are very small.",
+   "c": "① Their は「彼らの」で、あとに名詞が必要です。 ② are の主語（those birds）を見ましょう。③ 正しくは They。Look at those birds. They are very small.",
+   "d": "① Theirs は「彼らのもの」で、あとに名詞を置きません。 ② are の主語（those birds）を見ましょう。③ 正しくは They。Look at those birds. They are very small."
+  },
+  "retryHintJa": "文の主語には I・he・she・we・they などの主格。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-005",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格（～は）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have a dog. (　) is very cute.",
+  "options": [
+   {
+    "id": "a",
+    "text": "It"
+   },
+   {
+    "id": "b",
+    "text": "Its"
+   },
+   {
+    "id": "c",
+    "text": "It's"
+   },
+   {
+    "id": "d",
+    "text": "They"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have a dog. It is very cute.",
+  "explanationJa": "1匹の犬（物・動物）は it。",
+  "translationJa": "私は犬を飼っています。とてもかわいいです。",
+  "clueJa": "is の主語（a dog）",
+  "feedbackByOptionId": {
+   "b": "① Its は「それの」で、あとに名詞が必要です。 ② is の主語（a dog）を見ましょう。③ 正しくは It。I have a dog. It is very cute.",
+   "c": "① It's は It is の短縮形で、「それの」ではありません。 ② is の主語（a dog）を見ましょう。③ 正しくは It。I have a dog. It is very cute.",
+   "d": "① They は複数を指す主語の形です。 ② is の主語（a dog）を見ましょう。③ 正しくは It。I have a dog. It is very cute."
+  },
+  "retryHintJa": "文の主語には I・he・she・we・they などの主格。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-006",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格（～は）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My brother and (　) go to the same school.",
+  "options": [
+   {
+    "id": "a",
+    "text": "I"
+   },
+   {
+    "id": "b",
+    "text": "me"
+   },
+   {
+    "id": "c",
+    "text": "my"
+   },
+   {
+    "id": "d",
+    "text": "mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My brother and I go to the same school.",
+  "explanationJa": "主語の中なので主格 I。",
+  "translationJa": "兄と私は同じ学校に通っています。",
+  "clueJa": "go の主語（My brother and ～）",
+  "feedbackByOptionId": {
+   "b": "① me は「私を・私に」で、動詞や前置詞のあとに置く形です。 ② go の主語（My brother and ～）を見ましょう。③ 正しくは I。My brother and I go to the same school.",
+   "c": "① my は「私の」で、あとに名詞が必要です。 ② go の主語（My brother and ～）を見ましょう。③ 正しくは I。My brother and I go to the same school.",
+   "d": "① mine は「私のもの」で、あとに名詞を置きません。 ② go の主語（My brother and ～）を見ましょう。③ 正しくは I。My brother and I go to the same school."
+  },
+  "retryHintJa": "文の主語には I・he・she・we・they などの主格。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-007",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格（～は）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Kumi and (　) are good friends.",
+  "options": [
+   {
+    "id": "a",
+    "text": "she"
+   },
+   {
+    "id": "b",
+    "text": "her"
+   },
+   {
+    "id": "c",
+    "text": "hers"
+   },
+   {
+    "id": "d",
+    "text": "their"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Kumi and she are good friends.",
+  "explanationJa": "主語の中なので主格 she。",
+  "translationJa": "クミと彼女は親友です。",
+  "clueJa": "are の主語の一部",
+  "feedbackByOptionId": {
+   "b": "① her は「彼女の・彼女を」です。 ② are の主語の一部を見ましょう。③ 正しくは she。Kumi and she are good friends.",
+   "c": "① hers は「彼女のもの」で、あとに名詞を置きません。 ② are の主語の一部を見ましょう。③ 正しくは she。Kumi and she are good friends.",
+   "d": "① their は「彼らの」で、あとに名詞が必要です。 ② are の主語の一部を見ましょう。③ 正しくは she。Kumi and she are good friends."
+  },
+  "retryHintJa": "文の主語には I・he・she・we・they などの主格。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-008",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格（～は）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) am a junior high school student.",
+  "options": [
+   {
+    "id": "a",
+    "text": "I"
+   },
+   {
+    "id": "b",
+    "text": "Me"
+   },
+   {
+    "id": "c",
+    "text": "My"
+   },
+   {
+    "id": "d",
+    "text": "Mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I am a junior high school student.",
+  "explanationJa": "主語なので主格 I。",
+  "translationJa": "私は中学生です。",
+  "clueJa": "am の主語",
+  "feedbackByOptionId": {
+   "b": "① Me は動詞や前置詞のあとの形で、主語になりません。 ② am の主語を見ましょう。③ 正しくは I。I am a junior high school student.",
+   "c": "① My は「私の」で、あとに名詞が必要です。 ② am の主語を見ましょう。③ 正しくは I。I am a junior high school student.",
+   "d": "① Mine は「私のもの」です。 ② am の主語を見ましょう。③ 正しくは I。I am a junior high school student."
+  },
+  "retryHintJa": "文の主語には I・he・she・we・they などの主格。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-009",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Please help (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "me"
+   },
+   {
+    "id": "b",
+    "text": "I"
+   },
+   {
+    "id": "c",
+    "text": "my"
+   },
+   {
+    "id": "d",
+    "text": "mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please help me.",
+  "explanationJa": "動詞のあとなので目的格 me。",
+  "translationJa": "私を手伝ってください。",
+  "clueJa": "help のあと",
+  "feedbackByOptionId": {
+   "b": "① I は「私は」で主語の形です。 ② help のあとを見ましょう。③ 正しくは me。Please help me.",
+   "c": "① my は「私の」で、あとに名詞が必要です。 ② help のあとを見ましょう。③ 正しくは me。Please help me.",
+   "d": "① mine は「私のもの」で、あとに名詞を置きません。 ② help のあとを見ましょう。③ 正しくは me。Please help me."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-010",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I like Mr. Ito. Everyone likes (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "him"
+   },
+   {
+    "id": "b",
+    "text": "he"
+   },
+   {
+    "id": "c",
+    "text": "his"
+   },
+   {
+    "id": "d",
+    "text": "hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I like Mr. Ito. Everyone likes him.",
+  "explanationJa": "動詞のあとなので him。",
+  "translationJa": "私は伊藤先生が好きです。みんな彼が好きです。",
+  "clueJa": "likes のあと",
+  "feedbackByOptionId": {
+   "b": "① he は「彼は」で主語の形です。 ② likes のあとを見ましょう。③ 正しくは him。I like Mr. Ito. Everyone likes him.",
+   "c": "① his は「彼の・彼のもの」です。 ② likes のあとを見ましょう。③ 正しくは him。I like Mr. Ito. Everyone likes him.",
+   "d": "① hes という形はありません。 ② likes のあとを見ましょう。③ 正しくは him。I like Mr. Ito. Everyone likes him."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-011",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can you come with (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "us"
+   },
+   {
+    "id": "b",
+    "text": "we"
+   },
+   {
+    "id": "c",
+    "text": "our"
+   },
+   {
+    "id": "d",
+    "text": "ours"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you come with us?",
+  "explanationJa": "前置詞のあとなので us。",
+  "translationJa": "私たちといっしょに来られますか。",
+  "clueJa": "with のあと",
+  "feedbackByOptionId": {
+   "b": "① we は「私たちは」で主語の形です。 ② with のあとを見ましょう。③ 正しくは us。Can you come with us?",
+   "c": "① our は「私たちの」で、あとに名詞が必要です。 ② with のあとを見ましょう。③ 正しくは us。Can you come with us?",
+   "d": "① ours は「私たちのもの」で、あとに名詞を置きません。 ② with のあとを見ましょう。③ 正しくは us。Can you come with us?"
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-012",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "These cookies are for (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "you"
+   },
+   {
+    "id": "b",
+    "text": "your"
+   },
+   {
+    "id": "c",
+    "text": "yours"
+   },
+   {
+    "id": "d",
+    "text": "you's"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These cookies are for you.",
+  "explanationJa": "前置詞のあとなので you。",
+  "translationJa": "このクッキーはあなたへのものです。",
+  "clueJa": "for のあと",
+  "feedbackByOptionId": {
+   "b": "① your は「あなたの」で、あとに名詞が必要です。 ② for のあとを見ましょう。③ 正しくは you。These cookies are for you.",
+   "c": "① yours は「あなたのもの」で、あとに名詞を置きません。 ② for のあとを見ましょう。③ 正しくは you。These cookies are for you.",
+   "d": "① you's という形はありません。 ② for のあとを見ましょう。③ 正しくは you。These cookies are for you."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-013",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I know Aya and Mai. I often talk with (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "them"
+   },
+   {
+    "id": "b",
+    "text": "they"
+   },
+   {
+    "id": "c",
+    "text": "their"
+   },
+   {
+    "id": "d",
+    "text": "theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I know Aya and Mai. I often talk with them.",
+  "explanationJa": "前置詞のあとなので them。",
+  "translationJa": "アヤとマイを知っています。よく彼女たちと話します。",
+  "clueJa": "with のあと（Aya and Mai）",
+  "feedbackByOptionId": {
+   "b": "① they は「彼らは」で主語の形です。 ② with のあと（Aya and Mai）を見ましょう。③ 正しくは them。I know Aya and Mai. I often talk with them.",
+   "c": "① their は「彼らの」で、あとに名詞が必要です。 ② with のあと（Aya and Mai）を見ましょう。③ 正しくは them。I know Aya and Mai. I often talk with them.",
+   "d": "① theirs は「彼らのもの」で、あとに名詞を置きません。 ② with のあと（Aya and Mai）を見ましょう。③ 正しくは them。I know Aya and Mai. I often talk with them."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-014",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This is a nice picture. I like (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "it"
+   },
+   {
+    "id": "b",
+    "text": "its"
+   },
+   {
+    "id": "c",
+    "text": "it's"
+   },
+   {
+    "id": "d",
+    "text": "they"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This is a nice picture. I like it.",
+  "explanationJa": "動詞のあとなので it。",
+  "translationJa": "これはすてきな絵です。気に入りました。",
+  "clueJa": "like のあと（a nice picture）",
+  "feedbackByOptionId": {
+   "b": "① its は「それの」で、あとに名詞が必要です。 ② like のあと（a nice picture）を見ましょう。③ 正しくは it。This is a nice picture. I like it.",
+   "c": "① it's は it is の短縮形です。 ② like のあと（a nice picture）を見ましょう。③ 正しくは it。This is a nice picture. I like it.",
+   "d": "① they は「彼らは」で主語の形です。 ② like のあと（a nice picture）を見ましょう。③ 正しくは it。This is a nice picture. I like it."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-015",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My grandmother sent (　) a letter.",
+  "options": [
+   {
+    "id": "a",
+    "text": "me"
+   },
+   {
+    "id": "b",
+    "text": "I"
+   },
+   {
+    "id": "c",
+    "text": "my"
+   },
+   {
+    "id": "d",
+    "text": "mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My grandmother sent me a letter.",
+  "explanationJa": "sent ＋人＋物。人の部分は目的格 me。",
+  "translationJa": "祖母が私に手紙を送ってくれました。",
+  "clueJa": "sent のあと（～に）",
+  "feedbackByOptionId": {
+   "b": "① I は「私は」で主語の形です。 ② sent のあと（～に）を見ましょう。③ 正しくは me。My grandmother sent me a letter.",
+   "c": "① my は「私の」で、あとに名詞が必要です。 ② sent のあと（～に）を見ましょう。③ 正しくは me。My grandmother sent me a letter.",
+   "d": "① mine は「私のもの」で、あとに名詞を置きません。 ② sent のあと（～に）を見ましょう。③ 正しくは me。My grandmother sent me a letter."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-016",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Mika is new here. Let's talk to (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "her"
+   },
+   {
+    "id": "b",
+    "text": "she"
+   },
+   {
+    "id": "c",
+    "text": "hers"
+   },
+   {
+    "id": "d",
+    "text": "they"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Mika is new here. Let's talk to her.",
+  "explanationJa": "前置詞のあとなので her。",
+  "translationJa": "ミカはここに来たばかりです。話しかけよう。",
+  "clueJa": "to のあと",
+  "feedbackByOptionId": {
+   "b": "① she は「彼女は」で主語の形です。 ② to のあとを見ましょう。③ 正しくは her。Mika is new here. Let's talk to her.",
+   "c": "① hers は「彼女のもの」で、あとに名詞を置きません。 ② to のあとを見ましょう。③ 正しくは her。Mika is new here. Let's talk to her.",
+   "d": "① they は「彼らは」で主語の形です。 ② to のあとを見ましょう。③ 正しくは her。Mika is new here. Let's talk to her."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-017",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Our teacher always listens to (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "us"
+   },
+   {
+    "id": "b",
+    "text": "we"
+   },
+   {
+    "id": "c",
+    "text": "our"
+   },
+   {
+    "id": "d",
+    "text": "ours"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Our teacher always listens to us.",
+  "explanationJa": "前置詞のあとなので us。",
+  "translationJa": "先生はいつも私たちの話を聞いてくれます。",
+  "clueJa": "to のあと",
+  "feedbackByOptionId": {
+   "b": "① we は「私たちは」で主語の形です。 ② to のあとを見ましょう。③ 正しくは us。Our teacher always listens to us.",
+   "c": "① our は「私たちの」で、あとに名詞が必要です。 ② to のあとを見ましょう。③ 正しくは us。Our teacher always listens to us.",
+   "d": "① ours は「私たちのもの」で、あとに名詞を置きません。 ② to のあとを見ましょう。③ 正しくは us。Our teacher always listens to us."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-018",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Between you and (　), I don't like this song.",
+  "options": [
+   {
+    "id": "a",
+    "text": "me"
+   },
+   {
+    "id": "b",
+    "text": "I"
+   },
+   {
+    "id": "c",
+    "text": "my"
+   },
+   {
+    "id": "d",
+    "text": "mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Between you and me, I don't like this song.",
+  "explanationJa": "前置詞 between のあとなので me。",
+  "translationJa": "ここだけの話、この歌は好きじゃないんだ。",
+  "clueJa": "between のあと",
+  "feedbackByOptionId": {
+   "b": "① I は「私は」で主語の形です。 ② between のあとを見ましょう。③ 正しくは me。Between you and me, I don't like this song.",
+   "c": "① my は「私の」で、あとに名詞が必要です。 ② between のあとを見ましょう。③ 正しくは me。Between you and me, I don't like this song.",
+   "d": "① mine は「私のもの」で、あとに名詞を置きません。 ② between のあとを見ましょう。③ 正しくは me。Between you and me, I don't like this song."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-019",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My parents gave my brother and (　) new bikes.",
+  "options": [
+   {
+    "id": "a",
+    "text": "me"
+   },
+   {
+    "id": "b",
+    "text": "I"
+   },
+   {
+    "id": "c",
+    "text": "my"
+   },
+   {
+    "id": "d",
+    "text": "mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My parents gave my brother and me new bikes.",
+  "explanationJa": "gave ＋人＋物。人の部分なので目的格 me。",
+  "translationJa": "両親は兄と私に新しい自転車をくれました。",
+  "clueJa": "gave のあと（my brother and ～に）",
+  "feedbackByOptionId": {
+   "b": "① I は「私は」で主語の形です。 ② gave のあと（my brother and ～に）を見ましょう。③ 正しくは me。My parents gave my brother and me new bikes.",
+   "c": "① my は「私の」で、あとに名詞が必要です。 ② gave のあと（my brother and ～に）を見ましょう。③ 正しくは me。My parents gave my brother and me new bikes.",
+   "d": "① mine は「私のもの」で、あとに名詞を置きません。 ② gave のあと（my brother and ～に）を見ましょう。③ 正しくは me。My parents gave my brother and me new bikes."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-020",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "目的格（～を・～に）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ken plays soccer with Taro and (　) every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "me"
+   },
+   {
+    "id": "b",
+    "text": "I"
+   },
+   {
+    "id": "c",
+    "text": "my"
+   },
+   {
+    "id": "d",
+    "text": "mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ken plays soccer with Taro and me every day.",
+  "explanationJa": "前置詞 with のあとなので me。",
+  "translationJa": "ケンは毎日タロウと私といっしょにサッカーをします。",
+  "clueJa": "with のあと（Taro and ～）",
+  "feedbackByOptionId": {
+   "b": "① I は「私は」で主語の形です。 ② with のあと（Taro and ～）を見ましょう。③ 正しくは me。Ken plays soccer with Taro and me every day.",
+   "c": "① my は「私の」で、あとに名詞が必要です。 ② with のあと（Taro and ～）を見ましょう。③ 正しくは me。Ken plays soccer with Taro and me every day.",
+   "d": "① mine は「私のもの」で、あとに名詞を置きません。 ② with のあと（Taro and ～）を見ましょう。③ 正しくは me。Ken plays soccer with Taro and me every day."
+  },
+  "retryHintJa": "動詞や前置詞（with・for・to など）のあとは me・him・her・us・them。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-021",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This is (　) bag.",
+  "options": [
+   {
+    "id": "a",
+    "text": "my"
+   },
+   {
+    "id": "b",
+    "text": "me"
+   },
+   {
+    "id": "c",
+    "text": "mine"
+   },
+   {
+    "id": "d",
+    "text": "I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This is my bag.",
+  "explanationJa": "名詞の前なので所有格 my。",
+  "translationJa": "これは私のかばんです。",
+  "clueJa": "bag（名詞）の前",
+  "feedbackByOptionId": {
+   "b": "① me は「私を・私に」で、動詞や前置詞のあとに置く形です。 ② bag（名詞）の前を見ましょう。③ 正しくは my。This is my bag.",
+   "c": "① mine は「私のもの」で、あとに名詞を置きません。 ② bag（名詞）の前を見ましょう。③ 正しくは my。This is my bag.",
+   "d": "① I は「私は」で主語の形です。 ② bag（名詞）の前を見ましょう。③ 正しくは my。This is my bag."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-022",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "What is (　) name?",
+  "options": [
+   {
+    "id": "a",
+    "text": "your"
+   },
+   {
+    "id": "b",
+    "text": "you"
+   },
+   {
+    "id": "c",
+    "text": "yours"
+   },
+   {
+    "id": "d",
+    "text": "you's"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What is your name?",
+  "explanationJa": "名詞の前なので your。",
+  "translationJa": "あなたの名前は何ですか。",
+  "clueJa": "name の前",
+  "feedbackByOptionId": {
+   "b": "① you は「あなたは・あなたを」です。 ② name の前を見ましょう。③ 正しくは your。What is your name?",
+   "c": "① yours は「あなたのもの」で、あとに名詞を置きません。 ② name の前を見ましょう。③ 正しくは your。What is your name?",
+   "d": "① you's という形はありません。 ② name の前を見ましょう。③ 正しくは your。What is your name?"
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-023",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Tom and Lisa live here. That is (　) house.",
+  "options": [
+   {
+    "id": "a",
+    "text": "their"
+   },
+   {
+    "id": "b",
+    "text": "them"
+   },
+   {
+    "id": "c",
+    "text": "they"
+   },
+   {
+    "id": "d",
+    "text": "theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Tom and Lisa live here. That is their house.",
+  "explanationJa": "名詞の前なので their。",
+  "translationJa": "トムとリサはここに住んでいます。あれが彼らの家です。",
+  "clueJa": "house の前",
+  "feedbackByOptionId": {
+   "b": "① them は「彼らを・彼らに」で、動詞や前置詞のあとの形です。 ② house の前を見ましょう。③ 正しくは their。Tom and Lisa live here. That is their house.",
+   "c": "① they は「彼らは」で主語の形です。 ② house の前を見ましょう。③ 正しくは their。Tom and Lisa live here. That is their house.",
+   "d": "① theirs は「彼らのもの」で、あとに名詞を置きません。 ② house の前を見ましょう。③ 正しくは their。Tom and Lisa live here. That is their house."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-024",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Is this pen (　)? — Yes, it's mine.",
+  "options": [
+   {
+    "id": "a",
+    "text": "yours"
+   },
+   {
+    "id": "b",
+    "text": "your"
+   },
+   {
+    "id": "c",
+    "text": "you"
+   },
+   {
+    "id": "d",
+    "text": "you's"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is this pen yours? — Yes, it's mine.",
+  "explanationJa": "名詞を続けない「あなたのもの」は yours。",
+  "translationJa": "このペンはあなたのものですか。— はい、私のです。",
+  "clueJa": "pen のあとに名詞がない",
+  "feedbackByOptionId": {
+   "b": "① your は「あなたの」で、あとに名詞が必要です。 ② pen のあとに名詞がないを見ましょう。③ 正しくは yours。Is this pen yours? — Yes, it's mine.",
+   "c": "① you は「あなたは・あなたを」です。 ② pen のあとに名詞がないを見ましょう。③ 正しくは yours。Is this pen yours? — Yes, it's mine.",
+   "d": "① you's という形はありません。 ② pen のあとに名詞がないを見ましょう。③ 正しくは yours。Is this pen yours? — Yes, it's mine."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-025",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "That bike is (　). I bought it last week.",
+  "options": [
+   {
+    "id": "a",
+    "text": "mine"
+   },
+   {
+    "id": "b",
+    "text": "my"
+   },
+   {
+    "id": "c",
+    "text": "me"
+   },
+   {
+    "id": "d",
+    "text": "I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "That bike is mine. I bought it last week.",
+  "explanationJa": "「私のもの」は mine。",
+  "translationJa": "あの自転車は私のものです。先週買いました。",
+  "clueJa": "is のあとに名詞がない",
+  "feedbackByOptionId": {
+   "b": "① my は「私の」で、あとに名詞が必要です。 ② is のあとに名詞がないを見ましょう。③ 正しくは mine。That bike is mine. I bought it last week.",
+   "c": "① me は「私を・私に」で、動詞や前置詞のあとに置く形です。 ② is のあとに名詞がないを見ましょう。③ 正しくは mine。That bike is mine. I bought it last week.",
+   "d": "① I は「私は」で主語の形です。 ② is のあとに名詞がないを見ましょう。③ 正しくは mine。That bike is mine. I bought it last week."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-026",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The cat is licking (　) paw.",
+  "options": [
+   {
+    "id": "a",
+    "text": "its"
+   },
+   {
+    "id": "b",
+    "text": "it's"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "their"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The cat is licking its paw.",
+  "explanationJa": "名詞の前の「それの」は its。",
+  "translationJa": "ネコは自分の足をなめています。",
+  "clueJa": "paw（名詞）の前",
+  "feedbackByOptionId": {
+   "b": "① it's は it is の短縮形です。 ② paw（名詞）の前を見ましょう。③ 正しくは its。The cat is licking its paw.",
+   "c": "① it は「それは・それを」です。 ② paw（名詞）の前を見ましょう。③ 正しくは its。The cat is licking its paw.",
+   "d": "① their は「彼らの」で、あとに名詞が必要です。 ② paw（名詞）の前を見ましょう。③ 正しくは its。The cat is licking its paw."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-027",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My shoes are black. (　) are white.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Hers"
+   },
+   {
+    "id": "b",
+    "text": "Her"
+   },
+   {
+    "id": "c",
+    "text": "She"
+   },
+   {
+    "id": "d",
+    "text": "Shes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My shoes are black. Hers are white.",
+  "explanationJa": "名詞なしの「彼女のもの」は Hers。",
+  "translationJa": "私のくつは黒です。彼女のは白です。",
+  "clueJa": "are の前に名詞がない",
+  "feedbackByOptionId": {
+   "b": "① Her は「彼女の・彼女を」で、主語になりません。 ② are の前に名詞がないを見ましょう。③ 正しくは Hers。My shoes are black. Hers are white.",
+   "c": "① She は「彼女は」で主語の形です。ここでは名詞なしの「彼女のもの」が必要です。 ② are の前に名詞がないを見ましょう。③ 正しくは Hers。My shoes are black. Hers are white.",
+   "d": "① Shes という形はありません。 ② are の前に名詞がないを見ましょう。③ 正しくは Hers。My shoes are black. Hers are white."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-028",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This isn't my umbrella. Maybe it's (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "his"
+   },
+   {
+    "id": "b",
+    "text": "him"
+   },
+   {
+    "id": "c",
+    "text": "he"
+   },
+   {
+    "id": "d",
+    "text": "hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This isn't my umbrella. Maybe it's his.",
+  "explanationJa": "「彼のもの」は his（形は所有格と同じ）。",
+  "translationJa": "これは私のかさではありません。たぶん彼のです。",
+  "clueJa": "it's のあと（名詞がない）",
+  "feedbackByOptionId": {
+   "b": "① him は「彼を・彼に」で、動詞や前置詞のあとの形です。 ② it's のあと（名詞がない）を見ましょう。③ 正しくは his。This isn't my umbrella. Maybe it's his.",
+   "c": "① he は「彼は」で主語の形です。 ② it's のあと（名詞がない）を見ましょう。③ 正しくは his。This isn't my umbrella. Maybe it's his.",
+   "d": "① hes という形はありません。 ② it's のあと（名詞がない）を見ましょう。③ 正しくは his。This isn't my umbrella. Maybe it's his."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-029",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Our classroom is on the second floor. (　) is on the third floor.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Theirs"
+   },
+   {
+    "id": "b",
+    "text": "Their"
+   },
+   {
+    "id": "c",
+    "text": "They"
+   },
+   {
+    "id": "d",
+    "text": "Them"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Our classroom is on the second floor. Theirs is on the third floor.",
+  "explanationJa": "名詞なしの「彼らのもの」は Theirs。",
+  "translationJa": "私たちの教室は2階です。彼らのは3階です。",
+  "clueJa": "is の前に名詞がない",
+  "feedbackByOptionId": {
+   "b": "① Their は「彼らの」で、あとに名詞が必要です。 ② is の前に名詞がないを見ましょう。③ 正しくは Theirs。Our classroom is on the second floor. Theirs is on the third floor.",
+   "c": "① They は複数を指す主語の形です。 ② is の前に名詞がないを見ましょう。③ 正しくは Theirs。Our classroom is on the second floor. Theirs is on the third floor.",
+   "d": "① Them は主語になりません。 ② is の前に名詞がないを見ましょう。③ 正しくは Theirs。Our classroom is on the second floor. Theirs is on the third floor."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-030",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We cleaned (　) classroom after school.",
+  "options": [
+   {
+    "id": "a",
+    "text": "our"
+   },
+   {
+    "id": "b",
+    "text": "us"
+   },
+   {
+    "id": "c",
+    "text": "we"
+   },
+   {
+    "id": "d",
+    "text": "ours"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We cleaned our classroom after school.",
+  "explanationJa": "名詞の前なので our。",
+  "translationJa": "私たちは放課後に自分たちの教室をそうじしました。",
+  "clueJa": "classroom の前",
+  "feedbackByOptionId": {
+   "b": "① us は「私たちを・私たちに」で、動詞や前置詞のあとの形です。 ② classroom の前を見ましょう。③ 正しくは our。We cleaned our classroom after school.",
+   "c": "① we は「私たちは」で主語の形です。 ② classroom の前を見ましょう。③ 正しくは our。We cleaned our classroom after school.",
+   "d": "① ours は「私たちのもの」で、あとに名詞を置きません。 ② classroom の前を見ましょう。③ 正しくは our。We cleaned our classroom after school."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-031",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Is this Mr. Kato's car or (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "yours"
+   },
+   {
+    "id": "b",
+    "text": "your"
+   },
+   {
+    "id": "c",
+    "text": "you"
+   },
+   {
+    "id": "d",
+    "text": "you's"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is this Mr. Kato's car or yours?",
+  "explanationJa": "「あなたのもの」は yours。",
+  "translationJa": "これは加藤さんの車ですか、それともあなたのですか。",
+  "clueJa": "or のあとに名詞がない",
+  "feedbackByOptionId": {
+   "b": "① your は「あなたの」で、あとに名詞が必要です。 ② or のあとに名詞がないを見ましょう。③ 正しくは yours。Is this Mr. Kato's car or yours?",
+   "c": "① you は「あなたは・あなたを」です。 ② or のあとに名詞がないを見ましょう。③ 正しくは yours。Is this Mr. Kato's car or yours?",
+   "d": "① you's という形はありません。 ② or のあとに名詞がないを見ましょう。③ 正しくは yours。Is this Mr. Kato's car or yours?"
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-032",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "A friend of (　) lives in Canada.",
+  "options": [
+   {
+    "id": "a",
+    "text": "mine"
+   },
+   {
+    "id": "b",
+    "text": "my"
+   },
+   {
+    "id": "c",
+    "text": "me"
+   },
+   {
+    "id": "d",
+    "text": "I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "A friend of mine lives in Canada.",
+  "explanationJa": "a friend of mine で「私の友だちの1人」。",
+  "translationJa": "私の友だちの1人はカナダに住んでいます。",
+  "clueJa": "a friend of のあと",
+  "feedbackByOptionId": {
+   "b": "① my は「私の」で、あとに名詞が必要です。 ② a friend of のあとを見ましょう。③ 正しくは mine。A friend of mine lives in Canada.",
+   "c": "① me は「私を・私に」で、動詞や前置詞のあとに置く形です。 ② a friend of のあとを見ましょう。③ 正しくは mine。A friend of mine lives in Canada.",
+   "d": "① I は「私は」で主語の形です。 ② a friend of のあとを見ましょう。③ 正しくは mine。A friend of mine lives in Canada."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-033",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "所有格（～の）と所有代名詞（～のもの）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The dog wagged (　) tail when it saw me.",
+  "options": [
+   {
+    "id": "a",
+    "text": "its"
+   },
+   {
+    "id": "b",
+    "text": "it's"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "they"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The dog wagged its tail when it saw me.",
+  "explanationJa": "名詞の前の「それの」は its。",
+  "translationJa": "犬は私を見て、しっぽをふりました。",
+  "clueJa": "tail の前",
+  "feedbackByOptionId": {
+   "b": "① it's は it is の短縮形です。 ② tail の前を見ましょう。③ 正しくは its。The dog wagged its tail when it saw me.",
+   "c": "① it は「それは・それを」です。 ② tail の前を見ましょう。③ 正しくは its。The dog wagged its tail when it saw me.",
+   "d": "① they は「彼らは」で主語の形です。 ② tail の前を見ましょう。③ 正しくは its。The dog wagged its tail when it saw me."
+  },
+  "retryHintJa": "名詞の前は my・your・his…、名詞なしで「～のもの」は mine・yours・his…。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-034",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "指示代名詞と one",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) are my parents.",
+  "options": [
+   {
+    "id": "a",
+    "text": "These"
+   },
+   {
+    "id": "b",
+    "text": "This"
+   },
+   {
+    "id": "c",
+    "text": "That"
+   },
+   {
+    "id": "d",
+    "text": "It"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These are my parents.",
+  "explanationJa": "複数なので These。",
+  "translationJa": "こちらは私の両親です。",
+  "clueJa": "are と parents（複数）",
+  "feedbackByOptionId": {
+   "b": "① This は1つ・1人のときで、are と合いません。 ② are と parents（複数）を見ましょう。③ 正しくは These。These are my parents.",
+   "c": "① That は1つ・1人のときで、are と合いません。 ② are と parents（複数）を見ましょう。③ 正しくは These。These are my parents.",
+   "d": "① It は1つで、are と合いません。 ② are と parents（複数）を見ましょう。③ 正しくは These。These are my parents."
+  },
+  "retryHintJa": "this／that（1つ）、these／those（複数）。前に出た名詞をくり返さないときは one。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-035",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "指示代名詞と one",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) is my school over there.",
+  "options": [
+   {
+    "id": "a",
+    "text": "That"
+   },
+   {
+    "id": "b",
+    "text": "Those"
+   },
+   {
+    "id": "c",
+    "text": "These"
+   },
+   {
+    "id": "d",
+    "text": "They"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "That is my school over there.",
+  "explanationJa": "1つで遠いものなので That。",
+  "translationJa": "あそこにあるのが私の学校です。",
+  "clueJa": "is と over there",
+  "feedbackByOptionId": {
+   "b": "① Those は複数なので is と合いません。 ② is と over thereを見ましょう。③ 正しくは That。That is my school over there.",
+   "c": "① These は複数で近いものです。is と合いません。 ② is と over thereを見ましょう。③ 正しくは That。That is my school over there.",
+   "d": "① They は複数なので is と合いません。 ② is と over thereを見ましょう。③ 正しくは That。That is my school over there."
+  },
+  "retryHintJa": "this／that（1つ）、these／those（複数）。前に出た名詞をくり返さないときは one。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-036",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "指示代名詞と one",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't like this shirt. Can I see the blue (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "one"
+   },
+   {
+    "id": "b",
+    "text": "it"
+   },
+   {
+    "id": "c",
+    "text": "ones"
+   },
+   {
+    "id": "d",
+    "text": "that"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't like this shirt. Can I see the blue one?",
+  "explanationJa": "前に出た名詞の代わりに、形容詞のあとで one。",
+  "translationJa": "このシャツは好きじゃありません。青いのを見せてもらえますか。",
+  "clueJa": "the blue のあと（shirt をくり返さない）",
+  "feedbackByOptionId": {
+   "b": "① it は「その物そのもの」を指します。the blue it とは言えません。 ② the blue のあと（shirt をくり返さない）を見ましょう。③ 正しくは one。I don't like this shirt. Can I see the blue one?",
+   "c": "① ones は複数のときです。shirt は1枚です。 ② the blue のあと（shirt をくり返さない）を見ましょう。③ 正しくは one。I don't like this shirt. Can I see the blue one?",
+   "d": "① the blue that とは言えません。 ② the blue のあと（shirt をくり返さない）を見ましょう。③ 正しくは one。I don't like this shirt. Can I see the blue one?"
+  },
+  "retryHintJa": "this／that（1つ）、these／those（複数）。前に出た名詞をくり返さないときは one。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-037",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "指示代名詞と one",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "These shoes are too small. I need bigger (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "ones"
+   },
+   {
+    "id": "b",
+    "text": "one"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "them"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These shoes are too small. I need bigger ones.",
+  "explanationJa": "複数の名詞の代わりは ones。",
+  "translationJa": "このくつは小さすぎます。もっと大きいのが必要です。",
+  "clueJa": "bigger のあと（shoes は複数）",
+  "feedbackByOptionId": {
+   "b": "① one は1つのときです。shoes は複数です。 ② bigger のあと（shoes は複数）を見ましょう。③ 正しくは ones。These shoes are too small. I need bigger ones.",
+   "c": "① it は1つのものを指し、bigger のあとに置けません。 ② bigger のあと（shoes は複数）を見ましょう。③ 正しくは ones。These shoes are too small. I need bigger ones.",
+   "d": "① bigger them とは言えません。 ② bigger のあと（shoes は複数）を見ましょう。③ 正しくは ones。These shoes are too small. I need bigger ones."
+  },
+  "retryHintJa": "this／that（1つ）、these／those（複数）。前に出た名詞をくり返さないときは one。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-038",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "指示代名詞と one",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I lost my pen. I have to buy (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "one"
+   },
+   {
+    "id": "b",
+    "text": "ones"
+   },
+   {
+    "id": "c",
+    "text": "a"
+   },
+   {
+    "id": "d",
+    "text": "an"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I lost my pen. I have to buy one.",
+  "explanationJa": "「（同じ種類の）1つ」は one。なくしたペンそのものではない。",
+  "translationJa": "ペンをなくしました。1本買わなければなりません。",
+  "clueJa": "buy のあと（ある1本のペン）",
+  "feedbackByOptionId": {
+   "b": "① ones は複数のときです。1本買うので one。 ② buy のあと（ある1本のペン）を見ましょう。③ 正しくは one。I lost my pen. I have to buy one.",
+   "c": "① a のあとには名詞が必要です。 ② buy のあと（ある1本のペン）を見ましょう。③ 正しくは one。I lost my pen. I have to buy one.",
+   "d": "① an のあとには名詞が必要です。 ② buy のあと（ある1本のペン）を見ましょう。③ 正しくは one。I lost my pen. I have to buy one."
+  },
+  "retryHintJa": "this／that（1つ）、these／those（複数）。前に出た名詞をくり返さないときは one。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-039",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have (　) friends in Osaka.",
+  "options": [
+   {
+    "id": "a",
+    "text": "many"
+   },
+   {
+    "id": "b",
+    "text": "much"
+   },
+   {
+    "id": "c",
+    "text": "a little"
+   },
+   {
+    "id": "d",
+    "text": "any"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have many friends in Osaka.",
+  "explanationJa": "数えられる名詞の複数には many。",
+  "translationJa": "私は大阪に友だちがたくさんいます。",
+  "clueJa": "friends（数えられる・複数）",
+  "feedbackByOptionId": {
+   "b": "① much は数えられない名詞に使います。 ② friends（数えられる・複数）を見ましょう。③ 正しくは many。I have many friends in Osaka.",
+   "c": "① a little は数えられない名詞に使います。 ② friends（数えられる・複数）を見ましょう。③ 正しくは many。I have many friends in Osaka.",
+   "d": "① any はふつう疑問文・否定文で使います。 ② friends（数えられる・複数）を見ましょう。③ 正しくは many。I have many friends in Osaka."
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-040",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you have (　) brothers?",
+  "options": [
+   {
+    "id": "a",
+    "text": "any"
+   },
+   {
+    "id": "b",
+    "text": "much"
+   },
+   {
+    "id": "c",
+    "text": "a little"
+   },
+   {
+    "id": "d",
+    "text": "a lot"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you have any brothers?",
+  "explanationJa": "疑問文では any。",
+  "translationJa": "兄弟はいますか。",
+  "clueJa": "Do you have ～?（疑問文）",
+  "feedbackByOptionId": {
+   "b": "① much は数えられない名詞に使います。 ② Do you have ～?（疑問文）を見ましょう。③ 正しくは any。Do you have any brothers?",
+   "c": "① a little は数えられない名詞に使います。 ② Do you have ～?（疑問文）を見ましょう。③ 正しくは any。Do you have any brothers?",
+   "d": "① a lot のあとには of が必要です（a lot of）。 ② Do you have ～?（疑問文）を見ましょう。③ 正しくは any。Do you have any brothers?"
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-041",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't have (　) money now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "much"
+   },
+   {
+    "id": "b",
+    "text": "many"
+   },
+   {
+    "id": "c",
+    "text": "a few"
+   },
+   {
+    "id": "d",
+    "text": "a lot"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't have much money now.",
+  "explanationJa": "数えられない名詞の否定は much（あまり～ない）。",
+  "translationJa": "今お金をあまり持っていません。",
+  "clueJa": "don't と money（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① many は数えられる名詞に使います。 ② don't と money（数えられない）を見ましょう。③ 正しくは much。I don't have much money now.",
+   "c": "① a few は数えられる名詞に使います。 ② don't と money（数えられない）を見ましょう。③ 正しくは much。I don't have much money now.",
+   "d": "① a lot のあとには of が必要です（a lot of）。 ② don't と money（数えられない）を見ましょう。③ 正しくは much。I don't have much money now."
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-042",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There are (　) apples in the box. Let's eat them.",
+  "options": [
+   {
+    "id": "a",
+    "text": "a few"
+   },
+   {
+    "id": "b",
+    "text": "a little"
+   },
+   {
+    "id": "c",
+    "text": "much"
+   },
+   {
+    "id": "d",
+    "text": "any"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There are a few apples in the box. Let's eat them.",
+  "explanationJa": "数えられる名詞で「少しある」は a few。",
+  "translationJa": "箱にりんごが少しあります。食べよう。",
+  "clueJa": "apples（数えられる）と肯定文",
+  "feedbackByOptionId": {
+   "b": "① a little は数えられない名詞に使います。 ② apples（数えられる）と肯定文を見ましょう。③ 正しくは a few。There are a few apples in the box. Let's eat them.",
+   "c": "① much は数えられない名詞に使います。 ② apples（数えられる）と肯定文を見ましょう。③ 正しくは a few。There are a few apples in the box. Let's eat them.",
+   "d": "① any はふつう疑問文・否定文で使います。 ② apples（数えられる）と肯定文を見ましょう。③ 正しくは a few。There are a few apples in the box. Let's eat them."
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-043",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Please add (　) salt.",
+  "options": [
+   {
+    "id": "a",
+    "text": "a little"
+   },
+   {
+    "id": "b",
+    "text": "a few"
+   },
+   {
+    "id": "c",
+    "text": "many"
+   },
+   {
+    "id": "d",
+    "text": "any"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please add a little salt.",
+  "explanationJa": "数えられない名詞で「少し」は a little。",
+  "translationJa": "塩を少し加えてください。",
+  "clueJa": "salt（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① a few は数えられる名詞に使います。 ② salt（数えられない）を見ましょう。③ 正しくは a little。Please add a little salt.",
+   "c": "① many は数えられる名詞に使います。 ② salt（数えられない）を見ましょう。③ 正しくは a little。Please add a little salt.",
+   "d": "① any はふつう疑問文・否定文で使います。 ② salt（数えられない）を見ましょう。③ 正しくは a little。Please add a little salt."
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-044",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Would you like (　) tea?",
+  "options": [
+   {
+    "id": "a",
+    "text": "some"
+   },
+   {
+    "id": "b",
+    "text": "many"
+   },
+   {
+    "id": "c",
+    "text": "a few"
+   },
+   {
+    "id": "d",
+    "text": "few"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Would you like some tea?",
+  "explanationJa": "すすめるときは疑問文でも some。",
+  "translationJa": "お茶はいかがですか。",
+  "clueJa": "Would you like ～?（すすめる）",
+  "feedbackByOptionId": {
+   "b": "① many は数えられる名詞に使います。 ② Would you like ～?（すすめる）を見ましょう。③ 正しくは some。Would you like some tea?",
+   "c": "① a few は数えられる名詞に使います。 ② Would you like ～?（すすめる）を見ましょう。③ 正しくは some。Would you like some tea?",
+   "d": "① few は数えられる名詞に使います。 ② Would you like ～?（すすめる）を見ましょう。③ 正しくは some。Would you like some tea?"
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-045",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "How (　) sugar do you need?",
+  "options": [
+   {
+    "id": "a",
+    "text": "much"
+   },
+   {
+    "id": "b",
+    "text": "many"
+   },
+   {
+    "id": "c",
+    "text": "few"
+   },
+   {
+    "id": "d",
+    "text": "any"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "How much sugar do you need?",
+  "explanationJa": "数えられない量は How much。",
+  "translationJa": "砂糖はどのくらい必要ですか。",
+  "clueJa": "sugar（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① many は数えられる名詞に使います。 ② sugar（数えられない）を見ましょう。③ 正しくは much。How much sugar do you need?",
+   "c": "① How few とは言いません。 ② sugar（数えられない）を見ましょう。③ 正しくは much。How much sugar do you need?",
+   "d": "① How any とは言いません。 ② sugar（数えられない）を見ましょう。③ 正しくは much。How much sugar do you need?"
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-046",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) of the students has a tablet.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Each"
+   },
+   {
+    "id": "b",
+    "text": "All"
+   },
+   {
+    "id": "c",
+    "text": "Both"
+   },
+   {
+    "id": "d",
+    "text": "Many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Each of the students has a tablet.",
+  "explanationJa": "each of ～は単数あつかいで has と合う。",
+  "translationJa": "生徒はそれぞれタブレットを持っています。",
+  "clueJa": "has（単数）",
+  "feedbackByOptionId": {
+   "b": "① All of the students は複数なので have になります。 ② has（単数）を見ましょう。③ 正しくは Each。Each of the students has a tablet.",
+   "c": "① Both は2人で複数なので have になります。 ② has（単数）を見ましょう。③ 正しくは Each。Each of the students has a tablet.",
+   "d": "① Many は複数なので have になります。 ② has（単数）を見ましょう。③ 正しくは Each。Each of the students has a tablet."
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-047",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) of my parents are teachers.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Both"
+   },
+   {
+    "id": "b",
+    "text": "Each"
+   },
+   {
+    "id": "c",
+    "text": "Every"
+   },
+   {
+    "id": "d",
+    "text": "Either"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Both of my parents are teachers.",
+  "explanationJa": "2人とも＝both。複数なので are。",
+  "translationJa": "両親は2人とも教師です。",
+  "clueJa": "parents（2人）と are",
+  "feedbackByOptionId": {
+   "b": "① Each of ～は単数あつかいなので is になります。 ② parents（2人）と areを見ましょう。③ 正しくは Both。Both of my parents are teachers.",
+   "c": "① Every of とは言いません。 ② parents（2人）と areを見ましょう。③ 正しくは Both。Both of my parents are teachers.",
+   "d": "① Either of ～はふつう単数あつかいで、「どちらか」の意味です。 ② parents（2人）と areを見ましょう。③ 正しくは Both。Both of my parents are teachers."
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-048",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "数量を表す語 some／any／many／much／a few／a little",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have (　) homework today, so I can play.",
+  "options": [
+   {
+    "id": "a",
+    "text": "little"
+   },
+   {
+    "id": "b",
+    "text": "few"
+   },
+   {
+    "id": "c",
+    "text": "many"
+   },
+   {
+    "id": "d",
+    "text": "a few"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have little homework today, so I can play.",
+  "explanationJa": "数えられない名詞で「ほとんどない」は little。",
+  "translationJa": "今日は宿題がほとんどないので、遊べます。",
+  "clueJa": "homework（数えられない）と so I can play",
+  "feedbackByOptionId": {
+   "b": "① few は数えられる名詞に使います。 ② homework（数えられない）と so I can playを見ましょう。③ 正しくは little。I have little homework today, so I can play.",
+   "c": "① many は数えられる名詞に使います。 ② homework（数えられない）と so I can playを見ましょう。③ 正しくは little。I have little homework today, so I can play.",
+   "d": "① a few は数えられる名詞に使います。 ② homework（数えられない）と so I can playを見ましょう。③ 正しくは little。I have little homework today, so I can play."
+  },
+  "retryHintJa": "数えられる名詞は many・a few、数えられない名詞は much・a little。疑問・否定は any。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-049",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Mr. Smith is from London. I like (　) class.",
+  "options": [
+   {
+    "id": "a",
+    "text": "his"
+   },
+   {
+    "id": "b",
+    "text": "him"
+   },
+   {
+    "id": "c",
+    "text": "he"
+   },
+   {
+    "id": "d",
+    "text": "hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Mr. Smith is from London. I like his class.",
+  "explanationJa": "名詞の前なので所有格 his。",
+  "translationJa": "スミス先生はロンドン出身です。私は彼の授業が好きです。",
+  "clueJa": "class の前",
+  "feedbackByOptionId": {
+   "b": "① him は「彼を・彼に」で、動詞や前置詞のあとの形です。 ② class の前を見ましょう。③ 正しくは his。Mr. Smith is from London. I like his class.",
+   "c": "① he は「彼は」で主語の形です。 ② class の前を見ましょう。③ 正しくは his。Mr. Smith is from London. I like his class.",
+   "d": "① hes という形はありません。 ② class の前を見ましょう。③ 正しくは his。Mr. Smith is from London. I like his class."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-050",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My sister and I share a room. (　) room is small.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Our"
+   },
+   {
+    "id": "b",
+    "text": "Us"
+   },
+   {
+    "id": "c",
+    "text": "We"
+   },
+   {
+    "id": "d",
+    "text": "Ours"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My sister and I share a room. Our room is small.",
+  "explanationJa": "名詞の前なので Our。",
+  "translationJa": "姉と私は部屋を共有しています。私たちの部屋は小さいです。",
+  "clueJa": "room の前",
+  "feedbackByOptionId": {
+   "b": "① Us は主語になりません。 ② room の前を見ましょう。③ 正しくは Our。My sister and I share a room. Our room is small.",
+   "c": "① We は「私たちは」で主語の形です。 ② room の前を見ましょう。③ 正しくは Our。My sister and I share a room. Our room is small.",
+   "d": "① Ours は「私たちのもの」で、あとに名詞を置きません。 ② room の前を見ましょう。③ 正しくは Our。My sister and I share a room. Our room is small."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-051",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Where is Ken? I want to see (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "him"
+   },
+   {
+    "id": "b",
+    "text": "he"
+   },
+   {
+    "id": "c",
+    "text": "his"
+   },
+   {
+    "id": "d",
+    "text": "hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Where is Ken? I want to see him.",
+  "explanationJa": "動詞のあとなので him。",
+  "translationJa": "ケンはどこ？ 彼に会いたいです。",
+  "clueJa": "see のあと",
+  "feedbackByOptionId": {
+   "b": "① he は「彼は」で主語の形です。 ② see のあとを見ましょう。③ 正しくは him。Where is Ken? I want to see him.",
+   "c": "① his は「彼の・彼のもの」です。 ② see のあとを見ましょう。③ 正しくは him。Where is Ken? I want to see him.",
+   "d": "① hes という形はありません。 ② see のあとを見ましょう。③ 正しくは him。Where is Ken? I want to see him."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-052",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Aya lost (　) key yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "her"
+   },
+   {
+    "id": "b",
+    "text": "she"
+   },
+   {
+    "id": "c",
+    "text": "hers"
+   },
+   {
+    "id": "d",
+    "text": "they"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Aya lost her key yesterday.",
+  "explanationJa": "名詞の前の「彼女の」は her。",
+  "translationJa": "アヤは昨日かぎをなくしました。",
+  "clueJa": "key の前",
+  "feedbackByOptionId": {
+   "b": "① she は「彼女は」で主語の形です。 ② key の前を見ましょう。③ 正しくは her。Aya lost her key yesterday.",
+   "c": "① hers は「彼女のもの」で、あとに名詞を置きません。 ② key の前を見ましょう。③ 正しくは her。Aya lost her key yesterday.",
+   "d": "① they は「彼らは」で主語の形です。 ② key の前を見ましょう。③ 正しくは her。Aya lost her key yesterday."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-053",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I called Mika, but (　) didn't answer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "she"
+   },
+   {
+    "id": "b",
+    "text": "her"
+   },
+   {
+    "id": "c",
+    "text": "hers"
+   },
+   {
+    "id": "d",
+    "text": "they"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I called Mika, but she didn't answer.",
+  "explanationJa": "主語なので she。",
+  "translationJa": "ミカに電話しましたが、彼女は出ませんでした。",
+  "clueJa": "didn't answer の主語",
+  "feedbackByOptionId": {
+   "b": "① her は「彼女の・彼女を」です。 ② didn't answer の主語を見ましょう。③ 正しくは she。I called Mika, but she didn't answer.",
+   "c": "① hers は「彼女のもの」で、あとに名詞を置きません。 ② didn't answer の主語を見ましょう。③ 正しくは she。I called Mika, but she didn't answer.",
+   "d": "① they は「彼らは」で主語の形です。 ② didn't answer の主語を見ましょう。③ 正しくは she。I called Mika, but she didn't answer."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-054",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Our team won! The coach was proud of (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "us"
+   },
+   {
+    "id": "b",
+    "text": "we"
+   },
+   {
+    "id": "c",
+    "text": "our"
+   },
+   {
+    "id": "d",
+    "text": "ours"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Our team won! The coach was proud of us.",
+  "explanationJa": "前置詞のあとなので us。",
+  "translationJa": "私たちのチームが勝ちました！ コーチは私たちをほこりに思いました。",
+  "clueJa": "of のあと",
+  "feedbackByOptionId": {
+   "b": "① we は「私たちは」で主語の形です。 ② of のあとを見ましょう。③ 正しくは us。Our team won! The coach was proud of us.",
+   "c": "① our は「私たちの」で、あとに名詞が必要です。 ② of のあとを見ましょう。③ 正しくは us。Our team won! The coach was proud of us.",
+   "d": "① ours は「私たちのもの」で、あとに名詞を置きません。 ② of のあとを見ましょう。③ 正しくは us。Our team won! The coach was proud of us."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-055",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Is that your father's car? — No, it isn't (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "his"
+   },
+   {
+    "id": "b",
+    "text": "him"
+   },
+   {
+    "id": "c",
+    "text": "he"
+   },
+   {
+    "id": "d",
+    "text": "hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is that your father's car? — No, it isn't his.",
+  "explanationJa": "「彼のもの」は his。",
+  "translationJa": "あれはお父さんの車ですか。— いいえ、彼のではありません。",
+  "clueJa": "isn't のあと（名詞がない）",
+  "feedbackByOptionId": {
+   "b": "① him は「彼を・彼に」で、動詞や前置詞のあとの形です。 ② isn't のあと（名詞がない）を見ましょう。③ 正しくは his。Is that your father's car? — No, it isn't his.",
+   "c": "① he は「彼は」で主語の形です。 ② isn't のあと（名詞がない）を見ましょう。③ 正しくは his。Is that your father's car? — No, it isn't his.",
+   "d": "① hes という形はありません。 ② isn't のあと（名詞がない）を見ましょう。③ 正しくは his。Is that your father's car? — No, it isn't his."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-056",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My brother and I clean (　) rooms every Sunday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "our"
+   },
+   {
+    "id": "b",
+    "text": "us"
+   },
+   {
+    "id": "c",
+    "text": "we"
+   },
+   {
+    "id": "d",
+    "text": "ours"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My brother and I clean our rooms every Sunday.",
+  "explanationJa": "名詞の前なので our。",
+  "translationJa": "兄と私は毎週日曜日に自分たちの部屋をそうじします。",
+  "clueJa": "rooms の前",
+  "feedbackByOptionId": {
+   "b": "① us は「私たちを・私たちに」で、動詞や前置詞のあとの形です。 ② rooms の前を見ましょう。③ 正しくは our。My brother and I clean our rooms every Sunday.",
+   "c": "① we は「私たちは」で主語の形です。 ② rooms の前を見ましょう。③ 正しくは our。My brother and I clean our rooms every Sunday.",
+   "d": "① ours は「私たちのもの」で、あとに名詞を置きません。 ② rooms の前を見ましょう。③ 正しくは our。My brother and I clean our rooms every Sunday."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-057",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The students raised (　) hands.",
+  "options": [
+   {
+    "id": "a",
+    "text": "their"
+   },
+   {
+    "id": "b",
+    "text": "them"
+   },
+   {
+    "id": "c",
+    "text": "they"
+   },
+   {
+    "id": "d",
+    "text": "theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The students raised their hands.",
+  "explanationJa": "名詞の前なので their。",
+  "translationJa": "生徒たちは手をあげました。",
+  "clueJa": "hands の前",
+  "feedbackByOptionId": {
+   "b": "① them は「彼らを・彼らに」で、動詞や前置詞のあとの形です。 ② hands の前を見ましょう。③ 正しくは their。The students raised their hands.",
+   "c": "① they は「彼らは」で主語の形です。 ② hands の前を見ましょう。③ 正しくは their。The students raised their hands.",
+   "d": "① theirs は「彼らのもの」で、あとに名詞を置きません。 ② hands の前を見ましょう。③ 正しくは their。The students raised their hands."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-058",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Whose notebook is this? Is it (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "hers"
+   },
+   {
+    "id": "b",
+    "text": "her"
+   },
+   {
+    "id": "c",
+    "text": "she"
+   },
+   {
+    "id": "d",
+    "text": "shes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Whose notebook is this? Is it hers?",
+  "explanationJa": "「彼女のもの」は hers。",
+  "translationJa": "これはだれのノート？ 彼女のですか。",
+  "clueJa": "is it のあと（名詞がない）",
+  "feedbackByOptionId": {
+   "b": "① her は「彼女の・彼女を」です。 ② is it のあと（名詞がない）を見ましょう。③ 正しくは hers。Whose notebook is this? Is it hers?",
+   "c": "① she は「彼女は」で主語の形です。 ② is it のあと（名詞がない）を見ましょう。③ 正しくは hers。Whose notebook is this? Is it hers?",
+   "d": "① shes という形はありません。 ② is it のあと（名詞がない）を見ましょう。③ 正しくは hers。Whose notebook is this? Is it hers?"
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-059",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "主格・目的格・所有格の使い分け",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know (　) name.",
+  "options": [
+   {
+    "id": "a",
+    "text": "her"
+   },
+   {
+    "id": "b",
+    "text": "she"
+   },
+   {
+    "id": "c",
+    "text": "hers"
+   },
+   {
+    "id": "d",
+    "text": "shes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know her name.",
+  "explanationJa": "名詞の前の「彼女の」は her。",
+  "translationJa": "私は彼女の名前を知りません。",
+  "clueJa": "name の前",
+  "feedbackByOptionId": {
+   "b": "① she は「彼女は」で主語の形です。 ② name の前を見ましょう。③ 正しくは her。I don't know her name.",
+   "c": "① hers は「彼女のもの」で、あとに名詞を置きません。 ② name の前を見ましょう。③ 正しくは her。I don't know her name.",
+   "d": "① shes という形はありません。 ② name の前を見ましょう。③ 正しくは her。I don't know her name."
+  },
+  "retryHintJa": "文のどこに入るか（主語・動詞のあと・名詞の前・名詞なし）で形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-060",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is this your bag?\nB: Yes, it's (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "mine"
+   },
+   {
+    "id": "b",
+    "text": "my"
+   },
+   {
+    "id": "c",
+    "text": "me"
+   },
+   {
+    "id": "d",
+    "text": "I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, it's mine.",
+  "explanationJa": "「私のもの」は mine。",
+  "translationJa": "A：これはあなたのかばん？ B：うん、私のだよ。",
+  "clueJa": "it's のあと（名詞がない）",
+  "feedbackByOptionId": {
+   "b": "① my は「私の」で、あとに名詞が必要です。 ② it's のあと（名詞がない）を見ましょう。③ 正しくは mine。Yes, it's mine.",
+   "c": "① me は「私を・私に」で、動詞や前置詞のあとに置く形です。 ② it's のあと（名詞がない）を見ましょう。③ 正しくは mine。Yes, it's mine.",
+   "d": "① I は「私は」で主語の形です。 ② it's のあと（名詞がない）を見ましょう。③ 正しくは mine。Yes, it's mine."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-061",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who is that boy?\nB: (　) is my cousin.",
+  "options": [
+   {
+    "id": "a",
+    "text": "He"
+   },
+   {
+    "id": "b",
+    "text": "Him"
+   },
+   {
+    "id": "c",
+    "text": "His"
+   },
+   {
+    "id": "d",
+    "text": "Hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He is my cousin.",
+  "explanationJa": "主語なので He。",
+  "translationJa": "A：あの男の子はだれ？ B：私のいとこだよ。",
+  "clueJa": "is の主語",
+  "feedbackByOptionId": {
+   "b": "① Him は主語になりません。 ② is の主語を見ましょう。③ 正しくは He。He is my cousin.",
+   "c": "① His は「彼の」で、ここでは主語の形ではありません。 ② is の主語を見ましょう。③ 正しくは He。He is my cousin.",
+   "d": "① Hes という形はありません。 ② is の主語を見ましょう。③ 正しくは He。He is my cousin."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-062",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know Ms. Sato?\nB: Yes. I know (　) well.",
+  "options": [
+   {
+    "id": "a",
+    "text": "her"
+   },
+   {
+    "id": "b",
+    "text": "she"
+   },
+   {
+    "id": "c",
+    "text": "hers"
+   },
+   {
+    "id": "d",
+    "text": "shes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. I know her well.",
+  "explanationJa": "動詞のあとなので her。",
+  "translationJa": "A：佐藤先生を知っていますか。B：はい。よく知っています。",
+  "clueJa": "know のあと",
+  "feedbackByOptionId": {
+   "b": "① she は「彼女は」で主語の形です。 ② know のあとを見ましょう。③ 正しくは her。Yes. I know her well.",
+   "c": "① hers は「彼女のもの」で、あとに名詞を置きません。 ② know のあとを見ましょう。③ 正しくは her。Yes. I know her well.",
+   "d": "① shes という形はありません。 ② know のあとを見ましょう。③ 正しくは her。Yes. I know her well."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-063",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where are your parents?\nB: (　) are in the kitchen.",
+  "options": [
+   {
+    "id": "a",
+    "text": "They"
+   },
+   {
+    "id": "b",
+    "text": "Them"
+   },
+   {
+    "id": "c",
+    "text": "Their"
+   },
+   {
+    "id": "d",
+    "text": "Theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They are in the kitchen.",
+  "explanationJa": "主語なので They。",
+  "translationJa": "A：ご両親はどこ？ B：台所にいるよ。",
+  "clueJa": "are の主語",
+  "feedbackByOptionId": {
+   "b": "① Them は主語になりません。 ② are の主語を見ましょう。③ 正しくは They。They are in the kitchen.",
+   "c": "① Their は「彼らの」で、あとに名詞が必要です。 ② are の主語を見ましょう。③ 正しくは They。They are in the kitchen.",
+   "d": "① Theirs は「彼らのもの」で、あとに名詞を置きません。 ② are の主語を見ましょう。③ 正しくは They。They are in the kitchen."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-064",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What's (　) name?\nB: My name is Rio.",
+  "options": [
+   {
+    "id": "a",
+    "text": "your"
+   },
+   {
+    "id": "b",
+    "text": "you"
+   },
+   {
+    "id": "c",
+    "text": "yours"
+   },
+   {
+    "id": "d",
+    "text": "you're"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What's your name?",
+  "explanationJa": "名詞の前なので your。",
+  "translationJa": "A：あなたの名前は？ B：リオです。",
+  "clueJa": "name の前",
+  "feedbackByOptionId": {
+   "b": "① you は「あなたは・あなたを」です。 ② name の前を見ましょう。③ 正しくは your。What's your name?",
+   "c": "① yours は「あなたのもの」で、あとに名詞を置きません。 ② name の前を見ましょう。③ 正しくは your。What's your name?",
+   "d": "① you're は you are の短縮形で、「あなたの」ではありません。 ② name の前を見ましょう。③ 正しくは your。What's your name?"
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-065",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you help (　)?\nB: Sure. What can I do?",
+  "options": [
+   {
+    "id": "a",
+    "text": "me"
+   },
+   {
+    "id": "b",
+    "text": "I"
+   },
+   {
+    "id": "c",
+    "text": "my"
+   },
+   {
+    "id": "d",
+    "text": "mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you help me?",
+  "explanationJa": "動詞のあとなので me。",
+  "translationJa": "A：手伝ってくれる？ B：いいよ。何をすればいい？",
+  "clueJa": "help のあと",
+  "feedbackByOptionId": {
+   "b": "① I は「私は」で主語の形です。 ② help のあとを見ましょう。③ 正しくは me。Can you help me?",
+   "c": "① my は「私の」で、あとに名詞が必要です。 ② help のあとを見ましょう。③ 正しくは me。Can you help me?",
+   "d": "① mine は「私のもの」で、あとに名詞を置きません。 ② help のあとを見ましょう。③ 正しくは me。Can you help me?"
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-066",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: My bike is red.\nB: (　) is blue.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Mine"
+   },
+   {
+    "id": "b",
+    "text": "My"
+   },
+   {
+    "id": "c",
+    "text": "Me"
+   },
+   {
+    "id": "d",
+    "text": "I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Mine is blue.",
+  "explanationJa": "名詞なしの「私のもの」は Mine。",
+  "translationJa": "A：ぼくの自転車は赤だよ。B：私のは青だよ。",
+  "clueJa": "is の前に名詞がない",
+  "feedbackByOptionId": {
+   "b": "① My は「私の」で、あとに名詞が必要です。 ② is の前に名詞がないを見ましょう。③ 正しくは Mine。Mine is blue.",
+   "c": "① Me は動詞や前置詞のあとの形で、主語になりません。 ② is の前に名詞がないを見ましょう。③ 正しくは Mine。Mine is blue.",
+   "d": "① I は「私は」で主語の形です。 ② is の前に名詞がないを見ましょう。③ 正しくは Mine。Mine is blue."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-067",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I made some cookies.\nB: Can I have (　)?\nA: Sure!",
+  "options": [
+   {
+    "id": "a",
+    "text": "some"
+   },
+   {
+    "id": "b",
+    "text": "much"
+   },
+   {
+    "id": "c",
+    "text": "a little"
+   },
+   {
+    "id": "d",
+    "text": "little"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can I have some?",
+  "explanationJa": "頼む疑問文では some。",
+  "translationJa": "A：クッキーを作ったよ。B：いくつかもらっていい？ A：いいよ！",
+  "clueJa": "Can I ～?（頼む）",
+  "feedbackByOptionId": {
+   "b": "① much は数えられない名詞に使います。ここは数えられる名詞（複数）です。 ② Can I ～?（頼む）を見ましょう。③ 正しくは some。Can I have some?",
+   "c": "① a little は数えられない名詞に使います。ここは数えられる名詞（複数）です。 ② Can I ～?（頼む）を見ましょう。③ 正しくは some。Can I have some?",
+   "d": "① little は数えられない名詞に使います。 ② Can I ～?（頼む）を見ましょう。③ 正しくは some。Can I have some?"
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-068",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you see Mr. and Mrs. Green?\nB: Yes, I talked with (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "them"
+   },
+   {
+    "id": "b",
+    "text": "they"
+   },
+   {
+    "id": "c",
+    "text": "their"
+   },
+   {
+    "id": "d",
+    "text": "theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, I talked with them.",
+  "explanationJa": "前置詞のあとなので them。",
+  "translationJa": "A：グリーンさん夫妻を見た？ B：うん、話したよ。",
+  "clueJa": "with のあと",
+  "feedbackByOptionId": {
+   "b": "① they は「彼らは」で主語の形です。 ② with のあとを見ましょう。③ 正しくは them。Yes, I talked with them.",
+   "c": "① their は「彼らの」で、あとに名詞が必要です。 ② with のあとを見ましょう。③ 正しくは them。Yes, I talked with them.",
+   "d": "① theirs は「彼らのもの」で、あとに名詞を置きません。 ② with のあとを見ましょう。③ 正しくは them。Yes, I talked with them."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-069",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Are these your gloves?\nB: No, they aren't (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "mine"
+   },
+   {
+    "id": "b",
+    "text": "my"
+   },
+   {
+    "id": "c",
+    "text": "me"
+   },
+   {
+    "id": "d",
+    "text": "I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, they aren't mine.",
+  "explanationJa": "「私のもの」は mine。",
+  "translationJa": "A：これはあなたの手袋？ B：いいえ、私のじゃないよ。",
+  "clueJa": "aren't のあと（名詞がない）",
+  "feedbackByOptionId": {
+   "b": "① my は「私の」で、あとに名詞が必要です。 ② aren't のあと（名詞がない）を見ましょう。③ 正しくは mine。No, they aren't mine.",
+   "c": "① me は「私を・私に」で、動詞や前置詞のあとに置く形です。 ② aren't のあと（名詞がない）を見ましょう。③ 正しくは mine。No, they aren't mine.",
+   "d": "① I は「私は」で主語の形です。 ② aren't のあと（名詞がない）を見ましょう。③ 正しくは mine。No, they aren't mine."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-070",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Does Mika like cats?\nB: Yes. (　) has two cats.",
+  "options": [
+   {
+    "id": "a",
+    "text": "She"
+   },
+   {
+    "id": "b",
+    "text": "Her"
+   },
+   {
+    "id": "c",
+    "text": "Hers"
+   },
+   {
+    "id": "d",
+    "text": "Shes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. She has two cats.",
+  "explanationJa": "主語なので She。",
+  "translationJa": "A：ミカはネコが好き？ B：うん。2匹飼ってるよ。",
+  "clueJa": "has の主語",
+  "feedbackByOptionId": {
+   "b": "① Her は「彼女の・彼女を」で、主語になりません。 ② has の主語を見ましょう。③ 正しくは She。Yes. She has two cats.",
+   "c": "① Hers は「彼女のもの」で、あとに名詞を置かず、主語にもなりません（ここでは別の形が必要です）。 ② has の主語を見ましょう。③ 正しくは She。Yes. She has two cats.",
+   "d": "① Shes という形はありません。 ② has の主語を見ましょう。③ 正しくは She。Yes. She has two cats."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-071",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you give this book to Taro?\nB: Sure. I'll give it to (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "him"
+   },
+   {
+    "id": "b",
+    "text": "he"
+   },
+   {
+    "id": "c",
+    "text": "his"
+   },
+   {
+    "id": "d",
+    "text": "hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sure. I'll give it to him.",
+  "explanationJa": "前置詞のあとなので him。",
+  "translationJa": "A：この本をタロウにわたしてくれる？ B：いいよ。わたしておくね。",
+  "clueJa": "to のあと",
+  "feedbackByOptionId": {
+   "b": "① he は「彼は」で主語の形です。 ② to のあとを見ましょう。③ 正しくは him。Sure. I'll give it to him.",
+   "c": "① his は「彼の・彼のもの」です。 ② to のあとを見ましょう。③ 正しくは him。Sure. I'll give it to him.",
+   "d": "① hes という形はありません。 ② to のあとを見ましょう。③ 正しくは him。Sure. I'll give it to him."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-072",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is this Aya's umbrella?\nB: No, (　) is pink.",
+  "options": [
+   {
+    "id": "a",
+    "text": "hers"
+   },
+   {
+    "id": "b",
+    "text": "her"
+   },
+   {
+    "id": "c",
+    "text": "she"
+   },
+   {
+    "id": "d",
+    "text": "shes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, hers is pink.",
+  "explanationJa": "名詞なしの「彼女のもの」は hers。",
+  "translationJa": "A：これはアヤのかさ？ B：いいえ、彼女のはピンクだよ。",
+  "clueJa": "is の前に名詞がない",
+  "feedbackByOptionId": {
+   "b": "① her は「彼女の・彼女を」です。 ② is の前に名詞がないを見ましょう。③ 正しくは hers。No, hers is pink.",
+   "c": "① she は「彼女は」で主語の形です。 ② is の前に名詞がないを見ましょう。③ 正しくは hers。No, hers is pink.",
+   "d": "① shes という形はありません。 ② is の前に名詞がないを見ましょう。③ 正しくは hers。No, hers is pink."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-073",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who painted this picture?\nB: My sister and (　) did.",
+  "options": [
+   {
+    "id": "a",
+    "text": "I"
+   },
+   {
+    "id": "b",
+    "text": "me"
+   },
+   {
+    "id": "c",
+    "text": "my"
+   },
+   {
+    "id": "d",
+    "text": "mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My sister and I did.",
+  "explanationJa": "主語の一部なので I。",
+  "translationJa": "A：この絵はだれがかいたの？ B：姉と私だよ。",
+  "clueJa": "did の主語（My sister and ～）",
+  "feedbackByOptionId": {
+   "b": "① me は「私を・私に」で、動詞や前置詞のあとに置く形です。 ② did の主語（My sister and ～）を見ましょう。③ 正しくは I。My sister and I did.",
+   "c": "① my は「私の」で、あとに名詞が必要です。 ② did の主語（My sister and ～）を見ましょう。③ 正しくは I。My sister and I did.",
+   "d": "① mine は「私のもの」で、あとに名詞を置きません。 ② did の主語（My sister and ～）を見ましょう。③ 正しくは I。My sister and I did."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-074",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: We're going to the movies. Do you want to come with (　)?\nB: Yes, I'd love to.",
+  "options": [
+   {
+    "id": "a",
+    "text": "us"
+   },
+   {
+    "id": "b",
+    "text": "we"
+   },
+   {
+    "id": "c",
+    "text": "our"
+   },
+   {
+    "id": "d",
+    "text": "ours"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We're going to the movies. Do you want to come with us?",
+  "explanationJa": "前置詞のあとなので us。",
+  "translationJa": "A：映画に行くんだ。いっしょに来る？ B：うん、ぜひ。",
+  "clueJa": "with のあと",
+  "feedbackByOptionId": {
+   "b": "① we は「私たちは」で主語の形です。 ② with のあとを見ましょう。③ 正しくは us。We're going to the movies. Do you want to come with us?",
+   "c": "① our は「私たちの」で、あとに名詞が必要です。 ② with のあとを見ましょう。③ 正しくは us。We're going to the movies. Do you want to come with us?",
+   "d": "① ours は「私たちのもの」で、あとに名詞を置きません。 ② with のあとを見ましょう。③ 正しくは us。We're going to the movies. Do you want to come with us?"
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-075",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is that your sister's room?\nB: Yes. (　) room is bigger than mine.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Her"
+   },
+   {
+    "id": "b",
+    "text": "She"
+   },
+   {
+    "id": "c",
+    "text": "Hers"
+   },
+   {
+    "id": "d",
+    "text": "Shes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. Her room is bigger than mine.",
+  "explanationJa": "名詞の前なので Her。",
+  "translationJa": "A：あれはお姉さんの部屋？ B：うん。彼女の部屋は私のより大きいよ。",
+  "clueJa": "room の前",
+  "feedbackByOptionId": {
+   "b": "① She は「彼女は」で主語の形です。ここでは名詞なしの「彼女のもの」が必要です。 ② room の前を見ましょう。③ 正しくは Her。Yes. Her room is bigger than mine.",
+   "c": "① Hers は「彼女のもの」で、あとに名詞を置かず、主語にもなりません（ここでは別の形が必要です）。 ② room の前を見ましょう。③ 正しくは Her。Yes. Her room is bigger than mine.",
+   "d": "① Shes という形はありません。 ② room の前を見ましょう。③ 正しくは Her。Yes. Her room is bigger than mine."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-076",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you have a pen?\nB: Yes. You can use (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "mine"
+   },
+   {
+    "id": "b",
+    "text": "my"
+   },
+   {
+    "id": "c",
+    "text": "me"
+   },
+   {
+    "id": "d",
+    "text": "I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. You can use mine.",
+  "explanationJa": "「私のもの」は mine。",
+  "translationJa": "A：ペン持ってる？ B：うん。私のを使っていいよ。",
+  "clueJa": "use のあと（名詞がない）",
+  "feedbackByOptionId": {
+   "b": "① my は「私の」で、あとに名詞が必要です。 ② use のあと（名詞がない）を見ましょう。③ 正しくは mine。Yes. You can use mine.",
+   "c": "① me は「私を・私に」で、動詞や前置詞のあとに置く形です。 ② use のあと（名詞がない）を見ましょう。③ 正しくは mine。Yes. You can use mine.",
+   "d": "① I は「私は」で主語の形です。 ② use のあと（名詞がない）を見ましょう。③ 正しくは mine。Yes. You can use mine."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-077",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where's the cat?\nB: It's under the table. Look at (　) eyes!",
+  "options": [
+   {
+    "id": "a",
+    "text": "its"
+   },
+   {
+    "id": "b",
+    "text": "it's"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "their"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's under the table. Look at its eyes!",
+  "explanationJa": "名詞の前の「それの」は its。",
+  "translationJa": "A：ネコはどこ？ B：テーブルの下だよ。あの目を見て！",
+  "clueJa": "eyes の前",
+  "feedbackByOptionId": {
+   "b": "① it's は it is の短縮形です。 ② eyes の前を見ましょう。③ 正しくは its。It's under the table. Look at its eyes!",
+   "c": "① it は「それは・それを」です。 ② eyes の前を見ましょう。③ 正しくは its。It's under the table. Look at its eyes!",
+   "d": "① their は「彼らの」で、あとに名詞が必要です。 ② eyes の前を見ましょう。③ 正しくは its。It's under the table. Look at its eyes!"
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-078",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: These are my new shoes.\nB: Nice! I like (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "them"
+   },
+   {
+    "id": "b",
+    "text": "they"
+   },
+   {
+    "id": "c",
+    "text": "their"
+   },
+   {
+    "id": "d",
+    "text": "theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Nice! I like them.",
+  "explanationJa": "複数のものを目的語にするので them。",
+  "translationJa": "A：これ新しいくつなんだ。B：いいね！ 気に入ったよ。",
+  "clueJa": "like のあと（shoes は複数）",
+  "feedbackByOptionId": {
+   "b": "① they は「彼らは」で主語の形です。 ② like のあと（shoes は複数）を見ましょう。③ 正しくは them。Nice! I like them.",
+   "c": "① their は「彼らの」で、あとに名詞が必要です。 ② like のあと（shoes は複数）を見ましょう。③ 正しくは them。Nice! I like them.",
+   "d": "① theirs は「彼らのもの」で、あとに名詞を置きません。 ② like のあと（shoes は複数）を見ましょう。③ 正しくは them。Nice! I like them."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-079",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is Mr. Kim your teacher?\nB: Yes. (　) teaches us science.",
+  "options": [
+   {
+    "id": "a",
+    "text": "He"
+   },
+   {
+    "id": "b",
+    "text": "Him"
+   },
+   {
+    "id": "c",
+    "text": "His"
+   },
+   {
+    "id": "d",
+    "text": "Hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. He teaches us science.",
+  "explanationJa": "主語なので He。",
+  "translationJa": "A：キム先生はあなたの先生？ B：うん。理科を教えてくれるよ。",
+  "clueJa": "teaches の主語",
+  "feedbackByOptionId": {
+   "b": "① Him は主語になりません。 ② teaches の主語を見ましょう。③ 正しくは He。Yes. He teaches us science.",
+   "c": "① His は「彼の」で、ここでは主語の形ではありません。 ② teaches の主語を見ましょう。③ 正しくは He。Yes. He teaches us science.",
+   "d": "① Hes という形はありません。 ② teaches の主語を見ましょう。③ 正しくは He。Yes. He teaches us science."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-080",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "会話の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Whose dog is that?\nB: It's (　). It belongs to the family next door.",
+  "options": [
+   {
+    "id": "a",
+    "text": "theirs"
+   },
+   {
+    "id": "b",
+    "text": "their"
+   },
+   {
+    "id": "c",
+    "text": "them"
+   },
+   {
+    "id": "d",
+    "text": "they"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's theirs. It belongs to the family next door.",
+  "explanationJa": "「彼らのもの」は theirs。",
+  "translationJa": "A：あれはだれの犬？ B：彼らのだよ。となりの家族の犬なんだ。",
+  "clueJa": "It's のあと（名詞がない）",
+  "feedbackByOptionId": {
+   "b": "① their は「彼らの」で、あとに名詞が必要です。 ② It's のあと（名詞がない）を見ましょう。③ 正しくは theirs。It's theirs. It belongs to the family next door.",
+   "c": "① them は「彼らを・彼らに」で、動詞や前置詞のあとの形です。 ② It's のあと（名詞がない）を見ましょう。③ 正しくは theirs。It's theirs. It belongs to the family next door.",
+   "d": "① they は「彼らは」で主語の形です。 ② It's のあと（名詞がない）を見ましょう。③ 正しくは theirs。It's theirs. It belongs to the family next door."
+  },
+  "retryHintJa": "会話では、前に出た人・物を代名詞で受ける。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-081",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) name is Sora.",
+  "context": "I have a little brother. (　) name is Sora. He is six years old.",
+  "options": [
+   {
+    "id": "a",
+    "text": "His"
+   },
+   {
+    "id": "b",
+    "text": "He"
+   },
+   {
+    "id": "c",
+    "text": "Him"
+   },
+   {
+    "id": "d",
+    "text": "Hes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "His name is Sora.",
+  "explanationJa": "名詞の前なので His。",
+  "translationJa": "私には弟がいます。名前はソラです。6歳です。",
+  "clueJa": "name の前（My little brother の名前）",
+  "feedbackByOptionId": {
+   "b": "① He は「彼は」で主語の形です。 ② name の前（My little brother の名前）を見ましょう。③ 正しくは His。His name is Sora.",
+   "c": "① Him は主語になりません。 ② name の前（My little brother の名前）を見ましょう。③ 正しくは His。His name is Sora.",
+   "d": "① Hes という形はありません。 ② name の前（My little brother の名前）を見ましょう。③ 正しくは His。His name is Sora."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-082",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I play with (　) every day.",
+  "context": "My dog is a girl. Her name is Momo. I play with (　) every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "her"
+   },
+   {
+    "id": "b",
+    "text": "she"
+   },
+   {
+    "id": "c",
+    "text": "hers"
+   },
+   {
+    "id": "d",
+    "text": "shes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I play with her every day.",
+  "explanationJa": "前置詞のあとなので her。",
+  "translationJa": "私の犬はメスで、モモという名前です。毎日いっしょに遊びます。",
+  "clueJa": "with のあと（Momo）",
+  "feedbackByOptionId": {
+   "b": "① she は「彼女は」で主語の形です。 ② with のあと（Momo）を見ましょう。③ 正しくは her。I play with her every day.",
+   "c": "① hers は「彼女のもの」で、あとに名詞を置きません。 ② with のあと（Momo）を見ましょう。③ 正しくは her。I play with her every day.",
+   "d": "① shes という形はありません。 ② with のあと（Momo）を見ましょう。③ 正しくは her。I play with her every day."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-083",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) are very kind to me.",
+  "context": "An old man and an old woman live next door. (　) are very kind to me.",
+  "options": [
+   {
+    "id": "a",
+    "text": "They"
+   },
+   {
+    "id": "b",
+    "text": "Them"
+   },
+   {
+    "id": "c",
+    "text": "Their"
+   },
+   {
+    "id": "d",
+    "text": "Theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They are very kind to me.",
+  "explanationJa": "2人なので主語の They。",
+  "translationJa": "となりにおじいさんとおばあさんが住んでいます。とても親切にしてくれます。",
+  "clueJa": "are の主語（an old man and an old woman）",
+  "feedbackByOptionId": {
+   "b": "① Them は主語になりません。 ② are の主語（an old man and an old woman）を見ましょう。③ 正しくは They。They are very kind to me.",
+   "c": "① Their は「彼らの」で、あとに名詞が必要です。 ② are の主語（an old man and an old woman）を見ましょう。③ 正しくは They。They are very kind to me.",
+   "d": "① Theirs は「彼らのもの」で、あとに名詞を置きません。 ② are の主語（an old man and an old woman）を見ましょう。③ 正しくは They。They are very kind to me."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-084",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "My mother made it for (　).",
+  "context": "This sweater is my favorite. My mother made it for (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "me"
+   },
+   {
+    "id": "b",
+    "text": "I"
+   },
+   {
+    "id": "c",
+    "text": "my"
+   },
+   {
+    "id": "d",
+    "text": "mine"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My mother made it for me.",
+  "explanationJa": "前置詞のあとなので me。",
+  "translationJa": "このセーターは私のお気に入りです。母が私のために作ってくれました。",
+  "clueJa": "for のあと",
+  "feedbackByOptionId": {
+   "b": "① I は「私は」で主語の形です。 ② for のあとを見ましょう。③ 正しくは me。My mother made it for me.",
+   "c": "① my は「私の」で、あとに名詞が必要です。 ② for のあとを見ましょう。③ 正しくは me。My mother made it for me.",
+   "d": "① mine は「私のもの」で、あとに名詞を置きません。 ② for のあとを見ましょう。③ 正しくは me。My mother made it for me."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-085",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The red one is (　).",
+  "context": "My brother and I have the same bag. But the colors are different. The red one is (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "mine"
+   },
+   {
+    "id": "b",
+    "text": "my"
+   },
+   {
+    "id": "c",
+    "text": "me"
+   },
+   {
+    "id": "d",
+    "text": "I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The red one is mine.",
+  "explanationJa": "「私のもの」は mine。",
+  "translationJa": "弟と私は同じかばんを持っています。でも色がちがいます。赤いのが私のです。",
+  "clueJa": "is のあと（名詞がない）",
+  "feedbackByOptionId": {
+   "b": "① my は「私の」で、あとに名詞が必要です。 ② is のあと（名詞がない）を見ましょう。③ 正しくは mine。The red one is mine.",
+   "c": "① me は「私を・私に」で、動詞や前置詞のあとに置く形です。 ② is のあと（名詞がない）を見ましょう。③ 正しくは mine。The red one is mine.",
+   "d": "① I は「私は」で主語の形です。 ② is のあと（名詞がない）を見ましょう。③ 正しくは mine。The red one is mine."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-086",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "We went to (　) house for dinner.",
+  "context": "Last Sunday, my uncle and aunt invited us. We went to (　) house for dinner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "their"
+   },
+   {
+    "id": "b",
+    "text": "them"
+   },
+   {
+    "id": "c",
+    "text": "they"
+   },
+   {
+    "id": "d",
+    "text": "theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We went to their house for dinner.",
+  "explanationJa": "名詞の前なので their。",
+  "translationJa": "先週の日曜日、おじとおばが夕食に招いてくれました。私たちはおじたちの家に行きました。",
+  "clueJa": "house の前",
+  "feedbackByOptionId": {
+   "b": "① them は「彼らを・彼らに」で、動詞や前置詞のあとの形です。 ② house の前を見ましょう。③ 正しくは their。We went to their house for dinner.",
+   "c": "① they は「彼らは」で主語の形です。 ② house の前を見ましょう。③ 正しくは their。We went to their house for dinner.",
+   "d": "① theirs は「彼らのもの」で、あとに名詞を置きません。 ② house の前を見ましょう。③ 正しくは their。We went to their house for dinner."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-087",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Each of them has (　) own locker.",
+  "context": "Five new members joined our club. Each of them has (　) own locker.",
+  "options": [
+   {
+    "id": "a",
+    "text": "their"
+   },
+   {
+    "id": "b",
+    "text": "them"
+   },
+   {
+    "id": "c",
+    "text": "they"
+   },
+   {
+    "id": "d",
+    "text": "theirs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Each of them has their own locker.",
+  "explanationJa": "名詞の前なので所有格。each of them を受けて their own（自分自身の）。",
+  "translationJa": "新しい部員が5人入りました。それぞれが自分のロッカーを持っています。",
+  "clueJa": "own locker の前",
+  "feedbackByOptionId": {
+   "b": "① them は「彼らを・彼らに」で、動詞や前置詞のあとの形です。 ② own locker の前を見ましょう。③ 正しくは their。Each of them has their own locker.",
+   "c": "① they は「彼らは」で主語の形です。 ② own locker の前を見ましょう。③ 正しくは their。Each of them has their own locker.",
+   "d": "① theirs は「彼らのもの」で、あとに名詞を置きません。 ② own locker の前を見ましょう。③ 正しくは their。Each of them has their own locker."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-088",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "She gave (　) a big smile.",
+  "context": "Our new teacher came into the classroom. She gave (　) a big smile.",
+  "options": [
+   {
+    "id": "a",
+    "text": "us"
+   },
+   {
+    "id": "b",
+    "text": "we"
+   },
+   {
+    "id": "c",
+    "text": "our"
+   },
+   {
+    "id": "d",
+    "text": "ours"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She gave us a big smile.",
+  "explanationJa": "gave ＋人＋物。人の部分なので us。",
+  "translationJa": "新しい先生が教室に入ってきました。先生は私たちににっこりほほえみました。",
+  "clueJa": "gave のあと（人に）",
+  "feedbackByOptionId": {
+   "b": "① we は「私たちは」で主語の形です。 ② gave のあと（人に）を見ましょう。③ 正しくは us。She gave us a big smile.",
+   "c": "① our は「私たちの」で、あとに名詞が必要です。 ② gave のあと（人に）を見ましょう。③ 正しくは us。She gave us a big smile.",
+   "d": "① ours は「私たちのもの」で、あとに名詞を置きません。 ② gave のあと（人に）を見ましょう。③ 正しくは us。She gave us a big smile."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-089",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) is ten years old.",
+  "context": "This is my father's car. (　) is ten years old.",
+  "options": [
+   {
+    "id": "a",
+    "text": "It"
+   },
+   {
+    "id": "b",
+    "text": "Its"
+   },
+   {
+    "id": "c",
+    "text": "It's"
+   },
+   {
+    "id": "d",
+    "text": "They"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It is ten years old.",
+  "explanationJa": "1台の車は It。",
+  "translationJa": "これは父の車です。10年使っている車です。",
+  "clueJa": "is の主語（my father's car）",
+  "feedbackByOptionId": {
+   "b": "① Its は「それの」で、あとに名詞が必要です。 ② is の主語（my father's car）を見ましょう。③ 正しくは It。It is ten years old.",
+   "c": "① It's は It is の短縮形で、「それの」ではありません。 ② is の主語（my father's car）を見ましょう。③ 正しくは It。It is ten years old.",
+   "d": "① They は複数を指す主語の形です。 ② is の主語（my father's car）を見ましょう。③ 正しくは It。It is ten years old."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-090",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "文脈の中の代名詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I have only (　) friends there, but they are very nice.",
+  "context": "I moved to this town this year. I have only (　) friends there, but they are very nice.",
+  "options": [
+   {
+    "id": "a",
+    "text": "a few"
+   },
+   {
+    "id": "b",
+    "text": "a little"
+   },
+   {
+    "id": "c",
+    "text": "much"
+   },
+   {
+    "id": "d",
+    "text": "any"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have only a few friends there, but they are very nice.",
+  "explanationJa": "数えられる名詞で「少し」は a few。",
+  "translationJa": "私は今年この町に引っ越してきました。ここには友だちが少ししかいませんが、とてもいい人たちです。",
+  "clueJa": "friends（数えられる）と肯定文",
+  "feedbackByOptionId": {
+   "b": "① a little は数えられない名詞に使います。ここは数えられる名詞（複数）です。 ② friends（数えられる）と肯定文を見ましょう。③ 正しくは a few。I have only a few friends there, but they are very nice.",
+   "c": "① much は数えられない名詞に使います。ここは数えられる名詞（複数）です。 ② friends（数えられる）と肯定文を見ましょう。③ 正しくは a few。I have only a few friends there, but they are very nice.",
+   "d": "① any はふつう疑問文・否定文で使います。この文は肯定文です。 ② friends（数えられる）と肯定文を見ましょう。③ 正しくは a few。I have only a few friends there, but they are very nice."
+  },
+  "retryHintJa": "文章では、代名詞が前のどの名詞を指すかを確かめる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-091",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼は私の兄です。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "He"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "my"
+   },
+   {
+    "id": "t4",
+    "text": "brother."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "He is my brother.",
+  "explanationJa": "He → is → my brother。",
+  "translationJa": "彼は私の兄です。",
+  "clueJa": "my ＋名詞",
+  "orderFeedbackJa": "my は名詞の前。まちがえやすい例：He is brother my.（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-092",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は彼女をよく知っています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "know"
+   },
+   {
+    "id": "t3",
+    "text": "her"
+   },
+   {
+    "id": "t4",
+    "text": "well."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I know her well.",
+  "explanationJa": "I → know → her → well。",
+  "translationJa": "私は彼女をよく知っています。",
+  "clueJa": "know のあとの her",
+  "orderFeedbackJa": "目的格 her は動詞のすぐあと。まちがえやすい例：I her know well.（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-093",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "これはあなたのものですか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Is"
+   },
+   {
+    "id": "t2",
+    "text": "this"
+   },
+   {
+    "id": "t3",
+    "text": "yours?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3"
+  ],
+  "completedSentence": "Is this yours?",
+  "explanationJa": "Is → this → yours。",
+  "translationJa": "これはあなたのものですか。",
+  "clueJa": "yours（あなたのもの）",
+  "orderFeedbackJa": "まちがえやすい例：Is yours this?（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-094",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私たちはいっしょに彼らの家へ行きました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "We"
+   },
+   {
+    "id": "t2",
+    "text": "went"
+   },
+   {
+    "id": "t3",
+    "text": "to"
+   },
+   {
+    "id": "t4",
+    "text": "their house"
+   },
+   {
+    "id": "t5",
+    "text": "together."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "We went to their house together.",
+  "explanationJa": "We → went → to their house → together。",
+  "translationJa": "私たちはいっしょに彼らの家へ行きました。",
+  "clueJa": "their house",
+  "orderFeedbackJa": "まちがえやすい例：We went their to house ～（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-095",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "この自転車は私のではありません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "This bike"
+   },
+   {
+    "id": "t2",
+    "text": "isn't"
+   },
+   {
+    "id": "t3",
+    "text": "mine."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3"
+  ],
+  "completedSentence": "This bike isn't mine.",
+  "explanationJa": "This bike → isn't → mine。",
+  "translationJa": "この自転車は私のではありません。",
+  "clueJa": "mine（私のもの）",
+  "orderFeedbackJa": "名詞なしで「私のもの」は mine。まちがえやすい例：This bike isn't my.（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-096",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "先生は私たちにおもしろい話をしてくれました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Our teacher"
+   },
+   {
+    "id": "t2",
+    "text": "told"
+   },
+   {
+    "id": "t3",
+    "text": "us"
+   },
+   {
+    "id": "t4",
+    "text": "an interesting story."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Our teacher told us an interesting story.",
+  "explanationJa": "told → us（人）→ an interesting story（物）。",
+  "translationJa": "先生は私たちにおもしろい話をしてくれました。",
+  "clueJa": "told ＋人＋物",
+  "orderFeedbackJa": "人を先に、物をあとに。まちがえやすい例：Our teacher told an interesting story us.（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-097",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "箱の中にりんごが少しあります。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "There are"
+   },
+   {
+    "id": "t2",
+    "text": "a few"
+   },
+   {
+    "id": "t3",
+    "text": "apples"
+   },
+   {
+    "id": "t4",
+    "text": "in the box."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "There are a few apples in the box.",
+  "explanationJa": "a few → apples。",
+  "translationJa": "箱の中にりんごが少しあります。",
+  "clueJa": "a few ＋数えられる名詞",
+  "orderFeedbackJa": "まちがえやすい例：There are apples a few ～（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-098",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私の友だちの1人は医者です。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "A friend"
+   },
+   {
+    "id": "t2",
+    "text": "of mine"
+   },
+   {
+    "id": "t3",
+    "text": "is"
+   },
+   {
+    "id": "t4",
+    "text": "a doctor."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "A friend of mine is a doctor.",
+  "explanationJa": "A friend of mine → is → a doctor。",
+  "translationJa": "私の友だちの1人は医者です。",
+  "clueJa": "a friend of mine",
+  "orderFeedbackJa": "「私の友だちの1人」は a friend of mine。まちがえやすい例：A mine friend is ～（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-099",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "両親は2人とも犬が好きです。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Both"
+   },
+   {
+    "id": "t2",
+    "text": "of my parents"
+   },
+   {
+    "id": "t3",
+    "text": "like"
+   },
+   {
+    "id": "t4",
+    "text": "dogs."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Both of my parents like dogs.",
+  "explanationJa": "Both of my parents → like → dogs。",
+  "translationJa": "両親は2人とも犬が好きです。",
+  "clueJa": "Both of ～ と like",
+  "orderFeedbackJa": "both は複数なので like（-s なし）。まちがえやすい例：Both of my parents likes ～（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M07-100",
+  "level": "junior",
+  "unitId": "M07",
+  "subtopic": "代名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "その犬はしっぽをふっています（よくふります）。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The dog"
+   },
+   {
+    "id": "t2",
+    "text": "wags"
+   },
+   {
+    "id": "t3",
+    "text": "its"
+   },
+   {
+    "id": "t4",
+    "text": "tail."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "The dog wags its tail.",
+  "explanationJa": "The dog → wags → its tail。",
+  "translationJa": "その犬はしっぽをふっています（よくふります）。",
+  "clueJa": "its ＋名詞",
+  "orderFeedbackJa": "its は「それの」。まちがえやすい例：The dog wags it's tail.（×）",
+  "retryHintJa": "主語（主格）→ 動詞 → 目的語（目的格）。所有格は名詞の前。"
+ }
+]

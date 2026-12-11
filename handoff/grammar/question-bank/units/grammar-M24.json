@@ -1,0 +1,4025 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-001",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) a bird, I could fly to you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were a bird, I could fly to you.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "もし私が鳥なら、あなたのところへ飛んでいけるのに。",
+  "clueJa": "could fly（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② could fly（仮定の結果）を見ましょう。③ 正しくは were。If I were a bird, I could fly to you.",
+   "c": "① if の中に will は使いません。 ② could fly（仮定の結果）を見ましょう。③ 正しくは were。If I were a bird, I could fly to you.",
+   "d": "① be は原形です。if の中は過去形 were。 ② could fly（仮定の結果）を見ましょう。③ 正しくは were。If I were a bird, I could fly to you."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-002",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) a lot of money, I would buy a big house.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "will have"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had a lot of money, I would buy a big house.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。had。",
+  "translationJa": "もしたくさんお金を持っていたら、大きな家を買うのに。",
+  "clueJa": "would buy（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would buy（仮定の結果）を見ましょう。③ 正しくは had。If I had a lot of money, I would buy a big house.",
+   "c": "① if の中に will は使いません。 ② would buy（仮定の結果）を見ましょう。③ 正しくは had。If I had a lot of money, I would buy a big house.",
+   "d": "① has は he／she／it のときの現在形です。if の中は過去形 had。 ② would buy（仮定の結果）を見ましょう。③ 正しくは had。If I had a lot of money, I would buy a big house."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-003",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) his phone number, I would call him.",
+  "options": [
+   {
+    "id": "a",
+    "text": "knew"
+   },
+   {
+    "id": "b",
+    "text": "know"
+   },
+   {
+    "id": "c",
+    "text": "will know"
+   },
+   {
+    "id": "d",
+    "text": "knows"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I knew his phone number, I would call him.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。knew。",
+  "translationJa": "彼の電話番号を知っていたら、電話するのに。",
+  "clueJa": "would call（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① know は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would call（仮定の結果）を見ましょう。③ 正しくは knew。If I knew his phone number, I would call him.",
+   "c": "① if の中に will は使いません。 ② would call（仮定の結果）を見ましょう。③ 正しくは knew。If I knew his phone number, I would call him.",
+   "d": "① knows は he／she／it のときの現在形です。if の中は過去形 knew。 ② would call（仮定の結果）を見ましょう。③ 正しくは knew。If I knew his phone number, I would call him."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-004",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If it (　) sunny today, we would go to the beach.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If it were sunny today, we would go to the beach.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "今日晴れていたら、海に行くのに。",
+  "clueJa": "would go と today（今の事実と反対）",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would go と today（今の事実と反対）を見ましょう。③ 正しくは were。If it were sunny today, we would go to the beach.",
+   "c": "① if の中に will は使いません。 ② would go と today（今の事実と反対）を見ましょう。③ 正しくは were。If it were sunny today, we would go to the beach.",
+   "d": "① be は原形です。if の中は過去形 were。 ② would go と today（今の事実と反対）を見ましょう。③ 正しくは were。If it were sunny today, we would go to the beach."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-005",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) you, I would tell the truth.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were you, I would tell the truth.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "もし私があなたなら、本当のことを言うでしょう。",
+  "clueJa": "would tell と I／you（ありえない仮定）",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would tell と I／you（ありえない仮定）を見ましょう。③ 正しくは were。If I were you, I would tell the truth.",
+   "c": "① if の中に will は使いません。 ② would tell と I／you（ありえない仮定）を見ましょう。③ 正しくは were。If I were you, I would tell the truth.",
+   "d": "① be は原形です。if の中は過去形 were。 ② would tell と I／you（ありえない仮定）を見ましょう。③ 正しくは were。If I were you, I would tell the truth."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-006",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) faster, I would be on the relay team.",
+  "options": [
+   {
+    "id": "a",
+    "text": "ran"
+   },
+   {
+    "id": "b",
+    "text": "run"
+   },
+   {
+    "id": "c",
+    "text": "will run"
+   },
+   {
+    "id": "d",
+    "text": "runs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I ran faster, I would be on the relay team.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。ran。",
+  "translationJa": "もっと速く走れたら、リレーチームに入っているのに。",
+  "clueJa": "would be（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① run は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would be（仮定の結果）を見ましょう。③ 正しくは ran。If I ran faster, I would be on the relay team.",
+   "c": "① if の中に will は使いません。 ② would be（仮定の結果）を見ましょう。③ 正しくは ran。If I ran faster, I would be on the relay team.",
+   "d": "① runs は he／she／it のときの現在形です。if の中は過去形 ran。 ② would be（仮定の結果）を見ましょう。③ 正しくは ran。If I ran faster, I would be on the relay team."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-007",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If we (　) more time, we would visit Nara too.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "will have"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If we had more time, we would visit Nara too.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。had。",
+  "translationJa": "もっと時間があれば、奈良にも行くのに。",
+  "clueJa": "would visit（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would visit（仮定の結果）を見ましょう。③ 正しくは had。If we had more time, we would visit Nara too.",
+   "c": "① if の中に will は使いません。 ② would visit（仮定の結果）を見ましょう。③ 正しくは had。If we had more time, we would visit Nara too.",
+   "d": "① has は he／she／it のときの形です。if の中は過去形 had。 ② would visit（仮定の結果）を見ましょう。③ 正しくは had。If we had more time, we would visit Nara too."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-008",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If my house (　) near the school, I would sleep longer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If my house were near the school, I would sleep longer.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "家が学校の近くなら、もっと長く寝るのに。",
+  "clueJa": "would sleep（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would sleep（仮定の結果）を見ましょう。③ 正しくは were。If my house were near the school, I would sleep longer.",
+   "c": "① if の中に will は使いません。 ② would sleep（仮定の結果）を見ましょう。③ 正しくは were。If my house were near the school, I would sleep longer.",
+   "d": "① be は原形です。if の中は過去形 were。 ② would sleep（仮定の結果）を見ましょう。③ 正しくは were。If my house were near the school, I would sleep longer."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-009",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If people (　) less plastic, the sea would be cleaner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "used"
+   },
+   {
+    "id": "b",
+    "text": "use"
+   },
+   {
+    "id": "c",
+    "text": "will use"
+   },
+   {
+    "id": "d",
+    "text": "uses"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If people used less plastic, the sea would be cleaner.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。used。",
+  "translationJa": "人々がプラスチックを使う量を減らせば、海はもっときれいになるでしょう。",
+  "clueJa": "would be（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① use は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would be（仮定の結果）を見ましょう。③ 正しくは used。If people used less plastic, the sea would be cleaner.",
+   "c": "① if の中に will は使いません。 ② would be（仮定の結果）を見ましょう。③ 正しくは used。If people used less plastic, the sea would be cleaner.",
+   "d": "① uses は三人称単数の形で、people にも合いません。 ② would be（仮定の結果）を見ましょう。③ 正しくは used。If people used less plastic, the sea would be cleaner."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-010",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If he (　) here now, he would help us.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If he were here now, he would help us.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "もし彼が今ここにいたら、手伝ってくれるでしょう。",
+  "clueJa": "would help と now（今の事実と反対）",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would help と now（今の事実と反対）を見ましょう。③ 正しくは were。If he were here now, he would help us.",
+   "c": "① if の中に will は使いません。 ② would help と now（今の事実と反対）を見ましょう。③ 正しくは were。If he were here now, he would help us.",
+   "d": "① be は原形です。if の中は過去形 were。 ② would help と now（今の事実と反対）を見ましょう。③ 正しくは were。If he were here now, he would help us."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-011",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) how to cook, I would make dinner for my family.",
+  "options": [
+   {
+    "id": "a",
+    "text": "knew"
+   },
+   {
+    "id": "b",
+    "text": "know"
+   },
+   {
+    "id": "c",
+    "text": "will know"
+   },
+   {
+    "id": "d",
+    "text": "knows"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I knew how to cook, I would make dinner for my family.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。knew。",
+  "translationJa": "料理のしかたを知っていたら、家族に夕食を作るのに。",
+  "clueJa": "would make（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① know は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would make（仮定の結果）を見ましょう。③ 正しくは knew。If I knew how to cook, I would make dinner for my family.",
+   "c": "① if の中に will は使いません。 ② would make（仮定の結果）を見ましょう。③ 正しくは knew。If I knew how to cook, I would make dinner for my family.",
+   "d": "① knows は he／she／it のときの形です。if の中は過去形 knew。 ② would make（仮定の結果）を見ましょう。③ 正しくは knew。If I knew how to cook, I would make dinner for my family."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。be動詞は主語にかかわらず were がふつう。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-012",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I had wings, I (　) fly in the sky.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had wings, I could fly in the sky.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は could＋動詞の原形。",
+  "translationJa": "もし翼があったら、空を飛べるのに。",
+  "clueJa": "If I had（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① can は現実に起こりそうなときの形です。if の中が過去形（仮定）なので could。 ② If I had（過去形の仮定）を見ましょう。③ 正しくは could。If I had wings, I could fly in the sky.",
+   "c": "① will は現在・未来の形です。if の中が過去形（仮定）なので could。 ② If I had（過去形の仮定）を見ましょう。③ 正しくは could。If I had wings, I could fly in the sky.",
+   "d": "① do では仮定の結果を表せません。could＋動詞の原形にします。 ② If I had（過去形の仮定）を見ましょう。③ 正しくは could。If I had wings, I could fly in the sky."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-013",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I were rich, I (　) travel around the world.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were rich, I would travel around the world.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は would＋動詞の原形。",
+  "translationJa": "もしお金持ちなら、世界中を旅行するのに。",
+  "clueJa": "If I were（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形（仮定）なので would。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were rich, I would travel around the world.",
+   "c": "① can は現在・未来の形です。if の中が過去形（仮定）なので would。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were rich, I would travel around the world.",
+   "d": "① do では仮定の結果を表せません。would＋動詞の原形にします。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were rich, I would travel around the world."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-014",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If it were Sunday, I (　) sleep until noon.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If it were Sunday, I would sleep until noon.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は would＋動詞の原形。",
+  "translationJa": "もし日曜日なら、昼まで寝るのに。",
+  "clueJa": "If it were（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形（仮定）なので would。 ② If it were（過去形の仮定）を見ましょう。③ 正しくは would。If it were Sunday, I would sleep until noon.",
+   "c": "① can は現在・未来の形です。if の中が過去形（仮定）なので would。 ② If it were（過去形の仮定）を見ましょう。③ 正しくは would。If it were Sunday, I would sleep until noon.",
+   "d": "① do では仮定の結果を表せません。would＋動詞の原形にします。 ② If it were（過去形の仮定）を見ましょう。③ 正しくは would。If it were Sunday, I would sleep until noon."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-015",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If you lived near me, we (　) play together every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you lived near me, we could play together every day.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は could＋動詞の原形。",
+  "translationJa": "もしあなたが近くに住んでいたら、毎日いっしょに遊べるのに。",
+  "clueJa": "If you lived（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① can は現実に起こりそうなときの形です。if の中が過去形（仮定）なので could。 ② If you lived（過去形の仮定）を見ましょう。③ 正しくは could。If you lived near me, we could play together every day.",
+   "c": "① will は現在・未来の形です。if の中が過去形（仮定）なので could。 ② If you lived（過去形の仮定）を見ましょう。③ 正しくは could。If you lived near me, we could play together every day.",
+   "d": "① do では仮定の結果を表せません。could＋動詞の原形にします。 ② If you lived（過去形の仮定）を見ましょう。③ 正しくは could。If you lived near me, we could play together every day."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-016",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I had a dog, I (　) walk it every morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had a dog, I would walk it every morning.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は would＋動詞の原形。",
+  "translationJa": "もし犬を飼っていたら、毎朝散歩させるのに。",
+  "clueJa": "If I had（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形（仮定）なので would。 ② If I had（過去形の仮定）を見ましょう。③ 正しくは would。If I had a dog, I would walk it every morning.",
+   "c": "① can は現在・未来の形です。if の中が過去形（仮定）なので would。 ② If I had（過去形の仮定）を見ましょう。③ 正しくは would。If I had a dog, I would walk it every morning.",
+   "d": "① do では仮定の結果を表せません。would＋動詞の原形にします。 ② If I had（過去形の仮定）を見ましょう。③ 正しくは would。If I had a dog, I would walk it every morning."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-017",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If she knew the answer, she (　) tell us.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If she knew the answer, she would tell us.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は would＋動詞の原形。",
+  "translationJa": "もし彼女が答えを知っていたら、私たちに教えてくれるでしょう。",
+  "clueJa": "If she knew（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形（仮定）なので would。 ② If she knew（過去形の仮定）を見ましょう。③ 正しくは would。If she knew the answer, she would tell us.",
+   "c": "① can は現在・未来の形です。if の中が過去形（仮定）なので would。 ② If she knew（過去形の仮定）を見ましょう。③ 正しくは would。If she knew the answer, she would tell us.",
+   "d": "① do では仮定の結果を表せません。would＋動詞の原形にします。 ② If she knew（過去形の仮定）を見ましょう。③ 正しくは would。If she knew the answer, she would tell us."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-018",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If we had a time machine, we (　) see dinosaurs.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If we had a time machine, we could see dinosaurs.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は could＋動詞の原形。",
+  "translationJa": "もしタイムマシンがあったら、恐竜を見られるのに。",
+  "clueJa": "If we had（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① can は現実に起こりそうなときの形です。if の中が過去形（仮定）なので could。 ② If we had（過去形の仮定）を見ましょう。③ 正しくは could。If we had a time machine, we could see dinosaurs.",
+   "c": "① will は現在・未来の形です。if の中が過去形（仮定）なので could。 ② If we had（過去形の仮定）を見ましょう。③ 正しくは could。If we had a time machine, we could see dinosaurs.",
+   "d": "① do では仮定の結果を表せません。could＋動詞の原形にします。 ② If we had（過去形の仮定）を見ましょう。③ 正しくは could。If we had a time machine, we could see dinosaurs."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-019",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If everyone saved water, we (　) have enough in summer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If everyone saved water, we would have enough in summer.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は would＋動詞の原形。",
+  "translationJa": "もしみんなが水を節約すれば、夏に十分な水があるでしょう。",
+  "clueJa": "If everyone saved（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形（仮定）なので would。 ② If everyone saved（過去形の仮定）を見ましょう。③ 正しくは would。If everyone saved water, we would have enough in summer.",
+   "c": "① can は現在・未来の形です。if の中が過去形（仮定）なので would。 ② If everyone saved（過去形の仮定）を見ましょう。③ 正しくは would。If everyone saved water, we would have enough in summer.",
+   "d": "① do では仮定の結果を表せません。would＋動詞の原形にします。 ② If everyone saved（過去形の仮定）を見ましょう。③ 正しくは would。If everyone saved water, we would have enough in summer."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-020",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could のあとは動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I were you, I would (　) a rest.",
+  "options": [
+   {
+    "id": "a",
+    "text": "take"
+   },
+   {
+    "id": "b",
+    "text": "took"
+   },
+   {
+    "id": "c",
+    "text": "taking"
+   },
+   {
+    "id": "d",
+    "text": "to take"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were you, I would take a rest.",
+  "explanationJa": "would のあとは動詞の原形 take。",
+  "translationJa": "もし私があなたなら、休みをとるでしょう。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① took は過去形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは take。If I were you, I would take a rest.",
+   "c": "① taking だけでは would のあとに置けません。原形にします。 ② would のあとを見ましょう。③ 正しくは take。If I were you, I would take a rest.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは take。If I were you, I would take a rest."
+  },
+  "retryHintJa": "would・could のあとは主語や時に関係なく動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-021",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could のあとは動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I had time, I could (　) you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "help"
+   },
+   {
+    "id": "b",
+    "text": "helped"
+   },
+   {
+    "id": "c",
+    "text": "helping"
+   },
+   {
+    "id": "d",
+    "text": "to help"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had time, I could help you.",
+  "explanationJa": "could のあとは動詞の原形 help。",
+  "translationJa": "時間があれば、あなたを手伝えるのに。",
+  "clueJa": "could のあと",
+  "feedbackByOptionId": {
+   "b": "① helped は過去形です。could のあとは原形。 ② could のあとを見ましょう。③ 正しくは help。If I had time, I could help you.",
+   "c": "① helping だけでは could のあとに置けません。原形にします。 ② could のあとを見ましょう。③ 正しくは help。If I had time, I could help you.",
+   "d": "① could のあとに to は入れません。 ② could のあとを見ましょう。③ 正しくは help。If I had time, I could help you."
+  },
+  "retryHintJa": "would・could のあとは主語や時に関係なく動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-022",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could のあとは動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If he were here, he would (　) happy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "being"
+   },
+   {
+    "id": "d",
+    "text": "to be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If he were here, he would be happy.",
+  "explanationJa": "would のあとは動詞の原形 be。",
+  "translationJa": "もし彼がここにいたら、喜ぶでしょう。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① was は過去形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは be。If he were here, he would be happy.",
+   "c": "① being だけでは would のあとに置けません。原形にします。 ② would のあとを見ましょう。③ 正しくは be。If he were here, he would be happy.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは be。If he were here, he would be happy."
+  },
+  "retryHintJa": "would・could のあとは主語や時に関係なく動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-023",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could のあとは動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I had a car, I would (　) you to the station.",
+  "options": [
+   {
+    "id": "a",
+    "text": "drive"
+   },
+   {
+    "id": "b",
+    "text": "drove"
+   },
+   {
+    "id": "c",
+    "text": "driving"
+   },
+   {
+    "id": "d",
+    "text": "to drive"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had a car, I would drive you to the station.",
+  "explanationJa": "would のあとは動詞の原形 drive。",
+  "translationJa": "車があれば、あなたを駅まで送るのに。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① drove は過去形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは drive。If I had a car, I would drive you to the station.",
+   "c": "① driving だけでは would のあとに置けません。原形にします。 ② would のあとを見ましょう。③ 正しくは drive。If I had a car, I would drive you to the station.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは drive。If I had a car, I would drive you to the station."
+  },
+  "retryHintJa": "would・could のあとは主語や時に関係なく動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-024",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could のあとは動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If she lived in Tokyo, she could (　) more concerts.",
+  "options": [
+   {
+    "id": "a",
+    "text": "enjoy"
+   },
+   {
+    "id": "b",
+    "text": "enjoyed"
+   },
+   {
+    "id": "c",
+    "text": "enjoying"
+   },
+   {
+    "id": "d",
+    "text": "to enjoy"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If she lived in Tokyo, she could enjoy more concerts.",
+  "explanationJa": "could のあとは動詞の原形 enjoy。",
+  "translationJa": "東京に住んでいたら、彼女はもっとコンサートを楽しめるのに。",
+  "clueJa": "could のあと",
+  "feedbackByOptionId": {
+   "b": "① enjoyed は過去形です。could のあとは原形。 ② could のあとを見ましょう。③ 正しくは enjoy。If she lived in Tokyo, she could enjoy more concerts.",
+   "c": "① enjoying だけでは could のあとに置けません。原形にします。 ② could のあとを見ましょう。③ 正しくは enjoy。If she lived in Tokyo, she could enjoy more concerts.",
+   "d": "① could のあとに to は入れません。 ② could のあとを見ましょう。③ 正しくは enjoy。If she lived in Tokyo, she could enjoy more concerts."
+  },
+  "retryHintJa": "would・could のあとは主語や時に関係なく動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-025",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could のあとは動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If we didn't have smartphones, our lives would (　) very different.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "being"
+   },
+   {
+    "id": "d",
+    "text": "to be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If we didn't have smartphones, our lives would be very different.",
+  "explanationJa": "would のあとは動詞の原形 be。",
+  "translationJa": "スマートフォンがなかったら、私たちの生活はとてもちがうでしょう。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① were は過去形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは be。If we didn't have smartphones, our lives would be very different.",
+   "c": "① being だけでは would のあとに置けません。原形にします。 ② would のあとを見ましょう。③ 正しくは be。If we didn't have smartphones, our lives would be very different.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは be。If we didn't have smartphones, our lives would be very different."
+  },
+  "retryHintJa": "would・could のあとは主語や時に関係なく動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-026",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) a sister.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "has"
+   },
+   {
+    "id": "d",
+    "text": "will have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I had a sister.",
+  "explanationJa": "I wish のあとは過去形。had。",
+  "translationJa": "姉（妹）がいたらいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。I wish のあとは過去形。 ② I wishを見ましょう。③ 正しくは had。I wish I had a sister.",
+   "c": "① has は he／she／it のときの現在形です。 ② I wishを見ましょう。③ 正しくは had。I wish I had a sister.",
+   "d": "① I wish のあとに will は使いません。過去形にします。 ② I wishを見ましょう。③ 正しくは had。I wish I had a sister."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-027",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) swim.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I could swim.",
+  "explanationJa": "I wish＋主語＋could＋原形。",
+  "translationJa": "泳げたらいいのに。",
+  "clueJa": "I wish と swim（原形）",
+  "feedbackByOptionId": {
+   "b": "① can は現在形です。I wish のあとは could。 ② I wish と swim（原形）を見ましょう。③ 正しくは could。I wish I could swim.",
+   "c": "① I wish のあとに will は使いません。 ② I wish と swim（原形）を見ましょう。③ 正しくは could。I wish I could swim.",
+   "d": "① do では「できる」の意味を表せず、I wish のあとの形にもなりません。 ② I wish と swim（原形）を見ましょう。③ 正しくは could。I wish I could swim."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-028",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) taller.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I were taller.",
+  "explanationJa": "I wish のあとの be動詞は were。",
+  "translationJa": "もっと背が高ければいいのに。",
+  "clueJa": "I wish と taller（形容詞）",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。I wish のあとは過去形 were。 ② I wish と taller（形容詞）を見ましょう。③ 正しくは were。I wish I were taller.",
+   "c": "① be は原形です。 ② I wish と taller（形容詞）を見ましょう。③ 正しくは were。I wish I were taller.",
+   "d": "① I wish のあとに will は使いません。 ② I wish と taller（形容詞）を見ましょう。③ 正しくは were。I wish I were taller."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-029",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish it (　) summer now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish it were summer now.",
+  "explanationJa": "I wish のあとの be動詞は were。",
+  "translationJa": "今が夏ならいいのに。",
+  "clueJa": "I wish と now",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。I wish のあとは過去形 were。 ② I wish と nowを見ましょう。③ 正しくは were。I wish it were summer now.",
+   "c": "① be は原形です。 ② I wish と nowを見ましょう。③ 正しくは were。I wish it were summer now.",
+   "d": "① I wish のあとに will は使いません。 ② I wish と nowを見ましょう。③ 正しくは were。I wish it were summer now."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-030",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) more about computers.",
+  "options": [
+   {
+    "id": "a",
+    "text": "knew"
+   },
+   {
+    "id": "b",
+    "text": "know"
+   },
+   {
+    "id": "c",
+    "text": "knows"
+   },
+   {
+    "id": "d",
+    "text": "will know"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I knew more about computers.",
+  "explanationJa": "I wish のあとは過去形。knew。",
+  "translationJa": "コンピューターについてもっと知っていたらいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① know は現在形です。 ② I wishを見ましょう。③ 正しくは knew。I wish I knew more about computers.",
+   "c": "① knows は he／she／it のときの現在形です。 ② I wishを見ましょう。③ 正しくは knew。I wish I knew more about computers.",
+   "d": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは knew。I wish I knew more about computers."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-031",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) speak English well.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I could speak English well.",
+  "explanationJa": "I wish＋主語＋could＋原形。",
+  "translationJa": "英語を上手に話せたらいいのに。",
+  "clueJa": "I wish と speak（原形）",
+  "feedbackByOptionId": {
+   "b": "① can は現在形です。I wish のあとは could。 ② I wish と speak（原形）を見ましょう。③ 正しくは could。I wish I could speak English well.",
+   "c": "① I wish のあとに will は使いません。 ② I wish と speak（原形）を見ましょう。③ 正しくは could。I wish I could speak English well.",
+   "d": "① does は he／she／it のときの形で、「できる」の意味も表せません。 ② I wish と speak（原形）を見ましょう。③ 正しくは could。I wish I could speak English well."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-032",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish my school (　) a swimming pool.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "has"
+   },
+   {
+    "id": "c",
+    "text": "have"
+   },
+   {
+    "id": "d",
+    "text": "will have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish my school had a swimming pool.",
+  "explanationJa": "I wish のあとは過去形。had。",
+  "translationJa": "学校にプールがあったらいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① has は現在形です。I wish のあとは過去形。 ② I wishを見ましょう。③ 正しくは had。I wish my school had a swimming pool.",
+   "c": "① have は現在形で、my school にも合いません。 ② I wishを見ましょう。③ 正しくは had。I wish my school had a swimming pool.",
+   "d": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは had。I wish my school had a swimming pool."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-033",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish you (　) here with us.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish you were here with us.",
+  "explanationJa": "I wish のあとの be動詞は were。",
+  "translationJa": "あなたが私たちといっしょにここにいたらいいのに。",
+  "clueJa": "I wish と you",
+  "feedbackByOptionId": {
+   "b": "① are は現在形です。I wish のあとは過去形 were。 ② I wish と youを見ましょう。③ 正しくは were。I wish you were here with us.",
+   "c": "① be は原形です。 ② I wish と youを見ましょう。③ 正しくは were。I wish you were here with us.",
+   "d": "① I wish のあとに will は使いません。 ② I wish と youを見ましょう。③ 正しくは were。I wish you were here with us."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-034",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My brother wishes he (　) a famous soccer player.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My brother wishes he were a famous soccer player.",
+  "explanationJa": "wish のあとの be動詞は were。",
+  "translationJa": "兄は有名なサッカー選手だったらいいのにと思っています。",
+  "clueJa": "wishes と he",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。wish のあとは過去形 were。 ② wishes と heを見ましょう。③ 正しくは were。My brother wishes he were a famous soccer player.",
+   "c": "① be は原形です。 ② wishes と heを見ましょう。③ 正しくは were。My brother wishes he were a famous soccer player.",
+   "d": "① wish のあとに will は使いません。 ② wishes と heを見ましょう。③ 正しくは were。My brother wishes he were a famous soccer player."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-035",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish we (　) more holidays.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "has"
+   },
+   {
+    "id": "d",
+    "text": "will have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish we had more holidays.",
+  "explanationJa": "I wish のあとは過去形。had。",
+  "translationJa": "休みがもっとあればいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。 ② I wishを見ましょう。③ 正しくは had。I wish we had more holidays.",
+   "c": "① has は he／she／it のときの現在形で、we にも合いません。 ② I wishを見ましょう。③ 正しくは had。I wish we had more holidays.",
+   "d": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは had。I wish we had more holidays."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形（be動詞は were）、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-036",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法と現実の条件のちがい",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If it (　) tomorrow, I will stay home.",
+  "options": [
+   {
+    "id": "a",
+    "text": "rains"
+   },
+   {
+    "id": "b",
+    "text": "rained"
+   },
+   {
+    "id": "c",
+    "text": "will rain"
+   },
+   {
+    "id": "d",
+    "text": "raining"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If it rains tomorrow, I will stay home.",
+  "explanationJa": "will の文の条件は If＋現在形。rains。",
+  "translationJa": "明日雨が降れば、家にいます。",
+  "clueJa": "I will stay と tomorrow（ありそうなこと）",
+  "feedbackByOptionId": {
+   "b": "① rained は仮定の形です。結果が will なので現在形。 ② I will stay と tomorrow（ありそうなこと）を見ましょう。③ 正しくは rains。If it rains tomorrow, I will stay home.",
+   "c": "① if の中に will は使いません。 ② I will stay と tomorrow（ありそうなこと）を見ましょう。③ 正しくは rains。If it rains tomorrow, I will stay home.",
+   "d": "① raining だけでは文の動詞になりません。 ② I will stay と tomorrow（ありそうなこと）を見ましょう。③ 正しくは rains。If it rains tomorrow, I will stay home."
+  },
+  "retryHintJa": "ありそうなことは If＋現在形, will ～。現実とちがう仮定は If＋過去形, would ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-037",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法と現実の条件のちがい",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) a million yen, I would buy a piano.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "will have"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had a million yen, I would buy a piano.",
+  "explanationJa": "would の文の条件は If＋過去形。had。",
+  "translationJa": "もし100万円あったら、ピアノを買うのに。",
+  "clueJa": "I would buy（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。結果が would なので過去形。 ② I would buy（仮定の結果）を見ましょう。③ 正しくは had。If I had a million yen, I would buy a piano.",
+   "c": "① if の中に will は使いません。 ② I would buy（仮定の結果）を見ましょう。③ 正しくは had。If I had a million yen, I would buy a piano.",
+   "d": "① has は he／she／it のときの形です。 ② I would buy（仮定の結果）を見ましょう。③ 正しくは had。If I had a million yen, I would buy a piano."
+  },
+  "retryHintJa": "ありそうなことは If＋現在形, will ～。現実とちがう仮定は If＋過去形, would ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-038",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法と現実の条件のちがい",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If you study hard, you (　) pass the test.",
+  "options": [
+   {
+    "id": "a",
+    "text": "will"
+   },
+   {
+    "id": "b",
+    "text": "had"
+   },
+   {
+    "id": "c",
+    "text": "were"
+   },
+   {
+    "id": "d",
+    "text": "being"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you study hard, you will pass the test.",
+  "explanationJa": "条件が現在形なので結果は will。",
+  "translationJa": "一生けんめい勉強すれば、テストに受かるでしょう。",
+  "clueJa": "If you study（現在形・ありそうなこと）",
+  "feedbackByOptionId": {
+   "b": "① had のあとに pass（原形）は続けません。 ② If you study（現在形・ありそうなこと）を見ましょう。③ 正しくは will。If you study hard, you will pass the test.",
+   "c": "① were のあとに pass（原形）は続けません。 ② If you study（現在形・ありそうなこと）を見ましょう。③ 正しくは will。If you study hard, you will pass the test.",
+   "d": "① being だけでは文の動詞になりません。 ② If you study（現在形・ありそうなこと）を見ましょう。③ 正しくは will。If you study hard, you will pass the test."
+  },
+  "retryHintJa": "ありそうなことは If＋現在形, will ～。現実とちがう仮定は If＋過去形, would ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-039",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法と現実の条件のちがい",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) free now, I would go with you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were free now, I would go with you.",
+  "explanationJa": "would の文の条件は If＋過去形（were）。",
+  "translationJa": "今ひまなら、いっしょに行くのに。",
+  "clueJa": "I would go と now",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。結果が would なので過去形 were。 ② I would go と nowを見ましょう。③ 正しくは were。If I were free now, I would go with you.",
+   "c": "① if の中に will は使いません。 ② I would go と nowを見ましょう。③ 正しくは were。If I were free now, I would go with you.",
+   "d": "① be は原形です。 ② I would go と nowを見ましょう。③ 正しくは were。If I were free now, I would go with you."
+  },
+  "retryHintJa": "ありそうなことは If＋現在形, will ～。現実とちがう仮定は If＋過去形, would ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-040",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法と現実の条件のちがい",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If you need help, I (　) help you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "will"
+   },
+   {
+    "id": "b",
+    "text": "had"
+   },
+   {
+    "id": "c",
+    "text": "were"
+   },
+   {
+    "id": "d",
+    "text": "being"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you need help, I will help you.",
+  "explanationJa": "条件が現在形なので結果は will。",
+  "translationJa": "助けが必要なら手伝いますよ。",
+  "clueJa": "If you need（現在形・ありそうなこと）",
+  "feedbackByOptionId": {
+   "b": "① had のあとに help（原形）は続けません。 ② If you need（現在形・ありそうなこと）を見ましょう。③ 正しくは will。If you need help, I will help you.",
+   "c": "① were のあとに help（原形）は続けません。 ② If you need（現在形・ありそうなこと）を見ましょう。③ 正しくは will。If you need help, I will help you.",
+   "d": "① being だけでは文の動詞になりません。 ② If you need（現在形・ありそうなこと）を見ましょう。③ 正しくは will。If you need help, I will help you."
+  },
+  "retryHintJa": "ありそうなことは If＋現在形, will ～。現実とちがう仮定は If＋過去形, would ～。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-041",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) a cat, I would sleep all day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were a cat, I would sleep all day.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "もし私がネコなら、一日中寝ているでしょう。",
+  "clueJa": "would sleep（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would sleep（仮定の結果）を見ましょう。③ 正しくは were。If I were a cat, I would sleep all day.",
+   "c": "① if の中に will は使いません。 ② would sleep（仮定の結果）を見ましょう。③ 正しくは were。If I were a cat, I would sleep all day.",
+   "d": "① be は原形です。if の中は過去形 were。 ② would sleep（仮定の結果）を見ましょう。③ 正しくは were。If I were a cat, I would sleep all day."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-042",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If Ken (　) here, he would know what to do.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If Ken were here, he would know what to do.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "もしケンがここにいたら、どうすればいいかわかるでしょう。",
+  "clueJa": "would know（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would know（仮定の結果）を見ましょう。③ 正しくは were。If Ken were here, he would know what to do.",
+   "c": "① if の中に will は使いません。 ② would know（仮定の結果）を見ましょう。③ 正しくは were。If Ken were here, he would know what to do.",
+   "d": "① be は原形です。if の中は過去形 were。 ② would know（仮定の結果）を見ましょう。③ 正しくは were。If Ken were here, he would know what to do."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-043",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "If＋過去形（be動詞は were）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) a robot, I would make it do my homework.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "will have"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had a robot, I would make it do my homework.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。had。",
+  "translationJa": "もしロボットがあったら、宿題をさせるのに。",
+  "clueJa": "would make（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would make（仮定の結果）を見ましょう。③ 正しくは had。If I had a robot, I would make it do my homework.",
+   "c": "① if の中に will は使いません。 ② would make（仮定の結果）を見ましょう。③ 正しくは had。If I had a robot, I would make it do my homework.",
+   "d": "① has は he／she／it のときの形です。if の中は過去形 had。 ② would make（仮定の結果）を見ましょう。③ 正しくは had。If I had a robot, I would make it do my homework."
+  },
+  "retryHintJa": "今の事実と反対のことを仮定するときは If＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-044",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I were a teacher, I (　) give no homework.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were a teacher, I would give no homework.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は would＋動詞の原形。",
+  "translationJa": "もし私が先生なら、宿題を出さないでしょう。",
+  "clueJa": "If I were（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形（仮定）なので would。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were a teacher, I would give no homework.",
+   "c": "① can は現在・未来の形です。if の中が過去形（仮定）なので would。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were a teacher, I would give no homework.",
+   "d": "① do では仮定の結果を表せません。would＋動詞の原形にします。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were a teacher, I would give no homework."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-045",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If it weren't raining, we (　) play outside.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If it weren't raining, we could play outside.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は could＋動詞の原形。",
+  "translationJa": "雨が降っていなければ、外で遊べるのに。",
+  "clueJa": "If it weren't（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① can は現実に起こりそうなときの形です。if の中が過去形（仮定）なので could。 ② If it weren't（過去形の仮定）を見ましょう。③ 正しくは could。If it weren't raining, we could play outside.",
+   "c": "① will は現在・未来の形です。if の中が過去形（仮定）なので could。 ② If it weren't（過去形の仮定）を見ましょう。③ 正しくは could。If it weren't raining, we could play outside.",
+   "d": "① do では仮定の結果を表せません。could＋動詞の原形にします。 ② If it weren't（過去形の仮定）を見ましょう。③ 正しくは could。If it weren't raining, we could play outside."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-046",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could＋動詞の原形（仮定の結果）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If there were no electricity, we (　) not use computers.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If there were no electricity, we could not use computers.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は could＋動詞の原形。",
+  "translationJa": "もし電気がなかったら、コンピューターを使えないでしょう。",
+  "clueJa": "If there were（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① can は現実に起こりそうなときの形です。if の中が過去形（仮定）なので could。 ② If there were（過去形の仮定）を見ましょう。③ 正しくは could。If there were no electricity, we could not use computers.",
+   "c": "① will は現在・未来の形です。if の中が過去形（仮定）なので could。 ② If there were（過去形の仮定）を見ましょう。③ 正しくは could。If there were no electricity, we could not use computers.",
+   "d": "① do では仮定の結果を表せません。could＋動詞の原形にします。 ② If there were（過去形の仮定）を見ましょう。③ 正しくは could。If there were no electricity, we could not use computers."
+  },
+  "retryHintJa": "If＋過去形 の文の結果の部分は would／could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-047",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could のあとは動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I had money, I would (　) a new game.",
+  "options": [
+   {
+    "id": "a",
+    "text": "buy"
+   },
+   {
+    "id": "b",
+    "text": "bought"
+   },
+   {
+    "id": "c",
+    "text": "buying"
+   },
+   {
+    "id": "d",
+    "text": "to buy"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had money, I would buy a new game.",
+  "explanationJa": "would のあとは動詞の原形 buy。",
+  "translationJa": "お金があれば、新しいゲームを買うのに。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① bought は過去形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは buy。If I had money, I would buy a new game.",
+   "c": "① buying だけでは would のあとに置けません。原形にします。 ② would のあとを見ましょう。③ 正しくは buy。If I had money, I would buy a new game.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは buy。If I had money, I would buy a new game."
+  },
+  "retryHintJa": "would・could のあとは動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-048",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could のあとは動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I could (　) the piano like you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "play"
+   },
+   {
+    "id": "b",
+    "text": "played"
+   },
+   {
+    "id": "c",
+    "text": "playing"
+   },
+   {
+    "id": "d",
+    "text": "to play"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I could play the piano like you.",
+  "explanationJa": "could のあとは動詞の原形 play。",
+  "translationJa": "あなたのようにピアノがひけたらいいのに。",
+  "clueJa": "could のあと",
+  "feedbackByOptionId": {
+   "b": "① played は過去形です。could のあとは原形。 ② could のあとを見ましょう。③ 正しくは play。I wish I could play the piano like you.",
+   "c": "① playing だけでは could のあとに置けません。原形にします。 ② could のあとを見ましょう。③ 正しくは play。I wish I could play the piano like you.",
+   "d": "① could のあとに to は入れません。 ② could のあとを見ましょう。③ 正しくは play。I wish I could play the piano like you."
+  },
+  "retryHintJa": "would・could のあとは動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-049",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "would／could のあとは動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If you were a bird, where would you (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "go"
+   },
+   {
+    "id": "b",
+    "text": "went"
+   },
+   {
+    "id": "c",
+    "text": "going"
+   },
+   {
+    "id": "d",
+    "text": "to go"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you were a bird, where would you go?",
+  "explanationJa": "would のあとは動詞の原形 go。",
+  "translationJa": "もしあなたが鳥なら、どこへ行きますか。",
+  "clueJa": "would you のあと",
+  "feedbackByOptionId": {
+   "b": "① went は過去形です。would のあとは原形。 ② would you のあとを見ましょう。③ 正しくは go。If you were a bird, where would you go?",
+   "c": "① going だけでは would のあとに置けません。原形にします。 ② would you のあとを見ましょう。③ 正しくは go。If you were a bird, where would you go?",
+   "d": "① would のあとに to は入れません。 ② would you のあとを見ましょう。③ 正しくは go。If you were a bird, where would you go?"
+  },
+  "retryHintJa": "would・could のあとは動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-050",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) a smartphone.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "has"
+   },
+   {
+    "id": "d",
+    "text": "will have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I had a smartphone.",
+  "explanationJa": "I wish のあとは過去形。had。",
+  "translationJa": "スマホを持っていたらいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。 ② I wishを見ましょう。③ 正しくは had。I wish I had a smartphone.",
+   "c": "① has は he／she／it のときの現在形です。 ② I wishを見ましょう。③ 正しくは had。I wish I had a smartphone.",
+   "d": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは had。I wish I had a smartphone."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-051",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) fly like a bird.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I could fly like a bird.",
+  "explanationJa": "I wish＋主語＋could＋原形。",
+  "translationJa": "鳥のように飛べたらいいのに。",
+  "clueJa": "I wish と fly（原形）",
+  "feedbackByOptionId": {
+   "b": "① can は現在形です。I wish のあとは could。 ② I wish と fly（原形）を見ましょう。③ 正しくは could。I wish I could fly like a bird.",
+   "c": "① I wish のあとに will は使いません。 ② I wish と fly（原形）を見ましょう。③ 正しくは could。I wish I could fly like a bird.",
+   "d": "① do では「できる」の意味を表せません。 ② I wish と fly（原形）を見ましょう。③ 正しくは could。I wish I could fly like a bird."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-052",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish today (　) Friday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish today were Friday.",
+  "explanationJa": "I wish のあとの be動詞は were。",
+  "translationJa": "今日が金曜日ならいいのに。",
+  "clueJa": "I wish と today",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。I wish のあとは過去形 were。 ② I wish と todayを見ましょう。③ 正しくは were。I wish today were Friday.",
+   "c": "① be は原形です。 ② I wish と todayを見ましょう。③ 正しくは were。I wish today were Friday.",
+   "d": "① I wish のあとに will は使いません。 ② I wish と todayを見ましょう。③ 正しくは were。I wish today were Friday."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-053",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) in Hawaii, I would swim every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "lived"
+   },
+   {
+    "id": "b",
+    "text": "live"
+   },
+   {
+    "id": "c",
+    "text": "will live"
+   },
+   {
+    "id": "d",
+    "text": "lives"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I lived in Hawaii, I would swim every day.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。lived。",
+  "translationJa": "もしハワイに住んでいたら、毎日泳ぐのに。",
+  "clueJa": "would swim（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① live は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would swim（仮定の結果）を見ましょう。③ 正しくは lived。If I lived in Hawaii, I would swim every day.",
+   "c": "① if の中に will は使いません。 ② would swim（仮定の結果）を見ましょう。③ 正しくは lived。If I lived in Hawaii, I would swim every day.",
+   "d": "① lives は he／she／it のときの現在形です。if の中は過去形 lived。 ② would swim（仮定の結果）を見ましょう。③ 正しくは lived。If I lived in Hawaii, I would swim every day."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-054",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I were a doctor, I (　) help sick people.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were a doctor, I would help sick people.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は would＋動詞の原形。",
+  "translationJa": "もし私が医者なら、病気の人を助けるでしょう。",
+  "clueJa": "If I were（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形（仮定）なので would。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were a doctor, I would help sick people.",
+   "c": "① can は現在・未来の形です。if の中が過去形（仮定）なので would。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were a doctor, I would help sick people.",
+   "d": "① do では仮定の結果を表せません。would＋動詞の原形にします。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were a doctor, I would help sick people."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-055",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) have homework today.",
+  "options": [
+   {
+    "id": "a",
+    "text": "didn't"
+   },
+   {
+    "id": "b",
+    "text": "don't"
+   },
+   {
+    "id": "c",
+    "text": "won't"
+   },
+   {
+    "id": "d",
+    "text": "doesn't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I didn't have homework today.",
+  "explanationJa": "I wish のあとは過去形。否定は didn't。",
+  "translationJa": "今日宿題がなければいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① don't は現在形です。I wish のあとは過去形 didn't。 ② I wishを見ましょう。③ 正しくは didn't。I wish I didn't have homework today.",
+   "c": "① I wish のあとに will（won't）は使いません。 ② I wishを見ましょう。③ 正しくは didn't。I wish I didn't have homework today.",
+   "d": "① doesn't は he／she／it のときの現在形です。 ② I wishを見ましょう。③ 正しくは didn't。I wish I didn't have homework today."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-056",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If the earth (　) turning, there would be no night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "stopped"
+   },
+   {
+    "id": "b",
+    "text": "stops"
+   },
+   {
+    "id": "c",
+    "text": "will stops"
+   },
+   {
+    "id": "d",
+    "text": "stop"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If the earth stopped turning, there would be no night.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。stopped。",
+  "translationJa": "もし地球が回るのをやめたら、夜がなくなるでしょう。",
+  "clueJa": "would be（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① stops は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would be（仮定の結果）を見ましょう。③ 正しくは stopped。If the earth stopped turning, there would be no night.",
+   "c": "① if の中に will は使いません。 ② would be（仮定の結果）を見ましょう。③ 正しくは stopped。If the earth stopped turning, there would be no night.",
+   "d": "① stop は原形です。if の中は過去形 stopped。 ② would be（仮定の結果）を見ましょう。③ 正しくは stopped。If the earth stopped turning, there would be no night."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-057",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I were free, I would (　) shopping.",
+  "options": [
+   {
+    "id": "a",
+    "text": "go"
+   },
+   {
+    "id": "b",
+    "text": "went"
+   },
+   {
+    "id": "c",
+    "text": "going"
+   },
+   {
+    "id": "d",
+    "text": "to go"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were free, I would go shopping.",
+  "explanationJa": "would のあとは動詞の原形 go。",
+  "translationJa": "もしひまなら、買い物に行くのに。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① went は過去形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは go。If I were free, I would go shopping.",
+   "c": "① going だけでは would のあとに置けません。原形にします。 ② would のあとを見ましょう。③ 正しくは go。If I were free, I would go shopping.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは go。If I were free, I would go shopping."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-058",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "What (　) you do if you won a lot of money?",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "do"
+   },
+   {
+    "id": "d",
+    "text": "did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What would you do if you won a lot of money?",
+  "explanationJa": "仮定の結果は would＋原形。疑問文は What would you do ～?。",
+  "translationJa": "もし大金が当たったら、何をしますか。",
+  "clueJa": "if you won（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形 won なので would。 ② if you won（過去形の仮定）を見ましょう。③ 正しくは would。What would you do if you won a lot of money?",
+   "c": "① do は現在形で、仮定の結果を表せません。 ② if you won（過去形の仮定）を見ましょう。③ 正しくは would。What would you do if you won a lot of money?",
+   "d": "① did は過去の事実をたずねる形です。仮定の結果は would。 ② if you won（過去形の仮定）を見ましょう。③ 正しくは would。What would you do if you won a lot of money?"
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-059",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) good at math.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I were good at math.",
+  "explanationJa": "I wish のあとの be動詞は were。",
+  "translationJa": "数学が得意ならいいのに。",
+  "clueJa": "I wish と good（形容詞）",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。I wish のあとは過去形 were。 ② I wish と good（形容詞）を見ましょう。③ 正しくは were。I wish I were good at math.",
+   "c": "① be は原形です。 ② I wish と good（形容詞）を見ましょう。③ 正しくは were。I wish I were good at math.",
+   "d": "① I wish のあとに will は使いません。 ② I wish と good（形容詞）を見ましょう。③ 正しくは were。I wish I were good at math."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-060",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "I wish＋過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) in your place, I would say sorry to her.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were in your place, I would say sorry to her.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋were。",
+  "translationJa": "もし私があなたの立場なら、彼女にあやまるでしょう。",
+  "clueJa": "I would say（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。結果が would なので過去形 were。 ② I would say（仮定の結果）を見ましょう。③ 正しくは were。If I were in your place, I would say sorry to her.",
+   "c": "① be は原形です。 ② I would say（仮定の結果）を見ましょう。③ 正しくは were。If I were in your place, I would say sorry to her.",
+   "d": "① if の中に will は使いません。 ② I would say（仮定の結果）を見ましょう。③ 正しくは were。If I were in your place, I would say sorry to her."
+  },
+  "retryHintJa": "「～ならいいのに」は I wish＋主語＋過去形、または could＋動詞の原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-061",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What would you do if you (　) a million yen?\nB: I would travel to Europe.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "will have"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What would you do if you had a million yen?",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。had。",
+  "translationJa": "A：100万円あったら何をする？ B：ヨーロッパに旅行するよ。",
+  "clueJa": "would you do（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would you do（仮定の結果）を見ましょう。③ 正しくは had。What would you do if you had a million yen?",
+   "c": "① if の中に will は使いません。 ② would you do（仮定の結果）を見ましょう。③ 正しくは had。What would you do if you had a million yen?",
+   "d": "① has は he／she／it のときの形です。if の中は過去形 had。 ② would you do（仮定の結果）を見ましょう。③ 正しくは had。What would you do if you had a million yen?"
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-062",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I wish I (　) a brother.\nB: Really? My brother is noisy!",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "has"
+   },
+   {
+    "id": "d",
+    "text": "will have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I had a brother.",
+  "explanationJa": "I wish のあとは過去形。had。",
+  "translationJa": "A：兄弟がいたらいいのに。B：本当？うちの兄はうるさいよ！",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。 ② I wishを見ましょう。③ 正しくは had。I wish I had a brother.",
+   "c": "① has は he／she／it のときの現在形です。 ② I wishを見ましょう。③ 正しくは had。I wish I had a brother.",
+   "d": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは had。I wish I had a brother."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-063",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: If you were a bird, what would you do?\nB: I (　) fly to Hawaii.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I would fly to Hawaii.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は would＋動詞の原形。",
+  "translationJa": "A：もし鳥だったら何をする？ B：ハワイに飛んでいくよ。",
+  "clueJa": "質問の If you were（仮定の質問）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形（仮定）なので would。 ② 質問の If you were（仮定の質問）を見ましょう。③ 正しくは would。I would fly to Hawaii.",
+   "c": "① can は現在・未来の形です。if の中が過去形（仮定）なので would。 ② 質問の If you were（仮定の質問）を見ましょう。③ 正しくは would。I would fly to Hawaii.",
+   "d": "① do では仮定の結果を表せません。would＋動詞の原形にします。 ② 質問の If you were（仮定の質問）を見ましょう。③ 正しくは would。I would fly to Hawaii."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-064",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you help me with this?\nB: Sorry. If I (　) free, I would help you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sorry. If I were free, I would help you.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "A：これを手伝ってくれる？ B：ごめん。ひまなら手伝うんだけど。",
+  "clueJa": "would help（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would help（仮定の結果）を見ましょう。③ 正しくは were。Sorry. If I were free, I would help you.",
+   "c": "① if の中に will は使いません。 ② would help（仮定の結果）を見ましょう。③ 正しくは were。Sorry. If I were free, I would help you.",
+   "d": "① be は原形です。if の中は過去形 were。 ② would help（仮定の結果）を見ましょう。③ 正しくは were。Sorry. If I were free, I would help you."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-065",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: It's raining again.\nB: I wish it (　) sunny.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish it were sunny.",
+  "explanationJa": "I wish のあとの be動詞は were。",
+  "translationJa": "A：また雨だね。B：晴れていたらいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。I wish のあとは過去形 were。 ② I wishを見ましょう。③ 正しくは were。I wish it were sunny.",
+   "c": "① be は原形です。 ② I wishを見ましょう。③ 正しくは were。I wish it were sunny.",
+   "d": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは were。I wish it were sunny."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-066",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: If you could go anywhere, where would you go?\nB: I would (　) to Canada.",
+  "options": [
+   {
+    "id": "a",
+    "text": "go"
+   },
+   {
+    "id": "b",
+    "text": "went"
+   },
+   {
+    "id": "c",
+    "text": "going"
+   },
+   {
+    "id": "d",
+    "text": "to go"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I would go to Canada.",
+  "explanationJa": "would のあとは動詞の原形 go。",
+  "translationJa": "A：どこにでも行けるとしたらどこに行く？ B：カナダに行くよ。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① went は過去形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは go。I would go to Canada.",
+   "c": "① going だけでは would のあとに置けません。原形にします。 ② would のあとを見ましょう。③ 正しくは go。I would go to Canada.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは go。I would go to Canada."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-067",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you swim?\nB: No. I wish I (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No. I wish I could.",
+  "explanationJa": "I wish＋主語＋could。",
+  "translationJa": "A：泳げる？ B：ううん。泳げたらいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① can は現在形です。I wish のあとは could。 ② I wishを見ましょう。③ 正しくは could。No. I wish I could.",
+   "c": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは could。No. I wish I could.",
+   "d": "① do では「できる」の意味を表せません。 ② I wishを見ましょう。③ 正しくは could。No. I wish I could."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-068",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I don't know what to say to her.\nB: If I (　) you, I would say sorry.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were you, I would say sorry.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "A：彼女に何て言えばいいかわからない。B：私なら、ごめんねって言うよ。",
+  "clueJa": "would say（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would say（仮定の結果）を見ましょう。③ 正しくは were。If I were you, I would say sorry.",
+   "c": "① if の中に will は使いません。 ② would say（仮定の結果）を見ましょう。③ 正しくは were。If I were you, I would say sorry.",
+   "d": "① be は原形です。if の中は過去形 were。 ② would say（仮定の結果）を見ましょう。③ 正しくは were。If I were you, I would say sorry."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-069",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I don't have a bike.\nB: If you had one, you (　) ride to school with me.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you had one, you could ride to school with me.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は could＋動詞の原形。",
+  "translationJa": "A：自転車を持ってないんだ。B：持っていたら、いっしょに自転車で通学できるのに。",
+  "clueJa": "If you had（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① can は現実に起こりそうなときの形です。if の中が過去形（仮定）なので could。 ② If you had（過去形の仮定）を見ましょう。③ 正しくは could。If you had one, you could ride to school with me.",
+   "c": "① will は現在・未来の形です。if の中が過去形（仮定）なので could。 ② If you had（過去形の仮定）を見ましょう。③ 正しくは could。If you had one, you could ride to school with me.",
+   "d": "① do では仮定の結果を表せません。could＋動詞の原形にします。 ② If you had（過去形の仮定）を見ましょう。③ 正しくは could。If you had one, you could ride to school with me."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-070",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you have a pet?\nB: No. I wish I (　) a dog.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "has"
+   },
+   {
+    "id": "d",
+    "text": "will have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No. I wish I had a dog.",
+  "explanationJa": "I wish のあとは過去形。had。",
+  "translationJa": "A：ペットを飼ってる？ B：ううん。犬を飼っていたらいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。 ② I wishを見ましょう。③ 正しくは had。No. I wish I had a dog.",
+   "c": "① has は he／she／it のときの現在形です。 ② I wishを見ましょう。③ 正しくは had。No. I wish I had a dog.",
+   "d": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは had。No. I wish I had a dog."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-071",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Why don't you call Ken?\nB: If I (　) his number, I would call him.",
+  "options": [
+   {
+    "id": "a",
+    "text": "knew"
+   },
+   {
+    "id": "b",
+    "text": "know"
+   },
+   {
+    "id": "c",
+    "text": "will know"
+   },
+   {
+    "id": "d",
+    "text": "knows"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I knew his number, I would call him.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。knew。",
+  "translationJa": "A：ケンに電話したら？ B：番号を知っていたら電話するんだけど。",
+  "clueJa": "would call（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① know は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would call（仮定の結果）を見ましょう。③ 正しくは knew。If I knew his number, I would call him.",
+   "c": "① if の中に will は使いません。 ② would call（仮定の結果）を見ましょう。③ 正しくは knew。If I knew his number, I would call him.",
+   "d": "① knows は he／she／it のときの形です。if の中は過去形 knew。 ② would call（仮定の結果）を見ましょう。③ 正しくは knew。If I knew his number, I would call him."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-072",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Will you come to the party tomorrow?\nB: Yes. If I (　) my homework, I'll come.",
+  "options": [
+   {
+    "id": "a",
+    "text": "finish"
+   },
+   {
+    "id": "b",
+    "text": "finished"
+   },
+   {
+    "id": "c",
+    "text": "will finish"
+   },
+   {
+    "id": "d",
+    "text": "finishing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. If I finish my homework, I'll come.",
+  "explanationJa": "will の文の条件は If＋現在形。",
+  "translationJa": "A：明日のパーティーに来る？ B：うん。宿題が終われば行くよ。",
+  "clueJa": "I'll come（ありそうなこと）",
+  "feedbackByOptionId": {
+   "b": "① finished は仮定の形です。結果が will なので現在形。 ② I'll come（ありそうなこと）を見ましょう。③ 正しくは finish。Yes. If I finish my homework, I'll come.",
+   "c": "① if の中に will は使いません。 ② I'll come（ありそうなこと）を見ましょう。③ 正しくは finish。Yes. If I finish my homework, I'll come.",
+   "d": "① finishing だけでは文の動詞になりません。 ② I'll come（ありそうなこと）を見ましょう。③ 正しくは finish。Yes. If I finish my homework, I'll come."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-073",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I'm so tired.\nB: If I were you, I would (　) to bed early.",
+  "options": [
+   {
+    "id": "a",
+    "text": "go"
+   },
+   {
+    "id": "b",
+    "text": "went"
+   },
+   {
+    "id": "c",
+    "text": "going"
+   },
+   {
+    "id": "d",
+    "text": "to go"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were you, I would go to bed early.",
+  "explanationJa": "would のあとは動詞の原形 go。",
+  "translationJa": "A：すごく疲れた。B：私なら早く寝るよ。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① went は過去形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは go。If I were you, I would go to bed early.",
+   "c": "① going だけでは would のあとに置けません。原形にします。 ② would のあとを見ましょう。③ 正しくは go。If I were you, I would go to bed early.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは go。If I were you, I would go to bed early."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-074",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is it hot today?\nB: Yes. I wish I (　) at the beach now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. I wish I were at the beach now.",
+  "explanationJa": "I wish のあとの be動詞は were。",
+  "translationJa": "A：今日は暑い？ B：うん。今ビーチにいたらいいのに。",
+  "clueJa": "I wish と now",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。I wish のあとは過去形 were。 ② I wish と nowを見ましょう。③ 正しくは were。Yes. I wish I were at the beach now.",
+   "c": "① be は原形です。 ② I wish と nowを見ましょう。③ 正しくは were。Yes. I wish I were at the beach now.",
+   "d": "① I wish のあとに will は使いません。 ② I wish と nowを見ましょう。③ 正しくは were。Yes. I wish I were at the beach now."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-075",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What (　) you do if you met a famous singer?\nB: I would ask for an autograph.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "do"
+   },
+   {
+    "id": "d",
+    "text": "did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What would you do if you met a famous singer?",
+  "explanationJa": "仮定の結果は would。",
+  "translationJa": "A：有名な歌手に会ったら何をする？ B：サインをお願いするよ。",
+  "clueJa": "if you met（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形 met なので would。 ② if you met（過去形の仮定）を見ましょう。③ 正しくは would。What would you do if you met a famous singer?",
+   "c": "① do は現在形で、仮定の結果を表せません。 ② if you met（過去形の仮定）を見ましょう。③ 正しくは would。What would you do if you met a famous singer?",
+   "d": "① did は過去の事実をたずねる形です。 ② if you met（過去形の仮定）を見ましょう。③ 正しくは would。What would you do if you met a famous singer?"
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。",
+  "glossary": {
+   "autograph": "サイン"
+  }
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-076",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Our town has no movie theater.\nB: If there were one, we (　) see movies more often.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If there were one, we could see movies more often.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は could＋動詞の原形。",
+  "translationJa": "A：町に映画館がないね。B：もしあれば、もっと映画を見られるのに。",
+  "clueJa": "If there were（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① can は現実に起こりそうなときの形です。if の中が過去形（仮定）なので could。 ② If there were（過去形の仮定）を見ましょう。③ 正しくは could。If there were one, we could see movies more often.",
+   "c": "① will は現在・未来の形です。if の中が過去形（仮定）なので could。 ② If there were（過去形の仮定）を見ましょう。③ 正しくは could。If there were one, we could see movies more often.",
+   "d": "① do では仮定の結果を表せません。could＋動詞の原形にします。 ② If there were（過去形の仮定）を見ましょう。③ 正しくは could。If there were one, we could see movies more often."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-077",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is your grandmother coming?\nB: No. She lives far away. If she (　) near us, she would come.",
+  "options": [
+   {
+    "id": "a",
+    "text": "lived"
+   },
+   {
+    "id": "b",
+    "text": "live"
+   },
+   {
+    "id": "c",
+    "text": "will live"
+   },
+   {
+    "id": "d",
+    "text": "lives"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No. She lives far away. If she lived near us, she would come.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。lived。",
+  "translationJa": "A：おばあちゃんは来るの？ B：ううん。遠くに住んでいるんだ。近くに住んでいたら来るんだけど。",
+  "clueJa": "would come（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① live は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would come（仮定の結果）を見ましょう。③ 正しくは lived。No. She lives far away. If she lived near us, she would come.",
+   "c": "① if の中に will は使いません。 ② would come（仮定の結果）を見ましょう。③ 正しくは lived。No. She lives far away. If she lived near us, she would come.",
+   "d": "① lives は現在形です。if の中は過去形 lived。 ② would come（仮定の結果）を見ましょう。③ 正しくは lived。No. She lives far away. If she lived near us, she would come."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-078",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I can't speak English well.\nB: I wish I (　) speak it like you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I could speak it like you.",
+  "explanationJa": "I wish＋主語＋could＋原形。",
+  "translationJa": "A：英語をうまく話せないんだ。B：あなたみたいに話せたらいいのに。",
+  "clueJa": "I wish と speak（原形）",
+  "feedbackByOptionId": {
+   "b": "① can は現在形です。I wish のあとは could。 ② I wish と speak（原形）を見ましょう。③ 正しくは could。I wish I could speak it like you.",
+   "c": "① I wish のあとに will は使いません。 ② I wish と speak（原形）を見ましょう。③ 正しくは could。I wish I could speak it like you.",
+   "d": "① does は he／she／it のときの形で、「できる」の意味も表せません。 ② I wish と speak（原形）を見ましょう。③ 正しくは could。I wish I could speak it like you."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-079",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: If you had a robot, what would it do?\nB: It would (　) my room every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "clean"
+   },
+   {
+    "id": "b",
+    "text": "cleaned"
+   },
+   {
+    "id": "c",
+    "text": "cleaning"
+   },
+   {
+    "id": "d",
+    "text": "to clean"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It would clean my room every day.",
+  "explanationJa": "would のあとは動詞の原形 clean。",
+  "translationJa": "A：ロボットがあったら何をさせる？ B：毎日部屋をそうじしてもらうよ。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① cleaned は過去形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは clean。It would clean my room every day.",
+   "c": "① cleaning だけでは would のあとに置けません。原形にします。 ② would のあとを見ましょう。③ 正しくは clean。It would clean my room every day.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは clean。It would clean my room every day."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-080",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "会話の中の仮定法",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: We lost the game.\nB: If we (　) harder, we would win more games.",
+  "options": [
+   {
+    "id": "a",
+    "text": "practiced"
+   },
+   {
+    "id": "b",
+    "text": "practice"
+   },
+   {
+    "id": "c",
+    "text": "will practice"
+   },
+   {
+    "id": "d",
+    "text": "practices"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If we practiced harder, we would win more games.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。practiced。",
+  "translationJa": "A：試合に負けたね。B：もっと練習すれば、もっと勝てるだろうね。",
+  "clueJa": "would win（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① practice は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would win（仮定の結果）を見ましょう。③ 正しくは practiced。If we practiced harder, we would win more games.",
+   "c": "① if の中に will は使いません。 ② would win（仮定の結果）を見ましょう。③ 正しくは practiced。If we practiced harder, we would win more games.",
+   "d": "① practices は he／she／it のときの形です。if の中は過去形 practiced。 ② would win（仮定の結果）を見ましょう。③ 正しくは practiced。If we practiced harder, we would win more games."
+  },
+  "retryHintJa": "「もし～なら…なのに」「～ならいいのに」を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-081",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "If I (　) a car, I could drive to the sea.",
+  "context": "I don't have a car. If I (　) a car, I could drive to the sea.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "will have"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had a car, I could drive to the sea.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。had。",
+  "translationJa": "私は車を持っていません。もし車があれば、海まで運転して行けるのに。",
+  "clueJa": "I don't have a car（今の事実）と could drive",
+  "feedbackByOptionId": {
+   "b": "① have は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② I don't have a car（今の事実）と could driveを見ましょう。③ 正しくは had。If I had a car, I could drive to the sea.",
+   "c": "① if の中に will は使いません。 ② I don't have a car（今の事実）と could driveを見ましょう。③ 正しくは had。If I had a car, I could drive to the sea.",
+   "d": "① has は he／she／it のときの形です。if の中は過去形 had。 ② I don't have a car（今の事実）と could driveを見ましょう。③ 正しくは had。If I had a car, I could drive to the sea."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-082",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) taller.",
+  "context": "I am the shortest in my class. I wish I (　) taller.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I were taller.",
+  "explanationJa": "I wish のあとの be動詞は were。",
+  "translationJa": "私はクラスでいちばん背が低いです。もっと背が高ければいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。I wish のあとは過去形 were。 ② I wishを見ましょう。③ 正しくは were。I wish I were taller.",
+   "c": "① be は原形です。 ② I wishを見ましょう。③ 正しくは were。I wish I were taller.",
+   "d": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは were。I wish I were taller."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-083",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "If I were a cat, I (　) sleep all day.",
+  "context": "My cat sleeps all day. If I were a cat, I (　) sleep all day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "would"
+   },
+   {
+    "id": "b",
+    "text": "will"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I were a cat, I would sleep all day.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は would＋動詞の原形。",
+  "translationJa": "うちのネコは一日中寝ています。もし私がネコなら、一日中寝るでしょう。",
+  "clueJa": "If I were（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① will は現実に起こりそうなときの形です。if の中が過去形（仮定）なので would。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were a cat, I would sleep all day.",
+   "c": "① can は現在・未来の形です。if の中が過去形（仮定）なので would。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were a cat, I would sleep all day.",
+   "d": "① do では仮定の結果を表せません。would＋動詞の原形にします。 ② If I were（過去形の仮定）を見ましょう。③ 正しくは would。If I were a cat, I would sleep all day."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-084",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish I (　) speak Chinese.",
+  "context": "A new student came from China. I wish I (　) speak Chinese.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish I could speak Chinese.",
+  "explanationJa": "I wish＋主語＋could＋原形。",
+  "translationJa": "中国から新しい生徒が来ました。中国語が話せたらいいのに。",
+  "clueJa": "I wish と speak（原形）",
+  "feedbackByOptionId": {
+   "b": "① can は現在形です。I wish のあとは could。 ② I wish と speak（原形）を見ましょう。③ 正しくは could。I wish I could speak Chinese.",
+   "c": "① I wish のあとに will は使いません。 ② I wish と speak（原形）を見ましょう。③ 正しくは could。I wish I could speak Chinese.",
+   "d": "① do では「できる」の意味を表せません。 ② I wish と speak（原形）を見ましょう。③ 正しくは could。I wish I could speak Chinese."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-085",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "If it (　) sunny, we could play baseball.",
+  "context": "It is raining today. If it (　) sunny, we could play baseball.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "will be"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If it were sunny, we could play baseball.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。were。",
+  "translationJa": "今日は雨です。晴れていれば、野球ができるのに。",
+  "clueJa": "It is raining today（今の事実）と could play",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② It is raining today（今の事実）と could playを見ましょう。③ 正しくは were。If it were sunny, we could play baseball.",
+   "c": "① if の中に will は使いません。 ② It is raining today（今の事実）と could playを見ましょう。③ 正しくは were。If it were sunny, we could play baseball.",
+   "d": "① be は原形です。if の中は過去形 were。 ② It is raining today（今の事実）と could playを見ましょう。③ 正しくは were。If it were sunny, we could play baseball."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-086",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "If it (　) tomorrow, the game will be canceled.",
+  "context": "We have a game tomorrow. If it (　) tomorrow, the game will be canceled.",
+  "options": [
+   {
+    "id": "a",
+    "text": "rains"
+   },
+   {
+    "id": "b",
+    "text": "rained"
+   },
+   {
+    "id": "c",
+    "text": "will rain"
+   },
+   {
+    "id": "d",
+    "text": "raining"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If it rains tomorrow, the game will be canceled.",
+  "explanationJa": "will の文の条件は If＋現在形。",
+  "translationJa": "明日は試合です。明日雨が降れば、試合は中止になります。",
+  "clueJa": "will be canceled（ありそうなこと）",
+  "feedbackByOptionId": {
+   "b": "① rained は仮定の形です。結果が will なので現在形。 ② will be canceled（ありそうなこと）を見ましょう。③ 正しくは rains。If it rains tomorrow, the game will be canceled.",
+   "c": "① if の中に will は使いません。 ② will be canceled（ありそうなこと）を見ましょう。③ 正しくは rains。If it rains tomorrow, the game will be canceled.",
+   "d": "① raining だけでは文の動詞になりません。 ② will be canceled（ありそうなこと）を見ましょう。③ 正しくは rains。If it rains tomorrow, the game will be canceled."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-087",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "If I had more time, I would (　) more books.",
+  "context": "I'm very busy every day. If I had more time, I would (　) more books.",
+  "options": [
+   {
+    "id": "a",
+    "text": "read"
+   },
+   {
+    "id": "b",
+    "text": "reads"
+   },
+   {
+    "id": "c",
+    "text": "reading"
+   },
+   {
+    "id": "d",
+    "text": "to read"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If I had more time, I would read more books.",
+  "explanationJa": "would のあとは動詞の原形 read。",
+  "translationJa": "私は毎日とても忙しいです。もっと時間があれば、もっと本を読むのに。",
+  "clueJa": "would のあと",
+  "feedbackByOptionId": {
+   "b": "① reads は三人称単数の形です。would のあとは原形。 ② would のあとを見ましょう。③ 正しくは read。If I had more time, I would read more books.",
+   "c": "① reading だけでは would のあとに置けません。 ② would のあとを見ましょう。③ 正しくは read。If I had more time, I would read more books.",
+   "d": "① would のあとに to は入れません。 ② would のあとを見ましょう。③ 正しくは read。If I had more time, I would read more books."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-088",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "If everyone (　) the trash, the beach would be clean.",
+  "context": "There is a lot of trash on the beach. If everyone (　) the trash, the beach would be clean.",
+  "options": [
+   {
+    "id": "a",
+    "text": "picked up"
+   },
+   {
+    "id": "b",
+    "text": "pick up"
+   },
+   {
+    "id": "c",
+    "text": "will pick up"
+   },
+   {
+    "id": "d",
+    "text": "picks up"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If everyone picked up the trash, the beach would be clean.",
+  "explanationJa": "現実とちがう仮定は If＋主語＋過去形（be動詞は were）。picked up。",
+  "translationJa": "浜辺にはごみがたくさんあります。もしみんながごみを拾えば、浜辺はきれいになるでしょう。",
+  "clueJa": "would be（仮定の結果）",
+  "feedbackByOptionId": {
+   "b": "① pick up は現在形です。今の事実と反対のことを仮定するときは、if の中を過去形にします。 ② would be（仮定の結果）を見ましょう。③ 正しくは picked up。If everyone picked up the trash, the beach would be clean.",
+   "c": "① if の中に will は使いません。 ② would be（仮定の結果）を見ましょう。③ 正しくは picked up。If everyone picked up the trash, the beach would be clean.",
+   "d": "① picks up は現在形です。if の中は過去形 picked up。 ② would be（仮定の結果）を見ましょう。③ 正しくは picked up。If everyone picked up the trash, the beach would be clean."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-089",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "If we didn't have water, we (　) not live.",
+  "context": "Water is very important. If we didn't have water, we (　) not live.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "will"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If we didn't have water, we could not live.",
+  "explanationJa": "現実とちがう仮定の文では、結果の部分は could＋動詞の原形。",
+  "translationJa": "水はとても大切です。もし水がなければ、私たちは生きられないでしょう。",
+  "clueJa": "If we didn't have（過去形の仮定）",
+  "feedbackByOptionId": {
+   "b": "① can は現実に起こりそうなときの形です。if の中が過去形（仮定）なので could。 ② If we didn't have（過去形の仮定）を見ましょう。③ 正しくは could。If we didn't have water, we could not live.",
+   "c": "① will は現在・未来の形です。if の中が過去形（仮定）なので could。 ② If we didn't have（過去形の仮定）を見ましょう。③ 正しくは could。If we didn't have water, we could not live.",
+   "d": "① do では仮定の結果を表せません。could＋動詞の原形にします。 ② If we didn't have（過去形の仮定）を見ましょう。③ 正しくは could。If we didn't have water, we could not live."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-090",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "文脈の中の仮定法",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I wish she (　) here with us.",
+  "context": "My best friend Emi moved to America last year. I wish she (　) here with us.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "will be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wish she were here with us.",
+  "explanationJa": "I wish のあとの be動詞は were。",
+  "translationJa": "親友のエミは去年アメリカに引っこしました。彼女がここにいっしょにいたらいいのに。",
+  "clueJa": "I wish",
+  "feedbackByOptionId": {
+   "b": "① is は現在形です。I wish のあとは過去形 were。 ② I wishを見ましょう。③ 正しくは were。I wish she were here with us.",
+   "c": "① be は原形です。 ② I wishを見ましょう。③ 正しくは were。I wish she were here with us.",
+   "d": "① I wish のあとに will は使いません。 ② I wishを見ましょう。③ 正しくは were。I wish she were here with us."
+  },
+  "retryHintJa": "現実とちがうことを言う文か、ありそうなことを言う文かを読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-091",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "もし私が鳥なら、空を飛べるのに。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "If I were"
+   },
+   {
+    "id": "t2",
+    "text": "a bird,"
+   },
+   {
+    "id": "t3",
+    "text": "I could"
+   },
+   {
+    "id": "t4",
+    "text": "fly in the sky."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "If I were a bird, I could fly in the sky.",
+  "explanationJa": "If I were → a bird, → I could → fly ～。",
+  "translationJa": "もし私が鳥なら、空を飛べるのに。",
+  "clueJa": "If＋主語＋were",
+  "orderFeedbackJa": "まちがえやすい例：If I could a bird, I were fly ～（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-092",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "兄弟がいたらいいのに。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "wish"
+   },
+   {
+    "id": "t3",
+    "text": "I had"
+   },
+   {
+    "id": "t4",
+    "text": "a brother."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I wish I had a brother.",
+  "explanationJa": "wish → I had → a brother。",
+  "translationJa": "兄弟がいたらいいのに。",
+  "clueJa": "I wish＋主語＋過去形",
+  "orderFeedbackJa": "まちがえやすい例：I had wish I a brother.（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-093",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "もし私があなたなら、彼に電話するでしょう。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "If I were you,"
+   },
+   {
+    "id": "t2",
+    "text": "I"
+   },
+   {
+    "id": "t3",
+    "text": "would"
+   },
+   {
+    "id": "t4",
+    "text": "call him."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "If I were you, I would call him.",
+  "explanationJa": "If I were you, → I → would → call him。",
+  "translationJa": "もし私があなたなら、彼に電話するでしょう。",
+  "clueJa": "would＋原形",
+  "orderFeedbackJa": "まちがえやすい例：If I were you, would I call him.（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-094",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "泳げたらいいのに。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "wish"
+   },
+   {
+    "id": "t3",
+    "text": "I could"
+   },
+   {
+    "id": "t4",
+    "text": "swim."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I wish I could swim.",
+  "explanationJa": "wish → I could → swim。",
+  "translationJa": "泳げたらいいのに。",
+  "clueJa": "I wish＋could",
+  "orderFeedbackJa": "まちがえやすい例：I could wish I swim.（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-095",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "もしお金がたくさんあれば、新しい家を買うのに。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "If I had"
+   },
+   {
+    "id": "t2",
+    "text": "a lot of money,"
+   },
+   {
+    "id": "t3",
+    "text": "I would"
+   },
+   {
+    "id": "t4",
+    "text": "buy a new house."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "If I had a lot of money, I would buy a new house.",
+  "explanationJa": "If I had → a lot of money, → I would → buy ～。",
+  "translationJa": "もしお金がたくさんあれば、新しい家を買うのに。",
+  "clueJa": "If＋過去形, would",
+  "orderFeedbackJa": "まちがえやすい例：If I would a lot of money, I had buy ～（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-096",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "もしひまなら、あなたを手伝えるのに。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "If I were"
+   },
+   {
+    "id": "t2",
+    "text": "free,"
+   },
+   {
+    "id": "t3",
+    "text": "I could"
+   },
+   {
+    "id": "t4",
+    "text": "help you."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "If I were free, I could help you.",
+  "explanationJa": "If I were → free, → I could → help you。",
+  "translationJa": "もしひまなら、あなたを手伝えるのに。",
+  "clueJa": "If＋were, could",
+  "orderFeedbackJa": "まちがえやすい例：If I could free, I were help you.（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-097",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "もしあなたが鳥なら、どこへ行きますか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Where"
+   },
+   {
+    "id": "t2",
+    "text": "would you go"
+   },
+   {
+    "id": "t3",
+    "text": "if"
+   },
+   {
+    "id": "t4",
+    "text": "you were a bird?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Where would you go if you were a bird?",
+  "explanationJa": "Where → would you go → if → you were a bird。",
+  "translationJa": "もしあなたが鳥なら、どこへ行きますか。",
+  "clueJa": "would＋主語＋原形 の疑問文",
+  "orderFeedbackJa": "まちがえやすい例：Where you would go if ～（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-098",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "今日が日曜日ならいいのに。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "wish"
+   },
+   {
+    "id": "t3",
+    "text": "today"
+   },
+   {
+    "id": "t4",
+    "text": "were Sunday."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I wish today were Sunday.",
+  "explanationJa": "wish → today → were Sunday。",
+  "translationJa": "今日が日曜日ならいいのに。",
+  "clueJa": "I wish＋主語＋were",
+  "orderFeedbackJa": "まちがえやすい例：I wish were today Sunday.（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-099",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "もし彼の住所を知っていたら、手紙を送るのに。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "If I knew"
+   },
+   {
+    "id": "t2",
+    "text": "his address,"
+   },
+   {
+    "id": "t3",
+    "text": "I would"
+   },
+   {
+    "id": "t4",
+    "text": "send him a letter."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "If I knew his address, I would send him a letter.",
+  "explanationJa": "If I knew → his address, → I would → send ～。",
+  "translationJa": "もし彼の住所を知っていたら、手紙を送るのに。",
+  "clueJa": "If＋過去形, would",
+  "orderFeedbackJa": "まちがえやすい例：If I would his address, I knew send ～（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M24-100",
+  "level": "junior",
+  "unitId": "M24",
+  "subtopic": "仮定法の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "もし電気がなかったら、私たちの生活はとても大変でしょう。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "If there were"
+   },
+   {
+    "id": "t2",
+    "text": "no electricity,"
+   },
+   {
+    "id": "t3",
+    "text": "our lives"
+   },
+   {
+    "id": "t4",
+    "text": "would be very hard."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "If there were no electricity, our lives would be very hard.",
+  "explanationJa": "If there were → no electricity, → our lives → would be ～。",
+  "translationJa": "もし電気がなかったら、私たちの生活はとても大変でしょう。",
+  "clueJa": "If there were",
+  "orderFeedbackJa": "まちがえやすい例：If our lives were no electricity, there would be ～（×）",
+  "retryHintJa": "If＋主語＋過去形, 主語＋would／could＋原形。I wish＋主語＋過去形。"
+ }
+]

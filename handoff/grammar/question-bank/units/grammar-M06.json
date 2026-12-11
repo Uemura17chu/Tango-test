@@ -1,0 +1,4027 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-001",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have two (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "sisters"
+   },
+   {
+    "id": "b",
+    "text": "sister"
+   },
+   {
+    "id": "c",
+    "text": "sisteres"
+   },
+   {
+    "id": "d",
+    "text": "a sister"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have two sisters.",
+  "explanationJa": "2人なので複数形 sisters。",
+  "translationJa": "私には姉妹が2人います。",
+  "clueJa": "two（2人）",
+  "feedbackByOptionId": {
+   "b": "① sister は1人のときの形です。two のあとは複数形。 ② two（2人）を見ましょう。③ 正しくは sisters。I have two sisters.",
+   "c": "① sister は -s だけを付けます。 ② two（2人）を見ましょう。③ 正しくは sisters。I have two sisters.",
+   "d": "① two と a をいっしょに使うことはできません。 ② two（2人）を見ましょう。③ 正しくは sisters。I have two sisters."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-002",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There are three (　) on the table.",
+  "options": [
+   {
+    "id": "a",
+    "text": "boxes"
+   },
+   {
+    "id": "b",
+    "text": "boxs"
+   },
+   {
+    "id": "c",
+    "text": "box"
+   },
+   {
+    "id": "d",
+    "text": "a box"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There are three boxes on the table.",
+  "explanationJa": "x で終わる名詞は -es。boxes。",
+  "translationJa": "テーブルの上に箱が3つあります。",
+  "clueJa": "three と box の最後の x",
+  "feedbackByOptionId": {
+   "b": "① x で終わる名詞には -es を付けます。 ② three と box の最後の xを見ましょう。③ 正しくは boxes。There are three boxes on the table.",
+   "c": "① box は1つのときの形です。 ② three と box の最後の xを見ましょう。③ 正しくは boxes。There are three boxes on the table.",
+   "d": "① three と a をいっしょに使うことはできません。 ② three と box の最後の xを見ましょう。③ 正しくは boxes。There are three boxes on the table."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-003",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We have many (　) in our school.",
+  "options": [
+   {
+    "id": "a",
+    "text": "classes"
+   },
+   {
+    "id": "b",
+    "text": "classs"
+   },
+   {
+    "id": "c",
+    "text": "class"
+   },
+   {
+    "id": "d",
+    "text": "a class"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We have many classes in our school.",
+  "explanationJa": "s で終わる名詞は -es。classes。",
+  "translationJa": "私たちの学校にはたくさんのクラスがあります。",
+  "clueJa": "many と class の最後の ss",
+  "feedbackByOptionId": {
+   "b": "① s で終わる名詞には -es を付けます。 ② many と class の最後の ssを見ましょう。③ 正しくは classes。We have many classes in our school.",
+   "c": "① many のあとは複数形です。 ② many と class の最後の ssを見ましょう。③ 正しくは classes。We have many classes in our school.",
+   "d": "① many と a をいっしょに使うことはできません。 ② many と class の最後の ssを見ましょう。③ 正しくは classes。We have many classes in our school."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-004",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Japan has four (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "seasons"
+   },
+   {
+    "id": "b",
+    "text": "season"
+   },
+   {
+    "id": "c",
+    "text": "seasones"
+   },
+   {
+    "id": "d",
+    "text": "a season"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Japan has four seasons.",
+  "explanationJa": "4つなので seasons。",
+  "translationJa": "日本には4つの季節があります。",
+  "clueJa": "four（4つ）",
+  "feedbackByOptionId": {
+   "b": "① season は1つのときの形です。 ② four（4つ）を見ましょう。③ 正しくは seasons。Japan has four seasons.",
+   "c": "① season は -s だけを付けます。 ② four（4つ）を見ましょう。③ 正しくは seasons。Japan has four seasons.",
+   "d": "① four と a をいっしょに使うことはできません。 ② four（4つ）を見ましょう。③ 正しくは seasons。Japan has four seasons."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-005",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I bought five (　) at the store.",
+  "options": [
+   {
+    "id": "a",
+    "text": "peaches"
+   },
+   {
+    "id": "b",
+    "text": "peachs"
+   },
+   {
+    "id": "c",
+    "text": "peach"
+   },
+   {
+    "id": "d",
+    "text": "peachies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I bought five peaches at the store.",
+  "explanationJa": "ch で終わる名詞は -es。peaches。",
+  "translationJa": "お店で桃を5つ買いました。",
+  "clueJa": "five と peach の最後の ch",
+  "feedbackByOptionId": {
+   "b": "① ch で終わる名詞には -es を付けます。 ② five と peach の最後の chを見ましょう。③ 正しくは peaches。I bought five peaches at the store.",
+   "c": "① peach は1つのときの形です。 ② five と peach の最後の chを見ましょう。③ 正しくは peaches。I bought five peaches at the store.",
+   "d": "① peachies という形はありません。 ② five と peach の最後の chを見ましょう。③ 正しくは peaches。I bought five peaches at the store."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-006",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "How many (　) do you have?",
+  "options": [
+   {
+    "id": "a",
+    "text": "dictionaries"
+   },
+   {
+    "id": "b",
+    "text": "dictionarys"
+   },
+   {
+    "id": "c",
+    "text": "dictionary"
+   },
+   {
+    "id": "d",
+    "text": "dictionaryes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "How many dictionaries do you have?",
+  "explanationJa": "子音字＋y は y を i にかえて -es。dictionaries。",
+  "translationJa": "辞書を何冊持っていますか。",
+  "clueJa": "How many と dictionary の最後の ry",
+  "feedbackByOptionId": {
+   "b": "① 子音字＋y の名詞は y を i にかえて -es。 ② How many と dictionary の最後の ryを見ましょう。③ 正しくは dictionaries。How many dictionaries do you have?",
+   "c": "① How many のあとは複数形です。 ② How many と dictionary の最後の ryを見ましょう。③ 正しくは dictionaries。How many dictionaries do you have?",
+   "d": "① y を i にかえずに -es を付ける形はありません。 ② How many と dictionary の最後の ryを見ましょう。③ 正しくは dictionaries。How many dictionaries do you have?"
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-007",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Look at those (　)!",
+  "options": [
+   {
+    "id": "a",
+    "text": "babies"
+   },
+   {
+    "id": "b",
+    "text": "babys"
+   },
+   {
+    "id": "c",
+    "text": "baby"
+   },
+   {
+    "id": "d",
+    "text": "babyes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look at those babies!",
+  "explanationJa": "those は複数。baby は babies。",
+  "translationJa": "あの赤ちゃんたちを見て！",
+  "clueJa": "those（複数）と baby",
+  "feedbackByOptionId": {
+   "b": "① 子音字＋y の名詞は y を i にかえて -es。 ② those（複数）と babyを見ましょう。③ 正しくは babies。Look at those babies!",
+   "c": "① those のあとは複数形です。 ② those（複数）と babyを見ましょう。③ 正しくは babies。Look at those babies!",
+   "d": "① y を i にかえずに -es を付ける形はありません。 ② those（複数）と babyを見ましょう。③ 正しくは babies。Look at those babies!"
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-008",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My brother has two (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "toys"
+   },
+   {
+    "id": "b",
+    "text": "toies"
+   },
+   {
+    "id": "c",
+    "text": "toy"
+   },
+   {
+    "id": "d",
+    "text": "toyes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My brother has two toys.",
+  "explanationJa": "母音字＋y（oy）はそのまま -s。toys。",
+  "translationJa": "弟はおもちゃを2つ持っています。",
+  "clueJa": "two と toy の最後の oy",
+  "feedbackByOptionId": {
+   "b": "① 母音字＋y の名詞は y を i にかえません。 ② two と toy の最後の oyを見ましょう。③ 正しくは toys。My brother has two toys.",
+   "c": "① two のあとは複数形です。 ② two と toy の最後の oyを見ましょう。③ 正しくは toys。My brother has two toys.",
+   "d": "① toyes という形はありません。 ② two と toy の最後の oyを見ましょう。③ 正しくは toys。My brother has two toys."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-009",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The (　) in our class are very kind.",
+  "options": [
+   {
+    "id": "a",
+    "text": "children"
+   },
+   {
+    "id": "b",
+    "text": "childs"
+   },
+   {
+    "id": "c",
+    "text": "child"
+   },
+   {
+    "id": "d",
+    "text": "childrens"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The children in our class are very kind.",
+  "explanationJa": "child の複数形は children（不規則）。",
+  "translationJa": "私たちのクラスの子どもたちはとても親切です。",
+  "clueJa": "are（複数）と child",
+  "feedbackByOptionId": {
+   "b": "① child の複数形は childs ではなく children。 ② are（複数）と childを見ましょう。③ 正しくは children。The children in our class are very kind.",
+   "c": "① are があるので主語は複数です。 ② are（複数）と childを見ましょう。③ 正しくは children。The children in our class are very kind.",
+   "d": "① children はすでに複数形なので -s は付けません。 ② are（複数）と childを見ましょう。③ 正しくは children。The children in our class are very kind."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-010",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My grandmother has some (　) on her farm.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sheep"
+   },
+   {
+    "id": "b",
+    "text": "sheeps"
+   },
+   {
+    "id": "c",
+    "text": "sheepes"
+   },
+   {
+    "id": "d",
+    "text": "a sheep"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My grandmother has some sheep on her farm.",
+  "explanationJa": "sheep は単数も複数も同じ形。",
+  "translationJa": "祖母は農場でヒツジを何頭か飼っています。",
+  "clueJa": "some と sheep",
+  "feedbackByOptionId": {
+   "b": "① sheep は複数でも -s を付けません。 ② some と sheepを見ましょう。③ 正しくは sheep。My grandmother has some sheep on her farm.",
+   "c": "① sheepes という形はありません。 ② some と sheepを見ましょう。③ 正しくは sheep。My grandmother has some sheep on her farm.",
+   "d": "① some と a をいっしょに使うことはできません。 ② some と sheepを見ましょう。③ 正しくは sheep。My grandmother has some sheep on her farm."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-011",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Brush your (　) after meals.",
+  "options": [
+   {
+    "id": "a",
+    "text": "teeth"
+   },
+   {
+    "id": "b",
+    "text": "tooths"
+   },
+   {
+    "id": "c",
+    "text": "tooth"
+   },
+   {
+    "id": "d",
+    "text": "teeths"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Brush your teeth after meals.",
+  "explanationJa": "tooth の複数形は teeth（不規則）。",
+  "translationJa": "食後は歯をみがきなさい。",
+  "clueJa": "歯全体（複数）",
+  "feedbackByOptionId": {
+   "b": "① tooth の複数形は tooths ではなく teeth。 ② 歯全体（複数）を見ましょう。③ 正しくは teeth。Brush your teeth after meals.",
+   "c": "① 歯を全部みがくので複数形にします。 ② 歯全体（複数）を見ましょう。③ 正しくは teeth。Brush your teeth after meals.",
+   "d": "① teeth はすでに複数形なので -s は付けません。 ② 歯全体（複数）を見ましょう。③ 正しくは teeth。Brush your teeth after meals."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-012",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Two (　) are talking at the gate.",
+  "options": [
+   {
+    "id": "a",
+    "text": "women"
+   },
+   {
+    "id": "b",
+    "text": "womans"
+   },
+   {
+    "id": "c",
+    "text": "woman"
+   },
+   {
+    "id": "d",
+    "text": "womens"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Two women are talking at the gate.",
+  "explanationJa": "woman の複数形は women（不規則）。",
+  "translationJa": "門のところで女の人が2人話しています。",
+  "clueJa": "Two と woman",
+  "feedbackByOptionId": {
+   "b": "① woman の複数形は womans ではなく women。 ② Two と womanを見ましょう。③ 正しくは women。Two women are talking at the gate.",
+   "c": "① Two のあとは複数形です。 ② Two と womanを見ましょう。③ 正しくは women。Two women are talking at the gate.",
+   "d": "① women はすでに複数形なので -s は付けません。 ② Two と womanを見ましょう。③ 正しくは women。Two women are talking at the gate."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-013",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Autumn (　) are beautiful in Kyoto.",
+  "options": [
+   {
+    "id": "a",
+    "text": "leaves"
+   },
+   {
+    "id": "b",
+    "text": "leafs"
+   },
+   {
+    "id": "c",
+    "text": "leaf"
+   },
+   {
+    "id": "d",
+    "text": "leavs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Autumn leaves are beautiful in Kyoto.",
+  "explanationJa": "f で終わる名詞は f を v にかえて -es。leaves。",
+  "translationJa": "京都の秋の葉（紅葉）はきれいです。",
+  "clueJa": "are と leaf",
+  "feedbackByOptionId": {
+   "b": "① leaf の複数形は leafs ではなく leaves。 ② are と leafを見ましょう。③ 正しくは leaves。Autumn leaves are beautiful in Kyoto.",
+   "c": "① are があるので主語は複数です。 ② are と leafを見ましょう。③ 正しくは leaves。Autumn leaves are beautiful in Kyoto.",
+   "d": "① leavs という形はありません。 ② are と leafを見ましょう。③ 正しくは leaves。Autumn leaves are beautiful in Kyoto."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-014",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We need some (　) to cut the paper.",
+  "options": [
+   {
+    "id": "a",
+    "text": "knives"
+   },
+   {
+    "id": "b",
+    "text": "knifes"
+   },
+   {
+    "id": "c",
+    "text": "knife"
+   },
+   {
+    "id": "d",
+    "text": "knivs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We need some knives to cut the paper.",
+  "explanationJa": "fe で終わる名詞は fe を v にかえて -es。knives。",
+  "translationJa": "紙を切るのにナイフが何本か必要です。",
+  "clueJa": "some と knife",
+  "feedbackByOptionId": {
+   "b": "① knife の複数形は knifes ではなく knives。 ② some と knifeを見ましょう。③ 正しくは knives。We need some knives to cut the paper.",
+   "c": "① some のあとの数えられる名詞は複数形です。 ② some と knifeを見ましょう。③ 正しくは knives。We need some knives to cut the paper.",
+   "d": "① knivs という形はありません。 ② some と knifeを見ましょう。③ 正しくは knives。We need some knives to cut the paper."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-015",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Three (　) ran across the road.",
+  "options": [
+   {
+    "id": "a",
+    "text": "mice"
+   },
+   {
+    "id": "b",
+    "text": "mouses"
+   },
+   {
+    "id": "c",
+    "text": "mouse"
+   },
+   {
+    "id": "d",
+    "text": "mices"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Three mice ran across the road.",
+  "explanationJa": "mouse の複数形は mice（不規則）。",
+  "translationJa": "ネズミが3匹道路を走ってわたりました。",
+  "clueJa": "Three と mouse",
+  "feedbackByOptionId": {
+   "b": "① mouse の複数形は mouses ではなく mice。 ② Three と mouseを見ましょう。③ 正しくは mice。Three mice ran across the road.",
+   "c": "① Three のあとは複数形です。 ② Three と mouseを見ましょう。③ 正しくは mice。Three mice ran across the road.",
+   "d": "① mice はすでに複数形なので -s は付けません。 ② Three と mouseを見ましょう。③ 正しくは mice。Three mice ran across the road."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-016",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Many (　) visit Japan every year.",
+  "options": [
+   {
+    "id": "a",
+    "text": "tourists"
+   },
+   {
+    "id": "b",
+    "text": "touristes"
+   },
+   {
+    "id": "c",
+    "text": "tourist"
+   },
+   {
+    "id": "d",
+    "text": "a tourist"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many tourists visit Japan every year.",
+  "explanationJa": "Many のあとは複数形 tourists。動詞も visit で複数に合う。",
+  "translationJa": "毎年たくさんの観光客が日本に来ます。",
+  "clueJa": "Many と visit（-s なし）",
+  "feedbackByOptionId": {
+   "b": "① tourist は -s だけを付けます。 ② Many と visit（-s なし）を見ましょう。③ 正しくは tourists。Many tourists visit Japan every year.",
+   "c": "① Many のあとは複数形です。 ② Many と visit（-s なし）を見ましょう。③ 正しくは tourists。Many tourists visit Japan every year.",
+   "d": "① Many と a をいっしょに使うことはできません。 ② Many と visit（-s なし）を見ましょう。③ 正しくは tourists。Many tourists visit Japan every year."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-017",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I saw many (　) in the river.",
+  "options": [
+   {
+    "id": "a",
+    "text": "fish"
+   },
+   {
+    "id": "b",
+    "text": "fishs"
+   },
+   {
+    "id": "c",
+    "text": "fishies"
+   },
+   {
+    "id": "d",
+    "text": "a fish"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I saw many fish in the river.",
+  "explanationJa": "fish は同じ種類の魚なら、複数でも fish のまま。",
+  "translationJa": "川でたくさんの魚を見ました。",
+  "clueJa": "many と fish",
+  "feedbackByOptionId": {
+   "b": "① fish に -s を付けた fishs という形はありません（種類を言う fishes はありますが、ここでは fish）。 ② many と fishを見ましょう。③ 正しくは fish。I saw many fish in the river.",
+   "c": "① fishies という形はありません。 ② many と fishを見ましょう。③ 正しくは fish。I saw many fish in the river.",
+   "d": "① many と a をいっしょに使うことはできません。 ② many と fishを見ましょう。③ 正しくは fish。I saw many fish in the river."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-018",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My uncle has two (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "radios"
+   },
+   {
+    "id": "b",
+    "text": "radioes"
+   },
+   {
+    "id": "c",
+    "text": "radio"
+   },
+   {
+    "id": "d",
+    "text": "radies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My uncle has two radios.",
+  "explanationJa": "radio は -s を付けて radios（o で終わっても -es にならない語）。",
+  "translationJa": "おじはラジオを2台持っています。",
+  "clueJa": "two と radio",
+  "feedbackByOptionId": {
+   "b": "① radio は -es ではなく -s を付けます。 ② two と radioを見ましょう。③ 正しくは radios。My uncle has two radios.",
+   "c": "① two のあとは複数形です。 ② two と radioを見ましょう。③ 正しくは radios。My uncle has two radios.",
+   "d": "① radies という形はありません。 ② two と radioを見ましょう。③ 正しくは radios。My uncle has two radios."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-019",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の複数形の作り方",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We bought some (　) for the curry.",
+  "options": [
+   {
+    "id": "a",
+    "text": "potatoes"
+   },
+   {
+    "id": "b",
+    "text": "potatos"
+   },
+   {
+    "id": "c",
+    "text": "potato"
+   },
+   {
+    "id": "d",
+    "text": "potatoies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We bought some potatoes for the curry.",
+  "explanationJa": "potato は -es を付けて potatoes。",
+  "translationJa": "カレーのためにじゃがいもを買いました。",
+  "clueJa": "some と potato",
+  "feedbackByOptionId": {
+   "b": "① potato は -s ではなく -es を付けます。 ② some と potatoを見ましょう。③ 正しくは potatoes。We bought some potatoes for the curry.",
+   "c": "① some のあとの数えられる名詞は複数形です。 ② some と potatoを見ましょう。③ 正しくは potatoes。We bought some potatoes for the curry.",
+   "d": "① potatoies という形はありません。 ② some と potatoを見ましょう。③ 正しくは potatoes。We bought some potatoes for the curry."
+  },
+  "retryHintJa": "ふつうは -s。s・x・ch・sh で終わる語は -es、子音字＋y は -ies、f(e) は -ves。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-020",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I eat (　) apple every morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I eat an apple every morning.",
+  "explanationJa": "母音の音で始まるので an。",
+  "translationJa": "私は毎朝りんごを1個食べます。",
+  "clueJa": "apple の最初の音（ア）",
+  "feedbackByOptionId": {
+   "b": "① apple は母音の音で始まるので a ではなく an。 ② apple の最初の音（ア）を見ましょう。③ 正しくは an。I eat an apple every morning.",
+   "c": "① two のあとは複数形 apples になります。 ② apple の最初の音（ア）を見ましょう。③ 正しくは an。I eat an apple every morning.",
+   "d": "① many のあとは複数形になります。 ② apple の最初の音（ア）を見ましょう。③ 正しくは an。I eat an apple every morning."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-021",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She has (　) cat.",
+  "options": [
+   {
+    "id": "a",
+    "text": "a"
+   },
+   {
+    "id": "b",
+    "text": "an"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She has a cat.",
+  "explanationJa": "子音の音で始まるので a。",
+  "translationJa": "彼女はネコを1匹飼っています。",
+  "clueJa": "cat の最初の音（キャ）",
+  "feedbackByOptionId": {
+   "b": "① cat は子音の音で始まるので an ではなく a。 ② cat の最初の音（キャ）を見ましょう。③ 正しくは a。She has a cat.",
+   "c": "① two のあとは複数形 cats になります。 ② cat の最初の音（キャ）を見ましょう。③ 正しくは a。She has a cat.",
+   "d": "① many のあとは複数形になります。 ② cat の最初の音（キャ）を見ましょう。③ 正しくは a。She has a cat."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-022",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This is (　) egg.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This is an egg.",
+  "explanationJa": "母音の音で始まるので an。",
+  "translationJa": "これは卵です。",
+  "clueJa": "egg の最初の音（エ）",
+  "feedbackByOptionId": {
+   "b": "① egg は母音の音で始まるので a ではなく an。 ② egg の最初の音（エ）を見ましょう。③ 正しくは an。This is an egg.",
+   "c": "① two のあとは複数形になります。 ② egg の最初の音（エ）を見ましょう。③ 正しくは an。This is an egg.",
+   "d": "① many のあとは複数形になります。 ② egg の最初の音（エ）を見ましょう。③ 正しくは an。This is an egg."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-023",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My father is (　) engineer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "the some"
+   },
+   {
+    "id": "d",
+    "text": "two"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My father is an engineer.",
+  "explanationJa": "母音の音で始まるので an。",
+  "translationJa": "父は技術者です。",
+  "clueJa": "engineer の最初の音（エ）",
+  "feedbackByOptionId": {
+   "b": "① engineer は母音の音で始まるので a ではなく an。 ② engineer の最初の音（エ）を見ましょう。③ 正しくは an。My father is an engineer.",
+   "c": "① the some という形はありません。 ② engineer の最初の音（エ）を見ましょう。③ 正しくは an。My father is an engineer.",
+   "d": "① 主語が1人なので two は合いません。 ② engineer の最初の音（エ）を見ましょう。③ 正しくは an。My father is an engineer."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-024",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "It's (　) old temple.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's an old temple.",
+  "explanationJa": "名詞の前の形容詞 old が母音の音で始まるので an。",
+  "translationJa": "それは古いお寺です。",
+  "clueJa": "old の最初の音（オ）",
+  "feedbackByOptionId": {
+   "b": "① old は母音の音で始まるので a ではなく an。 ② old の最初の音（オ）を見ましょう。③ 正しくは an。It's an old temple.",
+   "c": "① two のあとは複数形になります。 ② old の最初の音（オ）を見ましょう。③ 正しくは an。It's an old temple.",
+   "d": "① many のあとは複数形になります。 ② old の最初の音（オ）を見ましょう。③ 正しくは an。It's an old temple."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-025",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I want (　) new umbrella.",
+  "options": [
+   {
+    "id": "a",
+    "text": "a"
+   },
+   {
+    "id": "b",
+    "text": "an"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I want a new umbrella.",
+  "explanationJa": "すぐあとの new が子音の音なので a。umbrella ではなく new で決める。",
+  "translationJa": "新しいかさがほしいです。",
+  "clueJa": "new の最初の音（ニュ）",
+  "feedbackByOptionId": {
+   "b": "① すぐあとの new は子音の音で始まるので an ではなく a。 ② new の最初の音（ニュ）を見ましょう。③ 正しくは a。I want a new umbrella.",
+   "c": "① two のあとは複数形になります。 ② new の最初の音（ニュ）を見ましょう。③ 正しくは a。I want a new umbrella.",
+   "d": "① many のあとは複数形になります。 ② new の最初の音（ニュ）を見ましょう。③ 正しくは a。I want a new umbrella."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-026",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We waited for (　) hour.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We waited for an hour.",
+  "explanationJa": "hour の h は発音しないので、母音の音で始まる。an hour。",
+  "translationJa": "私たちは1時間待ちました。",
+  "clueJa": "hour の最初の音（ア）",
+  "feedbackByOptionId": {
+   "b": "① hour の h は読まないので、母音の音で始まります。a ではなく an。 ② hour の最初の音（ア）を見ましょう。③ 正しくは an。We waited for an hour.",
+   "c": "① two のあとは複数形 hours になります。 ② hour の最初の音（ア）を見ましょう。③ 正しくは an。We waited for an hour.",
+   "d": "① many のあとは複数形になります。 ② hour の最初の音（ア）を見ましょう。③ 正しくは an。We waited for an hour."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-027",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She is (　) university student.",
+  "options": [
+   {
+    "id": "a",
+    "text": "a"
+   },
+   {
+    "id": "b",
+    "text": "an"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She is a university student.",
+  "explanationJa": "u で始まっても音は「ユ」（子音）なので a。",
+  "translationJa": "彼女は大学生です。",
+  "clueJa": "university の最初の音（ユ）",
+  "feedbackByOptionId": {
+   "b": "① university は u で始まりますが、音は「ユ」で子音です。an ではなく a。 ② university の最初の音（ユ）を見ましょう。③ 正しくは a。She is a university student.",
+   "c": "① 主語が1人なので two は合いません。 ② university の最初の音（ユ）を見ましょう。③ 正しくは a。She is a university student.",
+   "d": "① many のあとは複数形になります。 ② university の最初の音（ユ）を見ましょう。③ 正しくは a。She is a university student."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-028",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He is (　) honest boy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He is an honest boy.",
+  "explanationJa": "honest の h は読まないので an。",
+  "translationJa": "彼は正直な少年です。",
+  "clueJa": "honest の最初の音（オ）",
+  "feedbackByOptionId": {
+   "b": "① honest の h は読まないので、母音の音で始まります。 ② honest の最初の音（オ）を見ましょう。③ 正しくは an。He is an honest boy.",
+   "c": "① 主語が1人なので two は合いません。 ② honest の最初の音（オ）を見ましょう。③ 正しくは an。He is an honest boy.",
+   "d": "① many のあとは複数形になります。 ② honest の最初の音（オ）を見ましょう。③ 正しくは an。He is an honest boy."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-029",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "a と an",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have (　) useful dictionary.",
+  "options": [
+   {
+    "id": "a",
+    "text": "a"
+   },
+   {
+    "id": "b",
+    "text": "an"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have a useful dictionary.",
+  "explanationJa": "useful は「ユ」の音（子音）で始まるので a。",
+  "translationJa": "私は役に立つ辞書を持っています。",
+  "clueJa": "useful の最初の音（ユ）",
+  "feedbackByOptionId": {
+   "b": "① useful は u で始まりますが、音は「ユ」で子音です。 ② useful の最初の音（ユ）を見ましょう。③ 正しくは a。I have a useful dictionary.",
+   "c": "① two のあとは複数形になります。 ② useful の最初の音（ユ）を見ましょう。③ 正しくは a。I have a useful dictionary.",
+   "d": "① many のあとは複数形になります。 ② useful の最初の音（ユ）を見ましょう。③ 正しくは a。I have a useful dictionary."
+  },
+  "retryHintJa": "次の語が母音の音（ア・イ・ウ・エ・オ）で始まれば an。つづりではなく音で決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-030",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can I have some (　), please?",
+  "options": [
+   {
+    "id": "a",
+    "text": "water"
+   },
+   {
+    "id": "b",
+    "text": "waters"
+   },
+   {
+    "id": "c",
+    "text": "a water"
+   },
+   {
+    "id": "d",
+    "text": "an water"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can I have some water, please?",
+  "explanationJa": "water は数えられない名詞。-s も a も付けない。",
+  "translationJa": "お水をいただけますか。",
+  "clueJa": "water（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① water は数えられないので -s を付けません。 ② water（数えられない）を見ましょう。③ 正しくは water。Can I have some water, please?",
+   "c": "① water は数えられないので a を付けません。 ② water（数えられない）を見ましょう。③ 正しくは water。Can I have some water, please?",
+   "d": "① water は数えられないので an を付けません。 ② water（数えられない）を見ましょう。③ 正しくは water。Can I have some water, please?"
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-031",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I drink (　) every morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "milk"
+   },
+   {
+    "id": "b",
+    "text": "milks"
+   },
+   {
+    "id": "c",
+    "text": "a milk"
+   },
+   {
+    "id": "d",
+    "text": "an milk"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I drink milk every morning.",
+  "explanationJa": "milk は数えられない名詞。",
+  "translationJa": "毎朝牛乳を飲みます。",
+  "clueJa": "milk（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① milk は数えられないので -s を付けません。 ② milk（数えられない）を見ましょう。③ 正しくは milk。I drink milk every morning.",
+   "c": "① milk は数えられないので a を付けません。 ② milk（数えられない）を見ましょう。③ 正しくは milk。I drink milk every morning.",
+   "d": "① milk は数えられないので an を付けません。 ② milk（数えられない）を見ましょう。③ 正しくは milk。I drink milk every morning."
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-032",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have a lot of (　) today.",
+  "options": [
+   {
+    "id": "a",
+    "text": "homework"
+   },
+   {
+    "id": "b",
+    "text": "homeworks"
+   },
+   {
+    "id": "c",
+    "text": "a homework"
+   },
+   {
+    "id": "d",
+    "text": "homeworkes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have a lot of homework today.",
+  "explanationJa": "homework は数えられない名詞。a lot of のあとでも -s を付けない。",
+  "translationJa": "今日は宿題がたくさんあります。",
+  "clueJa": "homework（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① homework は数えられないので -s を付けません。 ② homework（数えられない）を見ましょう。③ 正しくは homework。I have a lot of homework today.",
+   "c": "① homework は数えられないので a を付けません。 ② homework（数えられない）を見ましょう。③ 正しくは homework。I have a lot of homework today.",
+   "d": "① homeworkes という形はありません。 ② homework（数えられない）を見ましょう。③ 正しくは homework。I have a lot of homework today."
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-033",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't have much (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "money"
+   },
+   {
+    "id": "b",
+    "text": "moneys"
+   },
+   {
+    "id": "c",
+    "text": "a money"
+   },
+   {
+    "id": "d",
+    "text": "monies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't have much money.",
+  "explanationJa": "money は数えられない。much と使う。",
+  "translationJa": "お金をあまり持っていません。",
+  "clueJa": "much と money（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① money は数えられないので -s を付けません。 ② much と money（数えられない）を見ましょう。③ 正しくは money。I don't have much money.",
+   "c": "① money は数えられないので a を付けません。 ② much と money（数えられない）を見ましょう。③ 正しくは money。I don't have much money.",
+   "d": "① monies はふつうの会話では使いません。 ② much と money（数えられない）を見ましょう。③ 正しくは money。I don't have much money."
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-034",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Please give me some (　) about the tour.",
+  "options": [
+   {
+    "id": "a",
+    "text": "information"
+   },
+   {
+    "id": "b",
+    "text": "informations"
+   },
+   {
+    "id": "c",
+    "text": "an information"
+   },
+   {
+    "id": "d",
+    "text": "a information"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please give me some information about the tour.",
+  "explanationJa": "information は数えられない名詞。",
+  "translationJa": "ツアーについて情報をください。",
+  "clueJa": "information（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① information は数えられないので -s を付けません。 ② information（数えられない）を見ましょう。③ 正しくは information。Please give me some information about the tour.",
+   "c": "① information は数えられないので an を付けません。 ② information（数えられない）を見ましょう。③ 正しくは information。Please give me some information about the tour.",
+   "d": "① information は数えられないので a を付けません。 ② information（数えられない）を見ましょう。③ 正しくは information。Please give me some information about the tour."
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-035",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We had a lot of (　) last winter.",
+  "options": [
+   {
+    "id": "a",
+    "text": "snow"
+   },
+   {
+    "id": "b",
+    "text": "snows"
+   },
+   {
+    "id": "c",
+    "text": "a snow"
+   },
+   {
+    "id": "d",
+    "text": "an snow"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We had a lot of snow last winter.",
+  "explanationJa": "snow（雪）は数えられない名詞。",
+  "translationJa": "去年の冬は雪がたくさん降りました。",
+  "clueJa": "snow（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① snow は数えられないので -s を付けません。 ② snow（数えられない）を見ましょう。③ 正しくは snow。We had a lot of snow last winter.",
+   "c": "① snow は数えられないので a を付けません。 ② snow（数えられない）を見ましょう。③ 正しくは snow。We had a lot of snow last winter.",
+   "d": "① snow は数えられないので an を付けません。 ② snow（数えられない）を見ましょう。③ 正しくは snow。We had a lot of snow last winter."
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-036",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can you give me some (　) on my speech?",
+  "options": [
+   {
+    "id": "a",
+    "text": "advice"
+   },
+   {
+    "id": "b",
+    "text": "advices"
+   },
+   {
+    "id": "c",
+    "text": "an advice"
+   },
+   {
+    "id": "d",
+    "text": "a advice"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you give me some advice on my speech?",
+  "explanationJa": "advice は数えられない名詞。",
+  "translationJa": "私のスピーチについてアドバイスをくれますか。",
+  "clueJa": "advice（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① advice は数えられないので -s を付けません。 ② advice（数えられない）を見ましょう。③ 正しくは advice。Can you give me some advice on my speech?",
+   "c": "① advice は数えられないので an を付けません。 ② advice（数えられない）を見ましょう。③ 正しくは advice。Can you give me some advice on my speech?",
+   "d": "① advice は数えられないので a を付けません。 ② advice（数えられない）を見ましょう。③ 正しくは advice。Can you give me some advice on my speech?"
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-037",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There is too much (　) in this room.",
+  "options": [
+   {
+    "id": "a",
+    "text": "furniture"
+   },
+   {
+    "id": "b",
+    "text": "furnitures"
+   },
+   {
+    "id": "c",
+    "text": "a furniture"
+   },
+   {
+    "id": "d",
+    "text": "furnitureies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There is too much furniture in this room.",
+  "explanationJa": "furniture（家具）は数えられない名詞。",
+  "translationJa": "この部屋は家具が多すぎます。",
+  "clueJa": "much と furniture（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① furniture は数えられないので -s を付けません。 ② much と furniture（数えられない）を見ましょう。③ 正しくは furniture。There is too much furniture in this room.",
+   "c": "① furniture は数えられないので a を付けません。 ② much と furniture（数えられない）を見ましょう。③ 正しくは furniture。There is too much furniture in this room.",
+   "d": "① furnitureies という形はありません。 ② much と furniture（数えられない）を見ましょう。③ 正しくは furniture。There is too much furniture in this room."
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-038",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'd like two (　) of water, please.",
+  "options": [
+   {
+    "id": "a",
+    "text": "glasses"
+   },
+   {
+    "id": "b",
+    "text": "glass"
+   },
+   {
+    "id": "c",
+    "text": "glasss"
+   },
+   {
+    "id": "d",
+    "text": "glassies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'd like two glasses of water, please.",
+  "explanationJa": "数えられない water は容器で数える。two glasses of water。",
+  "translationJa": "水をコップ2杯ください。",
+  "clueJa": "two と glass（容器で数える）",
+  "feedbackByOptionId": {
+   "b": "① two のあとは複数形 glasses です。 ② two と glass（容器で数える）を見ましょう。③ 正しくは glasses。I'd like two glasses of water, please.",
+   "c": "① glass の複数形は -es を付けて glasses。 ② two と glass（容器で数える）を見ましょう。③ 正しくは glasses。I'd like two glasses of water, please.",
+   "d": "① glassies という形はありません。 ② two と glass（容器で数える）を見ましょう。③ 正しくは glasses。I'd like two glasses of water, please."
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-039",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数えられない名詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She bought three (　) of bread.",
+  "options": [
+   {
+    "id": "a",
+    "text": "pieces"
+   },
+   {
+    "id": "b",
+    "text": "piece"
+   },
+   {
+    "id": "c",
+    "text": "pieceses"
+   },
+   {
+    "id": "d",
+    "text": "a piece"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She bought three pieces of bread.",
+  "explanationJa": "bread は数えられないので piece で数える。three pieces of bread。",
+  "translationJa": "彼女はパンを3切れ買いました。",
+  "clueJa": "three と piece",
+  "feedbackByOptionId": {
+   "b": "① three のあとは複数形 pieces です。 ② three と pieceを見ましょう。③ 正しくは pieces。She bought three pieces of bread.",
+   "c": "① pieceses という形はありません。 ② three と pieceを見ましょう。③ 正しくは pieces。She bought three pieces of bread.",
+   "d": "① three と a をいっしょに使うことはできません。 ② three と pieceを見ましょう。③ 正しくは pieces。She bought three pieces of bread."
+  },
+  "retryHintJa": "water・milk・money・homework・information などは a も -s も付けない。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-040",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "the を使う決まった言い方",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) sun rises in the east.",
+  "options": [
+   {
+    "id": "a",
+    "text": "The"
+   },
+   {
+    "id": "b",
+    "text": "A"
+   },
+   {
+    "id": "c",
+    "text": "An"
+   },
+   {
+    "id": "d",
+    "text": "Some"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The sun rises in the east.",
+  "explanationJa": "1つしかない sun には the。",
+  "translationJa": "太陽は東からのぼります。",
+  "clueJa": "sun（1つしかないもの）",
+  "feedbackByOptionId": {
+   "b": "① a は「ある1つの」で、1つしかない sun には使いません。 ② sun（1つしかないもの）を見ましょう。③ 正しくは The。The sun rises in the east.",
+   "c": "① an は母音の音の前で、sun には使いません。 ② sun（1つしかないもの）を見ましょう。③ 正しくは The。The sun rises in the east.",
+   "d": "① some は数や量がいくつかあるものに使います。 ② sun（1つしかないもの）を見ましょう。③ 正しくは The。The sun rises in the east."
+  },
+  "retryHintJa": "1つしかないもの・楽器・決まった表現には the。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-041",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "the を使う決まった言い方",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My sister plays (　) piano very well.",
+  "options": [
+   {
+    "id": "a",
+    "text": "the"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "an"
+   },
+   {
+    "id": "d",
+    "text": "some"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My sister plays the piano very well.",
+  "explanationJa": "「楽器をひく」は play the＋楽器。",
+  "translationJa": "姉はピアノをとても上手にひきます。",
+  "clueJa": "play＋楽器",
+  "feedbackByOptionId": {
+   "b": "① play a piano とはふつう言いません。楽器は play the ～。 ② play＋楽器を見ましょう。③ 正しくは the。My sister plays the piano very well.",
+   "c": "① an は母音の音の前で、piano には使いません。 ② play＋楽器を見ましょう。③ 正しくは the。My sister plays the piano very well.",
+   "d": "① some は楽器をひく言い方には使いません。 ② play＋楽器を見ましょう。③ 正しくは the。My sister plays the piano very well."
+  },
+  "retryHintJa": "1つしかないもの・楽器・決まった表現には the。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-042",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "the を使う決まった言い方",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We are in (　) same class.",
+  "options": [
+   {
+    "id": "a",
+    "text": "the"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "an"
+   },
+   {
+    "id": "d",
+    "text": "some"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We are in the same class.",
+  "explanationJa": "same（同じ）の前にはいつも the。",
+  "translationJa": "私たちは同じクラスです。",
+  "clueJa": "same",
+  "feedbackByOptionId": {
+   "b": "① same の前に a は付けません。the same。 ② sameを見ましょう。③ 正しくは the。We are in the same class.",
+   "c": "① same の前に an は付けません。 ② sameを見ましょう。③ 正しくは the。We are in the same class.",
+   "d": "① same の前に some は付けません。 ② sameを見ましょう。③ 正しくは the。We are in the same class."
+  },
+  "retryHintJa": "1つしかないもの・楽器・決まった表現には the。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-043",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "the を使う決まった言い方",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Look at (　) moon! It's so bright tonight.",
+  "options": [
+   {
+    "id": "a",
+    "text": "the"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "an"
+   },
+   {
+    "id": "d",
+    "text": "some"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look at the moon! It's so bright tonight.",
+  "explanationJa": "1つしかない moon には the。",
+  "translationJa": "月を見て！ 今夜はとても明るいよ。",
+  "clueJa": "moon（1つしかないもの）",
+  "feedbackByOptionId": {
+   "b": "① a は「ある1つの」で、1つしかない moon には使いません。 ② moon（1つしかないもの）を見ましょう。③ 正しくは the。Look at the moon! It's so bright tonight.",
+   "c": "① an は母音の音の前で、moon には使いません。 ② moon（1つしかないもの）を見ましょう。③ 正しくは the。Look at the moon! It's so bright tonight.",
+   "d": "① some は数や量があるものに使います。 ② moon（1つしかないもの）を見ましょう。③ 正しくは the。Look at the moon! It's so bright tonight."
+  },
+  "retryHintJa": "1つしかないもの・楽器・決まった表現には the。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-044",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "the を使う決まった言い方",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My room is on (　) second floor.",
+  "options": [
+   {
+    "id": "a",
+    "text": "the"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "an"
+   },
+   {
+    "id": "d",
+    "text": "some"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My room is on the second floor.",
+  "explanationJa": "順番を表す second の前には the。",
+  "translationJa": "私の部屋は2階にあります。",
+  "clueJa": "second（順番）",
+  "feedbackByOptionId": {
+   "b": "① 順番を表す語の前には a ではなく the。 ② second（順番）を見ましょう。③ 正しくは the。My room is on the second floor.",
+   "c": "① an は母音の音の前で、second には使いません。 ② second（順番）を見ましょう。③ 正しくは the。My room is on the second floor.",
+   "d": "① some は順番の前に使いません。 ② second（順番）を見ましょう。③ 正しくは the。My room is on the second floor."
+  },
+  "retryHintJa": "1つしかないもの・楽器・決まった表現には the。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-045",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have one (　) and two sisters.",
+  "options": [
+   {
+    "id": "a",
+    "text": "brother"
+   },
+   {
+    "id": "b",
+    "text": "brothers"
+   },
+   {
+    "id": "c",
+    "text": "brotheres"
+   },
+   {
+    "id": "d",
+    "text": "a brother"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have one brother and two sisters.",
+  "explanationJa": "one のあとは単数 brother。",
+  "translationJa": "私には兄弟が1人と姉妹が2人います。",
+  "clueJa": "one（1人）",
+  "feedbackByOptionId": {
+   "b": "① one のあとに複数形は使いません。 ② one（1人）を見ましょう。③ 正しくは brother。I have one brother and two sisters.",
+   "c": "① brotheres という形はありません。 ② one（1人）を見ましょう。③ 正しくは brother。I have one brother and two sisters.",
+   "d": "① one と a をいっしょに使うことはできません。 ② one（1人）を見ましょう。③ 正しくは brother。I have one brother and two sisters."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-046",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There are thirty (　) in my class.",
+  "options": [
+   {
+    "id": "a",
+    "text": "students"
+   },
+   {
+    "id": "b",
+    "text": "student"
+   },
+   {
+    "id": "c",
+    "text": "studentes"
+   },
+   {
+    "id": "d",
+    "text": "a student"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There are thirty students in my class.",
+  "explanationJa": "30人なので students。",
+  "translationJa": "私のクラスには生徒が30人います。",
+  "clueJa": "thirty と are",
+  "feedbackByOptionId": {
+   "b": "① student は1人のときの形です。 ② thirty と areを見ましょう。③ 正しくは students。There are thirty students in my class.",
+   "c": "① student は -s だけを付けます。 ② thirty と areを見ましょう。③ 正しくは students。There are thirty students in my class.",
+   "d": "① thirty と a をいっしょに使うことはできません。 ② thirty と areを見ましょう。③ 正しくは students。There are thirty students in my class."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-047",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My dog has four (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "legs"
+   },
+   {
+    "id": "b",
+    "text": "leg"
+   },
+   {
+    "id": "c",
+    "text": "leges"
+   },
+   {
+    "id": "d",
+    "text": "a leg"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My dog has four legs.",
+  "explanationJa": "4本なので legs。",
+  "translationJa": "うちの犬は足が4本あります。",
+  "clueJa": "four",
+  "feedbackByOptionId": {
+   "b": "① four のあとは複数形です。 ② fourを見ましょう。③ 正しくは legs。My dog has four legs.",
+   "c": "① leg は -s だけを付けます。 ② fourを見ましょう。③ 正しくは legs。My dog has four legs.",
+   "d": "① four と a をいっしょに使うことはできません。 ② fourを見ましょう。③ 正しくは legs。My dog has four legs."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-048",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "How many (　) does your town have?",
+  "options": [
+   {
+    "id": "a",
+    "text": "parks"
+   },
+   {
+    "id": "b",
+    "text": "park"
+   },
+   {
+    "id": "c",
+    "text": "parkes"
+   },
+   {
+    "id": "d",
+    "text": "a park"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "How many parks does your town have?",
+  "explanationJa": "How many のあとは複数形 parks。",
+  "translationJa": "あなたの町には公園がいくつありますか。",
+  "clueJa": "How many",
+  "feedbackByOptionId": {
+   "b": "① How many のあとは複数形です。 ② How manyを見ましょう。③ 正しくは parks。How many parks does your town have?",
+   "c": "① park は -s だけを付けます。 ② How manyを見ましょう。③ 正しくは parks。How many parks does your town have?",
+   "d": "① How many と a をいっしょに使うことはできません。 ② How manyを見ましょう。③ 正しくは parks。How many parks does your town have?"
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-049",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I need a new (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "notebook"
+   },
+   {
+    "id": "b",
+    "text": "notebooks"
+   },
+   {
+    "id": "c",
+    "text": "notebookes"
+   },
+   {
+    "id": "d",
+    "text": "an notebook"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I need a new notebook.",
+  "explanationJa": "a のあとは単数 notebook。",
+  "translationJa": "新しいノートが1冊必要です。",
+  "clueJa": "a new（1つ）",
+  "feedbackByOptionId": {
+   "b": "① a のあとに複数形は使いません。 ② a new（1つ）を見ましょう。③ 正しくは notebook。I need a new notebook.",
+   "c": "① notebookes という形はありません。 ② a new（1つ）を見ましょう。③ 正しくは notebook。I need a new notebook.",
+   "d": "① すでに a があるので an は重ねられません。 ② a new（1つ）を見ましょう。③ 正しくは notebook。I need a new notebook."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-050",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She has a lot of (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "friends"
+   },
+   {
+    "id": "b",
+    "text": "friend"
+   },
+   {
+    "id": "c",
+    "text": "friendes"
+   },
+   {
+    "id": "d",
+    "text": "a friend"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She has a lot of friends.",
+  "explanationJa": "数えられる名詞は a lot of のあと複数形。",
+  "translationJa": "彼女にはたくさんの友だちがいます。",
+  "clueJa": "a lot of",
+  "feedbackByOptionId": {
+   "b": "① a lot of のあとの数えられる名詞は複数形です。 ② a lot ofを見ましょう。③ 正しくは friends。She has a lot of friends.",
+   "c": "① friend は -s だけを付けます。 ② a lot ofを見ましょう。③ 正しくは friends。She has a lot of friends.",
+   "d": "① a lot of と a をいっしょに使うことはできません。 ② a lot ofを見ましょう。③ 正しくは friends。She has a lot of friends."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-051",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Each (　) has a locker.",
+  "options": [
+   {
+    "id": "a",
+    "text": "student"
+   },
+   {
+    "id": "b",
+    "text": "students"
+   },
+   {
+    "id": "c",
+    "text": "studentes"
+   },
+   {
+    "id": "d",
+    "text": "the students"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Each student has a locker.",
+  "explanationJa": "each のあとは単数 student。",
+  "translationJa": "各生徒にロッカーがあります。",
+  "clueJa": "Each と has",
+  "feedbackByOptionId": {
+   "b": "① each のあとは単数です。 ② Each と hasを見ましょう。③ 正しくは student。Each student has a locker.",
+   "c": "① studentes という形はありません。 ② Each と hasを見ましょう。③ 正しくは student。Each student has a locker.",
+   "d": "① each のあとに the students は置けません（each of the students なら可）。 ② Each と hasを見ましょう。③ 正しくは student。Each student has a locker."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-052",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Every (　) in the class has a tablet.",
+  "options": [
+   {
+    "id": "a",
+    "text": "child"
+   },
+   {
+    "id": "b",
+    "text": "children"
+   },
+   {
+    "id": "c",
+    "text": "childs"
+   },
+   {
+    "id": "d",
+    "text": "childrens"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Every child in the class has a tablet.",
+  "explanationJa": "every のあとは単数 child。",
+  "translationJa": "クラスのどの子もタブレットを持っています。",
+  "clueJa": "Every と has",
+  "feedbackByOptionId": {
+   "b": "① every のあとは単数です。 ② Every と hasを見ましょう。③ 正しくは child。Every child in the class has a tablet.",
+   "c": "① childs という形はありません。 ② Every と hasを見ましょう。③ 正しくは child。Every child in the class has a tablet.",
+   "d": "① childrens という形はありません。 ② Every と hasを見ましょう。③ 正しくは child。Every child in the class has a tablet."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-053",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "One of my (　) lives in Kobe.",
+  "options": [
+   {
+    "id": "a",
+    "text": "cousins"
+   },
+   {
+    "id": "b",
+    "text": "cousin"
+   },
+   {
+    "id": "c",
+    "text": "cousines"
+   },
+   {
+    "id": "d",
+    "text": "a cousin"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "One of my cousins lives in Kobe.",
+  "explanationJa": "one of のあとは複数形 cousins（その中の1人）。",
+  "translationJa": "いとこの1人は神戸に住んでいます。",
+  "clueJa": "One of my ～",
+  "feedbackByOptionId": {
+   "b": "① one of のあとは複数形です（複数の中の1人）。 ② One of my ～を見ましょう。③ 正しくは cousins。One of my cousins lives in Kobe.",
+   "c": "① cousin は -s だけを付けます。 ② One of my ～を見ましょう。③ 正しくは cousins。One of my cousins lives in Kobe.",
+   "d": "① one of my a cousin とは言いません。 ② One of my ～を見ましょう。③ 正しくは cousins。One of my cousins lives in Kobe."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-054",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "These (　) are from Hokkaido.",
+  "options": [
+   {
+    "id": "a",
+    "text": "potatoes"
+   },
+   {
+    "id": "b",
+    "text": "potato"
+   },
+   {
+    "id": "c",
+    "text": "potatos"
+   },
+   {
+    "id": "d",
+    "text": "a potato"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These potatoes are from Hokkaido.",
+  "explanationJa": "these のあとは複数形 potatoes。",
+  "translationJa": "これらのじゃがいもは北海道産です。",
+  "clueJa": "These と are",
+  "feedbackByOptionId": {
+   "b": "① these のあとは複数形です。 ② These と areを見ましょう。③ 正しくは potatoes。These potatoes are from Hokkaido.",
+   "c": "① potato は -es を付けます。 ② These と areを見ましょう。③ 正しくは potatoes。These potatoes are from Hokkaido.",
+   "d": "① these と a をいっしょに使うことはできません。 ② These と areを見ましょう。③ 正しくは potatoes。These potatoes are from Hokkaido."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-055",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you have (　) eraser?",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you have an eraser?",
+  "explanationJa": "母音の音で始まるので an。",
+  "translationJa": "消しゴムを持っていますか。",
+  "clueJa": "eraser の最初の音（イ）",
+  "feedbackByOptionId": {
+   "b": "① eraser は母音の音で始まるので an。 ② eraser の最初の音（イ）を見ましょう。③ 正しくは an。Do you have an eraser?",
+   "c": "① two のあとは複数形 erasers になります。 ② eraser の最初の音（イ）を見ましょう。③ 正しくは an。Do you have an eraser?",
+   "d": "① many のあとは複数形になります。 ② eraser の最初の音（イ）を見ましょう。③ 正しくは an。Do you have an eraser?"
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-056",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There is (　) orange in the bag.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There is an orange in the bag.",
+  "explanationJa": "1個で母音の音なので an。",
+  "translationJa": "袋の中にオレンジが1個あります。",
+  "clueJa": "There is と orange（オ）",
+  "feedbackByOptionId": {
+   "b": "① orange は母音の音で始まるので an。 ② There is と orange（オ）を見ましょう。③ 正しくは an。There is an orange in the bag.",
+   "c": "① There is のあとに two は合いません。 ② There is と orange（オ）を見ましょう。③ 正しくは an。There is an orange in the bag.",
+   "d": "① many のあとは複数形になります。 ② There is と orange（オ）を見ましょう。③ 正しくは an。There is an orange in the bag."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-057",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'd like (　) cup of tea.",
+  "options": [
+   {
+    "id": "a",
+    "text": "a"
+   },
+   {
+    "id": "b",
+    "text": "an"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'd like a cup of tea.",
+  "explanationJa": "cup は子音の音で始まるので a。",
+  "translationJa": "紅茶を1杯ください。",
+  "clueJa": "cup の最初の音",
+  "feedbackByOptionId": {
+   "b": "① cup は子音の音で始まるので a。 ② cup の最初の音を見ましょう。③ 正しくは a。I'd like a cup of tea.",
+   "c": "① two のあとは複数形 cups になります。 ② cup の最初の音を見ましょう。③ 正しくは a。I'd like a cup of tea.",
+   "d": "① many のあとは複数形になります。 ② cup の最初の音を見ましょう。③ 正しくは a。I'd like a cup of tea."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-058",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We need some (　) for the cake.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sugar"
+   },
+   {
+    "id": "b",
+    "text": "sugars"
+   },
+   {
+    "id": "c",
+    "text": "a sugar"
+   },
+   {
+    "id": "d",
+    "text": "an sugar"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We need some sugar for the cake.",
+  "explanationJa": "sugar は数えられない名詞。",
+  "translationJa": "ケーキのために砂糖が必要です。",
+  "clueJa": "sugar（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① sugar は数えられないので -s を付けません。 ② sugar（数えられない）を見ましょう。③ 正しくは sugar。We need some sugar for the cake.",
+   "c": "① sugar は数えられないので a を付けません。 ② sugar（数えられない）を見ましょう。③ 正しくは sugar。We need some sugar for the cake.",
+   "d": "① sugar は数えられないので an を付けません。 ② sugar（数えられない）を見ましょう。③ 正しくは sugar。We need some sugar for the cake."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-059",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She gave me some good (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "news"
+   },
+   {
+    "id": "b",
+    "text": "newses"
+   },
+   {
+    "id": "c",
+    "text": "a news"
+   },
+   {
+    "id": "d",
+    "text": "new"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She gave me some good news.",
+  "explanationJa": "news は s で終わるが、数えられない名詞。",
+  "translationJa": "彼女はいい知らせを教えてくれました。",
+  "clueJa": "news（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① news にさらに -es は付けません。 ② news（数えられない）を見ましょう。③ 正しくは news。She gave me some good news.",
+   "c": "① news は数えられないので a を付けません。 ② news（数えられない）を見ましょう。③ 正しくは news。She gave me some good news.",
+   "d": "① new は「新しい」で、知らせの意味になりません。 ② news（数えられない）を見ましょう。③ 正しくは news。She gave me some good news."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-060",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "数と名詞の形を合わせる",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We had beautiful (　) during our trip.",
+  "options": [
+   {
+    "id": "a",
+    "text": "weather"
+   },
+   {
+    "id": "b",
+    "text": "weathers"
+   },
+   {
+    "id": "c",
+    "text": "a weather"
+   },
+   {
+    "id": "d",
+    "text": "an weather"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We had beautiful weather during our trip.",
+  "explanationJa": "weather は数えられない名詞。",
+  "translationJa": "旅行中はとてもいい天気でした。",
+  "clueJa": "weather（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① weather は数えられないので -s を付けません。 ② weather（数えられない）を見ましょう。③ 正しくは weather。We had beautiful weather during our trip.",
+   "c": "① weather は数えられないので a を付けません。 ② weather（数えられない）を見ましょう。③ 正しくは weather。We had beautiful weather during our trip.",
+   "d": "① weather は数えられないので an を付けません。 ② weather（数えられない）を見ましょう。③ 正しくは weather。We had beautiful weather during our trip."
+  },
+  "retryHintJa": "one・a のあとは単数、two 以上・many・some（数えられる名詞）のあとは複数。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-061",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How many brothers do you have?\nB: I have two (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "brothers"
+   },
+   {
+    "id": "b",
+    "text": "brother"
+   },
+   {
+    "id": "c",
+    "text": "brotheres"
+   },
+   {
+    "id": "d",
+    "text": "a brother"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have two brothers.",
+  "explanationJa": "2人なので brothers。",
+  "translationJa": "A：兄弟は何人いますか。B：2人います。",
+  "clueJa": "two",
+  "feedbackByOptionId": {
+   "b": "① two のあとは複数形です。 ② twoを見ましょう。③ 正しくは brothers。I have two brothers.",
+   "c": "① brother は -s だけを付けます。 ② twoを見ましょう。③ 正しくは brothers。I have two brothers.",
+   "d": "① two と a をいっしょに使うことはできません。 ② twoを見ましょう。③ 正しくは brothers。I have two brothers."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-062",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What do you want?\nB: I want (　) ice cream.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I want an ice cream.",
+  "explanationJa": "母音の音で始まるので an。",
+  "translationJa": "A：何がほしい？ B：アイスクリームが1つほしい。",
+  "clueJa": "ice の最初の音（ア）",
+  "feedbackByOptionId": {
+   "b": "① ice は母音の音で始まるので an。 ② ice の最初の音（ア）を見ましょう。③ 正しくは an。I want an ice cream.",
+   "c": "① two のあとは複数形になります。 ② ice の最初の音（ア）を見ましょう。③ 正しくは an。I want an ice cream.",
+   "d": "① many のあとは複数形になります。 ② ice の最初の音（ア）を見ましょう。③ 正しくは an。I want an ice cream."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-063",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What's in your bag?\nB: Two (　) and a pencil case.",
+  "options": [
+   {
+    "id": "a",
+    "text": "books"
+   },
+   {
+    "id": "b",
+    "text": "book"
+   },
+   {
+    "id": "c",
+    "text": "bookes"
+   },
+   {
+    "id": "d",
+    "text": "a book"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Two books and a pencil case.",
+  "explanationJa": "2冊なので books。",
+  "translationJa": "A：かばんの中に何があるの？ B：本が2冊と筆箱です。",
+  "clueJa": "Two",
+  "feedbackByOptionId": {
+   "b": "① two のあとは複数形です。 ② Twoを見ましょう。③ 正しくは books。Two books and a pencil case.",
+   "c": "① book は -s だけを付けます。 ② Twoを見ましょう。③ 正しくは books。Two books and a pencil case.",
+   "d": "① two と a をいっしょに使うことはできません。 ② Twoを見ましょう。③ 正しくは books。Two books and a pencil case."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-064",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you have a pet?\nB: Yes. I have (　) rabbit.",
+  "options": [
+   {
+    "id": "a",
+    "text": "a"
+   },
+   {
+    "id": "b",
+    "text": "an"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. I have a rabbit.",
+  "explanationJa": "子音の音なので a。",
+  "translationJa": "A：ペットを飼っていますか。B：はい。ウサギを1羽飼っています。",
+  "clueJa": "rabbit の最初の音",
+  "feedbackByOptionId": {
+   "b": "① rabbit は子音の音で始まるので a。 ② rabbit の最初の音を見ましょう。③ 正しくは a。Yes. I have a rabbit.",
+   "c": "① two のあとは複数形 rabbits になります。 ② rabbit の最初の音を見ましょう。③ 正しくは a。Yes. I have a rabbit.",
+   "d": "① many のあとは複数形になります。 ② rabbit の最初の音を見ましょう。③ 正しくは a。Yes. I have a rabbit."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-065",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can I have some juice?\nB: Sure. Here's a (　) of orange juice.",
+  "options": [
+   {
+    "id": "a",
+    "text": "glass"
+   },
+   {
+    "id": "b",
+    "text": "glasses"
+   },
+   {
+    "id": "c",
+    "text": "glasss"
+   },
+   {
+    "id": "d",
+    "text": "glassies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sure. Here's a glass of orange juice.",
+  "explanationJa": "a のあとは単数 glass。",
+  "translationJa": "A：ジュースをもらえる？ B：いいよ。はい、オレンジジュース1杯。",
+  "clueJa": "a（1杯）",
+  "feedbackByOptionId": {
+   "b": "① a のあとに複数形は使いません。 ② a（1杯）を見ましょう。③ 正しくは glass。Sure. Here's a glass of orange juice.",
+   "c": "① glasss という形はありません。 ② a（1杯）を見ましょう。③ 正しくは glass。Sure. Here's a glass of orange juice.",
+   "d": "① glassies という形はありません。 ② a（1杯）を見ましょう。③ 正しくは glass。Sure. Here's a glass of orange juice."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-066",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How many people are in your family?\nB: Five. My parents, my two (　), and me.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sisters"
+   },
+   {
+    "id": "b",
+    "text": "sister"
+   },
+   {
+    "id": "c",
+    "text": "sisteres"
+   },
+   {
+    "id": "d",
+    "text": "a sister"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Five. My parents, my two sisters, and me.",
+  "explanationJa": "2人なので sisters。",
+  "translationJa": "A：家族は何人ですか。B：5人です。両親と姉妹2人と私です。",
+  "clueJa": "two",
+  "feedbackByOptionId": {
+   "b": "① two のあとは複数形です。 ② twoを見ましょう。③ 正しくは sisters。Five. My parents, my two sisters, and me.",
+   "c": "① sister は -s だけを付けます。 ② twoを見ましょう。③ 正しくは sisters。Five. My parents, my two sisters, and me.",
+   "d": "① two と a をいっしょに使うことはできません。 ② twoを見ましょう。③ 正しくは sisters。Five. My parents, my two sisters, and me."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-067",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you need any help?\nB: Yes. Can you carry these (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "boxes"
+   },
+   {
+    "id": "b",
+    "text": "box"
+   },
+   {
+    "id": "c",
+    "text": "boxs"
+   },
+   {
+    "id": "d",
+    "text": "a box"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. Can you carry these boxes?",
+  "explanationJa": "these のあとは複数形。x で終わるので boxes。",
+  "translationJa": "A：何か手伝おうか。B：うん。この箱を運んでくれる？",
+  "clueJa": "these と box の最後の x",
+  "feedbackByOptionId": {
+   "b": "① these のあとは複数形です。 ② these と box の最後の xを見ましょう。③ 正しくは boxes。Yes. Can you carry these boxes?",
+   "c": "① x で終わる名詞には -es を付けます。 ② these と box の最後の xを見ましょう。③ 正しくは boxes。Yes. Can you carry these boxes?",
+   "d": "① these と a をいっしょに使うことはできません。 ② these と box の最後の xを見ましょう。③ 正しくは boxes。Yes. Can you carry these boxes?"
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-068",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What would you like?\nB: I'd like (　) orange juice, please.",
+  "options": [
+   {
+    "id": "a",
+    "text": "some"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "many"
+   },
+   {
+    "id": "d",
+    "text": "two"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'd like some orange juice, please.",
+  "explanationJa": "juice は数えられないので a／an を付けず、some を使う。",
+  "translationJa": "A：何になさいますか。B：オレンジジュースをください。",
+  "clueJa": "juice（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① a は子音の音の前で使います。orange は母音の音です（さらに juice は数えられない名詞です）。 ② juice（数えられない）を見ましょう。③ 正しくは some。I'd like some orange juice, please.",
+   "c": "① many は数えられる名詞の複数形に使います。 ② juice（数えられない）を見ましょう。③ 正しくは some。I'd like some orange juice, please.",
+   "d": "① two なら複数形の juices が必要です。この文の juice は単数の形です。 ② juice（数えられない）を見ましょう。③ 正しくは some。I'd like some orange juice, please."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-069",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How was your trip?\nB: Great! We took many (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "photos"
+   },
+   {
+    "id": "b",
+    "text": "photo"
+   },
+   {
+    "id": "c",
+    "text": "photoes"
+   },
+   {
+    "id": "d",
+    "text": "a photo"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Great! We took many photos.",
+  "explanationJa": "photo は -s を付けて photos。",
+  "translationJa": "A：旅行はどうだった？ B：最高！ たくさん写真をとったよ。",
+  "clueJa": "many と photo",
+  "feedbackByOptionId": {
+   "b": "① many のあとは複数形です。 ② many と photoを見ましょう。③ 正しくは photos。Great! We took many photos.",
+   "c": "① photo は -es ではなく -s を付けます。 ② many と photoを見ましょう。③ 正しくは photos。Great! We took many photos.",
+   "d": "① many と a をいっしょに使うことはできません。 ② many と photoを見ましょう。③ 正しくは photos。Great! We took many photos."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-070",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you have any homework?\nB: Yes, I have a lot of (　) today.",
+  "options": [
+   {
+    "id": "a",
+    "text": "homework"
+   },
+   {
+    "id": "b",
+    "text": "homeworks"
+   },
+   {
+    "id": "c",
+    "text": "a homework"
+   },
+   {
+    "id": "d",
+    "text": "homeworkes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, I have a lot of homework today.",
+  "explanationJa": "homework は数えられない名詞。",
+  "translationJa": "A：宿題ある？ B：うん、今日はたくさんある。",
+  "clueJa": "homework（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① homework は数えられないので -s を付けません。 ② homework（数えられない）を見ましょう。③ 正しくは homework。Yes, I have a lot of homework today.",
+   "c": "① homework は数えられないので a を付けません。 ② homework（数えられない）を見ましょう。③ 正しくは homework。Yes, I have a lot of homework today.",
+   "d": "① homeworkes という形はありません。 ② homework（数えられない）を見ましょう。③ 正しくは homework。Yes, I have a lot of homework today."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-071",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What does your father do?\nB: He's (　) artist.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "much"
+   },
+   {
+    "id": "d",
+    "text": "two"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He's an artist.",
+  "explanationJa": "母音の音で始まるので an。",
+  "translationJa": "A：お父さんの仕事は？ B：芸術家です。",
+  "clueJa": "artist の最初の音（ア）",
+  "feedbackByOptionId": {
+   "b": "① artist は母音の音で始まるので an。 ② artist の最初の音（ア）を見ましょう。③ 正しくは an。He's an artist.",
+   "c": "① much は数えられない名詞の量に使います。artist には使いません。 ② artist の最初の音（ア）を見ましょう。③ 正しくは an。He's an artist.",
+   "d": "① 主語が1人なので two は合いません。 ② artist の最初の音（ア）を見ましょう。③ 正しくは an。He's an artist."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-072",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you play any instruments?\nB: Yes. I can play (　) guitar.",
+  "options": [
+   {
+    "id": "a",
+    "text": "the"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "an"
+   },
+   {
+    "id": "d",
+    "text": "some"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. I can play the guitar.",
+  "explanationJa": "play the＋楽器。",
+  "translationJa": "A：何か楽器をひけますか。B：はい。ギターがひけます。",
+  "clueJa": "play＋楽器",
+  "feedbackByOptionId": {
+   "b": "① play a guitar とはふつう言いません。 ② play＋楽器を見ましょう。③ 正しくは the。Yes. I can play the guitar.",
+   "c": "① an は母音の音の前です。 ② play＋楽器を見ましょう。③ 正しくは the。Yes. I can play the guitar.",
+   "d": "① some は楽器をひく言い方には使いません。 ② play＋楽器を見ましょう。③ 正しくは the。Yes. I can play the guitar."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-073",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How many children are there in the park?\nB: There are about ten (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "children"
+   },
+   {
+    "id": "b",
+    "text": "childs"
+   },
+   {
+    "id": "c",
+    "text": "child"
+   },
+   {
+    "id": "d",
+    "text": "childrens"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There are about ten children.",
+  "explanationJa": "child の複数形は children。",
+  "translationJa": "A：公園に子どもは何人いますか。B：10人くらいいます。",
+  "clueJa": "ten と child",
+  "feedbackByOptionId": {
+   "b": "① childs という形はありません。 ② ten と childを見ましょう。③ 正しくは children。There are about ten children.",
+   "c": "① ten のあとは複数形です。 ② ten と childを見ましょう。③ 正しくは children。There are about ten children.",
+   "d": "① childrens という形はありません。 ② ten と childを見ましょう。③ 正しくは children。There are about ten children."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-074",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Could I have some advice?\nB: Of course. What's (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "the problem"
+   },
+   {
+    "id": "b",
+    "text": "a problem"
+   },
+   {
+    "id": "c",
+    "text": "problems"
+   },
+   {
+    "id": "d",
+    "text": "problem"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Of course. What's the problem?",
+  "explanationJa": "What's the problem? で「どうしたの」。",
+  "translationJa": "A：アドバイスをもらえますか。B：もちろん。どうしたの？",
+  "clueJa": "What's ～?（どうしたの）",
+  "feedbackByOptionId": {
+   "b": "① What's a problem? とは言いません。 ② What's ～?（どうしたの）を見ましょう。③ 正しくは the problem。Of course. What's the problem?",
+   "c": "① What's problems? とは言いません。 ② What's ～?（どうしたの）を見ましょう。③ 正しくは the problem。Of course. What's the problem?",
+   "d": "① problem は数えられる名詞なので、the などが必要です。 ② What's ～?（どうしたの）を見ましょう。③ 正しくは the problem。Of course. What's the problem?"
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-075",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you buy anything at the market?\nB: Yes, three (　) of cheese.",
+  "options": [
+   {
+    "id": "a",
+    "text": "pieces"
+   },
+   {
+    "id": "b",
+    "text": "piece"
+   },
+   {
+    "id": "c",
+    "text": "pieceses"
+   },
+   {
+    "id": "d",
+    "text": "a piece"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, three pieces of cheese.",
+  "explanationJa": "three pieces of cheese。",
+  "translationJa": "A：市場で何か買った？ B：うん、チーズを3切れ。",
+  "clueJa": "three と piece",
+  "feedbackByOptionId": {
+   "b": "① three のあとは複数形です。 ② three と pieceを見ましょう。③ 正しくは pieces。Yes, three pieces of cheese.",
+   "c": "① pieceses という形はありません。 ② three と pieceを見ましょう。③ 正しくは pieces。Yes, three pieces of cheese.",
+   "d": "① three と a をいっしょに使うことはできません。 ② three と pieceを見ましょう。③ 正しくは pieces。Yes, three pieces of cheese."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-076",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Are there any mice in the barn?\nB: Yes, I saw two (　) this morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "mice"
+   },
+   {
+    "id": "b",
+    "text": "mouses"
+   },
+   {
+    "id": "c",
+    "text": "mouse"
+   },
+   {
+    "id": "d",
+    "text": "mices"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, I saw two mice this morning.",
+  "explanationJa": "mouse の複数形は mice。",
+  "translationJa": "A：納屋にネズミはいる？ B：うん、今朝2匹見たよ。",
+  "clueJa": "two と mouse",
+  "feedbackByOptionId": {
+   "b": "① mouses という形はありません。 ② two と mouseを見ましょう。③ 正しくは mice。Yes, I saw two mice this morning.",
+   "c": "① two のあとは複数形です。 ② two と mouseを見ましょう。③ 正しくは mice。Yes, I saw two mice this morning.",
+   "d": "① mices という形はありません。 ② two と mouseを見ましょう。③ 正しくは mice。Yes, I saw two mice this morning."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-077",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is this your (　)?\nB: Yes, it is. Thank you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "umbrella"
+   },
+   {
+    "id": "b",
+    "text": "umbrellas"
+   },
+   {
+    "id": "c",
+    "text": "an umbrellas"
+   },
+   {
+    "id": "d",
+    "text": "umbrellaes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is this your umbrella?",
+  "explanationJa": "your のあとに a／an は付けない。this なので単数。",
+  "translationJa": "A：これはあなたのかさですか。B：はい、そうです。ありがとう。",
+  "clueJa": "your と this（1つ）",
+  "feedbackByOptionId": {
+   "b": "① this（1つ）に合わせて単数にします。 ② your と this（1つ）を見ましょう。③ 正しくは umbrella。Is this your umbrella?",
+   "c": "① your と an をいっしょに使うことはできません。 ② your と this（1つ）を見ましょう。③ 正しくは umbrella。Is this your umbrella?",
+   "d": "① umbrellaes という形はありません。 ② your と this（1つ）を見ましょう。③ 正しくは umbrella。Is this your umbrella?"
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-078",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I'm hungry.\nB: There's (　) apple on the table.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There's an apple on the table.",
+  "explanationJa": "1個で母音の音なので an。",
+  "translationJa": "A：おなかすいた。B：テーブルの上にりんごが1個あるよ。",
+  "clueJa": "There's と apple（ア）",
+  "feedbackByOptionId": {
+   "b": "① apple は母音の音で始まるので an。 ② There's と apple（ア）を見ましょう。③ 正しくは an。There's an apple on the table.",
+   "c": "① There's のあとに two は合いません。 ② There's と apple（ア）を見ましょう。③ 正しくは an。There's an apple on the table.",
+   "d": "① many のあとは複数形になります。 ② There's と apple（ア）を見ましょう。③ 正しくは an。There's an apple on the table."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-079",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where is your room?\nB: It's on (　) third floor.",
+  "options": [
+   {
+    "id": "a",
+    "text": "the"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "an"
+   },
+   {
+    "id": "d",
+    "text": "some"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's on the third floor.",
+  "explanationJa": "順番を表す語の前には the。",
+  "translationJa": "A：あなたの部屋はどこ？ B：3階です。",
+  "clueJa": "third（順番）",
+  "feedbackByOptionId": {
+   "b": "① 順番の前には a ではなく the。 ② third（順番）を見ましょう。③ 正しくは the。It's on the third floor.",
+   "c": "① an は母音の音の前です。 ② third（順番）を見ましょう。③ 正しくは the。It's on the third floor.",
+   "d": "① some は順番の前に使いません。 ② third（順番）を見ましょう。③ 正しくは the。It's on the third floor."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-080",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "会話の中の名詞の形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What do you need for the trip?\nB: Some (　) and a map.",
+  "options": [
+   {
+    "id": "a",
+    "text": "money"
+   },
+   {
+    "id": "b",
+    "text": "moneys"
+   },
+   {
+    "id": "c",
+    "text": "a money"
+   },
+   {
+    "id": "d",
+    "text": "monies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Some money and a map.",
+  "explanationJa": "money は数えられない名詞。",
+  "translationJa": "A：旅行に何が必要？ B：お金と地図。",
+  "clueJa": "money（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① money は数えられないので -s を付けません。 ② money（数えられない）を見ましょう。③ 正しくは money。Some money and a map.",
+   "c": "① money は数えられないので a を付けません。 ② money（数えられない）を見ましょう。③ 正しくは money。Some money and a map.",
+   "d": "① monies はふつうの会話では使いません。 ② money（数えられない）を見ましょう。③ 正しくは money。Some money and a map."
+  },
+  "retryHintJa": "会話でも数と名詞の形を合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-081",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I have three (　).",
+  "context": "I like dogs. I have three (　). They are all brown.",
+  "options": [
+   {
+    "id": "a",
+    "text": "dogs"
+   },
+   {
+    "id": "b",
+    "text": "dog"
+   },
+   {
+    "id": "c",
+    "text": "doges"
+   },
+   {
+    "id": "d",
+    "text": "a dog"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have three dogs.",
+  "explanationJa": "3匹なので dogs。",
+  "translationJa": "私は犬が好きです。犬を3匹飼っています。みんな茶色です。",
+  "clueJa": "three",
+  "feedbackByOptionId": {
+   "b": "① three のあとは複数形です。 ② threeを見ましょう。③ 正しくは dogs。I have three dogs.",
+   "c": "① dog は -s だけを付けます。 ② threeを見ましょう。③ 正しくは dogs。I have three dogs.",
+   "d": "① three と a をいっしょに使うことはできません。 ② threeを見ましょう。③ 正しくは dogs。I have three dogs."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-082",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "She is (　) English teacher.",
+  "context": "Ms. Brown is from Canada. She is (　) English teacher.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She is an English teacher.",
+  "explanationJa": "母音の音で始まるので an。",
+  "translationJa": "ブラウン先生はカナダ出身です。英語の先生です。",
+  "clueJa": "English の最初の音（イ）",
+  "feedbackByOptionId": {
+   "b": "① English は母音の音で始まるので an。 ② English の最初の音（イ）を見ましょう。③ 正しくは an。She is an English teacher.",
+   "c": "① 主語が1人なので two は合いません。 ② English の最初の音（イ）を見ましょう。③ 正しくは an。She is an English teacher.",
+   "d": "① many のあとは複数形になります。 ② English の最初の音（イ）を見ましょう。③ 正しくは an。She is an English teacher."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-083",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "She bought two (　) of milk.",
+  "context": "My mother went to the store. She bought two (　) of milk.",
+  "options": [
+   {
+    "id": "a",
+    "text": "bottles"
+   },
+   {
+    "id": "b",
+    "text": "bottle"
+   },
+   {
+    "id": "c",
+    "text": "bottlees"
+   },
+   {
+    "id": "d",
+    "text": "a bottle"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She bought two bottles of milk.",
+  "explanationJa": "milk は bottle で数える。two bottles of milk。",
+  "translationJa": "母はお店に行きました。牛乳を2本買いました。",
+  "clueJa": "two と bottle",
+  "feedbackByOptionId": {
+   "b": "① two のあとは複数形です。 ② two と bottleを見ましょう。③ 正しくは bottles。She bought two bottles of milk.",
+   "c": "① bottlees という形はありません。 ② two と bottleを見ましょう。③ 正しくは bottles。She bought two bottles of milk.",
+   "d": "① two と a をいっしょに使うことはできません。 ② two と bottleを見ましょう。③ 正しくは bottles。She bought two bottles of milk."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-084",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Long ago, there were many (　) on this mountain.",
+  "context": "My grandfather tells me an old story. Long ago, there were many (　) on this mountain.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wolves"
+   },
+   {
+    "id": "b",
+    "text": "wolfs"
+   },
+   {
+    "id": "c",
+    "text": "wolf"
+   },
+   {
+    "id": "d",
+    "text": "wolfes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Long ago, there were many wolves on this mountain.",
+  "explanationJa": "f で終わる wolf は wolves。",
+  "translationJa": "祖父は昔話をしてくれます。昔、この山にはたくさんのオオカミがいました。",
+  "clueJa": "many と wolf",
+  "feedbackByOptionId": {
+   "b": "① wolf の複数形は wolfs ではなく wolves。 ② many と wolfを見ましょう。③ 正しくは wolves。Long ago, there were many wolves on this mountain.",
+   "c": "① many のあとは複数形です。 ② many と wolfを見ましょう。③ 正しくは wolves。Long ago, there were many wolves on this mountain.",
+   "d": "① wolfes という形はありません。 ② many と wolfを見ましょう。③ 正しくは wolves。Long ago, there were many wolves on this mountain."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-085",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "My mother gave me some good (　).",
+  "context": "I was worried about my speech. My mother gave me some good (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "advice"
+   },
+   {
+    "id": "b",
+    "text": "advices"
+   },
+   {
+    "id": "c",
+    "text": "an advice"
+   },
+   {
+    "id": "d",
+    "text": "a advice"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My mother gave me some good advice.",
+  "explanationJa": "advice は数えられない名詞。",
+  "translationJa": "私はスピーチのことで心配していました。母がいいアドバイスをくれました。",
+  "clueJa": "advice（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① advice は数えられないので -s を付けません。 ② advice（数えられない）を見ましょう。③ 正しくは advice。My mother gave me some good advice.",
+   "c": "① advice は数えられないので an を付けません。 ② advice（数えられない）を見ましょう。③ 正しくは advice。My mother gave me some good advice.",
+   "d": "① advice は数えられないので a を付けません。 ② advice（数えられない）を見ましょう。③ 正しくは advice。My mother gave me some good advice."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-086",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Two (　) live next door.",
+  "context": "Two (　) live next door. Both of them have small children.",
+  "options": [
+   {
+    "id": "a",
+    "text": "families"
+   },
+   {
+    "id": "b",
+    "text": "familys"
+   },
+   {
+    "id": "c",
+    "text": "family"
+   },
+   {
+    "id": "d",
+    "text": "familyes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Two families live next door.",
+  "explanationJa": "子音字＋y は -ies。families。",
+  "translationJa": "私の家のとなりには2家族が住んでいます。どちらも小さな子どもがいます。",
+  "clueJa": "Two と family",
+  "feedbackByOptionId": {
+   "b": "① 子音字＋y の名詞は y を i にかえて -es。 ② Two と familyを見ましょう。③ 正しくは families。Two families live next door.",
+   "c": "① two のあとは複数形です。 ② Two と familyを見ましょう。③ 正しくは families。Two families live next door.",
+   "d": "① y を i にかえずに -es を付ける形はありません。 ② Two と familyを見ましょう。③ 正しくは families。Two families live next door."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-087",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "It takes (　) hour by bus to the airport.",
+  "context": "It takes (　) hour by bus to the airport. The train is faster.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It takes an hour by bus to the airport.",
+  "explanationJa": "hour は母音の音で始まるので an。",
+  "translationJa": "空港へはバスで1時間かかります。電車ならもっと早いです。",
+  "clueJa": "hour（h を読まない）",
+  "feedbackByOptionId": {
+   "b": "① hour の h は読まないので an。 ② hour（h を読まない）を見ましょう。③ 正しくは an。It takes an hour by bus to the airport.",
+   "c": "① two のあとは複数形 hours になります。 ② hour（h を読まない）を見ましょう。③ 正しくは an。It takes an hour by bus to the airport.",
+   "d": "① many のあとは複数形になります。 ② hour（h を読まない）を見ましょう。③ 正しくは an。It takes an hour by bus to the airport."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-088",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "We saw many (　) in the sea.",
+  "context": "We went to Okinawa in summer. We saw many (　) in the sea. They were very beautiful.",
+  "options": [
+   {
+    "id": "a",
+    "text": "fish"
+   },
+   {
+    "id": "b",
+    "text": "fishs"
+   },
+   {
+    "id": "c",
+    "text": "fishies"
+   },
+   {
+    "id": "d",
+    "text": "a fish"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We saw many fish in the sea.",
+  "explanationJa": "fish は複数でも fish。",
+  "translationJa": "夏に沖縄へ行きました。海でたくさんの魚を見ました。とても美しかったです。",
+  "clueJa": "many と fish",
+  "feedbackByOptionId": {
+   "b": "① fishs という形はありません。 ② many と fishを見ましょう。③ 正しくは fish。We saw many fish in the sea.",
+   "c": "① fishies という形はありません。 ② many と fishを見ましょう。③ 正しくは fish。We saw many fish in the sea.",
+   "d": "① many と a をいっしょに使うことはできません。 ② many と fishを見ましょう。③ 正しくは fish。We saw many fish in the sea."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-089",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Please bring (　) eraser and two pencils.",
+  "context": "We have a test tomorrow. Please bring (　) eraser and two pencils.",
+  "options": [
+   {
+    "id": "a",
+    "text": "an"
+   },
+   {
+    "id": "b",
+    "text": "a"
+   },
+   {
+    "id": "c",
+    "text": "two"
+   },
+   {
+    "id": "d",
+    "text": "many"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please bring an eraser and two pencils.",
+  "explanationJa": "母音の音で始まるので an。",
+  "translationJa": "明日はテストがあります。消しゴム1個とえんぴつ2本を持ってきてください。",
+  "clueJa": "eraser（イ）",
+  "feedbackByOptionId": {
+   "b": "① eraser は母音の音で始まるので an。 ② eraser（イ）を見ましょう。③ 正しくは an。Please bring an eraser and two pencils.",
+   "c": "① two のあとは複数形になります。 ② eraser（イ）を見ましょう。③ 正しくは an。Please bring an eraser and two pencils.",
+   "d": "① many のあとは複数形になります。 ② eraser（イ）を見ましょう。③ 正しくは an。Please bring an eraser and two pencils."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-090",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "文脈の中の名詞の形",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "In the morning, there is a lot of (　) in this town.",
+  "context": "In the morning, there is a lot of (　) in this town. So I go by bike.",
+  "options": [
+   {
+    "id": "a",
+    "text": "traffic"
+   },
+   {
+    "id": "b",
+    "text": "traffics"
+   },
+   {
+    "id": "c",
+    "text": "a traffic"
+   },
+   {
+    "id": "d",
+    "text": "traffices"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "In the morning, there is a lot of traffic in this town.",
+  "explanationJa": "traffic（交通量）は数えられない名詞。",
+  "translationJa": "朝はこの町は交通量がとても多いです。だから自転車で行きます。",
+  "clueJa": "a lot of と traffic（数えられない）",
+  "feedbackByOptionId": {
+   "b": "① traffic は数えられないので -s を付けません。 ② a lot of と traffic（数えられない）を見ましょう。③ 正しくは traffic。In the morning, there is a lot of traffic in this town.",
+   "c": "① traffic は数えられないので a を付けません。 ② a lot of と traffic（数えられない）を見ましょう。③ 正しくは traffic。In the morning, there is a lot of traffic in this town.",
+   "d": "① traffices という形はありません。 ② a lot of と traffic（数えられない）を見ましょう。③ 正しくは traffic。In the morning, there is a lot of traffic in this town."
+  },
+  "retryHintJa": "文章でも数を表す語を見つけて名詞の形を決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-091",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は大きなかばんを持っています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "have"
+   },
+   {
+    "id": "t3",
+    "text": "a"
+   },
+   {
+    "id": "t4",
+    "text": "big bag."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I have a big bag.",
+  "explanationJa": "a → 形容詞 → 名詞。",
+  "translationJa": "私は大きなかばんを持っています。",
+  "clueJa": "a big bag",
+  "orderFeedbackJa": "a は形容詞の前。まちがえやすい例：I have big a bag.（×）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-092",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "テーブルの上にりんごが3つあります。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "There are"
+   },
+   {
+    "id": "t2",
+    "text": "three apples"
+   },
+   {
+    "id": "t3",
+    "text": "on"
+   },
+   {
+    "id": "t4",
+    "text": "the table."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "There are three apples on the table.",
+  "explanationJa": "There are → 数＋名詞 → 場所。",
+  "translationJa": "テーブルの上にりんごが3つあります。",
+  "clueJa": "three apples",
+  "orderFeedbackJa": "まちがえやすい例：There are on the table three apples.（ふつうは数＋名詞を先に）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-093",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は毎朝牛乳を1杯飲みます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "drink"
+   },
+   {
+    "id": "t3",
+    "text": "a glass of"
+   },
+   {
+    "id": "t4",
+    "text": "milk"
+   },
+   {
+    "id": "t5",
+    "text": "every morning."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "I drink a glass of milk every morning.",
+  "explanationJa": "a glass of → milk。",
+  "translationJa": "私は毎朝牛乳を1杯飲みます。",
+  "clueJa": "a glass of milk",
+  "orderFeedbackJa": "数えられない milk は a glass of で数える。まちがえやすい例：I drink a milk ～（×）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-094",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "姉は古い車を持っています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "My sister"
+   },
+   {
+    "id": "t2",
+    "text": "has"
+   },
+   {
+    "id": "t3",
+    "text": "an"
+   },
+   {
+    "id": "t4",
+    "text": "old car."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "My sister has an old car.",
+  "explanationJa": "an → old car。",
+  "translationJa": "姉は古い車を持っています。",
+  "clueJa": "an old car",
+  "orderFeedbackJa": "old が母音の音なので an。まちがえやすい例：My sister has old an car.（×）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-095",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私たちは同じ電車に乗ります。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "We"
+   },
+   {
+    "id": "t2",
+    "text": "take"
+   },
+   {
+    "id": "t3",
+    "text": "the same"
+   },
+   {
+    "id": "t4",
+    "text": "train."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "We take the same train.",
+  "explanationJa": "the same → 名詞。",
+  "translationJa": "私たちは同じ電車に乗ります。",
+  "clueJa": "the same train",
+  "orderFeedbackJa": "same の前は the。まちがえやすい例：We take same the train.（×）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-096",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼はギターを上手にひきます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "He"
+   },
+   {
+    "id": "t2",
+    "text": "plays"
+   },
+   {
+    "id": "t3",
+    "text": "the guitar"
+   },
+   {
+    "id": "t4",
+    "text": "well."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "He plays the guitar well.",
+  "explanationJa": "plays the guitar → well。",
+  "translationJa": "彼はギターを上手にひきます。",
+  "clueJa": "play the guitar",
+  "orderFeedbackJa": "楽器の前は the。well は最後。まちがえやすい例：He well plays the guitar.（×）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-097",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "この町には古いお寺がたくさんあります。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "There are"
+   },
+   {
+    "id": "t2",
+    "text": "many"
+   },
+   {
+    "id": "t3",
+    "text": "old temples"
+   },
+   {
+    "id": "t4",
+    "text": "in this town."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "There are many old temples in this town.",
+  "explanationJa": "many → old temples（複数）。",
+  "translationJa": "この町には古いお寺がたくさんあります。",
+  "clueJa": "many old temples",
+  "orderFeedbackJa": "many のあと形容詞＋複数名詞。まちがえやすい例：There are old many temples ～（×）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-098",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "パンを2切れください。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Two"
+   },
+   {
+    "id": "t2",
+    "text": "pieces of"
+   },
+   {
+    "id": "t3",
+    "text": "bread,"
+   },
+   {
+    "id": "t4",
+    "text": "please."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Two pieces of bread, please.",
+  "explanationJa": "Two pieces of → bread。",
+  "translationJa": "パンを2切れください。",
+  "clueJa": "two pieces of bread",
+  "orderFeedbackJa": "数えられない bread は pieces で数える。まちがえやすい例：Two breads, please.（×）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-099",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "子どもたちは公園で遊んでいます（よく遊びます）。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The children"
+   },
+   {
+    "id": "t2",
+    "text": "play"
+   },
+   {
+    "id": "t3",
+    "text": "in"
+   },
+   {
+    "id": "t4",
+    "text": "the park."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "The children play in the park.",
+  "explanationJa": "The children（複数）→ play → in the park。",
+  "translationJa": "子どもたちは公園で遊んでいます（よく遊びます）。",
+  "clueJa": "The children と play",
+  "orderFeedbackJa": "children は複数なので play（-s なし）。まちがえやすい例：The childrens play ～（×）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M06-100",
+  "level": "junior",
+  "unitId": "M06",
+  "subtopic": "名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は卵を1つ食べます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "eat"
+   },
+   {
+    "id": "t3",
+    "text": "an"
+   },
+   {
+    "id": "t4",
+    "text": "egg."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I eat an egg.",
+  "explanationJa": "an → egg。",
+  "translationJa": "私は卵を1つ食べます。",
+  "clueJa": "an egg",
+  "orderFeedbackJa": "egg が母音の音なので an。まちがえやすい例：I eat egg an.（×）",
+  "retryHintJa": "a／an・数 → 形容詞 → 名詞。"
+ }
+]

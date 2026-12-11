@@ -1,0 +1,4042 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-001",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I am (　) a book now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "reading"
+   },
+   {
+    "id": "b",
+    "text": "read"
+   },
+   {
+    "id": "c",
+    "text": "reads"
+   },
+   {
+    "id": "d",
+    "text": "readed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I am reading a book now.",
+  "explanationJa": "am のあとに -ing で進行形。",
+  "translationJa": "私は今本を読んでいます。",
+  "clueJa": "am と now",
+  "feedbackByOptionId": {
+   "b": "① read は原形で、am のあとに置けません。 ② am と nowを見ましょう。③ 正しくは reading。I am reading a book now.",
+   "c": "① reads は現在形で、am のあとに置けません。 ② am と nowを見ましょう。③ 正しくは reading。I am reading a book now.",
+   "d": "① readed という形はありません。 ② am と nowを見ましょう。③ 正しくは reading。I am reading a book now."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-002",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) lunch now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is eating"
+   },
+   {
+    "id": "b",
+    "text": "eating"
+   },
+   {
+    "id": "c",
+    "text": "eats"
+   },
+   {
+    "id": "d",
+    "text": "are eating"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She is eating lunch now.",
+  "explanationJa": "She is eating。",
+  "translationJa": "彼女は今お昼ごはんを食べています。",
+  "clueJa": "now と主語 She",
+  "feedbackByOptionId": {
+   "b": "① be動詞がありません。進行形は be動詞＋-ing です。 ② now と主語 Sheを見ましょう。③ 正しくは is eating。She is eating lunch now.",
+   "c": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② now と主語 Sheを見ましょう。③ 正しくは is eating。She is eating lunch now.",
+   "d": "① are は you や複数の主語のときです。she には is。 ② now と主語 Sheを見ましょう。③ 正しくは is eating。She is eating lunch now."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-003",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They (　) soccer in the park now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are playing"
+   },
+   {
+    "id": "b",
+    "text": "is playing"
+   },
+   {
+    "id": "c",
+    "text": "playing"
+   },
+   {
+    "id": "d",
+    "text": "play"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They are playing soccer in the park now.",
+  "explanationJa": "They are playing。",
+  "translationJa": "彼らは今公園でサッカーをしています。",
+  "clueJa": "now と主語 They",
+  "feedbackByOptionId": {
+   "b": "① is は主語が1人・1つのときです。they には are。 ② now と主語 Theyを見ましょう。③ 正しくは are playing。They are playing soccer in the park now.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② now と主語 Theyを見ましょう。③ 正しくは are playing。They are playing soccer in the park now.",
+   "d": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② now と主語 Theyを見ましょう。③ 正しくは are playing。They are playing soccer in the park now."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-004",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Look! The dog (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "is running"
+   },
+   {
+    "id": "b",
+    "text": "runs"
+   },
+   {
+    "id": "c",
+    "text": "running"
+   },
+   {
+    "id": "d",
+    "text": "are running"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look! The dog is running.",
+  "explanationJa": "今起きていることなので is running。",
+  "translationJa": "見て！ 犬が走っているよ。",
+  "clueJa": "Look!（今目の前のこと）",
+  "feedbackByOptionId": {
+   "b": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② Look!（今目の前のこと）を見ましょう。③ 正しくは is running。Look! The dog is running.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② Look!（今目の前のこと）を見ましょう。③ 正しくは is running。Look! The dog is running.",
+   "d": "① are は複数の主語のときです。dog は1ぴきです。 ② Look!（今目の前のこと）を見ましょう。③ 正しくは is running。Look! The dog is running."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-005",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My mother is (　) dinner in the kitchen.",
+  "options": [
+   {
+    "id": "a",
+    "text": "cooking"
+   },
+   {
+    "id": "b",
+    "text": "cook"
+   },
+   {
+    "id": "c",
+    "text": "cooks"
+   },
+   {
+    "id": "d",
+    "text": "cooked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My mother is cooking dinner in the kitchen.",
+  "explanationJa": "is のあとに -ing で進行形。",
+  "translationJa": "母は台所で夕食を作っています。",
+  "clueJa": "is のあと",
+  "feedbackByOptionId": {
+   "b": "① cook は原形で、is のあとに置けません。 ② is のあとを見ましょう。③ 正しくは cooking。My mother is cooking dinner in the kitchen.",
+   "c": "① cooks は現在形で、is のあとに置けません。 ② is のあとを見ましょう。③ 正しくは cooking。My mother is cooking dinner in the kitchen.",
+   "d": "① is cooked は受け身（料理される）になります。 ② is のあとを見ましょう。③ 正しくは cooking。My mother is cooking dinner in the kitchen."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-006",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We are (　) for the bus.",
+  "options": [
+   {
+    "id": "a",
+    "text": "waiting"
+   },
+   {
+    "id": "b",
+    "text": "wait"
+   },
+   {
+    "id": "c",
+    "text": "waits"
+   },
+   {
+    "id": "d",
+    "text": "waited"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We are waiting for the bus.",
+  "explanationJa": "are のあとに -ing。",
+  "translationJa": "私たちはバスを待っています。",
+  "clueJa": "are のあと",
+  "feedbackByOptionId": {
+   "b": "① wait は原形で、are のあとに置けません。 ② are のあとを見ましょう。③ 正しくは waiting。We are waiting for the bus.",
+   "c": "① waits は現在形で、are のあとに置けません。 ② are のあとを見ましょう。③ 正しくは waiting。We are waiting for the bus.",
+   "d": "① are waited という形はここでは使いません。 ② are のあとを見ましょう。③ 正しくは waiting。We are waiting for the bus."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-007",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Listen! Someone (　) the piano.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is playing"
+   },
+   {
+    "id": "b",
+    "text": "playing"
+   },
+   {
+    "id": "c",
+    "text": "plays"
+   },
+   {
+    "id": "d",
+    "text": "are playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Listen! Someone is playing the piano.",
+  "explanationJa": "今のことなので is playing。someone は単数。",
+  "translationJa": "聞いて！ だれかがピアノをひいている。",
+  "clueJa": "Listen!（今聞こえていること）",
+  "feedbackByOptionId": {
+   "b": "① be動詞がありません。進行形は be動詞＋-ing です。 ② Listen!（今聞こえていること）を見ましょう。③ 正しくは is playing。Listen! Someone is playing the piano.",
+   "c": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② Listen!（今聞こえていること）を見ましょう。③ 正しくは is playing。Listen! Someone is playing the piano.",
+   "d": "① are は複数の主語のときです。someone は単数あつかいです。 ② Listen!（今聞こえていること）を見ましょう。③ 正しくは is playing。Listen! Someone is playing the piano."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-008",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He is (　) in the pool.",
+  "options": [
+   {
+    "id": "a",
+    "text": "swimming"
+   },
+   {
+    "id": "b",
+    "text": "swiming"
+   },
+   {
+    "id": "c",
+    "text": "swims"
+   },
+   {
+    "id": "d",
+    "text": "swimmming"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He is swimming in the pool.",
+  "explanationJa": "swim は m を重ねて swimming。",
+  "translationJa": "彼はプールで泳いでいます。",
+  "clueJa": "swim の -ing 形",
+  "feedbackByOptionId": {
+   "b": "① swiming はつづりがちがいます。正しくは swimming。 ② swim の -ing 形を見ましょう。③ 正しくは swimming。He is swimming in the pool.",
+   "c": "① swims は現在形で、is のあとに置けません。 ② swim の -ing 形を見ましょう。③ 正しくは swimming。He is swimming in the pool.",
+   "d": "① swimmming はつづりがちがいます。正しくは swimming。 ② swim の -ing 形を見ましょう。③ 正しくは swimming。He is swimming in the pool."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-009",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The children are (　) around the playground.",
+  "options": [
+   {
+    "id": "a",
+    "text": "running"
+   },
+   {
+    "id": "b",
+    "text": "runing"
+   },
+   {
+    "id": "c",
+    "text": "runs"
+   },
+   {
+    "id": "d",
+    "text": "runnning"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The children are running around the playground.",
+  "explanationJa": "run は n を重ねて running。",
+  "translationJa": "子どもたちは校庭を走り回っています。",
+  "clueJa": "run の -ing 形",
+  "feedbackByOptionId": {
+   "b": "① runing はつづりがちがいます。正しくは running。 ② run の -ing 形を見ましょう。③ 正しくは running。The children are running around the playground.",
+   "c": "① runs は現在形で、are のあとに置けません。 ② run の -ing 形を見ましょう。③ 正しくは running。The children are running around the playground.",
+   "d": "① runnning はつづりがちがいます。正しくは running。 ② run の -ing 形を見ましょう。③ 正しくは running。The children are running around the playground."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-010",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She is (　) a letter to her grandmother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "writing"
+   },
+   {
+    "id": "b",
+    "text": "writeing"
+   },
+   {
+    "id": "c",
+    "text": "writting"
+   },
+   {
+    "id": "d",
+    "text": "writes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She is writing a letter to her grandmother.",
+  "explanationJa": "e で終わる write は e をとって -ing。writing。",
+  "translationJa": "彼女はおばあさんに手紙を書いています。",
+  "clueJa": "write の -ing 形",
+  "feedbackByOptionId": {
+   "b": "① writeing はつづりがちがいます。正しくは writing。 ② write の -ing 形を見ましょう。③ 正しくは writing。She is writing a letter to her grandmother.",
+   "c": "① writting はつづりがちがいます。正しくは writing。 ② write の -ing 形を見ましょう。③ 正しくは writing。She is writing a letter to her grandmother.",
+   "d": "① writes は現在形で、is のあとに置けません。 ② write の -ing 形を見ましょう。③ 正しくは writing。She is writing a letter to her grandmother."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-011",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm (　) a picture of my dog.",
+  "options": [
+   {
+    "id": "a",
+    "text": "making"
+   },
+   {
+    "id": "b",
+    "text": "makeing"
+   },
+   {
+    "id": "c",
+    "text": "makking"
+   },
+   {
+    "id": "d",
+    "text": "makes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm making a picture of my dog.",
+  "explanationJa": "make は e をとって making。",
+  "translationJa": "私は犬の絵を作っています（かいています）。",
+  "clueJa": "make の -ing 形",
+  "feedbackByOptionId": {
+   "b": "① makeing はつづりがちがいます。正しくは making。 ② make の -ing 形を見ましょう。③ 正しくは making。I'm making a picture of my dog.",
+   "c": "① makking はつづりがちがいます。正しくは making。 ② make の -ing 形を見ましょう。③ 正しくは making。I'm making a picture of my dog.",
+   "d": "① makes は現在形で、am のあとに置けません。 ② make の -ing 形を見ましょう。③ 正しくは making。I'm making a picture of my dog."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-012",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The baby is (　) on the bed.",
+  "options": [
+   {
+    "id": "a",
+    "text": "lying"
+   },
+   {
+    "id": "b",
+    "text": "lieing"
+   },
+   {
+    "id": "c",
+    "text": "lying down's"
+   },
+   {
+    "id": "d",
+    "text": "lies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The baby is lying on the bed.",
+  "explanationJa": "ie で終わる lie は ie を y にかえて lying。",
+  "translationJa": "赤ちゃんはベッドの上で横になっています。",
+  "clueJa": "lie の -ing 形",
+  "feedbackByOptionId": {
+   "b": "① lieing はつづりがちがいます。正しくは lying。 ② lie の -ing 形を見ましょう。③ 正しくは lying。The baby is lying on the bed.",
+   "c": "① lying down's という形はありません。 ② lie の -ing 形を見ましょう。③ 正しくは lying。The baby is lying on the bed.",
+   "d": "① lies は現在形で、is のあとに置けません。 ② lie の -ing 形を見ましょう。③ 正しくは lying。The baby is lying on the bed."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-013",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ken (　) his homework now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is doing"
+   },
+   {
+    "id": "b",
+    "text": "is do"
+   },
+   {
+    "id": "c",
+    "text": "does doing"
+   },
+   {
+    "id": "d",
+    "text": "doing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ken is doing his homework now.",
+  "explanationJa": "is doing で進行形。",
+  "translationJa": "ケンは今宿題をしています。",
+  "clueJa": "now",
+  "feedbackByOptionId": {
+   "b": "① is のあとは -ing 形です。is do とは言いません。 ② nowを見ましょう。③ 正しくは is doing。Ken is doing his homework now.",
+   "c": "① does doing とは言いません。 ② nowを見ましょう。③ 正しくは is doing。Ken is doing his homework now.",
+   "d": "① be動詞がありません。進行形は be動詞＋-ing です。 ② nowを見ましょう。③ 正しくは is doing。Ken is doing his homework now."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-014",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My father (　) in Osaka this week.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is working"
+   },
+   {
+    "id": "b",
+    "text": "working"
+   },
+   {
+    "id": "c",
+    "text": "work"
+   },
+   {
+    "id": "d",
+    "text": "are working"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My father is working in Osaka this week.",
+  "explanationJa": "一時的にしていることも進行形で表せる。is working。",
+  "translationJa": "父は今週は大阪で働いています。",
+  "clueJa": "this week（一時的なこと）",
+  "feedbackByOptionId": {
+   "b": "① be動詞がありません。進行形は be動詞＋-ing です。 ② this week（一時的なこと）を見ましょう。③ 正しくは is working。My father is working in Osaka this week.",
+   "c": "① work は3人称単数の主語に合いません。 ② this week（一時的なこと）を見ましょう。③ 正しくは is working。My father is working in Osaka this week.",
+   "d": "① are は複数の主語のときです。 ② this week（一時的なこと）を見ましょう。③ 正しくは is working。My father is working in Osaka this week."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-015",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The sun is (　) now. Let's go home.",
+  "options": [
+   {
+    "id": "a",
+    "text": "setting"
+   },
+   {
+    "id": "b",
+    "text": "seting"
+   },
+   {
+    "id": "c",
+    "text": "sets"
+   },
+   {
+    "id": "d",
+    "text": "setted"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The sun is setting now. Let's go home.",
+  "explanationJa": "set は t を重ねて setting。",
+  "translationJa": "日がしずみかけています。帰ろう。",
+  "clueJa": "set の -ing 形",
+  "feedbackByOptionId": {
+   "b": "① seting はつづりがちがいます。正しくは setting。 ② set の -ing 形を見ましょう。③ 正しくは setting。The sun is setting now. Let's go home.",
+   "c": "① sets は現在形で、is のあとに置けません。 ② set の -ing 形を見ましょう。③ 正しくは setting。The sun is setting now. Let's go home.",
+   "d": "① setted という形はありません。 ② set の -ing 形を見ましょう。③ 正しくは setting。The sun is setting now. Let's go home."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-016",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "It (　) hard outside now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is raining"
+   },
+   {
+    "id": "b",
+    "text": "rains"
+   },
+   {
+    "id": "c",
+    "text": "raining"
+   },
+   {
+    "id": "d",
+    "text": "are raining"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It is raining hard outside now.",
+  "explanationJa": "今の様子なので is raining。",
+  "translationJa": "今、外は雨が激しく降っています。",
+  "clueJa": "now と主語 It",
+  "feedbackByOptionId": {
+   "b": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② now と主語 Itを見ましょう。③ 正しくは is raining。It is raining hard outside now.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② now と主語 Itを見ましょう。③ 正しくは is raining。It is raining hard outside now.",
+   "d": "① are は複数の主語のときです。 ② now と主語 Itを見ましょう。③ 正しくは is raining。It is raining hard outside now."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-017",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の否定文・疑問文",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) watching TV now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "am not"
+   },
+   {
+    "id": "b",
+    "text": "don't"
+   },
+   {
+    "id": "c",
+    "text": "not"
+   },
+   {
+    "id": "d",
+    "text": "isn't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I am not watching TV now.",
+  "explanationJa": "進行形の否定は am not＋-ing。",
+  "translationJa": "私は今テレビを見ていません。",
+  "clueJa": "watching と主語 I",
+  "feedbackByOptionId": {
+   "b": "① don't は一般動詞の否定です。進行形は be動詞に not。 ② watching と主語 Iを見ましょう。③ 正しくは am not。I am not watching TV now.",
+   "c": "① not だけでは be動詞がありません。 ② watching と主語 Iを見ましょう。③ 正しくは am not。I am not watching TV now.",
+   "d": "① isn't は he／she／it のときです。 ② watching と主語 Iを見ましょう。③ 正しくは am not。I am not watching TV now."
+  },
+  "retryHintJa": "否定は be動詞＋not＋-ing、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-018",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の否定文・疑問文",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) you listening to me?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Are"
+   },
+   {
+    "id": "b",
+    "text": "Do"
+   },
+   {
+    "id": "c",
+    "text": "Is"
+   },
+   {
+    "id": "d",
+    "text": "Does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Are you listening to me?",
+  "explanationJa": "進行形の疑問は Are you ～ing?",
+  "translationJa": "私の話を聞いていますか。",
+  "clueJa": "listening と主語 you",
+  "feedbackByOptionId": {
+   "b": "① Do は一般動詞の疑問文です。listening の前には be動詞。 ② listening と主語 youを見ましょう。③ 正しくは Are。Are you listening to me?",
+   "c": "① Is は he／she／it のときです。 ② listening と主語 youを見ましょう。③ 正しくは Are。Are you listening to me?",
+   "d": "① Does は一般動詞の疑問文です。 ② listening と主語 youを見ましょう。③ 正しくは Are。Are you listening to me?"
+  },
+  "retryHintJa": "否定は be動詞＋not＋-ing、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-019",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の否定文・疑問文",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Is your brother studying? — Yes, he (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "does"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "studies"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is your brother studying? — Yes, he is.",
+  "explanationJa": "Is ～? には is で答える。",
+  "translationJa": "お兄さんは勉強していますか。— はい、しています。",
+  "clueJa": "質問の Is",
+  "feedbackByOptionId": {
+   "b": "① does は Does ～? への答え方です。 ② 質問の Isを見ましょう。③ 正しくは is。Is your brother studying? — Yes, he is.",
+   "c": "① are は you や複数のときです。 ② 質問の Isを見ましょう。③ 正しくは is。Is your brother studying? — Yes, he is.",
+   "d": "① Yes, he studies. とは答えません。is を使います。 ② 質問の Isを見ましょう。③ 正しくは is。Is your brother studying? — Yes, he is."
+  },
+  "retryHintJa": "否定は be動詞＋not＋-ing、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-020",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の否定文・疑問文",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They (　) playing outside. They are in their room.",
+  "options": [
+   {
+    "id": "a",
+    "text": "aren't"
+   },
+   {
+    "id": "b",
+    "text": "don't"
+   },
+   {
+    "id": "c",
+    "text": "isn't"
+   },
+   {
+    "id": "d",
+    "text": "not"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They aren't playing outside. They are in their room.",
+  "explanationJa": "they の進行形の否定は aren't＋-ing。",
+  "translationJa": "彼らは外で遊んでいません。部屋にいます。",
+  "clueJa": "playing と主語 They",
+  "feedbackByOptionId": {
+   "b": "① don't は一般動詞の否定です。 ② playing と主語 Theyを見ましょう。③ 正しくは aren't。They aren't playing outside. They are in their room.",
+   "c": "① isn't は単数の主語のときです。 ② playing と主語 Theyを見ましょう。③ 正しくは aren't。They aren't playing outside. They are in their room.",
+   "d": "① not だけでは be動詞がありません。 ② playing と主語 Theyを見ましょう。③ 正しくは aren't。They aren't playing outside. They are in their room."
+  },
+  "retryHintJa": "否定は be動詞＋not＋-ing、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-021",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の否定文・疑問文",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "What are you (　)? — I'm making a cake.",
+  "options": [
+   {
+    "id": "a",
+    "text": "doing"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What are you doing? — I'm making a cake.",
+  "explanationJa": "進行形の疑問文。are you doing?",
+  "translationJa": "何をしているの？— ケーキを作っているの。",
+  "clueJa": "are you と答えの I'm making",
+  "feedbackByOptionId": {
+   "b": "① do は原形で、are のあとに置けません。 ② are you と答えの I'm makingを見ましょう。③ 正しくは doing。What are you doing? — I'm making a cake.",
+   "c": "① does は are のあとに置けません。 ② are you と答えの I'm makingを見ましょう。③ 正しくは doing。What are you doing? — I'm making a cake.",
+   "d": "① did は過去形で、are のあとに置けません。 ② are you と答えの I'm makingを見ましょう。③ 正しくは doing。What are you doing? — I'm making a cake."
+  },
+  "retryHintJa": "否定は be動詞＋not＋-ing、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-022",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の否定文・疑問文",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Where is she (　)? — To the library.",
+  "options": [
+   {
+    "id": "a",
+    "text": "going"
+   },
+   {
+    "id": "b",
+    "text": "go"
+   },
+   {
+    "id": "c",
+    "text": "goes"
+   },
+   {
+    "id": "d",
+    "text": "went"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Where is she going? — To the library.",
+  "explanationJa": "is のあとは -ing。",
+  "translationJa": "彼女はどこへ行くところですか。— 図書館です。",
+  "clueJa": "is she のあと",
+  "feedbackByOptionId": {
+   "b": "① go は原形で、is のあとに置けません。 ② is she のあとを見ましょう。③ 正しくは going。Where is she going? — To the library.",
+   "c": "① goes は現在形で、is のあとに置けません。 ② is she のあとを見ましょう。③ 正しくは going。Where is she going? — To the library.",
+   "d": "① went は過去形で、is のあとに置けません。 ② is she のあとを見ましょう。③ 正しくは going。Where is she going? — To the library."
+  },
+  "retryHintJa": "否定は be動詞＋not＋-ing、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-023",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の否定文・疑問文",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Is it snowing in Hokkaido now? — No, it (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "isn't"
+   },
+   {
+    "id": "b",
+    "text": "doesn't"
+   },
+   {
+    "id": "c",
+    "text": "aren't"
+   },
+   {
+    "id": "d",
+    "text": "not"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is it snowing in Hokkaido now? — No, it isn't.",
+  "explanationJa": "Is ～? への No の答えは isn't。",
+  "translationJa": "今、北海道は雪が降っていますか。— いいえ、降っていません。",
+  "clueJa": "質問の Is",
+  "feedbackByOptionId": {
+   "b": "① doesn't は Does ～? への答え方です。 ② 質問の Isを見ましょう。③ 正しくは isn't。Is it snowing in Hokkaido now? — No, it isn't.",
+   "c": "① aren't は複数のときです。 ② 質問の Isを見ましょう。③ 正しくは isn't。Is it snowing in Hokkaido now? — No, it isn't.",
+   "d": "① not だけでは答えになりません。 ② 質問の Isを見ましょう。③ 正しくは isn't。Is it snowing in Hokkaido now? — No, it isn't."
+  },
+  "retryHintJa": "否定は be動詞＋not＋-ing、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-024",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の否定文・疑問文",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Who (　) to the radio? — My grandfather.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is listening"
+   },
+   {
+    "id": "b",
+    "text": "listening"
+   },
+   {
+    "id": "c",
+    "text": "are listening"
+   },
+   {
+    "id": "d",
+    "text": "does listening"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Who is listening to the radio? — My grandfather.",
+  "explanationJa": "Who は単数あつかい。is listening。",
+  "translationJa": "だれがラジオを聞いているのですか。— 祖父です。",
+  "clueJa": "Who が主語の進行形",
+  "feedbackByOptionId": {
+   "b": "① be動詞がありません。進行形は be動詞＋-ing です。 ② Who が主語の進行形を見ましょう。③ 正しくは is listening。Who is listening to the radio? — My grandfather.",
+   "c": "① are は複数の主語のときです。Who は単数あつかいです。 ② Who が主語の進行形を見ましょう。③ 正しくは is listening。Who is listening to the radio? — My grandfather.",
+   "d": "① does と -ing をいっしょに使うことはできません。進行形は is＋-ing。 ② Who が主語の進行形を見ましょう。③ 正しくは is listening。Who is listening to the radio? — My grandfather."
+  },
+  "retryHintJa": "否定は be動詞＋not＋-ing、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-025",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の否定文・疑問文",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Why are you (　)? — Because I lost my bag.",
+  "options": [
+   {
+    "id": "a",
+    "text": "crying"
+   },
+   {
+    "id": "b",
+    "text": "cry"
+   },
+   {
+    "id": "c",
+    "text": "cries"
+   },
+   {
+    "id": "d",
+    "text": "cryed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Why are you crying? — Because I lost my bag.",
+  "explanationJa": "are のあとは -ing。",
+  "translationJa": "なぜ泣いているの？— かばんをなくしたからです。",
+  "clueJa": "are you のあと",
+  "feedbackByOptionId": {
+   "b": "① cry は原形で、are のあとに置けません。 ② are you のあとを見ましょう。③ 正しくは crying。Why are you crying? — Because I lost my bag.",
+   "c": "① cries は現在形で、are のあとに置けません。 ② are you のあとを見ましょう。③ 正しくは crying。Why are you crying? — Because I lost my bag.",
+   "d": "① cryed という形はありません。 ② are you のあとを見ましょう。③ 正しくは crying。Why are you crying? — Because I lost my bag."
+  },
+  "retryHintJa": "否定は be動詞＋not＋-ing、疑問は be動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-026",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) TV at nine last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was watching"
+   },
+   {
+    "id": "b",
+    "text": "am watching"
+   },
+   {
+    "id": "c",
+    "text": "watching"
+   },
+   {
+    "id": "d",
+    "text": "were watching"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was watching TV at nine last night.",
+  "explanationJa": "過去のある時にしていた最中は was＋-ing。",
+  "translationJa": "昨夜9時、私はテレビを見ていました。",
+  "clueJa": "at nine last night（過去のある時）",
+  "feedbackByOptionId": {
+   "b": "① am watching は今のことです。last night と合いません。 ② at nine last night（過去のある時）を見ましょう。③ 正しくは was watching。I was watching TV at nine last night.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② at nine last night（過去のある時）を見ましょう。③ 正しくは was watching。I was watching TV at nine last night.",
+   "d": "① were は you や複数のときです。I には was。 ② at nine last night（過去のある時）を見ましょう。③ 正しくは was watching。I was watching TV at nine last night."
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-027",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They (　) soccer when it started to rain.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were playing"
+   },
+   {
+    "id": "b",
+    "text": "was playing"
+   },
+   {
+    "id": "c",
+    "text": "are playing"
+   },
+   {
+    "id": "d",
+    "text": "playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They were playing soccer when it started to rain.",
+  "explanationJa": "they の過去進行形は were＋-ing。",
+  "translationJa": "雨が降り始めたとき、彼らはサッカーをしていました。",
+  "clueJa": "when it started（過去）と They",
+  "feedbackByOptionId": {
+   "b": "① was は主語が1人・1つのときです。 ② when it started（過去）と Theyを見ましょう。③ 正しくは were playing。They were playing soccer when it started to rain.",
+   "c": "① are playing は今のことです。 ② when it started（過去）と Theyを見ましょう。③ 正しくは were playing。They were playing soccer when it started to rain.",
+   "d": "① be動詞がありません。進行形は be動詞＋-ing です。 ② when it started（過去）と Theyを見ましょう。③ 正しくは were playing。They were playing soccer when it started to rain."
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-028",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She was (　) a bath then.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taking"
+   },
+   {
+    "id": "b",
+    "text": "take"
+   },
+   {
+    "id": "c",
+    "text": "takes"
+   },
+   {
+    "id": "d",
+    "text": "took"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She was taking a bath then.",
+  "explanationJa": "was のあとは -ing。",
+  "translationJa": "彼女はそのときお風呂に入っていました。",
+  "clueJa": "was と then",
+  "feedbackByOptionId": {
+   "b": "① take は原形で、was のあとに置けません。 ② was と thenを見ましょう。③ 正しくは taking。She was taking a bath then.",
+   "c": "① takes は現在形で、was のあとに置けません。 ② was と thenを見ましょう。③ 正しくは taking。She was taking a bath then.",
+   "d": "① took は過去形で、was のあとに置けません。 ② was と thenを見ましょう。③ 正しくは taking。She was taking a bath then."
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-029",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "What were you (　) at that time?",
+  "options": [
+   {
+    "id": "a",
+    "text": "doing"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "did"
+   },
+   {
+    "id": "d",
+    "text": "does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What were you doing at that time?",
+  "explanationJa": "過去進行形の疑問文。were you doing?",
+  "translationJa": "そのとき何をしていましたか。",
+  "clueJa": "were you と at that time",
+  "feedbackByOptionId": {
+   "b": "① do は原形で、were のあとに置けません。 ② were you と at that timeを見ましょう。③ 正しくは doing。What were you doing at that time?",
+   "c": "① did は過去形で、were のあとに置けません。 ② were you と at that timeを見ましょう。③ 正しくは doing。What were you doing at that time?",
+   "d": "① does は were のあとに置けません。 ② were you と at that timeを見ましょう。③ 正しくは doing。What were you doing at that time?"
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-030",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) sleeping when you called me.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "am"
+   },
+   {
+    "id": "d",
+    "text": "did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was sleeping when you called me.",
+  "explanationJa": "I の過去進行形は was＋-ing。",
+  "translationJa": "あなたが電話してきたとき、私は寝ていました。",
+  "clueJa": "sleeping と when you called（過去）",
+  "feedbackByOptionId": {
+   "b": "① were は you や複数のときです。 ② sleeping と when you called（過去）を見ましょう。③ 正しくは was。I was sleeping when you called me.",
+   "c": "① am は今のことです。 ② sleeping と when you called（過去）を見ましょう。③ 正しくは was。I was sleeping when you called me.",
+   "d": "① did のあとに -ing は続けられません。 ② sleeping と when you called（過去）を見ましょう。③ 正しくは was。I was sleeping when you called me."
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-031",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We were (　) about you a minute ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "talking"
+   },
+   {
+    "id": "b",
+    "text": "talked"
+   },
+   {
+    "id": "c",
+    "text": "talk"
+   },
+   {
+    "id": "d",
+    "text": "talks"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We were talking about you a minute ago.",
+  "explanationJa": "were のあとは -ing。",
+  "translationJa": "1分前にあなたのことを話していたところです。",
+  "clueJa": "were と a minute ago",
+  "feedbackByOptionId": {
+   "b": "① talked は過去形で、were のあとに置けません。 ② were と a minute agoを見ましょう。③ 正しくは talking。We were talking about you a minute ago.",
+   "c": "① talk は原形で、were のあとに置けません。 ② were と a minute agoを見ましょう。③ 正しくは talking。We were talking about you a minute ago.",
+   "d": "① talks は現在形で、were のあとに置けません。 ② were と a minute agoを見ましょう。③ 正しくは talking。We were talking about you a minute ago."
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-032",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) it raining when you left home?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Was"
+   },
+   {
+    "id": "b",
+    "text": "Did"
+   },
+   {
+    "id": "c",
+    "text": "Were"
+   },
+   {
+    "id": "d",
+    "text": "Is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Was it raining when you left home?",
+  "explanationJa": "it の過去進行形の疑問は Was。",
+  "translationJa": "家を出たとき、雨は降っていましたか。",
+  "clueJa": "raining と when you left（過去）",
+  "feedbackByOptionId": {
+   "b": "① Did のあとに -ing は続けられません。 ② raining と when you left（過去）を見ましょう。③ 正しくは Was。Was it raining when you left home?",
+   "c": "① Were は you や複数のときです。 ② raining と when you left（過去）を見ましょう。③ 正しくは Was。Was it raining when you left home?",
+   "d": "① Is は今のことです。 ② raining と when you left（過去）を見ましょう。③ 正しくは Was。Was it raining when you left home?"
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-033",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My brother (　) a game when I got home.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was playing"
+   },
+   {
+    "id": "b",
+    "text": "is playing"
+   },
+   {
+    "id": "c",
+    "text": "playing"
+   },
+   {
+    "id": "d",
+    "text": "were playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My brother was playing a game when I got home.",
+  "explanationJa": "過去のある時の最中。he なので was playing。",
+  "translationJa": "私が帰宅したとき、兄はゲームをしていました。",
+  "clueJa": "when I got home（過去）",
+  "feedbackByOptionId": {
+   "b": "① is playing は今のことです。 ② when I got home（過去）を見ましょう。③ 正しくは was playing。My brother was playing a game when I got home.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② when I got home（過去）を見ましょう。③ 正しくは was playing。My brother was playing a game when I got home.",
+   "d": "① were は複数のときです。brother は1人です。 ② when I got home（過去）を見ましょう。③ 正しくは was playing。My brother was playing a game when I got home."
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-034",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) studying at ten. I was already in bed.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wasn't"
+   },
+   {
+    "id": "b",
+    "text": "didn't"
+   },
+   {
+    "id": "c",
+    "text": "weren't"
+   },
+   {
+    "id": "d",
+    "text": "not"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wasn't studying at ten. I was already in bed.",
+  "explanationJa": "I の過去進行形の否定は wasn't＋-ing。",
+  "translationJa": "10時には勉強していませんでした。もうベッドにいました。",
+  "clueJa": "studying と I（過去）",
+  "feedbackByOptionId": {
+   "b": "① didn't のあとに -ing は続けられません。 ② studying と I（過去）を見ましょう。③ 正しくは wasn't。I wasn't studying at ten. I was already in bed.",
+   "c": "① weren't は you や複数のときです。 ② studying と I（過去）を見ましょう。③ 正しくは wasn't。I wasn't studying at ten. I was already in bed.",
+   "d": "① not だけでは be動詞がありません。 ② studying と I（過去）を見ましょう。③ 正しくは wasn't。I wasn't studying at ten. I was already in bed."
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-035",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "While I (　) dinner, the phone rang.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was cooking"
+   },
+   {
+    "id": "b",
+    "text": "cooking"
+   },
+   {
+    "id": "c",
+    "text": "am cooking"
+   },
+   {
+    "id": "d",
+    "text": "cook"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "While I was cooking dinner, the phone rang.",
+  "explanationJa": "while（～している間）のあとは過去進行形。",
+  "translationJa": "私が夕食を作っている間に、電話が鳴りました。",
+  "clueJa": "While と rang（過去）",
+  "feedbackByOptionId": {
+   "b": "① be動詞がありません。進行形は be動詞＋-ing です。 ② While と rang（過去）を見ましょう。③ 正しくは was cooking。While I was cooking dinner, the phone rang.",
+   "c": "① am cooking は今のことで、rang（過去）と合いません。 ② While と rang（過去）を見ましょう。③ 正しくは was cooking。While I was cooking dinner, the phone rang.",
+   "d": "① cook は現在形で、rang（過去）と合いません。 ② While と rang（過去）を見ましょう。③ 正しくは was cooking。While I was cooking dinner, the phone rang."
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-036",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "過去進行形 was／were＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The students (　) quietly when the teacher came in.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were sitting"
+   },
+   {
+    "id": "b",
+    "text": "was sitting"
+   },
+   {
+    "id": "c",
+    "text": "sitting"
+   },
+   {
+    "id": "d",
+    "text": "are sitting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The students were sitting quietly when the teacher came in.",
+  "explanationJa": "複数の過去進行形は were sitting。",
+  "translationJa": "先生が入ってきたとき、生徒たちは静かに座っていました。",
+  "clueJa": "when the teacher came in（過去）と students",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。students は複数です。 ② when the teacher came in（過去）と studentsを見ましょう。③ 正しくは were sitting。The students were sitting quietly when the teacher came in.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② when the teacher came in（過去）と studentsを見ましょう。③ 正しくは were sitting。The students were sitting quietly when the teacher came in.",
+   "d": "① are sitting は今のことです。 ② when the teacher came in（過去）と studentsを見ましょう。③ 正しくは were sitting。The students were sitting quietly when the teacher came in."
+  },
+  "retryHintJa": "「（過去のある時）～していた」は was／were＋-ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-037",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My sister (　) a shower now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is taking"
+   },
+   {
+    "id": "b",
+    "text": "taking"
+   },
+   {
+    "id": "c",
+    "text": "takes"
+   },
+   {
+    "id": "d",
+    "text": "are taking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My sister is taking a shower now.",
+  "explanationJa": "is taking。",
+  "translationJa": "姉は今シャワーをあびています。",
+  "clueJa": "now と主語 My sister",
+  "feedbackByOptionId": {
+   "b": "① be動詞がありません。進行形は be動詞＋-ing です。 ② now と主語 My sisterを見ましょう。③ 正しくは is taking。My sister is taking a shower now.",
+   "c": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② now と主語 My sisterを見ましょう。③ 正しくは is taking。My sister is taking a shower now.",
+   "d": "① are は複数の主語のときです。 ② now と主語 My sisterを見ましょう。③ 正しくは is taking。My sister is taking a shower now."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-038",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) English now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are studying"
+   },
+   {
+    "id": "b",
+    "text": "is studying"
+   },
+   {
+    "id": "c",
+    "text": "studying"
+   },
+   {
+    "id": "d",
+    "text": "study"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We are studying English now.",
+  "explanationJa": "are studying。",
+  "translationJa": "私たちは今英語を勉強しています。",
+  "clueJa": "now と主語 We",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。we には are。 ② now と主語 Weを見ましょう。③ 正しくは are studying。We are studying English now.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② now と主語 Weを見ましょう。③ 正しくは are studying。We are studying English now.",
+   "d": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② now と主語 Weを見ましょう。③ 正しくは are studying。We are studying English now."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-039",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm (　) for my key.",
+  "options": [
+   {
+    "id": "a",
+    "text": "looking"
+   },
+   {
+    "id": "b",
+    "text": "look"
+   },
+   {
+    "id": "c",
+    "text": "looks"
+   },
+   {
+    "id": "d",
+    "text": "looked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm looking for my key.",
+  "explanationJa": "am のあとは -ing。",
+  "translationJa": "私はかぎをさがしています。",
+  "clueJa": "I'm のあと",
+  "feedbackByOptionId": {
+   "b": "① look は原形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは looking。I'm looking for my key.",
+   "c": "① looks は現在形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは looking。I'm looking for my key.",
+   "d": "① looked は過去形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは looking。I'm looking for my key."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-040",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Mr. Tanaka is (　) a red tie today.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wearing"
+   },
+   {
+    "id": "b",
+    "text": "wear"
+   },
+   {
+    "id": "c",
+    "text": "wears"
+   },
+   {
+    "id": "d",
+    "text": "wore"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Mr. Tanaka is wearing a red tie today.",
+  "explanationJa": "is のあとは -ing。",
+  "translationJa": "田中先生は今日赤いネクタイをしています。",
+  "clueJa": "is のあと",
+  "feedbackByOptionId": {
+   "b": "① wear は原形で、is のあとに置けません。 ② is のあとを見ましょう。③ 正しくは wearing。Mr. Tanaka is wearing a red tie today.",
+   "c": "① wears は現在形で、is のあとに置けません。 ② is のあとを見ましょう。③ 正しくは wearing。Mr. Tanaka is wearing a red tie today.",
+   "d": "① wore は過去形で、is のあとに置けません。 ② is のあとを見ましょう。③ 正しくは wearing。Mr. Tanaka is wearing a red tie today."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-041",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The birds (　) in the tree.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are singing"
+   },
+   {
+    "id": "b",
+    "text": "is singing"
+   },
+   {
+    "id": "c",
+    "text": "singing"
+   },
+   {
+    "id": "d",
+    "text": "sings"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The birds are singing in the tree.",
+  "explanationJa": "複数なので are singing。",
+  "translationJa": "鳥たちが木の上で鳴いています。",
+  "clueJa": "The birds（複数）",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。 ② The birds（複数）を見ましょう。③ 正しくは are singing。The birds are singing in the tree.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② The birds（複数）を見ましょう。③ 正しくは are singing。The birds are singing in the tree.",
+   "d": "① sings は3人称単数の形で、birds（複数）と合いません。 ② The birds（複数）を見ましょう。③ 正しくは are singing。The birds are singing in the tree."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-042",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Hurry up! The bus is (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "coming"
+   },
+   {
+    "id": "b",
+    "text": "comeing"
+   },
+   {
+    "id": "c",
+    "text": "comming"
+   },
+   {
+    "id": "d",
+    "text": "comes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Hurry up! The bus is coming.",
+  "explanationJa": "come は e をとって coming。",
+  "translationJa": "急いで！ バスが来ているよ。",
+  "clueJa": "come の -ing 形",
+  "feedbackByOptionId": {
+   "b": "① comeing はつづりがちがいます。正しくは coming。 ② come の -ing 形を見ましょう。③ 正しくは coming。Hurry up! The bus is coming.",
+   "c": "① comming はつづりがちがいます。正しくは coming。 ② come の -ing 形を見ましょう。③ 正しくは coming。Hurry up! The bus is coming.",
+   "d": "① comes は現在形で、is のあとに置けません。 ② come の -ing 形を見ましょう。③ 正しくは coming。Hurry up! The bus is coming."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-043",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He is (　) on the phone.",
+  "options": [
+   {
+    "id": "a",
+    "text": "talking"
+   },
+   {
+    "id": "b",
+    "text": "talk"
+   },
+   {
+    "id": "c",
+    "text": "talks"
+   },
+   {
+    "id": "d",
+    "text": "talked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He is talking on the phone.",
+  "explanationJa": "is のあとは -ing。",
+  "translationJa": "彼は電話で話しています。",
+  "clueJa": "is のあと",
+  "feedbackByOptionId": {
+   "b": "① talk は原形で、is のあとに置けません。 ② is のあとを見ましょう。③ 正しくは talking。He is talking on the phone.",
+   "c": "① talks は現在形で、is のあとに置けません。 ② is のあとを見ましょう。③ 正しくは talking。He is talking on the phone.",
+   "d": "① talked は過去形で、is のあとに置けません。 ② is のあとを見ましょう。③ 正しくは talking。He is talking on the phone."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-044",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Please be quiet. The baby (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "is sleeping"
+   },
+   {
+    "id": "b",
+    "text": "sleeps"
+   },
+   {
+    "id": "c",
+    "text": "sleeping"
+   },
+   {
+    "id": "d",
+    "text": "are sleeping"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please be quiet. The baby is sleeping.",
+  "explanationJa": "今の様子なので is sleeping。",
+  "translationJa": "静かにしてください。赤ちゃんが寝ています。",
+  "clueJa": "Please be quiet（今のこと）",
+  "feedbackByOptionId": {
+   "b": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② Please be quiet（今のこと）を見ましょう。③ 正しくは is sleeping。Please be quiet. The baby is sleeping.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② Please be quiet（今のこと）を見ましょう。③ 正しくは is sleeping。Please be quiet. The baby is sleeping.",
+   "d": "① are は複数の主語のときです。 ② Please be quiet（今のこと）を見ましょう。③ 正しくは is sleeping。Please be quiet. The baby is sleeping."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-045",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I am (　) my bike to school.",
+  "options": [
+   {
+    "id": "a",
+    "text": "riding"
+   },
+   {
+    "id": "b",
+    "text": "rideing"
+   },
+   {
+    "id": "c",
+    "text": "ridding"
+   },
+   {
+    "id": "d",
+    "text": "rides"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I am riding my bike to school.",
+  "explanationJa": "ride は e をとって riding。",
+  "translationJa": "私は自転車で学校に向かっています。",
+  "clueJa": "ride の -ing 形",
+  "feedbackByOptionId": {
+   "b": "① rideing はつづりがちがいます。正しくは riding。 ② ride の -ing 形を見ましょう。③ 正しくは riding。I am riding my bike to school.",
+   "c": "① ridding はつづりがちがいます。正しくは riding。 ② ride の -ing 形を見ましょう。③ 正しくは riding。I am riding my bike to school.",
+   "d": "① rides は現在形で、am のあとに置けません。 ② ride の -ing 形を見ましょう。③ 正しくは riding。I am riding my bike to school."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-046",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They are (　) a new station near my house.",
+  "options": [
+   {
+    "id": "a",
+    "text": "building"
+   },
+   {
+    "id": "b",
+    "text": "build"
+   },
+   {
+    "id": "c",
+    "text": "builds"
+   },
+   {
+    "id": "d",
+    "text": "built"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They are building a new station near my house.",
+  "explanationJa": "are のあとは -ing。",
+  "translationJa": "家の近くに新しい駅を建てています。",
+  "clueJa": "are のあと",
+  "feedbackByOptionId": {
+   "b": "① build は原形で、are のあとに置けません。 ② are のあとを見ましょう。③ 正しくは building。They are building a new station near my house.",
+   "c": "① builds は現在形で、are のあとに置けません。 ② are のあとを見ましょう。③ 正しくは building。They are building a new station near my house.",
+   "d": "① are built は受け身になり、目的語 a new station を置けません。 ② are のあとを見ましょう。③ 正しくは building。They are building a new station near my house."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-047",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Mika (　) at the moment.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is studying"
+   },
+   {
+    "id": "b",
+    "text": "studies"
+   },
+   {
+    "id": "c",
+    "text": "studying"
+   },
+   {
+    "id": "d",
+    "text": "are studying"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Mika is studying at the moment.",
+  "explanationJa": "今の最中なので is studying。",
+  "translationJa": "ミカは今勉強中です。",
+  "clueJa": "at the moment（ちょうど今）",
+  "feedbackByOptionId": {
+   "b": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② at the moment（ちょうど今）を見ましょう。③ 正しくは is studying。Mika is studying at the moment.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② at the moment（ちょうど今）を見ましょう。③ 正しくは is studying。Mika is studying at the moment.",
+   "d": "① are は複数の主語のときです。 ② at the moment（ちょうど今）を見ましょう。③ 正しくは is studying。Mika is studying at the moment."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-048",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Look at those people. They (　) a photo.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are taking"
+   },
+   {
+    "id": "b",
+    "text": "is taking"
+   },
+   {
+    "id": "c",
+    "text": "taking"
+   },
+   {
+    "id": "d",
+    "text": "takes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look at those people. They are taking a photo.",
+  "explanationJa": "are taking。",
+  "translationJa": "あの人たちを見て。写真をとっているよ。",
+  "clueJa": "Look at（今）と They",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。 ② Look at（今）と Theyを見ましょう。③ 正しくは are taking。Look at those people. They are taking a photo.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② Look at（今）と Theyを見ましょう。③ 正しくは are taking。Look at those people. They are taking a photo.",
+   "d": "① takes は3人称単数の形で、they と合いません。 ② Look at（今）と Theyを見ましょう。③ 正しくは are taking。Look at those people. They are taking a photo."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-049",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My grandparents (　) in Hawaii this month.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are staying"
+   },
+   {
+    "id": "b",
+    "text": "is staying"
+   },
+   {
+    "id": "c",
+    "text": "staying"
+   },
+   {
+    "id": "d",
+    "text": "stays"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My grandparents are staying in Hawaii this month.",
+  "explanationJa": "are staying。",
+  "translationJa": "祖父母は今月ハワイに滞在しています。",
+  "clueJa": "this month（一時的）と grandparents（複数）",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。 ② this month（一時的）と grandparents（複数）を見ましょう。③ 正しくは are staying。My grandparents are staying in Hawaii this month.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② this month（一時的）と grandparents（複数）を見ましょう。③ 正しくは are staying。My grandparents are staying in Hawaii this month.",
+   "d": "① stays は3人称単数の形で、grandparents と合いません。 ② this month（一時的）と grandparents（複数）を見ましょう。③ 正しくは are staying。My grandparents are staying in Hawaii this month."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-050",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I was (　) to music then.",
+  "options": [
+   {
+    "id": "a",
+    "text": "listening"
+   },
+   {
+    "id": "b",
+    "text": "listen"
+   },
+   {
+    "id": "c",
+    "text": "listens"
+   },
+   {
+    "id": "d",
+    "text": "listened"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was listening to music then.",
+  "explanationJa": "was のあとは -ing。",
+  "translationJa": "そのとき私は音楽を聞いていました。",
+  "clueJa": "was と then",
+  "feedbackByOptionId": {
+   "b": "① listen は原形で、was のあとに置けません。 ② was と thenを見ましょう。③ 正しくは listening。I was listening to music then.",
+   "c": "① listens は現在形で、was のあとに置けません。 ② was と thenを見ましょう。③ 正しくは listening。I was listening to music then.",
+   "d": "① listened は過去形で、was のあとに置けません。 ② was と thenを見ましょう。③ 正しくは listening。I was listening to music then."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-051",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) lunch at noon yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were having"
+   },
+   {
+    "id": "b",
+    "text": "was having"
+   },
+   {
+    "id": "c",
+    "text": "are having"
+   },
+   {
+    "id": "d",
+    "text": "having"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We were having lunch at noon yesterday.",
+  "explanationJa": "were having。",
+  "translationJa": "昨日の正午、私たちはお昼ごはんを食べていました。",
+  "clueJa": "at noon yesterday と We",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。we には were。 ② at noon yesterday と Weを見ましょう。③ 正しくは were having。We were having lunch at noon yesterday.",
+   "c": "① are having は今のことです。 ② at noon yesterday と Weを見ましょう。③ 正しくは were having。We were having lunch at noon yesterday.",
+   "d": "① be動詞がありません。進行形は be動詞＋-ing です。 ② at noon yesterday と Weを見ましょう。③ 正しくは were having。We were having lunch at noon yesterday."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-052",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My father (　) the car when I saw him.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was washing"
+   },
+   {
+    "id": "b",
+    "text": "is washing"
+   },
+   {
+    "id": "c",
+    "text": "washing"
+   },
+   {
+    "id": "d",
+    "text": "were washing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My father was washing the car when I saw him.",
+  "explanationJa": "was washing。",
+  "translationJa": "私が見たとき、父は車を洗っていました。",
+  "clueJa": "when I saw him（過去）",
+  "feedbackByOptionId": {
+   "b": "① is washing は今のことです。 ② when I saw him（過去）を見ましょう。③ 正しくは was washing。My father was washing the car when I saw him.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② when I saw him（過去）を見ましょう。③ 正しくは was washing。My father was washing the car when I saw him.",
+   "d": "① were は複数のときです。 ② when I saw him（過去）を見ましょう。③ 正しくは was washing。My father was washing the car when I saw him."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-053",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "It (　) heavily all morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was snowing"
+   },
+   {
+    "id": "b",
+    "text": "is snowed"
+   },
+   {
+    "id": "c",
+    "text": "snowing"
+   },
+   {
+    "id": "d",
+    "text": "were snowing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was snowing heavily all morning.",
+  "explanationJa": "it の過去進行形は was snowing。",
+  "translationJa": "午前中ずっと雪が激しく降っていました。",
+  "clueJa": "all morning（過去の時間帯）と It",
+  "feedbackByOptionId": {
+   "b": "① is snowed という形はありません。 ② all morning（過去の時間帯）と Itを見ましょう。③ 正しくは was snowing。It was snowing heavily all morning.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② all morning（過去の時間帯）と Itを見ましょう。③ 正しくは was snowing。It was snowing heavily all morning.",
+   "d": "① were は複数のときです。 ② all morning（過去の時間帯）と Itを見ましょう。③ 正しくは was snowing。It was snowing heavily all morning."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-054",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Were you (　) when I came in?",
+  "options": [
+   {
+    "id": "a",
+    "text": "sleeping"
+   },
+   {
+    "id": "b",
+    "text": "sleep"
+   },
+   {
+    "id": "c",
+    "text": "slept"
+   },
+   {
+    "id": "d",
+    "text": "sleeps"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Were you sleeping when I came in?",
+  "explanationJa": "were のあとは -ing。",
+  "translationJa": "私が入ってきたとき、寝ていましたか。",
+  "clueJa": "Were you のあと",
+  "feedbackByOptionId": {
+   "b": "① sleep は原形で、were のあとに置けません。 ② Were you のあとを見ましょう。③ 正しくは sleeping。Were you sleeping when I came in?",
+   "c": "① slept は過去形で、were のあとに置けません。 ② Were you のあとを見ましょう。③ 正しくは sleeping。Were you sleeping when I came in?",
+   "d": "① sleeps は現在形で、were のあとに置けません。 ② Were you のあとを見ましょう。③ 正しくは sleeping。Were you sleeping when I came in?"
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-055",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "When I arrived, the guests (　) dinner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were eating"
+   },
+   {
+    "id": "b",
+    "text": "was eating"
+   },
+   {
+    "id": "c",
+    "text": "eating"
+   },
+   {
+    "id": "d",
+    "text": "are eating"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When I arrived, the guests were eating dinner.",
+  "explanationJa": "were eating。",
+  "translationJa": "私が着いたとき、客は夕食を食べていました。",
+  "clueJa": "When I arrived（過去）と the guests（複数）",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。guests は複数です。 ② When I arrived（過去）と the guests（複数）を見ましょう。③ 正しくは were eating。When I arrived, the guests were eating dinner.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② When I arrived（過去）と the guests（複数）を見ましょう。③ 正しくは were eating。When I arrived, the guests were eating dinner.",
+   "d": "① are eating は今のことです。 ② When I arrived（過去）と the guests（複数）を見ましょう。③ 正しくは were eating。When I arrived, the guests were eating dinner."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-056",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He hurt his leg while he (　) soccer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was playing"
+   },
+   {
+    "id": "b",
+    "text": "is playing"
+   },
+   {
+    "id": "c",
+    "text": "playing"
+   },
+   {
+    "id": "d",
+    "text": "were playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He hurt his leg while he was playing soccer.",
+  "explanationJa": "過去の最中は was playing。",
+  "translationJa": "彼はサッカーをしている間に足をけがしました。",
+  "clueJa": "while と hurt（過去）",
+  "feedbackByOptionId": {
+   "b": "① is playing は今のことです。 ② while と hurt（過去）を見ましょう。③ 正しくは was playing。He hurt his leg while he was playing soccer.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② while と hurt（過去）を見ましょう。③ 正しくは was playing。He hurt his leg while he was playing soccer.",
+   "d": "① were は複数のときです。 ② while と hurt（過去）を見ましょう。③ 正しくは was playing。He hurt his leg while he was playing soccer."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-057",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "What (　) you doing at 8 p.m. yesterday?",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "did"
+   },
+   {
+    "id": "c",
+    "text": "was"
+   },
+   {
+    "id": "d",
+    "text": "are"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What were you doing at 8 p.m. yesterday?",
+  "explanationJa": "you の過去進行形の疑問は were。",
+  "translationJa": "昨日の午後8時、何をしていましたか。",
+  "clueJa": "doing と yesterday と you",
+  "feedbackByOptionId": {
+   "b": "① did のあとに -ing は続けられません。 ② doing と yesterday と youを見ましょう。③ 正しくは were。What were you doing at 8 p.m. yesterday?",
+   "c": "① was は I や he／she／it のときです。 ② doing と yesterday と youを見ましょう。③ 正しくは were。What were you doing at 8 p.m. yesterday?",
+   "d": "① are は今のことです。 ② doing と yesterday と youを見ましょう。③ 正しくは were。What were you doing at 8 p.m. yesterday?"
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-058",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My parents (　) TV when the earthquake happened.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were watching"
+   },
+   {
+    "id": "b",
+    "text": "was watching"
+   },
+   {
+    "id": "c",
+    "text": "are watching"
+   },
+   {
+    "id": "d",
+    "text": "watching"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My parents were watching TV when the earthquake happened.",
+  "explanationJa": "were watching。",
+  "translationJa": "地震が起きたとき、両親はテレビを見ていました。",
+  "clueJa": "when ～ happened（過去）と parents（複数）",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。 ② when ～ happened（過去）と parents（複数）を見ましょう。③ 正しくは were watching。My parents were watching TV when the earthquake happened.",
+   "c": "① are watching は今のことです。 ② when ～ happened（過去）と parents（複数）を見ましょう。③ 正しくは were watching。My parents were watching TV when the earthquake happened.",
+   "d": "① be動詞がありません。進行形は be動詞＋-ing です。 ② when ～ happened（過去）と parents（複数）を見ましょう。③ 正しくは were watching。My parents were watching TV when the earthquake happened."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-059",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) not talking about you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "did"
+   },
+   {
+    "id": "c",
+    "text": "was"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We were not talking about you.",
+  "explanationJa": "we の過去進行形の否定 were not＋-ing。",
+  "translationJa": "私たちはあなたのことを話していたのではありません。",
+  "clueJa": "talking と We（過去）",
+  "feedbackByOptionId": {
+   "b": "① did のあとに -ing は続けられません。 ② talking と We（過去）を見ましょう。③ 正しくは were。We were not talking about you.",
+   "c": "① was は I や he／she／it のときです。 ② talking と We（過去）を見ましょう。③ 正しくは were。We were not talking about you.",
+   "d": "① do のあとに -ing は続けられません。 ② talking と We（過去）を見ましょう。③ 正しくは were。We were not talking about you."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-060",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "現在進行形 am／is／are＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) to the station when I met her.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was walking"
+   },
+   {
+    "id": "b",
+    "text": "walking"
+   },
+   {
+    "id": "c",
+    "text": "walks"
+   },
+   {
+    "id": "d",
+    "text": "were walking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She was walking to the station when I met her.",
+  "explanationJa": "was walking。",
+  "translationJa": "私が会ったとき、彼女は駅へ歩いていました。",
+  "clueJa": "when I met her（過去）",
+  "feedbackByOptionId": {
+   "b": "① be動詞がありません。進行形は be動詞＋-ing です。 ② when I met her（過去）を見ましょう。③ 正しくは was walking。She was walking to the station when I met her.",
+   "c": "① walks は現在形で、met（過去）と合いません。 ② when I met her（過去）を見ましょう。③ 正しくは was walking。She was walking to the station when I met her.",
+   "d": "① were は複数のときです。 ② when I met her（過去）を見ましょう。③ 正しくは was walking。She was walking to the station when I met her."
+  },
+  "retryHintJa": "「今～している」は be動詞＋-ing。主語に合わせて am／is／are。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-061",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What are you doing?\nB: I'm (　) my room.",
+  "options": [
+   {
+    "id": "a",
+    "text": "cleaning"
+   },
+   {
+    "id": "b",
+    "text": "clean"
+   },
+   {
+    "id": "c",
+    "text": "cleans"
+   },
+   {
+    "id": "d",
+    "text": "cleaned"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm cleaning my room.",
+  "explanationJa": "am のあとは -ing。",
+  "translationJa": "A：何してるの？ B：部屋をそうじしているよ。",
+  "clueJa": "I'm のあと",
+  "feedbackByOptionId": {
+   "b": "① clean は原形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは cleaning。I'm cleaning my room.",
+   "c": "① cleans は現在形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは cleaning。I'm cleaning my room.",
+   "d": "① cleaned は過去形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは cleaning。I'm cleaning my room."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-062",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where is Dad?\nB: He's (　) in the garden.",
+  "options": [
+   {
+    "id": "a",
+    "text": "working"
+   },
+   {
+    "id": "b",
+    "text": "work"
+   },
+   {
+    "id": "c",
+    "text": "works"
+   },
+   {
+    "id": "d",
+    "text": "worked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He's working in the garden.",
+  "explanationJa": "is のあとは -ing。",
+  "translationJa": "A：お父さんはどこ？ B：庭で作業しているよ。",
+  "clueJa": "He's のあと",
+  "feedbackByOptionId": {
+   "b": "① work は原形で、is のあとに置けません。 ② He's のあとを見ましょう。③ 正しくは working。He's working in the garden.",
+   "c": "① works は現在形で、is のあとに置けません。 ② He's のあとを見ましょう。③ 正しくは working。He's working in the garden.",
+   "d": "① worked は過去形で、is のあとに置けません。 ② He's のあとを見ましょう。③ 正しくは working。He's working in the garden."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-063",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Are you eating?\nB: Yes, I (　). Sorry, can I call you later?",
+  "options": [
+   {
+    "id": "a",
+    "text": "am"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "eat"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, I am. Sorry, can I call you later?",
+  "explanationJa": "Are you ～? には I am で答える。",
+  "translationJa": "A：食事中？ B：うん。ごめん、あとでかけ直していい？",
+  "clueJa": "質問の Are you",
+  "feedbackByOptionId": {
+   "b": "① do は Do you ～? への答え方です。 ② 質問の Are youを見ましょう。③ 正しくは am。Yes, I am. Sorry, can I call you later?",
+   "c": "① are は質問の形です。答えの主語は I です。 ② 質問の Are youを見ましょう。③ 正しくは am。Yes, I am. Sorry, can I call you later?",
+   "d": "① Yes, I eat. とは答えません。 ② 質問の Are youを見ましょう。③ 正しくは am。Yes, I am. Sorry, can I call you later?"
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-064",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is it raining?\nB: No, it (　). Let's go out.",
+  "options": [
+   {
+    "id": "a",
+    "text": "isn't"
+   },
+   {
+    "id": "b",
+    "text": "doesn't"
+   },
+   {
+    "id": "c",
+    "text": "aren't"
+   },
+   {
+    "id": "d",
+    "text": "not"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, it isn't. Let's go out.",
+  "explanationJa": "Is ～? への No の答えは isn't。",
+  "translationJa": "A：雨降ってる？ B：ううん。出かけよう。",
+  "clueJa": "質問の Is",
+  "feedbackByOptionId": {
+   "b": "① doesn't は Does ～? への答え方です。 ② 質問の Isを見ましょう。③ 正しくは isn't。No, it isn't. Let's go out.",
+   "c": "① aren't は複数のときです。 ② 質問の Isを見ましょう。③ 正しくは isn't。No, it isn't. Let's go out.",
+   "d": "① not だけでは答えになりません。 ② 質問の Isを見ましょう。③ 正しくは isn't。No, it isn't. Let's go out."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-065",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What is Ken doing?\nB: He (　) a comic book.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is reading"
+   },
+   {
+    "id": "b",
+    "text": "reading"
+   },
+   {
+    "id": "c",
+    "text": "reads"
+   },
+   {
+    "id": "d",
+    "text": "are reading"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He is reading a comic book.",
+  "explanationJa": "is reading。",
+  "translationJa": "A：ケンは何をしているの？ B：マンガを読んでいるよ。",
+  "clueJa": "質問の is doing と He",
+  "feedbackByOptionId": {
+   "b": "① be動詞がありません。進行形は be動詞＋-ing です。 ② 質問の is doing と Heを見ましょう。③ 正しくは is reading。He is reading a comic book.",
+   "c": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② 質問の is doing と Heを見ましょう。③ 正しくは is reading。He is reading a comic book.",
+   "d": "① are は複数のときです。 ② 質問の is doing と Heを見ましょう。③ 正しくは is reading。He is reading a comic book."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-066",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who are you talking to?\nB: I'm (　) to my friend in Canada.",
+  "options": [
+   {
+    "id": "a",
+    "text": "talking"
+   },
+   {
+    "id": "b",
+    "text": "talk"
+   },
+   {
+    "id": "c",
+    "text": "talks"
+   },
+   {
+    "id": "d",
+    "text": "talked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm talking to my friend in Canada.",
+  "explanationJa": "am のあとは -ing。",
+  "translationJa": "A：だれと話しているの？ B：カナダの友だちと話しているよ。",
+  "clueJa": "I'm のあと",
+  "feedbackByOptionId": {
+   "b": "① talk は原形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは talking。I'm talking to my friend in Canada.",
+   "c": "① talks は現在形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは talking。I'm talking to my friend in Canada.",
+   "d": "① talked は過去形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは talking。I'm talking to my friend in Canada."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-067",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you help me?\nB: Sorry, I (　) my homework now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "am doing"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "doing"
+   },
+   {
+    "id": "d",
+    "text": "did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sorry, I am doing my homework now.",
+  "explanationJa": "今の最中なので am doing。",
+  "translationJa": "A：手伝ってくれる？ B：ごめん、今宿題をしているところなんだ。",
+  "clueJa": "now",
+  "feedbackByOptionId": {
+   "b": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② nowを見ましょう。③ 正しくは am doing。Sorry, I am doing my homework now.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② nowを見ましょう。③ 正しくは am doing。Sorry, I am doing my homework now.",
+   "d": "① did は過去形で、now と合いません。 ② nowを見ましょう。③ 正しくは am doing。Sorry, I am doing my homework now."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-068",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Why is Aya smiling?\nB: She's (　) a message from her friend.",
+  "options": [
+   {
+    "id": "a",
+    "text": "reading"
+   },
+   {
+    "id": "b",
+    "text": "read"
+   },
+   {
+    "id": "c",
+    "text": "reads"
+   },
+   {
+    "id": "d",
+    "text": "readed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She's reading a message from her friend.",
+  "explanationJa": "is のあとは -ing。",
+  "translationJa": "A：アヤはなぜほほえんでいるの？ B：友だちからのメッセージを読んでいるんだ。",
+  "clueJa": "She's のあと",
+  "feedbackByOptionId": {
+   "b": "① read は原形で、is のあとに置けません。 ② She's のあとを見ましょう。③ 正しくは reading。She's reading a message from her friend.",
+   "c": "① reads は現在形で、is のあとに置けません。 ② She's のあとを見ましょう。③ 正しくは reading。She's reading a message from her friend.",
+   "d": "① readed という形はありません。 ② She's のあとを見ましょう。③ 正しくは reading。She's reading a message from her friend."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-069",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Are your brothers playing outside?\nB: No, they (　). They're watching TV.",
+  "options": [
+   {
+    "id": "a",
+    "text": "aren't"
+   },
+   {
+    "id": "b",
+    "text": "don't"
+   },
+   {
+    "id": "c",
+    "text": "isn't"
+   },
+   {
+    "id": "d",
+    "text": "not"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, they aren't. They're watching TV.",
+  "explanationJa": "Are ～? への No の答えは aren't。",
+  "translationJa": "A：弟たちは外で遊んでいる？ B：ううん。テレビを見ているよ。",
+  "clueJa": "質問の Are と they",
+  "feedbackByOptionId": {
+   "b": "① don't は Do ～? への答え方です。 ② 質問の Are と theyを見ましょう。③ 正しくは aren't。No, they aren't. They're watching TV.",
+   "c": "① isn't は単数のときです。 ② 質問の Are と theyを見ましょう。③ 正しくは aren't。No, they aren't. They're watching TV.",
+   "d": "① not だけでは答えになりません。 ② 質問の Are と theyを見ましょう。③ 正しくは aren't。No, they aren't. They're watching TV."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-070",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I called you last night, but you didn't answer.\nB: Sorry. I (　) a bath.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was taking"
+   },
+   {
+    "id": "b",
+    "text": "am taking"
+   },
+   {
+    "id": "c",
+    "text": "take"
+   },
+   {
+    "id": "d",
+    "text": "were taking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sorry. I was taking a bath.",
+  "explanationJa": "過去のその時の最中なので was taking。",
+  "translationJa": "A：昨夜電話したけど出なかったね。B：ごめん。お風呂に入っていたんだ。",
+  "clueJa": "last night（そのとき）",
+  "feedbackByOptionId": {
+   "b": "① am taking は今のことです。 ② last night（そのとき）を見ましょう。③ 正しくは was taking。Sorry. I was taking a bath.",
+   "c": "① take は現在形で、過去のその時を表せません。 ② last night（そのとき）を見ましょう。③ 正しくは was taking。Sorry. I was taking a bath.",
+   "d": "① were は you や複数のときです。 ② last night（そのとき）を見ましょう。③ 正しくは was taking。Sorry. I was taking a bath."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-071",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What were you doing at five?\nB: We (　) basketball in the gym.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were practicing"
+   },
+   {
+    "id": "b",
+    "text": "was practicing"
+   },
+   {
+    "id": "c",
+    "text": "are practicing"
+   },
+   {
+    "id": "d",
+    "text": "practicing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We were practicing basketball in the gym.",
+  "explanationJa": "we の過去進行形は were＋-ing。",
+  "translationJa": "A：5時に何をしていた？ B：体育館でバスケットボールの練習をしていたよ。",
+  "clueJa": "質問の were と We",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。 ② 質問の were と Weを見ましょう。③ 正しくは were practicing。We were practicing basketball in the gym.",
+   "c": "① are practicing は今のことです。 ② 質問の were と Weを見ましょう。③ 正しくは were practicing。We were practicing basketball in the gym.",
+   "d": "① be動詞がありません。進行形は be動詞＋-ing です。 ② 質問の were と Weを見ましょう。③ 正しくは were practicing。We were practicing basketball in the gym."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-072",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Was your sister sleeping?\nB: Yes, she (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "did"
+   },
+   {
+    "id": "c",
+    "text": "were"
+   },
+   {
+    "id": "d",
+    "text": "is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, she was.",
+  "explanationJa": "Was ～? には was で答える。",
+  "translationJa": "A：お姉さんは寝ていた？ B：うん、寝ていたよ。",
+  "clueJa": "質問の Was",
+  "feedbackByOptionId": {
+   "b": "① did は Did ～? への答え方です。 ② 質問の Wasを見ましょう。③ 正しくは was。Yes, she was.",
+   "c": "① were は you や複数のときです。 ② 質問の Wasを見ましょう。③ 正しくは was。Yes, she was.",
+   "d": "① is は今のことです。 ② 質問の Wasを見ましょう。③ 正しくは was。Yes, she was."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-073",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Look! It's (　).\nB: Wow, it's the first snow this year!",
+  "options": [
+   {
+    "id": "a",
+    "text": "snowing"
+   },
+   {
+    "id": "b",
+    "text": "snow"
+   },
+   {
+    "id": "c",
+    "text": "snows"
+   },
+   {
+    "id": "d",
+    "text": "snowed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look! It's snowing.",
+  "explanationJa": "is のあとは -ing。",
+  "translationJa": "A：見て！ 雪が降っているよ。B：わあ、今年の初雪だね！",
+  "clueJa": "It's のあと",
+  "feedbackByOptionId": {
+   "b": "① snow は原形で、is のあとに置けません。 ② It's のあとを見ましょう。③ 正しくは snowing。Look! It's snowing.",
+   "c": "① snows は現在形で、is のあとに置けません。 ② It's のあとを見ましょう。③ 正しくは snowing。Look! It's snowing.",
+   "d": "① snowed は過去形で、is のあとに置けません。 ② It's のあとを見ましょう。③ 正しくは snowing。Look! It's snowing."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-074",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where are you going?\nB: I'm (　) to the convenience store. Do you need anything?",
+  "options": [
+   {
+    "id": "a",
+    "text": "going"
+   },
+   {
+    "id": "b",
+    "text": "go"
+   },
+   {
+    "id": "c",
+    "text": "goes"
+   },
+   {
+    "id": "d",
+    "text": "went"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm going to the convenience store. Do you need anything?",
+  "explanationJa": "am のあとは -ing。",
+  "translationJa": "A：どこへ行くの？ B：コンビニに行くところ。何かいる？",
+  "clueJa": "I'm のあと",
+  "feedbackByOptionId": {
+   "b": "① go は原形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは going。I'm going to the convenience store. Do you need anything?",
+   "c": "① goes は現在形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは going。I'm going to the convenience store. Do you need anything?",
+   "d": "① went は過去形で、am のあとに置けません。 ② I'm のあとを見ましょう。③ 正しくは going。I'm going to the convenience store. Do you need anything?"
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-075",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Was it raining when you got to school?\nB: No, it (　). It started later.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wasn't"
+   },
+   {
+    "id": "b",
+    "text": "didn't"
+   },
+   {
+    "id": "c",
+    "text": "isn't"
+   },
+   {
+    "id": "d",
+    "text": "weren't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, it wasn't. It started later.",
+  "explanationJa": "Was ～? への No の答えは wasn't。",
+  "translationJa": "A：学校に着いたとき雨は降っていた？ B：いいえ。あとで降り出したよ。",
+  "clueJa": "質問の Was",
+  "feedbackByOptionId": {
+   "b": "① didn't は Did ～? への答え方です。 ② 質問の Wasを見ましょう。③ 正しくは wasn't。No, it wasn't. It started later.",
+   "c": "① isn't は今のことです。 ② 質問の Wasを見ましょう。③ 正しくは wasn't。No, it wasn't. It started later.",
+   "d": "① weren't は複数のときです。 ② 質問の Wasを見ましょう。③ 正しくは wasn't。No, it wasn't. It started later."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-076",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Sorry I'm late. Were you waiting long?\nB: No, I (　) here only five minutes ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "got"
+   },
+   {
+    "id": "b",
+    "text": "was getting"
+   },
+   {
+    "id": "c",
+    "text": "get"
+   },
+   {
+    "id": "d",
+    "text": "am getting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, I got here only five minutes ago.",
+  "explanationJa": "「着いた」は1回の出来事なので過去形 got。",
+  "translationJa": "A：遅れてごめん。長く待った？ B：ううん、5分前に着いたばかりだよ。",
+  "clueJa": "five minutes ago（1回の出来事）",
+  "feedbackByOptionId": {
+   "b": "① was getting だと「着こうとしていた最中」で、ago と合いません。 ② five minutes ago（1回の出来事）を見ましょう。③ 正しくは got。No, I got here only five minutes ago.",
+   "c": "① get は現在形で、ago と合いません。 ② five minutes ago（1回の出来事）を見ましょう。③ 正しくは got。No, I got here only five minutes ago.",
+   "d": "① am getting は今のことで、ago と合いません。 ② five minutes ago（1回の出来事）を見ましょう。③ 正しくは got。No, I got here only five minutes ago."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-077",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What's that noise?\nB: The neighbors (　) a party.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are having"
+   },
+   {
+    "id": "b",
+    "text": "is having"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The neighbors are having a party.",
+  "explanationJa": "are having。",
+  "translationJa": "A：あの音は何？ B：おとなりさんがパーティーをしているんだ。",
+  "clueJa": "neighbors（複数）と今の音",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。 ② neighbors（複数）と今の音を見ましょう。③ 正しくは are having。The neighbors are having a party.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② neighbors（複数）と今の音を見ましょう。③ 正しくは are having。The neighbors are having a party.",
+   "d": "① has は3人称単数の形で、neighbors と合いません。 ② neighbors（複数）と今の音を見ましょう。③ 正しくは are having。The neighbors are having a party."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-078",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you see the accident?\nB: No. I (　) the other way.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was looking"
+   },
+   {
+    "id": "b",
+    "text": "am looking"
+   },
+   {
+    "id": "c",
+    "text": "looked at"
+   },
+   {
+    "id": "d",
+    "text": "were looking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No. I was looking the other way.",
+  "explanationJa": "その時していた最中なので was looking。",
+  "translationJa": "A：事故を見た？ B：ううん。反対側を見ていたんだ。",
+  "clueJa": "その時（事故のとき）",
+  "feedbackByOptionId": {
+   "b": "① am looking は今のことです。 ② その時（事故のとき）を見ましょう。③ 正しくは was looking。No. I was looking the other way.",
+   "c": "① looked at the other way とは言いません。 ② その時（事故のとき）を見ましょう。③ 正しくは was looking。No. I was looking the other way.",
+   "d": "① were は you や複数のときです。 ② その時（事故のとき）を見ましょう。③ 正しくは was looking。No. I was looking the other way."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-079",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is Mom cooking?\nB: No, she isn't. She's (　) a nap.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taking"
+   },
+   {
+    "id": "b",
+    "text": "take"
+   },
+   {
+    "id": "c",
+    "text": "takes"
+   },
+   {
+    "id": "d",
+    "text": "took"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, she isn't. She's taking a nap.",
+  "explanationJa": "is のあとは -ing。take a nap で「昼寝する」。",
+  "translationJa": "A：お母さんは料理中？ B：ううん。昼寝しているよ。",
+  "clueJa": "She's のあと",
+  "feedbackByOptionId": {
+   "b": "① take は原形で、is のあとに置けません。 ② She's のあとを見ましょう。③ 正しくは taking。No, she isn't. She's taking a nap.",
+   "c": "① takes は現在形で、is のあとに置けません。 ② She's のあとを見ましょう。③ 正しくは taking。No, she isn't. She's taking a nap.",
+   "d": "① took は過去形で、is のあとに置けません。 ② She's のあとを見ましょう。③ 正しくは taking。No, she isn't. She's taking a nap."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-080",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "会話の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is your father home?\nB: No. He's (　) the dog in the park.",
+  "options": [
+   {
+    "id": "a",
+    "text": "walking"
+   },
+   {
+    "id": "b",
+    "text": "walk"
+   },
+   {
+    "id": "c",
+    "text": "walks"
+   },
+   {
+    "id": "d",
+    "text": "walked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No. He's walking the dog in the park.",
+  "explanationJa": "is のあとは -ing。",
+  "translationJa": "A：お父さんは家にいる？ B：ううん。公園で犬の散歩をしているよ。",
+  "clueJa": "He's のあと",
+  "feedbackByOptionId": {
+   "b": "① walk は原形で、is のあとに置けません。 ② He's のあとを見ましょう。③ 正しくは walking。No. He's walking the dog in the park.",
+   "c": "① walks は現在形で、is のあとに置けません。 ② He's のあとを見ましょう。③ 正しくは walking。No. He's walking the dog in the park.",
+   "d": "① walked は過去形で、is のあとに置けません。 ② He's のあとを見ましょう。③ 正しくは walking。No. He's walking the dog in the park."
+  },
+  "retryHintJa": "今していること・そのときしていたことを進行形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-081",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Now my mother (　) breakfast.",
+  "context": "It's seven in the morning. Now my mother (　) breakfast. My father is reading the newspaper.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is making"
+   },
+   {
+    "id": "b",
+    "text": "making"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "are making"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Now my mother is making breakfast.",
+  "explanationJa": "is making。",
+  "translationJa": "今は朝の7時です。母は朝ごはんを作っています。父は新聞を読んでいます。",
+  "clueJa": "Now と主語 my mother",
+  "feedbackByOptionId": {
+   "b": "① be動詞がありません。進行形は be動詞＋-ing です。 ② Now と主語 my motherを見ましょう。③ 正しくは is making。Now my mother is making breakfast.",
+   "c": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② Now と主語 my motherを見ましょう。③ 正しくは is making。Now my mother is making breakfast.",
+   "d": "① are は複数のときです。 ② Now と主語 my motherを見ましょう。③ 正しくは is making。Now my mother is making breakfast."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-082",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Some children (　) in the river.",
+  "context": "Look at this picture. Some children (　) in the river. They look very happy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are swimming"
+   },
+   {
+    "id": "b",
+    "text": "is swimming"
+   },
+   {
+    "id": "c",
+    "text": "swimming"
+   },
+   {
+    "id": "d",
+    "text": "swims"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Some children are swimming in the river.",
+  "explanationJa": "are swimming。",
+  "translationJa": "この写真を見て。子どもたちが川で泳いでいます。とても楽しそうです。",
+  "clueJa": "Look at this picture と children（複数）",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。 ② Look at this picture と children（複数）を見ましょう。③ 正しくは are swimming。Some children are swimming in the river.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② Look at this picture と children（複数）を見ましょう。③ 正しくは are swimming。Some children are swimming in the river.",
+   "d": "① swims は3人称単数の形で、children と合いません。 ② Look at this picture と children（複数）を見ましょう。③ 正しくは are swimming。Some children are swimming in the river."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-083",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "When I got home, my dog (　) for me at the door.",
+  "context": "Yesterday I came home late. When I got home, my dog (　) for me at the door.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was waiting"
+   },
+   {
+    "id": "b",
+    "text": "is waiting"
+   },
+   {
+    "id": "c",
+    "text": "waiting"
+   },
+   {
+    "id": "d",
+    "text": "were waiting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When I got home, my dog was waiting for me at the door.",
+  "explanationJa": "was waiting。",
+  "translationJa": "昨日、私は遅く帰りました。家に着いたとき、犬が玄関で私を待っていました。",
+  "clueJa": "When I got home（過去）",
+  "feedbackByOptionId": {
+   "b": "① is waiting は今のことです。 ② When I got home（過去）を見ましょう。③ 正しくは was waiting。When I got home, my dog was waiting for me at the door.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② When I got home（過去）を見ましょう。③ 正しくは was waiting。When I got home, my dog was waiting for me at the door.",
+   "d": "① were は複数のときです。 ② When I got home（過去）を見ましょう。③ 正しくは was waiting。When I got home, my dog was waiting for me at the door."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-084",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Many people (　) pictures of it.",
+  "context": "Yesterday evening, there was a big rainbow in the sky. Many people (　) pictures of it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were taking"
+   },
+   {
+    "id": "b",
+    "text": "was taking"
+   },
+   {
+    "id": "c",
+    "text": "are taking"
+   },
+   {
+    "id": "d",
+    "text": "taking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many people were taking pictures of it.",
+  "explanationJa": "were taking。",
+  "translationJa": "昨日の夕方、空に大きなにじが出ました。多くの人がその写真をとっていました。",
+  "clueJa": "Yesterday evening と people（複数）",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。 ② Yesterday evening と people（複数）を見ましょう。③ 正しくは were taking。Many people were taking pictures of it.",
+   "c": "① are taking は今のことです。 ② Yesterday evening と people（複数）を見ましょう。③ 正しくは were taking。Many people were taking pictures of it.",
+   "d": "① be動詞がありません。進行形は be動詞＋-ing です。 ② Yesterday evening と people（複数）を見ましょう。③ 正しくは were taking。Many people were taking pictures of it."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-085",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Right now, I (　) on the train.",
+  "context": "Right now, I (　) on the train. I can see mountains from the window.",
+  "options": [
+   {
+    "id": "a",
+    "text": "am sitting"
+   },
+   {
+    "id": "b",
+    "text": "sit"
+   },
+   {
+    "id": "c",
+    "text": "sitting"
+   },
+   {
+    "id": "d",
+    "text": "was sitting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Right now, I am sitting on the train.",
+  "explanationJa": "am sitting。",
+  "translationJa": "今、私は電車に座っています。窓から山が見えます。",
+  "clueJa": "Right now と I",
+  "feedbackByOptionId": {
+   "b": "① 原形・現在形では「今～している最中」を表せません。now／Look! などと合いません。 ② Right now と Iを見ましょう。③ 正しくは am sitting。Right now, I am sitting on the train.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② Right now と Iを見ましょう。③ 正しくは am sitting。Right now, I am sitting on the train.",
+   "d": "① was sitting はそのときのこと（過去）です。Right now と合いません。 ② Right now と Iを見ましょう。③ 正しくは am sitting。Right now, I am sitting on the train."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-086",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "It (　) when we left the house.",
+  "context": "Last Christmas was very cold. It (　) when we left the house.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was snowing"
+   },
+   {
+    "id": "b",
+    "text": "is snowing"
+   },
+   {
+    "id": "c",
+    "text": "snowing"
+   },
+   {
+    "id": "d",
+    "text": "were snowing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was snowing when we left the house.",
+  "explanationJa": "was snowing。",
+  "translationJa": "去年のクリスマスはとても寒かったです。私たちが家を出たとき、雪が降っていました。",
+  "clueJa": "when we left（過去）と It",
+  "feedbackByOptionId": {
+   "b": "① is snowing は今のことです。 ② when we left（過去）と Itを見ましょう。③ 正しくは was snowing。It was snowing when we left the house.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② when we left（過去）と Itを見ましょう。③ 正しくは was snowing。It was snowing when we left the house.",
+   "d": "① were は複数のときです。 ② when we left（過去）と Itを見ましょう。③ 正しくは was snowing。It was snowing when we left the house."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-087",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "While she (　) in the park, she found a little kitten.",
+  "context": "Maki wanted a pet. While she (　) in the park, she found a little kitten.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was walking"
+   },
+   {
+    "id": "b",
+    "text": "is walking"
+   },
+   {
+    "id": "c",
+    "text": "walking"
+   },
+   {
+    "id": "d",
+    "text": "walked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "While she was walking in the park, she found a little kitten.",
+  "explanationJa": "過去の最中は was walking。",
+  "translationJa": "マキは犬を飼いたいと思っていました。公園を歩いている間に、小さな子ネコを見つけました。",
+  "clueJa": "While と found（過去）",
+  "feedbackByOptionId": {
+   "b": "① is walking は今のことです。 ② While と found（過去）を見ましょう。③ 正しくは was walking。While she was walking in the park, she found a little kitten.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② While と found（過去）を見ましょう。③ 正しくは was walking。While she was walking in the park, she found a little kitten.",
+   "d": "① walked は1回の出来事で、while（～している間）と合いません。 ② While と found（過去）を見ましょう。③ 正しくは was walking。While she was walking in the park, she found a little kitten."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-088",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "These days, more and more people (　) bikes to work.",
+  "context": "These days, more and more people (　) bikes to work. It's good for their health and the environment.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are using"
+   },
+   {
+    "id": "b",
+    "text": "is using"
+   },
+   {
+    "id": "c",
+    "text": "using"
+   },
+   {
+    "id": "d",
+    "text": "uses"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These days, more and more people are using bikes to work.",
+  "explanationJa": "変化している最中のことも進行形。are using。",
+  "translationJa": "最近、ますます多くの人が自転車で通勤しています。体にも環境にもいいからです。",
+  "clueJa": "These days（最近・変化中）と people（複数）",
+  "feedbackByOptionId": {
+   "b": "① is は単数のときです。 ② These days（最近・変化中）と people（複数）を見ましょう。③ 正しくは are using。These days, more and more people are using bikes to work.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② These days（最近・変化中）と people（複数）を見ましょう。③ 正しくは are using。These days, more and more people are using bikes to work.",
+   "d": "① uses は3人称単数の形で、people と合いません。 ② These days（最近・変化中）と people（複数）を見ましょう。③ 正しくは are using。These days, more and more people are using bikes to work."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-089",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Everyone (　) a good time.",
+  "context": "Now we are having a class party. Everyone (　) a good time.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is having"
+   },
+   {
+    "id": "b",
+    "text": "are having"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Everyone is having a good time.",
+  "explanationJa": "everyone は単数あつかい。is having。",
+  "translationJa": "今、私たちはクラスのパーティーをしています。みんな楽しんでいます。",
+  "clueJa": "今のパーティーと Everyone（単数）",
+  "feedbackByOptionId": {
+   "b": "① are は複数のときです。everyone は単数あつかいです。 ② 今のパーティーと Everyone（単数）を見ましょう。③ 正しくは is having。Everyone is having a good time.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② 今のパーティーと Everyone（単数）を見ましょう。③ 正しくは is having。Everyone is having a good time.",
+   "d": "① have は everyone に合いません（has）。 ② 今のパーティーと Everyone（単数）を見ましょう。③ 正しくは is having。Everyone is having a good time."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-090",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "文脈の中の進行形",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "At that time, he (　) in a small town in Italy.",
+  "context": "When my English teacher was young, he traveled around Europe. At that time, he (　) in a small town in Italy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was living"
+   },
+   {
+    "id": "b",
+    "text": "is living"
+   },
+   {
+    "id": "c",
+    "text": "living"
+   },
+   {
+    "id": "d",
+    "text": "were living"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "At that time, he was living in a small town in Italy.",
+  "explanationJa": "was living。",
+  "translationJa": "私の英語の先生は若いころ、ヨーロッパを旅行しました。そのころ、イタリアの小さな町に住んでいました。",
+  "clueJa": "At that time（そのころ）",
+  "feedbackByOptionId": {
+   "b": "① is living は今のことです。 ② At that time（そのころ）を見ましょう。③ 正しくは was living。At that time, he was living in a small town in Italy.",
+   "c": "① be動詞がありません。進行形は be動詞＋-ing です。 ② At that time（そのころ）を見ましょう。③ 正しくは was living。At that time, he was living in a small town in Italy.",
+   "d": "① were は複数のときです。 ② At that time（そのころ）を見ましょう。③ 正しくは was living。At that time, he was living in a small town in Italy."
+  },
+  "retryHintJa": "文章の時（今／そのとき）を読み取り、現在進行形か過去進行形かを決める。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-091",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は今テレビを見ています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "am"
+   },
+   {
+    "id": "t3",
+    "text": "watching"
+   },
+   {
+    "id": "t4",
+    "text": "TV"
+   },
+   {
+    "id": "t5",
+    "text": "now."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "I am watching TV now.",
+  "explanationJa": "I → am → watching → TV → now。",
+  "translationJa": "私は今テレビを見ています。",
+  "clueJa": "am watching",
+  "orderFeedbackJa": "be動詞のあとに -ing。まちがえやすい例：I watching am TV now.（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-092",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼らは公園で走っています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "They"
+   },
+   {
+    "id": "t2",
+    "text": "are"
+   },
+   {
+    "id": "t3",
+    "text": "running"
+   },
+   {
+    "id": "t4",
+    "text": "in the park."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "They are running in the park.",
+  "explanationJa": "They → are → running → in the park。",
+  "translationJa": "彼らは公園で走っています。",
+  "clueJa": "are running",
+  "orderFeedbackJa": "まちがえやすい例：They running are ～（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-093",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "あなたは何をしているのですか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "What"
+   },
+   {
+    "id": "t2",
+    "text": "are"
+   },
+   {
+    "id": "t3",
+    "text": "you"
+   },
+   {
+    "id": "t4",
+    "text": "doing?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "What are you doing?",
+  "explanationJa": "What → are → you → doing。",
+  "translationJa": "あなたは何をしているのですか。",
+  "clueJa": "What are you ～ing?",
+  "orderFeedbackJa": "まちがえやすい例：What you are doing?（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-094",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼女は今勉強していません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "She"
+   },
+   {
+    "id": "t2",
+    "text": "isn't"
+   },
+   {
+    "id": "t3",
+    "text": "studying"
+   },
+   {
+    "id": "t4",
+    "text": "now."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "She isn't studying now.",
+  "explanationJa": "She → isn't → studying → now。",
+  "translationJa": "彼女は今勉強していません。",
+  "clueJa": "isn't＋-ing",
+  "orderFeedbackJa": "まちがえやすい例：She doesn't studying now.（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-095",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私はそのとき本を読んでいました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "was"
+   },
+   {
+    "id": "t3",
+    "text": "reading"
+   },
+   {
+    "id": "t4",
+    "text": "a book"
+   },
+   {
+    "id": "t5",
+    "text": "then."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "I was reading a book then.",
+  "explanationJa": "I → was → reading → a book → then。",
+  "translationJa": "私はそのとき本を読んでいました。",
+  "clueJa": "was reading",
+  "orderFeedbackJa": "まちがえやすい例：I was read a book then.（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-096",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "あなたは昨夜9時に何をしていましたか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "What"
+   },
+   {
+    "id": "t2",
+    "text": "were"
+   },
+   {
+    "id": "t3",
+    "text": "you"
+   },
+   {
+    "id": "t4",
+    "text": "doing"
+   },
+   {
+    "id": "t5",
+    "text": "at nine last night?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "What were you doing at nine last night?",
+  "explanationJa": "What → were → you → doing → 時。",
+  "translationJa": "あなたは昨夜9時に何をしていましたか。",
+  "clueJa": "were you doing",
+  "orderFeedbackJa": "まちがえやすい例：What did you doing ～（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-097",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "雨が降っています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "It"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "raining."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3"
+  ],
+  "completedSentence": "It is raining.",
+  "explanationJa": "It → is → raining。",
+  "translationJa": "雨が降っています。",
+  "clueJa": "It is raining",
+  "orderFeedbackJa": "天気は It。まちがえやすい例：It raining is.（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-098",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私が帰宅したとき、母は料理をしていました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "My mother"
+   },
+   {
+    "id": "t2",
+    "text": "was"
+   },
+   {
+    "id": "t3",
+    "text": "cooking"
+   },
+   {
+    "id": "t4",
+    "text": "when"
+   },
+   {
+    "id": "t5",
+    "text": "I came home."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "My mother was cooking when I came home.",
+  "explanationJa": "主節 → when ～。",
+  "translationJa": "私が帰宅したとき、母は料理をしていました。",
+  "clueJa": "was cooking と when",
+  "orderFeedbackJa": "まちがえやすい例：My mother was cooking I came home when.（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-099",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼らはバスを待っているのですか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Are"
+   },
+   {
+    "id": "t2",
+    "text": "they"
+   },
+   {
+    "id": "t3",
+    "text": "waiting"
+   },
+   {
+    "id": "t4",
+    "text": "for"
+   },
+   {
+    "id": "t5",
+    "text": "the bus?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "Are they waiting for the bus?",
+  "explanationJa": "Are → they → waiting → for the bus。",
+  "translationJa": "彼らはバスを待っているのですか。",
+  "clueJa": "Are they ～ing?",
+  "orderFeedbackJa": "まちがえやすい例：Do they waiting ～（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M10-100",
+  "level": "junior",
+  "unitId": "M10",
+  "subtopic": "進行形の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "犬がソファで寝ています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The dog"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "sleeping"
+   },
+   {
+    "id": "t4",
+    "text": "on the sofa."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "The dog is sleeping on the sofa.",
+  "explanationJa": "The dog → is → sleeping → on the sofa。",
+  "translationJa": "犬がソファで寝ています。",
+  "clueJa": "is sleeping",
+  "orderFeedbackJa": "まちがえやすい例：The dog sleeping is ～（×）",
+  "retryHintJa": "主語 → be動詞 → -ing → 目的語 → 場所・時。"
+ }
+]

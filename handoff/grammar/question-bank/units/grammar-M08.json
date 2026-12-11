@@ -1,0 +1,4027 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-001",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "School starts (　) 8:30.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "School starts at 8:30.",
+  "explanationJa": "時刻には at。",
+  "translationJa": "学校は8時30分に始まります。",
+  "clueJa": "8:30（時刻）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② 8:30（時刻）を見ましょう。③ 正しくは at。School starts at 8:30.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② 8:30（時刻）を見ましょう。③ 正しくは at。School starts at 8:30.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② 8:30（時刻）を見ましょう。③ 正しくは at。School starts at 8:30."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-002",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I play tennis (　) Sundays.",
+  "options": [
+   {
+    "id": "a",
+    "text": "on"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I play tennis on Sundays.",
+  "explanationJa": "曜日には on。",
+  "translationJa": "私は日曜日にテニスをします。",
+  "clueJa": "Sundays（曜日）",
+  "feedbackByOptionId": {
+   "b": "① at は時刻や、せまい地点に使います。 ② Sundays（曜日）を見ましょう。③ 正しくは on。I play tennis on Sundays.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② Sundays（曜日）を見ましょう。③ 正しくは on。I play tennis on Sundays.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② Sundays（曜日）を見ましょう。③ 正しくは on。I play tennis on Sundays."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-003",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My birthday is (　) May.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My birthday is in May.",
+  "explanationJa": "月には in。",
+  "translationJa": "私の誕生日は5月です。",
+  "clueJa": "May（月）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② May（月）を見ましょう。③ 正しくは in。My birthday is in May.",
+   "c": "① at は時刻や、せまい地点に使います。 ② May（月）を見ましょう。③ 正しくは in。My birthday is in May.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② May（月）を見ましょう。③ 正しくは in。My birthday is in May."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-004",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We go skiing (　) winter.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We go skiing in winter.",
+  "explanationJa": "季節には in。",
+  "translationJa": "私たちは冬にスキーに行きます。",
+  "clueJa": "winter（季節）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② winter（季節）を見ましょう。③ 正しくは in。We go skiing in winter.",
+   "c": "① at は時刻や、せまい地点に使います。 ② winter（季節）を見ましょう。③ 正しくは in。We go skiing in winter.",
+   "d": "① to は「～へ（行き先）」に使います。 ② winter（季節）を見ましょう。③ 正しくは in。We go skiing in winter."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-005",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The festival is (　) July 7.",
+  "options": [
+   {
+    "id": "a",
+    "text": "on"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The festival is on July 7.",
+  "explanationJa": "日付には on。",
+  "translationJa": "お祭りは7月7日です。",
+  "clueJa": "July 7（日付）",
+  "feedbackByOptionId": {
+   "b": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② July 7（日付）を見ましょう。③ 正しくは on。The festival is on July 7.",
+   "c": "① at は時刻や、せまい地点に使います。 ② July 7（日付）を見ましょう。③ 正しくは on。The festival is on July 7.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② July 7（日付）を見ましょう。③ 正しくは on。The festival is on July 7."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-006",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I usually read books (　) night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I usually read books at night.",
+  "explanationJa": "at night で「夜に」（決まった言い方）。",
+  "translationJa": "私はたいてい夜に本を読みます。",
+  "clueJa": "night",
+  "feedbackByOptionId": {
+   "b": "① in night とは言いません（in the morning などとちがい、night は at）。 ② nightを見ましょう。③ 正しくは at。I usually read books at night.",
+   "c": "① on は曜日・日付や、表面に接しているときに使います。 ② nightを見ましょう。③ 正しくは at。I usually read books at night.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② nightを見ましょう。③ 正しくは at。I usually read books at night."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-007",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I study (　) the morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "by"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I study in the morning.",
+  "explanationJa": "in the morning（午前中に）。",
+  "translationJa": "私は午前中に勉強します。",
+  "clueJa": "the morning",
+  "feedbackByOptionId": {
+   "b": "① at は時刻や、せまい地点に使います。 ② the morningを見ましょう。③ 正しくは in。I study in the morning.",
+   "c": "① on は曜日・日付や、表面に接しているときに使います。 ② the morningを見ましょう。③ 正しくは in。I study in the morning.",
+   "d": "① by は「～によって・～までに・～のそば」に使います。 ② the morningを見ましょう。③ 正しくは in。I study in the morning."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-008",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He was born (　) 2012.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He was born in 2012.",
+  "explanationJa": "年には in。",
+  "translationJa": "彼は2012年に生まれました。",
+  "clueJa": "2012（年）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② 2012（年）を見ましょう。③ 正しくは in。He was born in 2012.",
+   "c": "① at は時刻や、せまい地点に使います。 ② 2012（年）を見ましょう。③ 正しくは in。He was born in 2012.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② 2012（年）を見ましょう。③ 正しくは in。He was born in 2012."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-009",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Let's meet (　) noon.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Let's meet at noon.",
+  "explanationJa": "noon（正午）は時刻と同じく at。",
+  "translationJa": "正午に会おう。",
+  "clueJa": "noon（正午）",
+  "feedbackByOptionId": {
+   "b": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② noon（正午）を見ましょう。③ 正しくは at。Let's meet at noon.",
+   "c": "① on は曜日・日付や、表面に接しているときに使います。 ② noon（正午）を見ましょう。③ 正しくは at。Let's meet at noon.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② noon（正午）を見ましょう。③ 正しくは at。Let's meet at noon."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-010",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We have a party (　) Christmas Eve.",
+  "options": [
+   {
+    "id": "a",
+    "text": "on"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We have a party on Christmas Eve.",
+  "explanationJa": "特定の日には on。",
+  "translationJa": "クリスマスイブにパーティーをします。",
+  "clueJa": "Christmas Eve（特定の日）",
+  "feedbackByOptionId": {
+   "b": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② Christmas Eve（特定の日）を見ましょう。③ 正しくは on。We have a party on Christmas Eve.",
+   "c": "① at は時刻や、せまい地点に使います。 ② Christmas Eve（特定の日）を見ましょう。③ 正しくは on。We have a party on Christmas Eve.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② Christmas Eve（特定の日）を見ましょう。③ 正しくは on。We have a party on Christmas Eve."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-011",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'll call you (　) Monday morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "on"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'll call you on Monday morning.",
+  "explanationJa": "曜日がつく朝・午後は on。",
+  "translationJa": "月曜日の朝に電話します。",
+  "clueJa": "Monday morning（曜日がつく）",
+  "feedbackByOptionId": {
+   "b": "① in は the morning だけのとき（in the morning）です。曜日がつくと on。 ② Monday morning（曜日がつく）を見ましょう。③ 正しくは on。I'll call you on Monday morning.",
+   "c": "① at は時刻や、せまい地点に使います。 ② Monday morning（曜日がつく）を見ましょう。③ 正しくは on。I'll call you on Monday morning.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② Monday morning（曜日がつく）を見ましょう。③ 正しくは on。I'll call you on Monday morning."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-012",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The shop is closed (　) New Year's Day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "on"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The shop is closed on New Year's Day.",
+  "explanationJa": "特定の日には on。",
+  "translationJa": "その店は元日は休みです。",
+  "clueJa": "New Year's Day（特定の日）",
+  "feedbackByOptionId": {
+   "b": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② New Year's Day（特定の日）を見ましょう。③ 正しくは on。The shop is closed on New Year's Day.",
+   "c": "① at は時刻や、せまい地点に使います。 ② New Year's Day（特定の日）を見ましょう。③ 正しくは on。The shop is closed on New Year's Day.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② New Year's Day（特定の日）を見ましょう。③ 正しくは on。The shop is closed on New Year's Day."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-013",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Please finish your report (　) Friday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "by"
+   },
+   {
+    "id": "b",
+    "text": "until"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "in"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please finish your report by Friday.",
+  "explanationJa": "「～までに（期限）」は by。",
+  "translationJa": "金曜日までにレポートを終えてください。",
+  "clueJa": "finish（終える）と「～までに」",
+  "feedbackByOptionId": {
+   "b": "① until は「～までずっと」で、finish（1回終える）とは合いません。 ② finish（終える）と「～までに」を見ましょう。③ 正しくは by。Please finish your report by Friday.",
+   "c": "① at は時刻や、せまい地点に使います。 ② finish（終える）と「～までに」を見ましょう。③ 正しくは by。Please finish your report by Friday.",
+   "d": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② finish（終える）と「～までに」を見ましょう。③ 正しくは by。Please finish your report by Friday."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-014",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I stayed home (　) noon.",
+  "options": [
+   {
+    "id": "a",
+    "text": "until"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "in"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I stayed home until noon.",
+  "explanationJa": "「～までずっと」は until。",
+  "translationJa": "正午まで家にいました。",
+  "clueJa": "stayed（ずっといた）と「～まで」",
+  "feedbackByOptionId": {
+   "b": "① by は「～までに（期限）」で、stayed（ずっといる）とは合いません。 ② stayed（ずっといた）と「～まで」を見ましょう。③ 正しくは until。I stayed home until noon.",
+   "c": "① on noon とは言いません。 ② stayed（ずっといた）と「～まで」を見ましょう。③ 正しくは until。I stayed home until noon.",
+   "d": "① in noon とは言いません。 ② stayed（ずっといた）と「～まで」を見ましょう。③ 正しくは until。I stayed home until noon."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-015",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I've lived here (　) five years.",
+  "options": [
+   {
+    "id": "a",
+    "text": "for"
+   },
+   {
+    "id": "b",
+    "text": "since"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I've lived here for five years.",
+  "explanationJa": "期間には for。",
+  "translationJa": "私はここに5年間住んでいます。",
+  "clueJa": "five years（期間）",
+  "feedbackByOptionId": {
+   "b": "① since は「～から（始まった時点）」に使います。five years は期間です。 ② five years（期間）を見ましょう。③ 正しくは for。I've lived here for five years.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② five years（期間）を見ましょう。③ 正しくは for。I've lived here for five years.",
+   "d": "① at は時刻や、せまい地点に使います。 ② five years（期間）を見ましょう。③ 正しくは for。I've lived here for five years."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-016",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She has been sick (　) last Monday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "since"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "from"
+   },
+   {
+    "id": "d",
+    "text": "in"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She has been sick since last Monday.",
+  "explanationJa": "現在完了で「～から」の始まりは since。",
+  "translationJa": "彼女は先週の月曜日からずっと病気です。",
+  "clueJa": "last Monday（始まった時点）と has been",
+  "feedbackByOptionId": {
+   "b": "① for は期間（～の間）に使います。last Monday は時点です。 ② last Monday（始まった時点）と has beenを見ましょう。③ 正しくは since。She has been sick since last Monday.",
+   "c": "① from は「～から」ですが、現在完了で「～からずっと」は since を使います。 ② last Monday（始まった時点）と has beenを見ましょう。③ 正しくは since。She has been sick since last Monday.",
+   "d": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② last Monday（始まった時点）と has beenを見ましょう。③ 正しくは since。She has been sick since last Monday."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-017",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "時を表す前置詞 at／on／in",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We talked (　) lunch.",
+  "options": [
+   {
+    "id": "a",
+    "text": "during"
+   },
+   {
+    "id": "b",
+    "text": "while"
+   },
+   {
+    "id": "c",
+    "text": "for"
+   },
+   {
+    "id": "d",
+    "text": "since"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We talked during lunch.",
+  "explanationJa": "名詞の前で「～の間に」は during。",
+  "translationJa": "私たちは昼食の間に話しました。",
+  "clueJa": "lunch（名詞）",
+  "feedbackByOptionId": {
+   "b": "① while のあとには文（主語＋動詞）が来ます。lunch は名詞です。 ② lunch（名詞）を見ましょう。③ 正しくは during。We talked during lunch.",
+   "c": "① for は期間の長さ（for an hour など）に使います。 ② lunch（名詞）を見ましょう。③ 正しくは during。We talked during lunch.",
+   "d": "① since は「～から」で、過去形 talked とは合いません。 ② lunch（名詞）を見ましょう。③ 正しくは during。We talked during lunch."
+  },
+  "retryHintJa": "時刻は at、曜日・日付は on、月・年・季節は in。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-018",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My cat is (　) the box.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My cat is in the box.",
+  "explanationJa": "中にいるので in。",
+  "translationJa": "ネコは箱の中にいます。",
+  "clueJa": "箱の中",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② 箱の中を見ましょう。③ 正しくは in。My cat is in the box.",
+   "c": "① at は時刻や、せまい地点に使います。 ② 箱の中を見ましょう。③ 正しくは in。My cat is in the box.",
+   "d": "① to は「～へ（行き先）」に使います。 ② 箱の中を見ましょう。③ 正しくは in。My cat is in the box."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-019",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There is a picture (　) the wall.",
+  "options": [
+   {
+    "id": "a",
+    "text": "on"
+   },
+   {
+    "id": "b",
+    "text": "to"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "into"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There is a picture on the wall.",
+  "explanationJa": "表面に接しているので on。",
+  "translationJa": "かべに絵がかかっています。",
+  "clueJa": "the wall（表面）",
+  "feedbackByOptionId": {
+   "b": "① to は「～へ（行き先）」に使います。 ② the wall（表面）を見ましょう。③ 正しくは on。There is a picture on the wall.",
+   "c": "① at は時刻や、せまい地点に使います。 ② the wall（表面）を見ましょう。③ 正しくは on。There is a picture on the wall.",
+   "d": "① into は「～の中へ」で、動きを表します。 ② the wall（表面）を見ましょう。③ 正しくは on。There is a picture on the wall."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-020",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Your bag is (　) the desk.",
+  "options": [
+   {
+    "id": "a",
+    "text": "under"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Your bag is under the desk.",
+  "explanationJa": "下にあるので under。",
+  "translationJa": "あなたのかばんは机の下にあります。",
+  "clueJa": "机の下",
+  "feedbackByOptionId": {
+   "b": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② 机の下を見ましょう。③ 正しくは under。Your bag is under the desk.",
+   "c": "① at は時刻や、せまい地点に使います。 ② 机の下を見ましょう。③ 正しくは under。Your bag is under the desk.",
+   "d": "① to は「～へ（行き先）」に使います。 ② 机の下を見ましょう。③ 正しくは under。Your bag is under the desk."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-021",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I live (　) Osaka.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I live in Osaka.",
+  "explanationJa": "都市など広い場所には in。",
+  "translationJa": "私は大阪に住んでいます。",
+  "clueJa": "Osaka（都市）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② Osaka（都市）を見ましょう。③ 正しくは in。I live in Osaka.",
+   "c": "① at は時刻や、せまい地点に使います。 ② Osaka（都市）を見ましょう。③ 正しくは in。I live in Osaka.",
+   "d": "① to は「～へ（行き先）」に使います。 ② Osaka（都市）を見ましょう。③ 正しくは in。I live in Osaka."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-022",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Let's meet (　) the station.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "of"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Let's meet at the station.",
+  "explanationJa": "待ち合わせの地点には at。",
+  "translationJa": "駅で会おう。",
+  "clueJa": "the station（待ち合わせの地点）",
+  "feedbackByOptionId": {
+   "b": "① of は「～の」に使います。 ② the station（待ち合わせの地点）を見ましょう。③ 正しくは at。Let's meet at the station.",
+   "c": "① on は曜日・日付や、表面に接しているときに使います。 ② the station（待ち合わせの地点）を見ましょう。③ 正しくは at。Let's meet at the station.",
+   "d": "① to は「～へ（行き先）」に使います。 ② the station（待ち合わせの地点）を見ましょう。③ 正しくは at。Let's meet at the station."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-023",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The bank is (　) the post office and the hospital.",
+  "options": [
+   {
+    "id": "a",
+    "text": "between"
+   },
+   {
+    "id": "b",
+    "text": "among"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "on"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The bank is between the post office and the hospital.",
+  "explanationJa": "2つの間は between。",
+  "translationJa": "銀行は郵便局と病院の間にあります。",
+  "clueJa": "A and B（2つ）",
+  "feedbackByOptionId": {
+   "b": "① among は3つ以上の間に使います。A and B の2つなら between。 ② A and B（2つ）を見ましょう。③ 正しくは between。The bank is between the post office and the hospital.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② A and B（2つ）を見ましょう。③ 正しくは between。The bank is between the post office and the hospital.",
+   "d": "① on は曜日・日付や、表面に接しているときに使います。 ② A and B（2つ）を見ましょう。③ 正しくは between。The bank is between the post office and the hospital."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-024",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The school is (　) the park.",
+  "options": [
+   {
+    "id": "a",
+    "text": "near"
+   },
+   {
+    "id": "b",
+    "text": "of"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "from"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The school is near the park.",
+  "explanationJa": "「～の近くに」は near。",
+  "translationJa": "学校は公園の近くにあります。",
+  "clueJa": "「近く」",
+  "feedbackByOptionId": {
+   "b": "① of は「～の」に使います。 ② 「近く」を見ましょう。③ 正しくは near。The school is near the park.",
+   "c": "① to は「～へ（行き先）」に使います。 ② 「近く」を見ましょう。③ 正しくは near。The school is near the park.",
+   "d": "① from は「～から（出発点）」に使います。 ② 「近く」を見ましょう。③ 正しくは near。The school is near the park."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-025",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There is a convenience store (　) to the station.",
+  "options": [
+   {
+    "id": "a",
+    "text": "next"
+   },
+   {
+    "id": "b",
+    "text": "near"
+   },
+   {
+    "id": "c",
+    "text": "by"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There is a convenience store next to the station.",
+  "explanationJa": "next to ～で「～のとなりに」。",
+  "translationJa": "駅のとなりにコンビニがあります。",
+  "clueJa": "to と「となり」",
+  "feedbackByOptionId": {
+   "b": "① near のあとに to は付けません（near the station）。 ② to と「となり」を見ましょう。③ 正しくは next。There is a convenience store next to the station.",
+   "c": "① by to とは言いません。 ② to と「となり」を見ましょう。③ 正しくは next。There is a convenience store next to the station.",
+   "d": "① at to とは言いません。 ② to と「となり」を見ましょう。③ 正しくは next。There is a convenience store next to the station."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-026",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The cat is sleeping (　) front of the TV.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The cat is sleeping in front of the TV.",
+  "explanationJa": "in front of ～で「～の前に」。",
+  "translationJa": "ネコはテレビの前で寝ています。",
+  "clueJa": "front of",
+  "feedbackByOptionId": {
+   "b": "① on front of とは言いません。 ② front ofを見ましょう。③ 正しくは in。The cat is sleeping in front of the TV.",
+   "c": "① at front of とは言いません。 ② front ofを見ましょう。③ 正しくは in。The cat is sleeping in front of the TV.",
+   "d": "① to front of とは言いません。 ② front ofを見ましょう。③ 正しくは in。The cat is sleeping in front of the TV."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-027",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My house is (　) the river.",
+  "options": [
+   {
+    "id": "a",
+    "text": "by"
+   },
+   {
+    "id": "b",
+    "text": "of"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "from"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My house is by the river.",
+  "explanationJa": "by ～で「～のそばに」。",
+  "translationJa": "私の家は川のそばにあります。",
+  "clueJa": "「そば」",
+  "feedbackByOptionId": {
+   "b": "① of は「～の」に使います。 ② 「そば」を見ましょう。③ 正しくは by。My house is by the river.",
+   "c": "① to は「～へ（行き先）」に使います。 ② 「そば」を見ましょう。③ 正しくは by。My house is by the river.",
+   "d": "① from は「～から（出発点）」に使います。 ② 「そば」を見ましょう。③ 正しくは by。My house is by the river."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-028",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She is popular (　) her classmates.",
+  "options": [
+   {
+    "id": "a",
+    "text": "among"
+   },
+   {
+    "id": "b",
+    "text": "between"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "on"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She is popular among her classmates.",
+  "explanationJa": "3人以上の間は among。",
+  "translationJa": "彼女はクラスメイトの間で人気があります。",
+  "clueJa": "her classmates（3人以上）",
+  "feedbackByOptionId": {
+   "b": "① between は2つ・2人の間に使います。 ② her classmates（3人以上）を見ましょう。③ 正しくは among。She is popular among her classmates.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② her classmates（3人以上）を見ましょう。③ 正しくは among。She is popular among her classmates.",
+   "d": "① on は曜日・日付や、表面に接しているときに使います。 ② her classmates（3人以上）を見ましょう。③ 正しくは among。She is popular among her classmates."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-029",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The plane flew (　) the clouds.",
+  "options": [
+   {
+    "id": "a",
+    "text": "above"
+   },
+   {
+    "id": "b",
+    "text": "onto"
+   },
+   {
+    "id": "c",
+    "text": "in front"
+   },
+   {
+    "id": "d",
+    "text": "next"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The plane flew above the clouds.",
+  "explanationJa": "「～の上（はなれて）」は above。",
+  "translationJa": "飛行機は雲の上を飛びました。",
+  "clueJa": "雲より上",
+  "feedbackByOptionId": {
+   "b": "① onto は「～の上に（乗る）」で、空を飛ぶ文には使いません。 ② 雲より上を見ましょう。③ 正しくは above。The plane flew above the clouds.",
+   "c": "① in front のあとに of が必要です。 ② 雲より上を見ましょう。③ 正しくは above。The plane flew above the clouds.",
+   "d": "① next のあとに to が必要です。 ② 雲より上を見ましょう。③ 正しくは above。The plane flew above the clouds."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-030",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We arrived (　) Narita Airport at ten.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We arrived at Narita Airport at ten.",
+  "explanationJa": "arrive at ＋地点。",
+  "translationJa": "私たちは10時に成田空港に着きました。",
+  "clueJa": "arrive と Narita Airport（地点）",
+  "feedbackByOptionId": {
+   "b": "① arrive on とは言いません。 ② arrive と Narita Airport（地点）を見ましょう。③ 正しくは at。We arrived at Narita Airport at ten.",
+   "c": "① arrive のあとに to は使いません。 ② arrive と Narita Airport（地点）を見ましょう。③ 正しくは at。We arrived at Narita Airport at ten.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② arrive と Narita Airport（地点）を見ましょう。③ 正しくは at。We arrived at Narita Airport at ten."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-031",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "場所を表す前置詞 in／on／at／under など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He arrived (　) Japan last week.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He arrived in Japan last week.",
+  "explanationJa": "arrive in ＋国・都市。",
+  "translationJa": "彼は先週日本に着きました。",
+  "clueJa": "arrive と Japan（国）",
+  "feedbackByOptionId": {
+   "b": "① arrive at は空港・駅など地点に使います。 ② arrive と Japan（国）を見ましょう。③ 正しくは in。He arrived in Japan last week.",
+   "c": "① arrive のあとに to は使いません。 ② arrive と Japan（国）を見ましょう。③ 正しくは in。He arrived in Japan last week.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② arrive と Japan（国）を見ましょう。③ 正しくは in。He arrived in Japan last week."
+  },
+  "retryHintJa": "中は in、表面は on、地点は at、下は under。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-032",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "方向・移動の前置詞 to／from／into など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I go (　) school by bike.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "on"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I go to school by bike.",
+  "explanationJa": "go to ＋行き先。",
+  "translationJa": "私は自転車で学校へ行きます。",
+  "clueJa": "go と行き先",
+  "feedbackByOptionId": {
+   "b": "① go at school とは言いません。行き先は to。 ② go と行き先を見ましょう。③ 正しくは to。I go to school by bike.",
+   "c": "① go in school とは言いません。 ② go と行き先を見ましょう。③ 正しくは to。I go to school by bike.",
+   "d": "① go on school とは言いません。 ② go と行き先を見ましょう。③ 正しくは to。I go to school by bike."
+  },
+  "retryHintJa": "行き先は to、出発点は from、中へは into。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-033",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "方向・移動の前置詞 to／from／into など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This train goes (　) Kyoto.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This train goes to Kyoto.",
+  "explanationJa": "行き先は to。",
+  "translationJa": "この電車は京都へ行きます。",
+  "clueJa": "goes と行き先",
+  "feedbackByOptionId": {
+   "b": "① at は時刻や、せまい地点に使います。 ② goes と行き先を見ましょう。③ 正しくは to。This train goes to Kyoto.",
+   "c": "① on は曜日・日付や、表面に接しているときに使います。 ② goes と行き先を見ましょう。③ 正しくは to。This train goes to Kyoto.",
+   "d": "① of は「～の」に使います。 ② goes と行き先を見ましょう。③ 正しくは to。This train goes to Kyoto."
+  },
+  "retryHintJa": "行き先は to、出発点は from、中へは into。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-034",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "方向・移動の前置詞 to／from／into など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ms. Green is (　) Australia.",
+  "options": [
+   {
+    "id": "a",
+    "text": "from"
+   },
+   {
+    "id": "b",
+    "text": "to"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "on"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ms. Green is from Australia.",
+  "explanationJa": "be from ～で「～出身」。",
+  "translationJa": "グリーン先生はオーストラリア出身です。",
+  "clueJa": "「出身」",
+  "feedbackByOptionId": {
+   "b": "① be to とは言いません。 ② 「出身」を見ましょう。③ 正しくは from。Ms. Green is from Australia.",
+   "c": "① at Australia とは言いません。 ② 「出身」を見ましょう。③ 正しくは from。Ms. Green is from Australia.",
+   "d": "① on Australia とは言いません。 ② 「出身」を見ましょう。③ 正しくは from。Ms. Green is from Australia."
+  },
+  "retryHintJa": "行き先は to、出発点は from、中へは into。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-035",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "方向・移動の前置詞 to／from／into など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He walked (　) the room.",
+  "options": [
+   {
+    "id": "a",
+    "text": "into"
+   },
+   {
+    "id": "b",
+    "text": "in to"
+   },
+   {
+    "id": "c",
+    "text": "onto"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He walked into the room.",
+  "explanationJa": "外から中へは into。",
+  "translationJa": "彼は部屋の中へ歩いて入りました。",
+  "clueJa": "walked と「中へ」",
+  "feedbackByOptionId": {
+   "b": "① in to と分けて書きません。into。 ② walked と「中へ」を見ましょう。③ 正しくは into。He walked into the room.",
+   "c": "① onto は「～の上へ」です。 ② walked と「中へ」を見ましょう。③ 正しくは into。He walked into the room.",
+   "d": "① at は時刻や、せまい地点に使います。 ② walked と「中へ」を見ましょう。③ 正しくは into。He walked into the room."
+  },
+  "retryHintJa": "行き先は to、出発点は from、中へは into。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-036",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "方向・移動の前置詞 to／from／into など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The cat jumped (　) the table.",
+  "options": [
+   {
+    "id": "a",
+    "text": "onto"
+   },
+   {
+    "id": "b",
+    "text": "into"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The cat jumped onto the table.",
+  "explanationJa": "上へ移動するのは onto。",
+  "translationJa": "ネコはテーブルの上にとび乗りました。",
+  "clueJa": "jumped と「上へ」",
+  "feedbackByOptionId": {
+   "b": "① into は「～の中へ」です。 ② jumped と「上へ」を見ましょう。③ 正しくは onto。The cat jumped onto the table.",
+   "c": "① at は時刻や、せまい地点に使います。 ② jumped と「上へ」を見ましょう。③ 正しくは onto。The cat jumped onto the table.",
+   "d": "① of は「～の」に使います。 ② jumped と「上へ」を見ましょう。③ 正しくは onto。The cat jumped onto the table."
+  },
+  "retryHintJa": "行き先は to、出発点は from、中へは into。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-037",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "方向・移動の前置詞 to／from／into など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We walked (　) the park to the station.",
+  "options": [
+   {
+    "id": "a",
+    "text": "through"
+   },
+   {
+    "id": "b",
+    "text": "between"
+   },
+   {
+    "id": "c",
+    "text": "among"
+   },
+   {
+    "id": "d",
+    "text": "under"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We walked through the park to the station.",
+  "explanationJa": "「～を通りぬけて」は through。",
+  "translationJa": "私たちは公園を通りぬけて駅まで歩きました。",
+  "clueJa": "walked と to the station",
+  "feedbackByOptionId": {
+   "b": "① between は2つの間です。 ② walked と to the stationを見ましょう。③ 正しくは through。We walked through the park to the station.",
+   "c": "① among は3つ以上の間です。 ② walked と to the stationを見ましょう。③ 正しくは through。We walked through the park to the station.",
+   "d": "① under は「～の下」です。 ② walked と to the stationを見ましょう。③ 正しくは through。We walked through the park to the station."
+  },
+  "retryHintJa": "行き先は to、出発点は from、中へは into。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-038",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "方向・移動の前置詞 to／from／into など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Turn right and walk (　) the street.",
+  "options": [
+   {
+    "id": "a",
+    "text": "along"
+   },
+   {
+    "id": "b",
+    "text": "among"
+   },
+   {
+    "id": "c",
+    "text": "between"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Turn right and walk along the street.",
+  "explanationJa": "「～にそって」は along。",
+  "translationJa": "右に曲がって、通りにそって歩いてください。",
+  "clueJa": "walk と the street",
+  "feedbackByOptionId": {
+   "b": "① among は3つ以上の間です。 ② walk と the streetを見ましょう。③ 正しくは along。Turn right and walk along the street.",
+   "c": "① between は2つの間です。 ② walk と the streetを見ましょう。③ 正しくは along。Turn right and walk along the street.",
+   "d": "① walk of とは言いません。 ② walk と the streetを見ましょう。③ 正しくは along。Turn right and walk along the street."
+  },
+  "retryHintJa": "行き先は to、出発点は from、中へは into。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-039",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "方向・移動の前置詞 to／from／into など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The children ran (　) the classroom when the bell rang.",
+  "options": [
+   {
+    "id": "a",
+    "text": "out of"
+   },
+   {
+    "id": "b",
+    "text": "out"
+   },
+   {
+    "id": "c",
+    "text": "from of"
+   },
+   {
+    "id": "d",
+    "text": "off of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The children ran out of the classroom when the bell rang.",
+  "explanationJa": "「～から外へ」は out of。",
+  "translationJa": "チャイムが鳴ると、子どもたちは教室から走り出ました。",
+  "clueJa": "ran と the classroom（中から外へ）",
+  "feedbackByOptionId": {
+   "b": "① out だけでは the classroom につながりません。out of。 ② ran と the classroom（中から外へ）を見ましょう。③ 正しくは out of。The children ran out of the classroom when the bell rang.",
+   "c": "① from of という形はありません。 ② ran と the classroom（中から外へ）を見ましょう。③ 正しくは out of。The children ran out of the classroom when the bell rang.",
+   "d": "① off of は使いません。 ② ran と the classroom（中から外へ）を見ましょう。③ 正しくは out of。The children ran out of the classroom when the bell rang."
+  },
+  "retryHintJa": "行き先は to、出発点は from、中へは into。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-040",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I came here (　) bus.",
+  "options": [
+   {
+    "id": "a",
+    "text": "by"
+   },
+   {
+    "id": "b",
+    "text": "with"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "in"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I came here by bus.",
+  "explanationJa": "乗り物で「～で」は by（a や the を付けない）。",
+  "translationJa": "私はバスでここに来ました。",
+  "clueJa": "bus（乗り物・手段）",
+  "feedbackByOptionId": {
+   "b": "① with は「～といっしょに・～を使って」に使います。 ② bus（乗り物・手段）を見ましょう。③ 正しくは by。I came here by bus.",
+   "c": "① on bus とは言いません（on the bus なら可）。 ② bus（乗り物・手段）を見ましょう。③ 正しくは by。I came here by bus.",
+   "d": "① in bus とは言いません。 ② bus（乗り物・手段）を見ましょう。③ 正しくは by。I came here by bus."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-041",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I go shopping (　) my mother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "with"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I go shopping with my mother.",
+  "explanationJa": "「～といっしょに」は with。",
+  "translationJa": "私は母と買い物に行きます。",
+  "clueJa": "my mother（いっしょの人）",
+  "feedbackByOptionId": {
+   "b": "① by は「～によって・～までに・～のそば」に使います。 ② my mother（いっしょの人）を見ましょう。③ 正しくは with。I go shopping with my mother.",
+   "c": "① to は「～へ（行き先）」に使います。 ② my mother（いっしょの人）を見ましょう。③ 正しくは with。I go shopping with my mother.",
+   "d": "① of は「～の」に使います。 ② my mother（いっしょの人）を見ましょう。③ 正しくは with。I go shopping with my mother."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-042",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Write your name (　) a pen.",
+  "options": [
+   {
+    "id": "a",
+    "text": "with"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Write your name with a pen.",
+  "explanationJa": "道具で「～を使って」は with。",
+  "translationJa": "ペンで名前を書きなさい。",
+  "clueJa": "a pen（道具）",
+  "feedbackByOptionId": {
+   "b": "① by は「～によって・～までに・～のそば」に使います。 ② a pen（道具）を見ましょう。③ 正しくは with。Write your name with a pen.",
+   "c": "① in a pen とは言いません（in ink なら可）。 ② a pen（道具）を見ましょう。③ 正しくは with。Write your name with a pen.",
+   "d": "① to は「～へ（行き先）」に使います。 ② a pen（道具）を見ましょう。③ 正しくは with。Write your name with a pen."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-043",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This present is (　) you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "for"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This present is for you.",
+  "explanationJa": "「～のための」は for。",
+  "translationJa": "このプレゼントはあなたへのものです。",
+  "clueJa": "present（だれのためのもの）",
+  "feedbackByOptionId": {
+   "b": "① in は「～の中に」です。 ② present（だれのためのもの）を見ましょう。③ 正しくは for。This present is for you.",
+   "c": "① at は時刻や、せまい地点に使います。 ② present（だれのためのもの）を見ましょう。③ 正しくは for。This present is for you.",
+   "d": "① of は「～の」に使います。 ② present（だれのためのもの）を見ましょう。③ 正しくは for。This present is for you."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-044",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Let's talk (　) the school trip.",
+  "options": [
+   {
+    "id": "a",
+    "text": "about"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "by"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Let's talk about the school trip.",
+  "explanationJa": "「～について」は about。",
+  "translationJa": "修学旅行について話そう。",
+  "clueJa": "talk と話題",
+  "feedbackByOptionId": {
+   "b": "① for は「～の間（期間）」や「～のために」に使います。 ② talk と話題を見ましょう。③ 正しくは about。Let's talk about the school trip.",
+   "c": "① by は「～によって・～までに・～のそば」に使います。 ② talk と話題を見ましょう。③ 正しくは about。Let's talk about the school trip.",
+   "d": "① at は時刻や、せまい地点に使います。 ② talk と話題を見ましょう。③ 正しくは about。Let's talk about the school trip."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-045",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Thank you (　) the nice card.",
+  "options": [
+   {
+    "id": "a",
+    "text": "for"
+   },
+   {
+    "id": "b",
+    "text": "to"
+   },
+   {
+    "id": "c",
+    "text": "of"
+   },
+   {
+    "id": "d",
+    "text": "with"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Thank you for the nice card.",
+  "explanationJa": "Thank you for ～で「～をありがとう」。",
+  "translationJa": "すてきなカードをありがとう。",
+  "clueJa": "Thank you と理由",
+  "feedbackByOptionId": {
+   "b": "① to は「～へ（行き先）」に使います。 ② Thank you と理由を見ましょう。③ 正しくは for。Thank you for the nice card.",
+   "c": "① of は「～の」に使います。 ② Thank you と理由を見ましょう。③ 正しくは for。Thank you for the nice card.",
+   "d": "① with は「～といっしょに・～を使って」に使います。 ② Thank you と理由を見ましょう。③ 正しくは for。Thank you for the nice card."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-046",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This book was written (　) a famous writer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "by"
+   },
+   {
+    "id": "b",
+    "text": "with"
+   },
+   {
+    "id": "c",
+    "text": "of"
+   },
+   {
+    "id": "d",
+    "text": "from"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This book was written by a famous writer.",
+  "explanationJa": "受け身で「～によって」は by。",
+  "translationJa": "この本は有名な作家によって書かれました。",
+  "clueJa": "was written（受け身）",
+  "feedbackByOptionId": {
+   "b": "① with は「～といっしょに・～を使って」に使います。 ② was written（受け身）を見ましょう。③ 正しくは by。This book was written by a famous writer.",
+   "c": "① of は「～の」に使います。 ② was written（受け身）を見ましょう。③ 正しくは by。This book was written by a famous writer.",
+   "d": "① from は「～から（出発点）」に使います。 ② was written（受け身）を見ましょう。③ 正しくは by。This book was written by a famous writer."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-047",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm good (　) cooking.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm good at cooking.",
+  "explanationJa": "be good at ～で「～が得意」。",
+  "translationJa": "私は料理が得意です。",
+  "clueJa": "good",
+  "feedbackByOptionId": {
+   "b": "① good in とはふつう言いません。 ② goodを見ましょう。③ 正しくは at。I'm good at cooking.",
+   "c": "① good on とは言いません。 ② goodを見ましょう。③ 正しくは at。I'm good at cooking.",
+   "d": "① good for は「～によい」です。 ② goodを見ましょう。③ 正しくは at。I'm good at cooking."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-048",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She is interested (　) Japanese culture.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She is interested in Japanese culture.",
+  "explanationJa": "be interested in ～で「～に興味がある」。",
+  "translationJa": "彼女は日本の文化に興味があります。",
+  "clueJa": "interested",
+  "feedbackByOptionId": {
+   "b": "① interested at とは言いません。 ② interestedを見ましょう。③ 正しくは in。She is interested in Japanese culture.",
+   "c": "① interested on とは言いません。 ② interestedを見ましょう。③ 正しくは in。She is interested in Japanese culture.",
+   "d": "① interested for とは言いません。 ② interestedを見ましょう。③ 正しくは in。She is interested in Japanese culture."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-049",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm afraid (　) big dogs.",
+  "options": [
+   {
+    "id": "a",
+    "text": "of"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "for"
+   },
+   {
+    "id": "d",
+    "text": "in"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm afraid of big dogs.",
+  "explanationJa": "be afraid of ～で「～がこわい」。",
+  "translationJa": "私は大きな犬がこわいです。",
+  "clueJa": "afraid",
+  "feedbackByOptionId": {
+   "b": "① afraid at とは言いません。 ② afraidを見ましょう。③ 正しくは of。I'm afraid of big dogs.",
+   "c": "① afraid for は「～を心配する」の意味です。 ② afraidを見ましょう。③ 正しくは of。I'm afraid of big dogs.",
+   "d": "① afraid in とは言いません。 ② afraidを見ましょう。③ 正しくは of。I'm afraid of big dogs."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-050",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This bag is made (　) leather.",
+  "options": [
+   {
+    "id": "a",
+    "text": "of"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This bag is made of leather.",
+  "explanationJa": "材料が見て分かるときは be made of。",
+  "translationJa": "このかばんは革でできています。",
+  "clueJa": "made と材料",
+  "feedbackByOptionId": {
+   "b": "① made by のあとはふつう作った人です。 ② made と材料を見ましょう。③ 正しくは of。This bag is made of leather.",
+   "c": "① made in のあとは場所（国など）です。 ② made と材料を見ましょう。③ 正しくは of。This bag is made of leather.",
+   "d": "① made to とは言いません。 ② made と材料を見ましょう。③ 正しくは of。This bag is made of leather."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-051",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We waited (　) the bus for twenty minutes.",
+  "options": [
+   {
+    "id": "a",
+    "text": "for"
+   },
+   {
+    "id": "b",
+    "text": "to"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "on"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We waited for the bus for twenty minutes.",
+  "explanationJa": "wait for ～で「～を待つ」。",
+  "translationJa": "私たちはバスを20分待ちました。",
+  "clueJa": "waited",
+  "feedbackByOptionId": {
+   "b": "① wait to the bus とは言いません。 ② waitedを見ましょう。③ 正しくは for。We waited for the bus for twenty minutes.",
+   "c": "① wait at the bus とは言いません。 ② waitedを見ましょう。③ 正しくは for。We waited for the bus for twenty minutes.",
+   "d": "① wait on はふつう「給仕する」の意味です。 ② waitedを見ましょう。③ 正しくは for。We waited for the bus for twenty minutes."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-052",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He looked (　) his lost key everywhere.",
+  "options": [
+   {
+    "id": "a",
+    "text": "for"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "after"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He looked for his lost key everywhere.",
+  "explanationJa": "look for ～で「～をさがす」。",
+  "translationJa": "彼はなくしたかぎをあちこちさがしました。",
+  "clueJa": "looked と lost key（さがす）",
+  "feedbackByOptionId": {
+   "b": "① look on はここでは使いません。 ② looked と lost key（さがす）を見ましょう。③ 正しくは for。He looked for his lost key everywhere.",
+   "c": "① look after は「～の世話をする」です。 ② looked と lost key（さがす）を見ましょう。③ 正しくは for。He looked for his lost key everywhere.",
+   "d": "① look of とは言いません。 ② looked と lost key（さがす）を見ましょう。③ 正しくは for。He looked for his lost key everywhere."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-053",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I get up (　) six every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I get up at six every day.",
+  "explanationJa": "時刻には at。",
+  "translationJa": "私は毎日6時に起きます。",
+  "clueJa": "six（時刻）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② six（時刻）を見ましょう。③ 正しくは at。I get up at six every day.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② six（時刻）を見ましょう。③ 正しくは at。I get up at six every day.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② six（時刻）を見ましょう。③ 正しくは at。I get up at six every day."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-054",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We have no school (　) Saturday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "on"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We have no school on Saturday.",
+  "explanationJa": "曜日には on。",
+  "translationJa": "土曜日は学校がありません。",
+  "clueJa": "Saturday（曜日）",
+  "feedbackByOptionId": {
+   "b": "① at は時刻や、せまい地点に使います。 ② Saturday（曜日）を見ましょう。③ 正しくは on。We have no school on Saturday.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② Saturday（曜日）を見ましょう。③ 正しくは on。We have no school on Saturday.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② Saturday（曜日）を見ましょう。③ 正しくは on。We have no school on Saturday."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-055",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My sister lives (　) Canada.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My sister lives in Canada.",
+  "explanationJa": "国には in。",
+  "translationJa": "姉はカナダに住んでいます。",
+  "clueJa": "Canada（国）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② Canada（国）を見ましょう。③ 正しくは in。My sister lives in Canada.",
+   "c": "① at は時刻や、せまい地点に使います。 ② Canada（国）を見ましょう。③ 正しくは in。My sister lives in Canada.",
+   "d": "① to は「～へ（行き先）」に使います。 ② Canada（国）を見ましょう。③ 正しくは in。My sister lives in Canada."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-056",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The ball is (　) the bed.",
+  "options": [
+   {
+    "id": "a",
+    "text": "under"
+   },
+   {
+    "id": "b",
+    "text": "to"
+   },
+   {
+    "id": "c",
+    "text": "from"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The ball is under the bed.",
+  "explanationJa": "下にあるので under。",
+  "translationJa": "ボールはベッドの下にあります。",
+  "clueJa": "ベッドの下",
+  "feedbackByOptionId": {
+   "b": "① to は「～へ（行き先）」に使います。 ② ベッドの下を見ましょう。③ 正しくは under。The ball is under the bed.",
+   "c": "① from は「～から（出発点）」に使います。 ② ベッドの下を見ましょう。③ 正しくは under。The ball is under the bed.",
+   "d": "① of は「～の」に使います。 ② ベッドの下を見ましょう。③ 正しくは under。The ball is under the bed."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-057",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'll be back (　) ten minutes.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "by"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'll be back in ten minutes.",
+  "explanationJa": "「今から～後に」は in。",
+  "translationJa": "10分後に戻ります。",
+  "clueJa": "ten minutes（今からの時間）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② ten minutes（今からの時間）を見ましょう。③ 正しくは in。I'll be back in ten minutes.",
+   "c": "① at は時刻や、せまい地点に使います。 ② ten minutes（今からの時間）を見ましょう。③ 正しくは in。I'll be back in ten minutes.",
+   "d": "① by ten minutes とは言いません。 ② ten minutes（今からの時間）を見ましょう。③ 正しくは in。I'll be back in ten minutes."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-058",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "School is over (　) 3:30.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "School is over at 3:30.",
+  "explanationJa": "時刻には at。",
+  "translationJa": "学校は3時半に終わります。",
+  "clueJa": "3:30（時刻）",
+  "feedbackByOptionId": {
+   "b": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② 3:30（時刻）を見ましょう。③ 正しくは at。School is over at 3:30.",
+   "c": "① on は曜日・日付や、表面に接しているときに使います。 ② 3:30（時刻）を見ましょう。③ 正しくは at。School is over at 3:30.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② 3:30（時刻）を見ましょう。③ 正しくは at。School is over at 3:30."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-059",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Let's go (　) a walk.",
+  "options": [
+   {
+    "id": "a",
+    "text": "for"
+   },
+   {
+    "id": "b",
+    "text": "to"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "in"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Let's go for a walk.",
+  "explanationJa": "go for a walk で「散歩に行く」。",
+  "translationJa": "散歩に行こう。",
+  "clueJa": "a walk",
+  "feedbackByOptionId": {
+   "b": "① go to a walk とは言いません。 ② a walkを見ましょう。③ 正しくは for。Let's go for a walk.",
+   "c": "① go at a walk とは言いません。 ② a walkを見ましょう。③ 正しくは for。Let's go for a walk.",
+   "d": "① go in a walk とは言いません。 ② a walkを見ましょう。③ 正しくは for。Let's go for a walk."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-060",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "そのほかの前置詞 with／by／for／about など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We stayed in Hawaii (　) a week.",
+  "options": [
+   {
+    "id": "a",
+    "text": "for"
+   },
+   {
+    "id": "b",
+    "text": "since"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We stayed in Hawaii for a week.",
+  "explanationJa": "期間には for。",
+  "translationJa": "私たちはハワイに1週間滞在しました。",
+  "clueJa": "a week（期間）",
+  "feedbackByOptionId": {
+   "b": "① since は「～から（時点）」です。a week は期間です。 ② a week（期間）を見ましょう。③ 正しくは for。We stayed in Hawaii for a week.",
+   "c": "① in a week は「1週間後に」の意味で、stayed の長さを表しません。 ② a week（期間）を見ましょう。③ 正しくは for。We stayed in Hawaii for a week.",
+   "d": "① at a week とは言いません。 ② a week（期間）を見ましょう。③ 正しくは for。We stayed in Hawaii for a week."
+  },
+  "retryHintJa": "手段の by、道具・同行の with、目的・相手の for、話題の about。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-061",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: When is your birthday?\nB: It's (　) October.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's in October.",
+  "explanationJa": "月には in。",
+  "translationJa": "A：誕生日はいつ？ B：10月だよ。",
+  "clueJa": "October（月）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② October（月）を見ましょう。③ 正しくは in。It's in October.",
+   "c": "① at は時刻や、せまい地点に使います。 ② October（月）を見ましょう。③ 正しくは in。It's in October.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② October（月）を見ましょう。③ 正しくは in。It's in October."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-062",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What time does the movie start?\nB: (　) 7:00.",
+  "options": [
+   {
+    "id": "a",
+    "text": "At"
+   },
+   {
+    "id": "b",
+    "text": "On"
+   },
+   {
+    "id": "c",
+    "text": "In"
+   },
+   {
+    "id": "d",
+    "text": "For"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "At 7:00.",
+  "explanationJa": "時刻には at。",
+  "translationJa": "A：映画は何時に始まる？ B：7時だよ。",
+  "clueJa": "7:00（時刻）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② 7:00（時刻）を見ましょう。③ 正しくは At。At 7:00.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② 7:00（時刻）を見ましょう。③ 正しくは At。At 7:00.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② 7:00（時刻）を見ましょう。③ 正しくは At。At 7:00."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-063",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where is my phone?\nB: It's (　) the table.",
+  "options": [
+   {
+    "id": "a",
+    "text": "on"
+   },
+   {
+    "id": "b",
+    "text": "to"
+   },
+   {
+    "id": "c",
+    "text": "from"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's on the table.",
+  "explanationJa": "表面の上は on。",
+  "translationJa": "A：スマホどこ？ B：テーブルの上だよ。",
+  "clueJa": "the table（表面）",
+  "feedbackByOptionId": {
+   "b": "① to は「～へ（行き先）」に使います。 ② the table（表面）を見ましょう。③ 正しくは on。It's on the table.",
+   "c": "① from は「～から（出発点）」に使います。 ② the table（表面）を見ましょう。③ 正しくは on。It's on the table.",
+   "d": "① of は「～の」に使います。 ② the table（表面）を見ましょう。③ 正しくは on。It's on the table."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-064",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where are you from?\nB: I'm (　) Brazil.",
+  "options": [
+   {
+    "id": "a",
+    "text": "from"
+   },
+   {
+    "id": "b",
+    "text": "to"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "on"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm from Brazil.",
+  "explanationJa": "be from ～。",
+  "translationJa": "A：どこの出身ですか。B：ブラジルです。",
+  "clueJa": "出身",
+  "feedbackByOptionId": {
+   "b": "① be to とは言いません。 ② 出身を見ましょう。③ 正しくは from。I'm from Brazil.",
+   "c": "① at Brazil とは言いません。 ② 出身を見ましょう。③ 正しくは from。I'm from Brazil.",
+   "d": "① on Brazil とは言いません。 ② 出身を見ましょう。③ 正しくは from。I'm from Brazil."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-065",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How do you go to school?\nB: (　) bike.",
+  "options": [
+   {
+    "id": "a",
+    "text": "By"
+   },
+   {
+    "id": "b",
+    "text": "With"
+   },
+   {
+    "id": "c",
+    "text": "On"
+   },
+   {
+    "id": "d",
+    "text": "In"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "By bike.",
+  "explanationJa": "乗り物の手段は by。",
+  "translationJa": "A：どうやって学校に行く？ B：自転車で。",
+  "clueJa": "bike（手段）",
+  "feedbackByOptionId": {
+   "b": "① with は「～といっしょに・～を使って」に使います。 ② bike（手段）を見ましょう。③ 正しくは By。By bike.",
+   "c": "① On bike とは言いません（on my bike なら可）。 ② bike（手段）を見ましょう。③ 正しくは By。By bike.",
+   "d": "① In bike とは言いません。 ② bike（手段）を見ましょう。③ 正しくは By。By bike."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-066",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who do you live with?\nB: I live (　) my grandparents.",
+  "options": [
+   {
+    "id": "a",
+    "text": "with"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "of"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I live with my grandparents.",
+  "explanationJa": "「～といっしょに」は with。",
+  "translationJa": "A：だれと住んでいますか。B：祖父母と住んでいます。",
+  "clueJa": "いっしょの人",
+  "feedbackByOptionId": {
+   "b": "① by は「～によって・～までに・～のそば」に使います。 ② いっしょの人を見ましょう。③ 正しくは with。I live with my grandparents.",
+   "c": "① of は「～の」に使います。 ② いっしょの人を見ましょう。③ 正しくは with。I live with my grandparents.",
+   "d": "① to は「～へ（行き先）」に使います。 ② いっしょの人を見ましょう。③ 正しくは with。I live with my grandparents."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-067",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: When do you practice?\nB: (　) Tuesdays and Thursdays.",
+  "options": [
+   {
+    "id": "a",
+    "text": "On"
+   },
+   {
+    "id": "b",
+    "text": "In"
+   },
+   {
+    "id": "c",
+    "text": "At"
+   },
+   {
+    "id": "d",
+    "text": "For"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "On Tuesdays and Thursdays.",
+  "explanationJa": "曜日には on。",
+  "translationJa": "A：いつ練習するの？ B：火曜と木曜だよ。",
+  "clueJa": "Tuesdays（曜日）",
+  "feedbackByOptionId": {
+   "b": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② Tuesdays（曜日）を見ましょう。③ 正しくは On。On Tuesdays and Thursdays.",
+   "c": "① at は時刻や、せまい地点に使います。 ② Tuesdays（曜日）を見ましょう。③ 正しくは On。On Tuesdays and Thursdays.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② Tuesdays（曜日）を見ましょう。③ 正しくは On。On Tuesdays and Thursdays."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-068",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where's the library?\nB: It's (　) to the gym.",
+  "options": [
+   {
+    "id": "a",
+    "text": "next"
+   },
+   {
+    "id": "b",
+    "text": "near"
+   },
+   {
+    "id": "c",
+    "text": "by"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It's next to the gym.",
+  "explanationJa": "next to ～。",
+  "translationJa": "A：図書館はどこ？ B：体育館のとなりだよ。",
+  "clueJa": "to",
+  "feedbackByOptionId": {
+   "b": "① near to とはふつう言いません。 ② toを見ましょう。③ 正しくは next。It's next to the gym.",
+   "c": "① by to とは言いません。 ② toを見ましょう。③ 正しくは next。It's next to the gym.",
+   "d": "① at to とは言いません。 ② toを見ましょう。③ 正しくは next。It's next to the gym."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-069",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Thank you (　) your help.\nB: You're welcome.",
+  "options": [
+   {
+    "id": "a",
+    "text": "for"
+   },
+   {
+    "id": "b",
+    "text": "to"
+   },
+   {
+    "id": "c",
+    "text": "of"
+   },
+   {
+    "id": "d",
+    "text": "with"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Thank you for your help.",
+  "explanationJa": "Thank you for ～。",
+  "translationJa": "A：手伝ってくれてありがとう。B：どういたしまして。",
+  "clueJa": "Thank you",
+  "feedbackByOptionId": {
+   "b": "① to は「～へ（行き先）」に使います。 ② Thank youを見ましょう。③ 正しくは for。Thank you for your help.",
+   "c": "① of は「～の」に使います。 ② Thank youを見ましょう。③ 正しくは for。Thank you for your help.",
+   "d": "① with は「～といっしょに・～を使って」に使います。 ② Thank youを見ましょう。③ 正しくは for。Thank you for your help."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-070",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How long are you staying in Japan?\nB: (　) two weeks.",
+  "options": [
+   {
+    "id": "a",
+    "text": "For"
+   },
+   {
+    "id": "b",
+    "text": "Since"
+   },
+   {
+    "id": "c",
+    "text": "In"
+   },
+   {
+    "id": "d",
+    "text": "At"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "For two weeks.",
+  "explanationJa": "期間は for。",
+  "translationJa": "A：日本にどのくらい滞在しますか。B：2週間です。",
+  "clueJa": "two weeks（期間）",
+  "feedbackByOptionId": {
+   "b": "① Since は時点に使います。 ② two weeks（期間）を見ましょう。③ 正しくは For。For two weeks.",
+   "c": "① In two weeks は「2週間後に」の意味です。 ② two weeks（期間）を見ましょう。③ 正しくは For。For two weeks.",
+   "d": "① At two weeks とは言いません。 ② two weeks（期間）を見ましょう。③ 正しくは For。For two weeks."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-071",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Are you good (　) singing?\nB: Not really. But I like it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "in"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Are you good at singing?",
+  "explanationJa": "be good at ～。",
+  "translationJa": "A：歌うのは得意？ B：あんまり。でも好きだよ。",
+  "clueJa": "good",
+  "feedbackByOptionId": {
+   "b": "① good in とはふつう言いません。 ② goodを見ましょう。③ 正しくは at。Are you good at singing?",
+   "c": "① good on とは言いません。 ② goodを見ましょう。③ 正しくは at。Are you good at singing?",
+   "d": "① good for は「～によい」です。 ② goodを見ましょう。③ 正しくは at。Are you good at singing?"
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-072",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you come to my house?\nB: Sure. I'll be there (　) five.",
+  "options": [
+   {
+    "id": "a",
+    "text": "by"
+   },
+   {
+    "id": "b",
+    "text": "until"
+   },
+   {
+    "id": "c",
+    "text": "for"
+   },
+   {
+    "id": "d",
+    "text": "since"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sure. I'll be there by five.",
+  "explanationJa": "「～までに」は by。",
+  "translationJa": "A：うちに来られる？ B：いいよ。5時までには行くね。",
+  "clueJa": "be there（着く）と「～までに」",
+  "feedbackByOptionId": {
+   "b": "① until は「～までずっと」で、着く（1回）ことには合いません。 ② be there（着く）と「～までに」を見ましょう。③ 正しくは by。Sure. I'll be there by five.",
+   "c": "① for は期間です。 ② be there（着く）と「～までに」を見ましょう。③ 正しくは by。Sure. I'll be there by five.",
+   "d": "① since は「～から」です。 ② be there（着く）と「～までに」を見ましょう。③ 正しくは by。Sure. I'll be there by five."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-073",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What are you looking (　)?\nB: My glasses. I can't find them.",
+  "options": [
+   {
+    "id": "a",
+    "text": "for"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "after"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What are you looking for?",
+  "explanationJa": "look for ～で「さがす」。",
+  "translationJa": "A：何をさがしているの？ B：めがねだよ。見つからないんだ。",
+  "clueJa": "I can't find them（さがしている）",
+  "feedbackByOptionId": {
+   "b": "① look at は「見る」で、can't find と合いません。 ② I can't find them（さがしている）を見ましょう。③ 正しくは for。What are you looking for?",
+   "c": "① look after は「世話をする」です。 ② I can't find them（さがしている）を見ましょう。③ 正しくは for。What are you looking for?",
+   "d": "① look to はここでは使いません。 ② I can't find them（さがしている）を見ましょう。③ 正しくは for。What are you looking for?"
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-074",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is the post office far from here?\nB: No. Walk (　) this street, and you'll see it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "along"
+   },
+   {
+    "id": "b",
+    "text": "among"
+   },
+   {
+    "id": "c",
+    "text": "between"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No. Walk along this street, and you'll see it.",
+  "explanationJa": "「～にそって」は along。",
+  "translationJa": "A：郵便局はここから遠いですか。B：いいえ。この通りにそって歩けば見えます。",
+  "clueJa": "walk と this street",
+  "feedbackByOptionId": {
+   "b": "① among は3つ以上の間です。 ② walk と this streetを見ましょう。③ 正しくは along。No. Walk along this street, and you'll see it.",
+   "c": "① between は2つの間です。 ② walk と this streetを見ましょう。③ 正しくは along。No. Walk along this street, and you'll see it.",
+   "d": "① walk of とは言いません。 ② walk と this streetを見ましょう。③ 正しくは along。No. Walk along this street, and you'll see it."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-075",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What is this cake made (　)?\nB: Rice flour.",
+  "options": [
+   {
+    "id": "a",
+    "text": "from"
+   },
+   {
+    "id": "b",
+    "text": "by"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What is this cake made from?",
+  "explanationJa": "原料が見て分からないときは made from。",
+  "translationJa": "A：このケーキは何からできているの？ B：米粉だよ。",
+  "clueJa": "made と材料（見て分からない）",
+  "feedbackByOptionId": {
+   "b": "① made by のあとはふつう作った人です。 ② made と材料（見て分からない）を見ましょう。③ 正しくは from。What is this cake made from?",
+   "c": "① made to とは言いません。 ② made と材料（見て分からない）を見ましょう。③ 正しくは from。What is this cake made from?",
+   "d": "① made at のあとはふつう場所です。 ② made と材料（見て分からない）を見ましょう。③ 正しくは from。What is this cake made from?"
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-076",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you hear (　) the new student?\nB: Yes. She's from Vietnam.",
+  "options": [
+   {
+    "id": "a",
+    "text": "about"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Did you hear about the new student?",
+  "explanationJa": "hear about ～で「～について聞く」。",
+  "translationJa": "A：転校生のこと聞いた？ B：うん。ベトナム出身だって。",
+  "clueJa": "hear と話題",
+  "feedbackByOptionId": {
+   "b": "① hear for とは言いません。 ② hear と話題を見ましょう。③ 正しくは about。Did you hear about the new student?",
+   "c": "① hear to とは言いません。 ② hear と話題を見ましょう。③ 正しくは about。Did you hear about the new student?",
+   "d": "① hear at とは言いません。 ② hear と話題を見ましょう。③ 正しくは about。Did you hear about the new student?"
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-077",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Are you interested (　) science?\nB: Yes, especially space.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "at"
+   },
+   {
+    "id": "c",
+    "text": "on"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Are you interested in science?",
+  "explanationJa": "be interested in ～。",
+  "translationJa": "A：理科に興味ある？ B：うん、特に宇宙。",
+  "clueJa": "interested",
+  "feedbackByOptionId": {
+   "b": "① interested at とは言いません。 ② interestedを見ましょう。③ 正しくは in。Are you interested in science?",
+   "c": "① interested on とは言いません。 ② interestedを見ましょう。③ 正しくは in。Are you interested in science?",
+   "d": "① interested for とは言いません。 ② interestedを見ましょう。③ 正しくは in。Are you interested in science?"
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-078",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: When do you have dinner?\nB: Usually (　) seven.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Usually at seven.",
+  "explanationJa": "時刻には at。",
+  "translationJa": "A：夕食はいつ？ B：たいてい7時だよ。",
+  "clueJa": "seven（時刻）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② seven（時刻）を見ましょう。③ 正しくは at。Usually at seven.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② seven（時刻）を見ましょう。③ 正しくは at。Usually at seven.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② seven（時刻）を見ましょう。③ 正しくは at。Usually at seven."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-079",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where did you put the scissors?\nB: (　) the drawer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "In"
+   },
+   {
+    "id": "b",
+    "text": "At"
+   },
+   {
+    "id": "c",
+    "text": "On"
+   },
+   {
+    "id": "d",
+    "text": "Of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "In the drawer.",
+  "explanationJa": "中には in。",
+  "translationJa": "A：はさみをどこに置いたの？ B：引き出しの中だよ。",
+  "clueJa": "the drawer（中）",
+  "feedbackByOptionId": {
+   "b": "① at は時刻や、せまい地点に使います。 ② the drawer（中）を見ましょう。③ 正しくは In。In the drawer.",
+   "c": "① On は表面に接しているときに使います。引き出しは「中」にしまいます。 ② the drawer（中）を見ましょう。③ 正しくは In。In the drawer.",
+   "d": "① of は「～の」に使います。 ② the drawer（中）を見ましょう。③ 正しくは In。In the drawer."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-080",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "会話の中の前置詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How long have you known Ken?\nB: (　) we were five years old.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Since"
+   },
+   {
+    "id": "b",
+    "text": "For"
+   },
+   {
+    "id": "c",
+    "text": "From"
+   },
+   {
+    "id": "d",
+    "text": "By"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Since we were five years old.",
+  "explanationJa": "現在完了で「～から」は since。あとに文も置ける。",
+  "translationJa": "A：ケンとはどのくらいの知り合い？ B：5歳のときからだよ。",
+  "clueJa": "we were five years old（始まった時）と have known",
+  "feedbackByOptionId": {
+   "b": "① For のあとは期間（five years など）です。文は続けられません。 ② we were five years old（始まった時）と have knownを見ましょう。③ 正しくは Since。Since we were five years old.",
+   "c": "① From は現在完了の「～からずっと」には使いません。 ② we were five years old（始まった時）と have knownを見ましょう。③ 正しくは Since。Since we were five years old.",
+   "d": "① By は「～までに」です。 ② we were five years old（始まった時）と have knownを見ましょう。③ 正しくは Since。Since we were five years old."
+  },
+  "retryHintJa": "会話でも、時・場所・方向に合う前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-081",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I get up (　) six thirty.",
+  "context": "Here is my day. I get up (　) six thirty. I leave home at seven thirty.",
+  "options": [
+   {
+    "id": "a",
+    "text": "at"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "in"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I get up at six thirty.",
+  "explanationJa": "時刻には at。",
+  "translationJa": "私の1日を紹介します。6時半に起きます。7時半に家を出ます。",
+  "clueJa": "six thirty（時刻）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② six thirty（時刻）を見ましょう。③ 正しくは at。I get up at six thirty.",
+   "c": "① in は月・年・季節・朝／午後や、広い場所・中に使います。 ② six thirty（時刻）を見ましょう。③ 正しくは at。I get up at six thirty.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② six thirty（時刻）を見ましょう。③ 正しくは at。I get up at six thirty."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-082",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "We went there (　) August.",
+  "context": "Last summer, my family went to Hokkaido. We went there (　) August. It was very cool.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "for"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We went there in August.",
+  "explanationJa": "月には in。",
+  "translationJa": "去年の夏、家族で北海道へ行きました。8月に行きました。とても涼しかったです。",
+  "clueJa": "August（月）",
+  "feedbackByOptionId": {
+   "b": "① on は曜日・日付や、表面に接しているときに使います。 ② August（月）を見ましょう。③ 正しくは in。We went there in August.",
+   "c": "① at は時刻や、せまい地点に使います。 ② August（月）を見ましょう。③ 正しくは in。We went there in August.",
+   "d": "① for は「～の間（期間）」や「～のために」に使います。 ② August（月）を見ましょう。③ 正しくは in。We went there in August."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-083",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "My house is (　) the bakery and the flower shop.",
+  "context": "I live near the station. My house is (　) the bakery and the flower shop.",
+  "options": [
+   {
+    "id": "a",
+    "text": "between"
+   },
+   {
+    "id": "b",
+    "text": "among"
+   },
+   {
+    "id": "c",
+    "text": "into"
+   },
+   {
+    "id": "d",
+    "text": "onto"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My house is between the bakery and the flower shop.",
+  "explanationJa": "2つの間は between。",
+  "translationJa": "駅の近くに住んでいます。私の家はパン屋と花屋の間です。",
+  "clueJa": "A and B（2つ）",
+  "feedbackByOptionId": {
+   "b": "① among は3つ以上の間です。 ② A and B（2つ）を見ましょう。③ 正しくは between。My house is between the bakery and the flower shop.",
+   "c": "① into は「～の中へ」です。 ② A and B（2つ）を見ましょう。③ 正しくは between。My house is between the bakery and the flower shop.",
+   "d": "① onto は「～の上へ」です。 ② A and B（2つ）を見ましょう。③ 正しくは between。My house is between the bakery and the flower shop."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-084",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "He takes care (　) them.",
+  "context": "My brother is in charge of the rabbits at his school. He takes care (　) them.",
+  "options": [
+   {
+    "id": "a",
+    "text": "of"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "to"
+   },
+   {
+    "id": "d",
+    "text": "with"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He takes care of them.",
+  "explanationJa": "take care of ～で「～の世話をする」。",
+  "translationJa": "兄は小学校のウサギの係です。ウサギの世話をしています。",
+  "clueJa": "take care",
+  "feedbackByOptionId": {
+   "b": "① take care for とは言いません。 ② take careを見ましょう。③ 正しくは of。He takes care of them.",
+   "c": "① take care to のあとは動詞です。 ② take careを見ましょう。③ 正しくは of。He takes care of them.",
+   "d": "① take care with はここでは使いません。 ② take careを見ましょう。③ 正しくは of。He takes care of them."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-085",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The store is open (　) 9 a.m. to 9 p.m.",
+  "context": "A new supermarket opened in our town. The store is open (　) 9 a.m. to 9 p.m.",
+  "options": [
+   {
+    "id": "a",
+    "text": "from"
+   },
+   {
+    "id": "b",
+    "text": "since"
+   },
+   {
+    "id": "c",
+    "text": "for"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The store is open from 9 a.m. to 9 p.m.",
+  "explanationJa": "from A to B で「AからBまで」。",
+  "translationJa": "新しいスーパーが町にできました。店は午前9時から午後9時まで開いています。",
+  "clueJa": "to 9 p.m.",
+  "feedbackByOptionId": {
+   "b": "① since は「～から今まで」で、to とは使いません。 ② to 9 p.m.を見ましょう。③ 正しくは from。The store is open from 9 a.m. to 9 p.m.",
+   "c": "① for は期間です。 ② to 9 p.m.を見ましょう。③ 正しくは from。The store is open from 9 a.m. to 9 p.m.",
+   "d": "① at は時刻1つです。 ② to 9 p.m.を見ましょう。③ 正しくは from。The store is open from 9 a.m. to 9 p.m."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-086",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I usually do my homework (　) dinner.",
+  "context": "I practice soccer after school. I go home and take a bath. I usually do my homework (　) dinner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "after"
+   },
+   {
+    "id": "b",
+    "text": "among"
+   },
+   {
+    "id": "c",
+    "text": "between"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I usually do my homework after dinner.",
+  "explanationJa": "「～のあとに」は after。",
+  "translationJa": "私は放課後サッカーの練習をします。家に帰ってお風呂に入ります。たいてい夕食のあとに宿題をします。",
+  "clueJa": "dinner と順番",
+  "feedbackByOptionId": {
+   "b": "① among は3つ以上の間です。 ② dinner と順番を見ましょう。③ 正しくは after。I usually do my homework after dinner.",
+   "c": "① between は2つの間です。 ② dinner と順番を見ましょう。③ 正しくは after。I usually do my homework after dinner.",
+   "d": "① of は「～の」です。 ② dinner と順番を見ましょう。③ 正しくは after。I usually do my homework after dinner."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-087",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "They have lived there (　) 1985.",
+  "context": "My grandparents live in Nara. They have lived there (　) 1985.",
+  "options": [
+   {
+    "id": "a",
+    "text": "since"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "from"
+   },
+   {
+    "id": "d",
+    "text": "in"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They have lived there since 1985.",
+  "explanationJa": "現在完了で「～から」は since。",
+  "translationJa": "祖父母は奈良に住んでいます。1985年からそこに住んでいます。",
+  "clueJa": "have lived と 1985（時点）",
+  "feedbackByOptionId": {
+   "b": "① for は期間に使います。1985 は時点です。 ② have lived と 1985（時点）を見ましょう。③ 正しくは since。They have lived there since 1985.",
+   "c": "① from は現在完了の「～からずっと」には使いません。 ② have lived と 1985（時点）を見ましょう。③ 正しくは since。They have lived there since 1985.",
+   "d": "① in 1985 だと「1985年に」で、have lived とは合いません。 ② have lived と 1985（時点）を見ましょう。③ 正しくは since。They have lived there since 1985."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-088",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Many people are worried (　) it.",
+  "context": "These days, plastic waste in the sea is a big problem. Many people are worried (　) it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "about"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "in"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many people are worried about it.",
+  "explanationJa": "be worried about ～で「～を心配する」。",
+  "translationJa": "最近、海のプラスチックごみが大きな問題になっています。多くの人がそれを心配しています。",
+  "clueJa": "worried",
+  "feedbackByOptionId": {
+   "b": "① worried for はこの意味ではふつう使いません。 ② worriedを見ましょう。③ 正しくは about。Many people are worried about it.",
+   "c": "① worried at とは言いません。 ② worriedを見ましょう。③ 正しくは about。Many people are worried about it.",
+   "d": "① worried in とは言いません。 ② worriedを見ましょう。③ 正しくは about。Many people are worried about it."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-089",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "There is a big tree (　) front of my school.",
+  "context": "There is a big tree (　) front of my school. It has flowers in spring.",
+  "options": [
+   {
+    "id": "a",
+    "text": "in"
+   },
+   {
+    "id": "b",
+    "text": "on"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There is a big tree in front of my school.",
+  "explanationJa": "in front of ～。",
+  "translationJa": "私の学校の前には大きな木があります。春には花がさきます。",
+  "clueJa": "front of",
+  "feedbackByOptionId": {
+   "b": "① on front of とは言いません。 ② front ofを見ましょう。③ 正しくは in。There is a big tree in front of my school.",
+   "c": "① at front of とは言いません。 ② front ofを見ましょう。③ 正しくは in。There is a big tree in front of my school.",
+   "d": "① to front of とは言いません。 ② front ofを見ましょう。③ 正しくは in。There is a big tree in front of my school."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-090",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "文脈の中の前置詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "We walked (　) the forest for an hour.",
+  "context": "We went hiking on the weekend. We walked (　) the forest for an hour.",
+  "options": [
+   {
+    "id": "a",
+    "text": "through"
+   },
+   {
+    "id": "b",
+    "text": "between"
+   },
+   {
+    "id": "c",
+    "text": "onto"
+   },
+   {
+    "id": "d",
+    "text": "of"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We walked through the forest for an hour.",
+  "explanationJa": "「～を通りぬけて」は through。",
+  "translationJa": "週末にハイキングに行きました。1時間森の中を歩いて通りぬけました。",
+  "clueJa": "walked と the forest",
+  "feedbackByOptionId": {
+   "b": "① between は2つの間です。 ② walked と the forestを見ましょう。③ 正しくは through。We walked through the forest for an hour.",
+   "c": "① onto は「～の上へ」です。 ② walked と the forestを見ましょう。③ 正しくは through。We walked through the forest for an hour.",
+   "d": "① walk of とは言いません。 ② walked と the forestを見ましょう。③ 正しくは through。We walked through the forest for an hour."
+  },
+  "retryHintJa": "文章の時・場所の流れから前置詞を選ぶ。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-091",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は日曜日に公園でテニスをします。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "play tennis"
+   },
+   {
+    "id": "t3",
+    "text": "in the park"
+   },
+   {
+    "id": "t4",
+    "text": "on Sundays."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I play tennis in the park on Sundays.",
+  "explanationJa": "動詞 → 場所 → 時。",
+  "translationJa": "私は日曜日に公園でテニスをします。",
+  "clueJa": "in the park と on Sundays",
+  "orderFeedbackJa": "場所が先、時があと。まちがえやすい例：I play tennis on Sundays in the park.（意味は通じますが、この語句では on Sundays. が最後）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-092",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "ネコは机の下にいます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The cat"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "under"
+   },
+   {
+    "id": "t4",
+    "text": "the desk."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "The cat is under the desk.",
+  "explanationJa": "is → under the desk。",
+  "translationJa": "ネコは机の下にいます。",
+  "clueJa": "under the desk",
+  "orderFeedbackJa": "前置詞＋名詞でかたまり。まちがえやすい例：The cat is the desk under.（×）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-093",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は自転車で学校に行きます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "go"
+   },
+   {
+    "id": "t3",
+    "text": "to school"
+   },
+   {
+    "id": "t4",
+    "text": "by bike."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I go to school by bike.",
+  "explanationJa": "go → to school → by bike。",
+  "translationJa": "私は自転車で学校に行きます。",
+  "clueJa": "to school と by bike",
+  "orderFeedbackJa": "まちがえやすい例：I go by bike to school.（意味は通じますが、この語句では by bike. が最後）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-094",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "駅の前で会いましょう。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Let's"
+   },
+   {
+    "id": "t2",
+    "text": "meet"
+   },
+   {
+    "id": "t3",
+    "text": "in front of"
+   },
+   {
+    "id": "t4",
+    "text": "the station."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Let's meet in front of the station.",
+  "explanationJa": "meet → in front of the station。",
+  "translationJa": "駅の前で会いましょう。",
+  "clueJa": "in front of",
+  "orderFeedbackJa": "in front of でひとかたまり。まちがえやすい例：Let's meet the station in front of.（×）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-095",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は母と買い物に行きました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "went shopping"
+   },
+   {
+    "id": "t3",
+    "text": "with"
+   },
+   {
+    "id": "t4",
+    "text": "my mother."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I went shopping with my mother.",
+  "explanationJa": "went shopping → with my mother。",
+  "translationJa": "私は母と買い物に行きました。",
+  "clueJa": "with my mother",
+  "orderFeedbackJa": "まちがえやすい例：I with my mother went shopping.（×）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-096",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼は5年間ここに住んでいます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "He"
+   },
+   {
+    "id": "t2",
+    "text": "has lived"
+   },
+   {
+    "id": "t3",
+    "text": "here"
+   },
+   {
+    "id": "t4",
+    "text": "for five years."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "He has lived here for five years.",
+  "explanationJa": "has lived → here → for five years。",
+  "translationJa": "彼は5年間ここに住んでいます。",
+  "clueJa": "for five years（期間）",
+  "orderFeedbackJa": "場所 here が先、期間があと。まちがえやすい例：He has lived for five years here.（この語句では for five years. が最後）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-097",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "手伝ってくれてありがとう。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Thank you"
+   },
+   {
+    "id": "t2",
+    "text": "for"
+   },
+   {
+    "id": "t3",
+    "text": "your"
+   },
+   {
+    "id": "t4",
+    "text": "help."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Thank you for your help.",
+  "explanationJa": "Thank you → for → your help。",
+  "translationJa": "手伝ってくれてありがとう。",
+  "clueJa": "Thank you for",
+  "orderFeedbackJa": "まちがえやすい例：Thank you your help for.（×）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-098",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "パン屋は郵便局と銀行の間にあります。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The bakery"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "between"
+   },
+   {
+    "id": "t4",
+    "text": "the post office"
+   },
+   {
+    "id": "t5",
+    "text": "and the bank."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "The bakery is between the post office and the bank.",
+  "explanationJa": "between A and B。",
+  "translationJa": "パン屋は郵便局と銀行の間にあります。",
+  "clueJa": "between ～ and ～",
+  "orderFeedbackJa": "まちがえやすい例：The bakery is the post office between and the bank.（×）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-099",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は音楽に興味があります。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "am"
+   },
+   {
+    "id": "t3",
+    "text": "interested"
+   },
+   {
+    "id": "t4",
+    "text": "in music."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I am interested in music.",
+  "explanationJa": "am → interested → in music。",
+  "translationJa": "私は音楽に興味があります。",
+  "clueJa": "be interested in",
+  "orderFeedbackJa": "まちがえやすい例：I am in music interested.（×）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M08-100",
+  "level": "junior",
+  "unitId": "M08",
+  "subtopic": "前置詞のかたまりの語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼女は朝7時に起きます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "She"
+   },
+   {
+    "id": "t2",
+    "text": "gets up"
+   },
+   {
+    "id": "t3",
+    "text": "at seven"
+   },
+   {
+    "id": "t4",
+    "text": "in the morning."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "She gets up at seven in the morning.",
+  "explanationJa": "gets up → at seven → in the morning。",
+  "translationJa": "彼女は朝7時に起きます。",
+  "clueJa": "at seven と in the morning",
+  "orderFeedbackJa": "細かい時刻が先、大きな時間帯があと。まちがえやすい例：She gets up in the morning at seven.（この語句では in the morning. が最後）",
+  "retryHintJa": "前置詞＋名詞でひとかたまり。場所 → 時の順が基本。"
+ }
+]

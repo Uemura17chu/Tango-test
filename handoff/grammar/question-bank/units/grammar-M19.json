@@ -1,0 +1,4022 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-001",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) I was a child, I lived in Kobe.",
+  "options": [
+   {
+    "id": "a",
+    "text": "When"
+   },
+   {
+    "id": "b",
+    "text": "What"
+   },
+   {
+    "id": "c",
+    "text": "Which"
+   },
+   {
+    "id": "d",
+    "text": "Who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When I was a child, I lived in Kobe.",
+  "explanationJa": "「～のとき」は When＋主語＋動詞。",
+  "translationJa": "子どものころ、神戸に住んでいました。",
+  "clueJa": "I was a child（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① What はたずねる語や「～すること」で、ここでは文がつながりません。 ② I was a child（主語＋動詞）を見ましょう。③ 正しくは When。When I was a child, I lived in Kobe.",
+   "c": "① Which は「どれ」で、ここでは文がつながりません。 ② I was a child（主語＋動詞）を見ましょう。③ 正しくは When。When I was a child, I lived in Kobe.",
+   "d": "① Who は「だれ」で、ここでは文がつながりません。 ② I was a child（主語＋動詞）を見ましょう。③ 正しくは When。When I was a child, I lived in Kobe."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-002",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "When I (　) home yesterday, my mother was cooking.",
+  "options": [
+   {
+    "id": "a",
+    "text": "got"
+   },
+   {
+    "id": "b",
+    "text": "get"
+   },
+   {
+    "id": "c",
+    "text": "will get"
+   },
+   {
+    "id": "d",
+    "text": "getting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When I got home yesterday, my mother was cooking.",
+  "explanationJa": "過去のことなので got。",
+  "translationJa": "昨日家に帰ったとき、母は料理をしていました。",
+  "clueJa": "yesterday と was cooking",
+  "feedbackByOptionId": {
+   "b": "① get は現在形です。yesterday があるので過去形。 ② yesterday と was cookingを見ましょう。③ 正しくは got。When I got home yesterday, my mother was cooking.",
+   "c": "① will get は未来です。yesterday と合いません。 ② yesterday と was cookingを見ましょう。③ 正しくは got。When I got home yesterday, my mother was cooking.",
+   "d": "① getting だけでは文の動詞になりません。 ② yesterday と was cookingを見ましょう。③ 正しくは got。When I got home yesterday, my mother was cooking."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-003",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Call me when you (　) at the station.",
+  "options": [
+   {
+    "id": "a",
+    "text": "arrive"
+   },
+   {
+    "id": "b",
+    "text": "will arrive"
+   },
+   {
+    "id": "c",
+    "text": "arrived"
+   },
+   {
+    "id": "d",
+    "text": "arriving"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Call me when you arrive at the station.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "駅に着いたら電話してください。",
+  "clueJa": "when（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② when（時を表す）を見ましょう。③ 正しくは arrive。Call me when you arrive at the station.",
+   "c": "① arrived は過去形です。これから着くことなので現在形。 ② when（時を表す）を見ましょう。③ 正しくは arrive。Call me when you arrive at the station.",
+   "d": "① arriving だけでは文の動詞になりません。 ② when（時を表す）を見ましょう。③ 正しくは arrive。Call me when you arrive at the station."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-004",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I was watching TV (　) my father came home.",
+  "options": [
+   {
+    "id": "a",
+    "text": "when"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was watching TV when my father came home.",
+  "explanationJa": "「～のとき」は when。",
+  "translationJa": "父が帰ってきたとき、私はテレビを見ていました。",
+  "clueJa": "my father came home（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② my father came home（主語＋動詞）を見ましょう。③ 正しくは when。I was watching TV when my father came home.",
+   "c": "① which はここでは文がつながりません。 ② my father came home（主語＋動詞）を見ましょう。③ 正しくは when。I was watching TV when my father came home.",
+   "d": "① who はここでは文がつながりません。 ② my father came home（主語＋動詞）を見ましょう。③ 正しくは when。I was watching TV when my father came home."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-005",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "When it (　) dark, the streetlights turn on.",
+  "options": [
+   {
+    "id": "a",
+    "text": "gets"
+   },
+   {
+    "id": "b",
+    "text": "will get"
+   },
+   {
+    "id": "c",
+    "text": "got"
+   },
+   {
+    "id": "d",
+    "text": "getting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When it gets dark, the streetlights turn on.",
+  "explanationJa": "いつものことを表す現在形。主語 it なので gets。",
+  "translationJa": "暗くなると街灯がつきます。",
+  "clueJa": "turn on（いつものこと）",
+  "feedbackByOptionId": {
+   "b": "① when の中で will は使いません。いつものことなので現在形。 ② turn on（いつものこと）を見ましょう。③ 正しくは gets。When it gets dark, the streetlights turn on.",
+   "c": "① got は過去形です。turn on と時が合いません。 ② turn on（いつものこと）を見ましょう。③ 正しくは gets。When it gets dark, the streetlights turn on.",
+   "d": "① getting だけでは文の動詞になりません。 ② turn on（いつものこと）を見ましょう。③ 正しくは gets。When it gets dark, the streetlights turn on."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-006",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "When you (　) to Kyoto next month, visit Kinkakuji.",
+  "options": [
+   {
+    "id": "a",
+    "text": "go"
+   },
+   {
+    "id": "b",
+    "text": "will go"
+   },
+   {
+    "id": "c",
+    "text": "went"
+   },
+   {
+    "id": "d",
+    "text": "going"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When you go to Kyoto next month, visit Kinkakuji.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "来月京都に行ったら、金閣寺を訪れてください。",
+  "clueJa": "when と next month",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② when と next monthを見ましょう。③ 正しくは go。When you go to Kyoto next month, visit Kinkakuji.",
+   "c": "① went は過去形です。next month と合いません。 ② when と next monthを見ましょう。③ 正しくは go。When you go to Kyoto next month, visit Kinkakuji.",
+   "d": "① going だけでは文の動詞になりません。 ② when と next monthを見ましょう。③ 正しくは go。When you go to Kyoto next month, visit Kinkakuji."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-007",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My sister was sleeping when I (　) her room.",
+  "options": [
+   {
+    "id": "a",
+    "text": "entered"
+   },
+   {
+    "id": "b",
+    "text": "enter"
+   },
+   {
+    "id": "c",
+    "text": "will enter"
+   },
+   {
+    "id": "d",
+    "text": "entering"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My sister was sleeping when I entered her room.",
+  "explanationJa": "過去のことなので entered。",
+  "translationJa": "私が部屋に入ったとき、姉は寝ていました。",
+  "clueJa": "was sleeping（過去）",
+  "feedbackByOptionId": {
+   "b": "① enter は現在形です。was sleeping と時が合いません。 ② was sleeping（過去）を見ましょう。③ 正しくは entered。My sister was sleeping when I entered her room.",
+   "c": "① will enter は未来です。 ② was sleeping（過去）を見ましょう。③ 正しくは entered。My sister was sleeping when I entered her room.",
+   "d": "① entering だけでは文の動詞になりません。 ② was sleeping（過去）を見ましょう。③ 正しくは entered。My sister was sleeping when I entered her room."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-008",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We'll start the meeting when everyone (　) here.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "will be"
+   },
+   {
+    "id": "c",
+    "text": "was"
+   },
+   {
+    "id": "d",
+    "text": "are"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We'll start the meeting when everyone is here.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 everyone は単数あつかいで is。",
+  "translationJa": "全員そろったら会議を始めます。",
+  "clueJa": "when と everyone",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② when と everyoneを見ましょう。③ 正しくは is。We'll start the meeting when everyone is here.",
+   "c": "① was は過去形です。これからのことなので現在形。 ② when と everyoneを見ましょう。③ 正しくは is。We'll start the meeting when everyone is here.",
+   "d": "① everyone は単数あつかいです。are ではなく is。 ② when と everyoneを見ましょう。③ 正しくは is。We'll start the meeting when everyone is here."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-009",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) you are free, let's play tennis.",
+  "options": [
+   {
+    "id": "a",
+    "text": "If"
+   },
+   {
+    "id": "b",
+    "text": "What"
+   },
+   {
+    "id": "c",
+    "text": "Which"
+   },
+   {
+    "id": "d",
+    "text": "Who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you are free, let's play tennis.",
+  "explanationJa": "「もし～なら」は If。",
+  "translationJa": "もしひまなら、テニスをしよう。",
+  "clueJa": "you are free（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① What はここでは文がつながりません。 ② you are free（主語＋動詞）を見ましょう。③ 正しくは If。If you are free, let's play tennis.",
+   "c": "① Which はここでは文がつながりません。 ② you are free（主語＋動詞）を見ましょう。③ 正しくは If。If you are free, let's play tennis.",
+   "d": "① Who はここでは文がつながりません。 ② you are free（主語＋動詞）を見ましょう。③ 正しくは If。If you are free, let's play tennis."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-010",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If it (　) tomorrow, we will stay home.",
+  "options": [
+   {
+    "id": "a",
+    "text": "rains"
+   },
+   {
+    "id": "b",
+    "text": "will rain"
+   },
+   {
+    "id": "c",
+    "text": "rained"
+   },
+   {
+    "id": "d",
+    "text": "raining"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If it rains tomorrow, we will stay home.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "もし明日雨が降れば、家にいます。",
+  "clueJa": "If と tomorrow",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② If と tomorrowを見ましょう。③ 正しくは rains。If it rains tomorrow, we will stay home.",
+   "c": "① rained は過去形です。tomorrow と合いません。 ② If と tomorrowを見ましょう。③ 正しくは rains。If it rains tomorrow, we will stay home.",
+   "d": "① raining だけでは文の動詞になりません。 ② If と tomorrowを見ましょう。③ 正しくは rains。If it rains tomorrow, we will stay home."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-011",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If you (　) hungry, eat this.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "am"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you are hungry, eat this.",
+  "explanationJa": "you なので are。",
+  "translationJa": "おなかがすいていたら、これを食べて。",
+  "clueJa": "If you",
+  "feedbackByOptionId": {
+   "b": "① is は he／she／it のときです。 ② If youを見ましょう。③ 正しくは are。If you are hungry, eat this.",
+   "c": "① be は原形です。you のあとは are。 ② If youを見ましょう。③ 正しくは are。If you are hungry, eat this.",
+   "d": "① am は I のときです。 ② If youを見ましょう。③ 正しくは are。If you are hungry, eat this."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-012",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If you (　) this bus, you'll get there by noon.",
+  "options": [
+   {
+    "id": "a",
+    "text": "take"
+   },
+   {
+    "id": "b",
+    "text": "will take"
+   },
+   {
+    "id": "c",
+    "text": "took"
+   },
+   {
+    "id": "d",
+    "text": "taking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you take this bus, you'll get there by noon.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "このバスに乗れば、正午までに着きます。",
+  "clueJa": "If と you'll get",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② If と you'll getを見ましょう。③ 正しくは take。If you take this bus, you'll get there by noon.",
+   "c": "① took は過去形です。これからのことなので現在形。 ② If と you'll getを見ましょう。③ 正しくは take。If you take this bus, you'll get there by noon.",
+   "d": "① taking だけでは文の動詞になりません。 ② If と you'll getを見ましょう。③ 正しくは take。If you take this bus, you'll get there by noon."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-013",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If Ken (　) the game, he will be happy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wins"
+   },
+   {
+    "id": "b",
+    "text": "win"
+   },
+   {
+    "id": "c",
+    "text": "will win"
+   },
+   {
+    "id": "d",
+    "text": "won"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If Ken wins the game, he will be happy.",
+  "explanationJa": "if の中は現在形。Ken なので wins。",
+  "translationJa": "もしケンが試合に勝てば、喜ぶでしょう。",
+  "clueJa": "If Ken（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① win は I・you・複数のときの形です。Ken には wins。 ② If Ken（三人称単数）を見ましょう。③ 正しくは wins。If Ken wins the game, he will be happy.",
+   "c": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② If Ken（三人称単数）を見ましょう。③ 正しくは wins。If Ken wins the game, he will be happy.",
+   "d": "① won は過去形です。これからのことなので現在形。 ② If Ken（三人称単数）を見ましょう。③ 正しくは wins。If Ken wins the game, he will be happy."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-014",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You will (　) the train if you don't hurry.",
+  "options": [
+   {
+    "id": "a",
+    "text": "miss"
+   },
+   {
+    "id": "b",
+    "text": "missed"
+   },
+   {
+    "id": "c",
+    "text": "missing"
+   },
+   {
+    "id": "d",
+    "text": "to miss"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You will miss the train if you don't hurry.",
+  "explanationJa": "will＋動詞の原形。",
+  "translationJa": "急がないと電車に乗り遅れますよ。",
+  "clueJa": "will のあと",
+  "feedbackByOptionId": {
+   "b": "① missed は過去形です。will のあとは原形。 ② will のあとを見ましょう。③ 正しくは miss。You will miss the train if you don't hurry.",
+   "c": "① will のあとに -ing は使いません。 ② will のあとを見ましょう。③ 正しくは miss。You will miss the train if you don't hurry.",
+   "d": "① will のあとに to は使いません。 ② will のあとを見ましょう。③ 正しくは miss。You will miss the train if you don't hurry."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-015",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If the weather (　) good this weekend, we'll go hiking.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "will be"
+   },
+   {
+    "id": "c",
+    "text": "was"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If the weather is good this weekend, we'll go hiking.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "今週末天気がよければ、ハイキングに行きます。",
+  "clueJa": "If と this weekend",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② If と this weekendを見ましょう。③ 正しくは is。If the weather is good this weekend, we'll go hiking.",
+   "c": "① was は過去形です。これからのことなので現在形。 ② If と this weekendを見ましょう。③ 正しくは is。If the weather is good this weekend, we'll go hiking.",
+   "d": "① be は原形です。the weather なので is。 ② If と this weekendを見ましょう。③ 正しくは is。If the weather is good this weekend, we'll go hiking."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-016",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Please tell me if you (　) any questions.",
+  "options": [
+   {
+    "id": "a",
+    "text": "have"
+   },
+   {
+    "id": "b",
+    "text": "has"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "to have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please tell me if you have any questions.",
+  "explanationJa": "you なので have。",
+  "translationJa": "質問があれば言ってください。",
+  "clueJa": "if you",
+  "feedbackByOptionId": {
+   "b": "① has は he／she／it のときです。 ② if youを見ましょう。③ 正しくは have。Please tell me if you have any questions.",
+   "c": "① having だけでは文の動詞になりません。 ② if youを見ましょう。③ 正しくは have。Please tell me if you have any questions.",
+   "d": "① to have では if の中に動詞がなくなります。 ② if youを見ましょう。③ 正しくは have。Please tell me if you have any questions."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-017",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I stayed home (　) it was raining.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because"
+   },
+   {
+    "id": "b",
+    "text": "because of"
+   },
+   {
+    "id": "c",
+    "text": "why"
+   },
+   {
+    "id": "d",
+    "text": "during"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I stayed home because it was raining.",
+  "explanationJa": "主語＋動詞が続くので because。",
+  "translationJa": "雨が降っていたので家にいました。",
+  "clueJa": "it was raining（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① because of のあとは名詞（the rain など）です。主語＋動詞は続けません。 ② it was raining（主語＋動詞）を見ましょう。③ 正しくは because。I stayed home because it was raining.",
+   "c": "① why は理由をたずねる語です。ここでは文がつながりません。 ② it was raining（主語＋動詞）を見ましょう。③ 正しくは because。I stayed home because it was raining.",
+   "d": "① during のあとは名詞です。主語＋動詞は続けません。 ② it was raining（主語＋動詞）を見ましょう。③ 正しくは because。I stayed home because it was raining."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-018",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The game was canceled (　) the rain.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because of"
+   },
+   {
+    "id": "b",
+    "text": "because"
+   },
+   {
+    "id": "c",
+    "text": "when"
+   },
+   {
+    "id": "d",
+    "text": "if"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The game was canceled because of the rain.",
+  "explanationJa": "名詞が続くので because of。",
+  "translationJa": "雨のため試合は中止になりました。",
+  "clueJa": "the rain（名詞）",
+  "feedbackByOptionId": {
+   "b": "① because のあとは主語＋動詞です。the rain は名詞なので because of。 ② the rain（名詞）を見ましょう。③ 正しくは because of。The game was canceled because of the rain.",
+   "c": "① when のあとは主語＋動詞です。名詞だけは続けません。 ② the rain（名詞）を見ましょう。③ 正しくは because of。The game was canceled because of the rain.",
+   "d": "① if のあとは主語＋動詞です。名詞だけは続けません。 ② the rain（名詞）を見ましょう。③ 正しくは because of。The game was canceled because of the rain."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-019",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Why were you late? — (　) I missed the bus.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Because"
+   },
+   {
+    "id": "b",
+    "text": "Because of"
+   },
+   {
+    "id": "c",
+    "text": "Why"
+   },
+   {
+    "id": "d",
+    "text": "During"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Why were you late? — Because I missed the bus.",
+  "explanationJa": "Why への答えは Because＋主語＋動詞。",
+  "translationJa": "なぜ遅れたのですか。— バスに乗り遅れたからです。",
+  "clueJa": "Why への答えと I missed（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① Because of のあとは名詞です。 ② Why への答えと I missed（主語＋動詞）を見ましょう。③ 正しくは Because。Why were you late? — Because I missed the bus.",
+   "c": "① Why は理由をたずねる語です。答えの文には Because。 ② Why への答えと I missed（主語＋動詞）を見ましょう。③ 正しくは Because。Why were you late? — Because I missed the bus.",
+   "d": "① During のあとは名詞です。 ② Why への答えと I missed（主語＋動詞）を見ましょう。③ 正しくは Because。Why were you late? — Because I missed the bus."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-020",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She was tired (　) she worked all day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because"
+   },
+   {
+    "id": "b",
+    "text": "because of"
+   },
+   {
+    "id": "c",
+    "text": "during"
+   },
+   {
+    "id": "d",
+    "text": "why"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She was tired because she worked all day.",
+  "explanationJa": "主語＋動詞が続くので because。",
+  "translationJa": "彼女は一日中働いたので疲れていました。",
+  "clueJa": "she worked（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① because of のあとは名詞です。 ② she worked（主語＋動詞）を見ましょう。③ 正しくは because。She was tired because she worked all day.",
+   "c": "① during のあとは名詞です。 ② she worked（主語＋動詞）を見ましょう。③ 正しくは because。She was tired because she worked all day.",
+   "d": "① why は理由をたずねる語です。ここでは文がつながりません。 ② she worked（主語＋動詞）を見ましょう。③ 正しくは because。She was tired because she worked all day."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-021",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We couldn't go out (　) the strong wind.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because of"
+   },
+   {
+    "id": "b",
+    "text": "because"
+   },
+   {
+    "id": "c",
+    "text": "when"
+   },
+   {
+    "id": "d",
+    "text": "if"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We couldn't go out because of the strong wind.",
+  "explanationJa": "名詞が続くので because of。",
+  "translationJa": "強い風のため外出できませんでした。",
+  "clueJa": "the strong wind（名詞）",
+  "feedbackByOptionId": {
+   "b": "① because のあとは主語＋動詞です。 ② the strong wind（名詞）を見ましょう。③ 正しくは because of。We couldn't go out because of the strong wind.",
+   "c": "① when のあとは主語＋動詞です。 ② the strong wind（名詞）を見ましょう。③ 正しくは because of。We couldn't go out because of the strong wind.",
+   "d": "① if のあとは主語＋動詞です。 ② the strong wind（名詞）を見ましょう。③ 正しくは because of。We couldn't go out because of the strong wind."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-022",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Many trains stopped (　) the heavy snow.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because of"
+   },
+   {
+    "id": "b",
+    "text": "because"
+   },
+   {
+    "id": "c",
+    "text": "when"
+   },
+   {
+    "id": "d",
+    "text": "although"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many trains stopped because of the heavy snow.",
+  "explanationJa": "名詞が続くので because of。",
+  "translationJa": "大雪のため多くの電車が止まりました。",
+  "clueJa": "the heavy snow（名詞）",
+  "feedbackByOptionId": {
+   "b": "① because のあとは主語＋動詞です。 ② the heavy snow（名詞）を見ましょう。③ 正しくは because of。Many trains stopped because of the heavy snow.",
+   "c": "① when のあとは主語＋動詞です。 ② the heavy snow（名詞）を見ましょう。③ 正しくは because of。Many trains stopped because of the heavy snow.",
+   "d": "① although のあとは主語＋動詞です。 ② the heavy snow（名詞）を見ましょう。③ 正しくは because of。Many trains stopped because of the heavy snow."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-023",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I like this town (　) the people are friendly.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because"
+   },
+   {
+    "id": "b",
+    "text": "because of"
+   },
+   {
+    "id": "c",
+    "text": "during"
+   },
+   {
+    "id": "d",
+    "text": "why"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I like this town because the people are friendly.",
+  "explanationJa": "主語＋動詞が続くので because。",
+  "translationJa": "人々が親切なので、私はこの町が好きです。",
+  "clueJa": "the people are friendly（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① because of のあとは名詞です。 ② the people are friendly（主語＋動詞）を見ましょう。③ 正しくは because。I like this town because the people are friendly.",
+   "c": "① during のあとは名詞です。 ② the people are friendly（主語＋動詞）を見ましょう。③ 正しくは because。I like this town because the people are friendly.",
+   "d": "① why はここでは文がつながりません。 ② the people are friendly（主語＋動詞）を見ましょう。③ 正しくは because。I like this town because the people are friendly."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-024",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "that（～ということ）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I think (　) Ken is kind.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I think that Ken is kind.",
+  "explanationJa": "think that＋主語＋動詞。",
+  "translationJa": "ケンは親切だと思います。",
+  "clueJa": "I think のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② I think のあとを見ましょう。③ 正しくは that。I think that Ken is kind.",
+   "c": "① it を入れると文が2つの主語になってしまいます。 ② I think のあとを見ましょう。③ 正しくは that。I think that Ken is kind.",
+   "d": "① this を入れると文が2つの主語になってしまいます。 ② I think のあとを見ましょう。③ 正しくは that。I think that Ken is kind."
+  },
+  "retryHintJa": "think／know／hope／I'm sure などのあとに that＋主語＋動詞。that は省略できる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-025",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "that（～ということ）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I know (　) you are busy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I know that you are busy.",
+  "explanationJa": "know that＋主語＋動詞。",
+  "translationJa": "あなたが忙しいことは知っています。",
+  "clueJa": "I know のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② I know のあとを見ましょう。③ 正しくは that。I know that you are busy.",
+   "c": "① it を入れると文が成り立ちません。 ② I know のあとを見ましょう。③ 正しくは that。I know that you are busy.",
+   "d": "① this を入れると文が成り立ちません。 ② I know のあとを見ましょう。③ 正しくは that。I know that you are busy."
+  },
+  "retryHintJa": "think／know／hope／I'm sure などのあとに that＋主語＋動詞。that は省略できる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-026",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "that（～ということ）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I hope that you (　) a good time.",
+  "options": [
+   {
+    "id": "a",
+    "text": "have"
+   },
+   {
+    "id": "b",
+    "text": "has"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "to have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I hope that you have a good time.",
+  "explanationJa": "that のあとは主語＋動詞。you なので have。",
+  "translationJa": "楽しい時間を過ごしてね。",
+  "clueJa": "that you",
+  "feedbackByOptionId": {
+   "b": "① has は he／she／it のときです。 ② that youを見ましょう。③ 正しくは have。I hope that you have a good time.",
+   "c": "① having だけでは文の動詞になりません。 ② that youを見ましょう。③ 正しくは have。I hope that you have a good time.",
+   "d": "① to have では that の中に動詞がなくなります。 ② that youを見ましょう。③ 正しくは have。I hope that you have a good time."
+  },
+  "retryHintJa": "think／know／hope／I'm sure などのあとに that＋主語＋動詞。that は省略できる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-027",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "that（～ということ）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm sure (　) she will win.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm sure that she will win.",
+  "explanationJa": "I'm sure that＋主語＋動詞。",
+  "translationJa": "きっと彼女が勝つと思います。",
+  "clueJa": "I'm sure のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② I'm sure のあとを見ましょう。③ 正しくは that。I'm sure that she will win.",
+   "c": "① it を入れると文が成り立ちません。 ② I'm sure のあとを見ましょう。③ 正しくは that。I'm sure that she will win.",
+   "d": "① this を入れると文が成り立ちません。 ② I'm sure のあとを見ましょう。③ 正しくは that。I'm sure that she will win."
+  },
+  "retryHintJa": "think／know／hope／I'm sure などのあとに that＋主語＋動詞。that は省略できる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-028",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "that（～ということ）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you think that it (　) tomorrow?",
+  "options": [
+   {
+    "id": "a",
+    "text": "will rain"
+   },
+   {
+    "id": "b",
+    "text": "rain"
+   },
+   {
+    "id": "c",
+    "text": "raining"
+   },
+   {
+    "id": "d",
+    "text": "to rain"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you think that it will rain tomorrow?",
+  "explanationJa": "that のあとは主語＋動詞。未来なので will rain。",
+  "translationJa": "明日雨が降ると思いますか。",
+  "clueJa": "that it と tomorrow",
+  "feedbackByOptionId": {
+   "b": "① rain は it に合う形ではありません（it rains）。tomorrow なので will rain。 ② that it と tomorrowを見ましょう。③ 正しくは will rain。Do you think that it will rain tomorrow?",
+   "c": "① raining だけでは文の動詞になりません。 ② that it と tomorrowを見ましょう。③ 正しくは will rain。Do you think that it will rain tomorrow?",
+   "d": "① to rain では that の中に動詞がなくなります。 ② that it と tomorrowを見ましょう。③ 正しくは will rain。Do you think that it will rain tomorrow?"
+  },
+  "retryHintJa": "think／know／hope／I'm sure などのあとに that＋主語＋動詞。that は省略できる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-029",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "that（～ということ）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I didn't know that he (　) a brother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "to have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I didn't know that he had a brother.",
+  "explanationJa": "that のあとは主語＋動詞。過去の文に合わせて had。",
+  "translationJa": "彼に兄弟がいるとは知りませんでした。",
+  "clueJa": "didn't know と he",
+  "feedbackByOptionId": {
+   "b": "① have は he には合いません（he has）。 ② didn't know と heを見ましょう。③ 正しくは had。I didn't know that he had a brother.",
+   "c": "① having だけでは文の動詞になりません。 ② didn't know と heを見ましょう。③ 正しくは had。I didn't know that he had a brother.",
+   "d": "① to have では that の中に動詞がなくなります。 ② didn't know と heを見ましょう。③ 正しくは had。I didn't know that he had a brother."
+  },
+  "retryHintJa": "think／know／hope／I'm sure などのあとに that＋主語＋動詞。that は省略できる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-030",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "that（～ということ）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My teacher said (　) the test was difficult.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My teacher said that the test was difficult.",
+  "explanationJa": "said that＋主語＋動詞。",
+  "translationJa": "先生はテストが難しかったと言いました。",
+  "clueJa": "said のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② said のあとを見ましょう。③ 正しくは that。My teacher said that the test was difficult.",
+   "c": "① it を入れると文が成り立ちません。 ② said のあとを見ましょう。③ 正しくは that。My teacher said that the test was difficult.",
+   "d": "① this を入れると文が成り立ちません。 ② said のあとを見ましょう。③ 正しくは that。My teacher said that the test was difficult."
+  },
+  "retryHintJa": "think／know／hope／I'm sure などのあとに that＋主語＋動詞。that は省略できる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-031",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "that（～ということ）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm glad (　) you like the present.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm glad that you like the present.",
+  "explanationJa": "I'm glad that＋主語＋動詞。",
+  "translationJa": "プレゼントを気に入ってくれてうれしいです。",
+  "clueJa": "I'm glad のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② I'm glad のあとを見ましょう。③ 正しくは that。I'm glad that you like the present.",
+   "c": "① it を入れると文が成り立ちません。 ② I'm glad のあとを見ましょう。③ 正しくは that。I'm glad that you like the present.",
+   "d": "① this を入れると文が成り立ちません。 ② I'm glad のあとを見ましょう。③ 正しくは that。I'm glad that you like the present."
+  },
+  "retryHintJa": "think／know／hope／I'm sure などのあとに that＋主語＋動詞。that は省略できる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-032",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "and／but／or／so と both／either",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ken (　) I are good friends.",
+  "options": [
+   {
+    "id": "a",
+    "text": "and"
+   },
+   {
+    "id": "b",
+    "text": "or"
+   },
+   {
+    "id": "c",
+    "text": "but"
+   },
+   {
+    "id": "d",
+    "text": "so"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ken and I are good friends.",
+  "explanationJa": "2人を合わせて複数にするのは and。",
+  "translationJa": "ケンと私は親友です。",
+  "clueJa": "are（複数）",
+  "feedbackByOptionId": {
+   "b": "① or は「または」で、are good friends と合いません。 ② are（複数）を見ましょう。③ 正しくは and。Ken and I are good friends.",
+   "c": "① but は「しかし」で、名詞と名詞をこの形ではつなぎません。 ② are（複数）を見ましょう。③ 正しくは and。Ken and I are good friends.",
+   "d": "① so は文と文をつなぐ語です。名詞と名詞はつなぎません。 ② are（複数）を見ましょう。③ 正しくは and。Ken and I are good friends."
+  },
+  "retryHintJa": "語と語、文と文をつなぐ。both A and B、either A or B。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-033",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "and／but／or／so と both／either",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I like both cats (　) dogs.",
+  "options": [
+   {
+    "id": "a",
+    "text": "and"
+   },
+   {
+    "id": "b",
+    "text": "or"
+   },
+   {
+    "id": "c",
+    "text": "but"
+   },
+   {
+    "id": "d",
+    "text": "so"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I like both cats and dogs.",
+  "explanationJa": "both A and B。",
+  "translationJa": "ネコも犬も好きです。",
+  "clueJa": "both",
+  "feedbackByOptionId": {
+   "b": "① both のあとは and です。or は使いません。 ② bothを見ましょう。③ 正しくは and。I like both cats and dogs.",
+   "c": "① both のあとは and です。 ② bothを見ましょう。③ 正しくは and。I like both cats and dogs.",
+   "d": "① both のあとは and です。 ② bothを見ましょう。③ 正しくは and。I like both cats and dogs."
+  },
+  "retryHintJa": "語と語、文と文をつなぐ。both A and B、either A or B。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-034",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "and／but／or／so と both／either",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You can have either juice (　) milk.",
+  "options": [
+   {
+    "id": "a",
+    "text": "or"
+   },
+   {
+    "id": "b",
+    "text": "and"
+   },
+   {
+    "id": "c",
+    "text": "but"
+   },
+   {
+    "id": "d",
+    "text": "so"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You can have either juice or milk.",
+  "explanationJa": "either A or B。",
+  "translationJa": "ジュースか牛乳のどちらかを飲めます。",
+  "clueJa": "either",
+  "feedbackByOptionId": {
+   "b": "① either のあとは or です。and は使いません。 ② eitherを見ましょう。③ 正しくは or。You can have either juice or milk.",
+   "c": "① either のあとは or です。 ② eitherを見ましょう。③ 正しくは or。You can have either juice or milk.",
+   "d": "① either のあとは or です。 ② eitherを見ましょう。③ 正しくは or。You can have either juice or milk."
+  },
+  "retryHintJa": "語と語、文と文をつなぐ。both A and B、either A or B。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-035",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "and／but／or／so と both／either",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I was hungry, (　) I ate two sandwiches.",
+  "options": [
+   {
+    "id": "a",
+    "text": "so"
+   },
+   {
+    "id": "b",
+    "text": "because of"
+   },
+   {
+    "id": "c",
+    "text": "why"
+   },
+   {
+    "id": "d",
+    "text": "during"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was hungry, so I ate two sandwiches.",
+  "explanationJa": "「だから」と文をつなぐのは so。",
+  "translationJa": "おなかがすいていたので、サンドイッチを2つ食べました。",
+  "clueJa": "文と文をつなぐ",
+  "feedbackByOptionId": {
+   "b": "① because of のあとは名詞です。主語＋動詞は続けません。 ② 文と文をつなぐを見ましょう。③ 正しくは so。I was hungry, so I ate two sandwiches.",
+   "c": "① why はここでは文がつながりません。 ② 文と文をつなぐを見ましょう。③ 正しくは so。I was hungry, so I ate two sandwiches.",
+   "d": "① during のあとは名詞です。 ② 文と文をつなぐを見ましょう。③ 正しくは so。I was hungry, so I ate two sandwiches."
+  },
+  "retryHintJa": "語と語、文と文をつなぐ。both A and B、either A or B。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-036",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "and／but／or／so と both／either",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Both my father and my mother (　) teachers.",
+  "options": [
+   {
+    "id": "a",
+    "text": "are"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "am"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Both my father and my mother are teachers.",
+  "explanationJa": "both A and B は複数あつかい。are。",
+  "translationJa": "父も母も先生です。",
+  "clueJa": "Both A and B（2人）",
+  "feedbackByOptionId": {
+   "b": "① is は1人（単数）のときです。both A and B は複数。 ② Both A and B（2人）を見ましょう。③ 正しくは are。Both my father and my mother are teachers.",
+   "c": "① am は I のときです。 ② Both A and B（2人）を見ましょう。③ 正しくは are。Both my father and my mother are teachers.",
+   "d": "① be は原形です。 ② Both A and B（2人）を見ましょう。③ 正しくは are。Both my father and my mother are teachers."
+  },
+  "retryHintJa": "語と語、文と文をつなぐ。both A and B、either A or B。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-037",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "and／but／or／so と both／either",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Not only Ken (　) also Yumi can speak French.",
+  "options": [
+   {
+    "id": "a",
+    "text": "but"
+   },
+   {
+    "id": "b",
+    "text": "and"
+   },
+   {
+    "id": "c",
+    "text": "or"
+   },
+   {
+    "id": "d",
+    "text": "so"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Not only Ken but also Yumi can speak French.",
+  "explanationJa": "not only A but also B。",
+  "translationJa": "ケンだけでなくユミもフランス語を話せます。",
+  "clueJa": "Not only ～ also",
+  "feedbackByOptionId": {
+   "b": "① not only のあとは but also です。and は使いません。 ② Not only ～ alsoを見ましょう。③ 正しくは but。Not only Ken but also Yumi can speak French.",
+   "c": "① not only のあとは but also です。 ② Not only ～ alsoを見ましょう。③ 正しくは but。Not only Ken but also Yumi can speak French.",
+   "d": "① not only のあとは but also です。 ② Not only ～ alsoを見ましょう。③ 正しくは but。Not only Ken but also Yumi can speak French."
+  },
+  "retryHintJa": "語と語、文と文をつなぐ。both A and B、either A or B。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-038",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "and／but／or／so と both／either",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The bag was nice, (　) it was too expensive.",
+  "options": [
+   {
+    "id": "a",
+    "text": "but"
+   },
+   {
+    "id": "b",
+    "text": "because of"
+   },
+   {
+    "id": "c",
+    "text": "why"
+   },
+   {
+    "id": "d",
+    "text": "during"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The bag was nice, but it was too expensive.",
+  "explanationJa": "文と文を「しかし」でつなぐのは but。",
+  "translationJa": "そのかばんはすてきでしたが、高すぎました。",
+  "clueJa": "文と文をつなぐ",
+  "feedbackByOptionId": {
+   "b": "① because of のあとは名詞です。 ② 文と文をつなぐを見ましょう。③ 正しくは but。The bag was nice, but it was too expensive.",
+   "c": "① why はここでは文がつながりません。 ② 文と文をつなぐを見ましょう。③ 正しくは but。The bag was nice, but it was too expensive.",
+   "d": "① during のあとは名詞です。 ② 文と文をつなぐを見ましょう。③ 正しくは but。The bag was nice, but it was too expensive."
+  },
+  "retryHintJa": "語と語、文と文をつなぐ。both A and B、either A or B。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-039",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "and／but／or／so と both／either",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Either you or Ken (　) to clean the room.",
+  "options": [
+   {
+    "id": "a",
+    "text": "has"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "to have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Either you or Ken has to clean the room.",
+  "explanationJa": "either A or B の動詞は B（Ken）に合わせて has。",
+  "translationJa": "あなたかケンのどちらかが部屋をそうじしなければなりません。",
+  "clueJa": "either A or B（B に合わせる）",
+  "feedbackByOptionId": {
+   "b": "① either A or B では動詞は近い B に合わせます。Ken なので has。 ② either A or B（B に合わせる）を見ましょう。③ 正しくは has。Either you or Ken has to clean the room.",
+   "c": "① having だけでは文の動詞になりません。 ② either A or B（B に合わせる）を見ましょう。③ 正しくは has。Either you or Ken has to clean the room.",
+   "d": "① to have では文の動詞がなくなります。 ② either A or B（B に合わせる）を見ましょう。③ 正しくは has。Either you or Ken has to clean the room."
+  },
+  "retryHintJa": "語と語、文と文をつなぐ。both A and B、either A or B。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-040",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "before／after／until／while",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Wash your hands before you (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "eat"
+   },
+   {
+    "id": "b",
+    "text": "will eat"
+   },
+   {
+    "id": "c",
+    "text": "ate"
+   },
+   {
+    "id": "d",
+    "text": "eating"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Wash your hands before you eat.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "食べる前に手を洗いなさい。",
+  "clueJa": "before（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② before（時を表す）を見ましょう。③ 正しくは eat。Wash your hands before you eat.",
+   "c": "① ate は過去形です。 ② before（時を表す）を見ましょう。③ 正しくは eat。Wash your hands before you eat.",
+   "d": "① eating だけでは you のあとの動詞になりません。 ② before（時を表す）を見ましょう。③ 正しくは eat。Wash your hands before you eat."
+  },
+  "retryHintJa": "接続詞のあとは主語＋動詞。未来のことでも節の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-041",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "before／after／until／while",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "After I (　) my homework, I watched TV.",
+  "options": [
+   {
+    "id": "a",
+    "text": "finished"
+   },
+   {
+    "id": "b",
+    "text": "finish"
+   },
+   {
+    "id": "c",
+    "text": "will finish"
+   },
+   {
+    "id": "d",
+    "text": "finishing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "After I finished my homework, I watched TV.",
+  "explanationJa": "過去のことなので finished。",
+  "translationJa": "宿題を終えたあと、テレビを見ました。",
+  "clueJa": "watched（過去）",
+  "feedbackByOptionId": {
+   "b": "① finish は現在形です。watched と時が合いません。 ② watched（過去）を見ましょう。③ 正しくは finished。After I finished my homework, I watched TV.",
+   "c": "① will finish は未来です。 ② watched（過去）を見ましょう。③ 正しくは finished。After I finished my homework, I watched TV.",
+   "d": "① finishing だけでは I のあとの動詞になりません。 ② watched（過去）を見ましょう。③ 正しくは finished。After I finished my homework, I watched TV."
+  },
+  "retryHintJa": "接続詞のあとは主語＋動詞。未来のことでも節の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-042",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "before／after／until／while",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Please wait here until I (　) back.",
+  "options": [
+   {
+    "id": "a",
+    "text": "come"
+   },
+   {
+    "id": "b",
+    "text": "will come"
+   },
+   {
+    "id": "c",
+    "text": "came"
+   },
+   {
+    "id": "d",
+    "text": "coming"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please wait here until I come back.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "私がもどるまでここで待っていてください。",
+  "clueJa": "until（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② until（時を表す）を見ましょう。③ 正しくは come。Please wait here until I come back.",
+   "c": "① came は過去形です。これからのことなので現在形。 ② until（時を表す）を見ましょう。③ 正しくは come。Please wait here until I come back.",
+   "d": "① coming だけでは I のあとの動詞になりません。 ② until（時を表す）を見ましょう。③ 正しくは come。Please wait here until I come back."
+  },
+  "retryHintJa": "接続詞のあとは主語＋動詞。未来のことでも節の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-043",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "before／after／until／while",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'll call you after I (　) dinner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "eat"
+   },
+   {
+    "id": "b",
+    "text": "will eat"
+   },
+   {
+    "id": "c",
+    "text": "ate"
+   },
+   {
+    "id": "d",
+    "text": "eating"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'll call you after I eat dinner.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "夕食を食べたあとで電話します。",
+  "clueJa": "after（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② after（時を表す）を見ましょう。③ 正しくは eat。I'll call you after I eat dinner.",
+   "c": "① ate は過去形です。これからのことなので現在形。 ② after（時を表す）を見ましょう。③ 正しくは eat。I'll call you after I eat dinner.",
+   "d": "① eating だけでは I のあとの動詞になりません。 ② after（時を表す）を見ましょう。③ 正しくは eat。I'll call you after I eat dinner."
+  },
+  "retryHintJa": "接続詞のあとは主語＋動詞。未来のことでも節の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-044",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "before／after／until／while",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Someone called me (　) I was taking a bath.",
+  "options": [
+   {
+    "id": "a",
+    "text": "while"
+   },
+   {
+    "id": "b",
+    "text": "during"
+   },
+   {
+    "id": "c",
+    "text": "because of"
+   },
+   {
+    "id": "d",
+    "text": "what"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Someone called me while I was taking a bath.",
+  "explanationJa": "主語＋動詞が続く「～する間に」は while。",
+  "translationJa": "お風呂に入っている間にだれかから電話がありました。",
+  "clueJa": "I was taking（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① during のあとは名詞です。主語＋動詞は続けません。 ② I was taking（主語＋動詞）を見ましょう。③ 正しくは while。Someone called me while I was taking a bath.",
+   "c": "① because of のあとは名詞です。 ② I was taking（主語＋動詞）を見ましょう。③ 正しくは while。Someone called me while I was taking a bath.",
+   "d": "① what はここでは文がつながりません。 ② I was taking（主語＋動詞）を見ましょう。③ 正しくは while。Someone called me while I was taking a bath."
+  },
+  "retryHintJa": "接続詞のあとは主語＋動詞。未来のことでも節の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-045",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "before／after／until／while",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Don't use your phone (　) you are driving.",
+  "options": [
+   {
+    "id": "a",
+    "text": "while"
+   },
+   {
+    "id": "b",
+    "text": "during"
+   },
+   {
+    "id": "c",
+    "text": "because of"
+   },
+   {
+    "id": "d",
+    "text": "what"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Don't use your phone while you are driving.",
+  "explanationJa": "主語＋動詞が続くので while。",
+  "translationJa": "運転中にスマホを使ってはいけません。",
+  "clueJa": "you are driving（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① during のあとは名詞（during the drive）です。 ② you are driving（主語＋動詞）を見ましょう。③ 正しくは while。Don't use your phone while you are driving.",
+   "c": "① because of のあとは名詞です。 ② you are driving（主語＋動詞）を見ましょう。③ 正しくは while。Don't use your phone while you are driving.",
+   "d": "① what はここでは文がつながりません。 ② you are driving（主語＋動詞）を見ましょう。③ 正しくは while。Don't use your phone while you are driving."
+  },
+  "retryHintJa": "接続詞のあとは主語＋動詞。未来のことでも節の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-046",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "before／after／until／while",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Let's stay inside until the rain (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "stops"
+   },
+   {
+    "id": "b",
+    "text": "will stop"
+   },
+   {
+    "id": "c",
+    "text": "stopped"
+   },
+   {
+    "id": "d",
+    "text": "stopping"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Let's stay inside until the rain stops.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 the rain なので stops。",
+  "translationJa": "雨がやむまで中にいよう。",
+  "clueJa": "until（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② until（時を表す）を見ましょう。③ 正しくは stops。Let's stay inside until the rain stops.",
+   "c": "① stopped は過去形です。これからのことなので現在形。 ② until（時を表す）を見ましょう。③ 正しくは stops。Let's stay inside until the rain stops.",
+   "d": "① stopping だけでは文の動詞になりません。 ② until（時を表す）を見ましょう。③ 正しくは stops。Let's stay inside until the rain stops."
+  },
+  "retryHintJa": "接続詞のあとは主語＋動詞。未来のことでも節の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-047",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "so ～ that と接続詞の使い分け",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I was so tired (　) I went to bed early.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "how"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was so tired that I went to bed early.",
+  "explanationJa": "so ～ that ＋主語＋動詞。",
+  "translationJa": "とても疲れていたので早く寝ました。",
+  "clueJa": "so tired",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② so tiredを見ましょう。③ 正しくは that。I was so tired that I went to bed early.",
+   "c": "① which はここでは文がつながりません。 ② so tiredを見ましょう。③ 正しくは that。I was so tired that I went to bed early.",
+   "d": "① how はここでは文がつながりません。 ② so tiredを見ましょう。③ 正しくは that。I was so tired that I went to bed early."
+  },
+  "retryHintJa": "so＋形容詞＋that ～「とても…なので～」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-048",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "so ～ that と接続詞の使い分け",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The box was (　) heavy that I couldn't carry it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "so"
+   },
+   {
+    "id": "b",
+    "text": "very"
+   },
+   {
+    "id": "c",
+    "text": "too"
+   },
+   {
+    "id": "d",
+    "text": "such"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The box was so heavy that I couldn't carry it.",
+  "explanationJa": "so＋形容詞＋that。",
+  "translationJa": "その箱はとても重くて運べませんでした。",
+  "clueJa": "heavy that",
+  "feedbackByOptionId": {
+   "b": "① very ～ that という形はありません。 ② heavy thatを見ましょう。③ 正しくは so。The box was so heavy that I couldn't carry it.",
+   "c": "① too ～ that という形は使いません（too ～ to）。 ② heavy thatを見ましょう。③ 正しくは so。The box was so heavy that I couldn't carry it.",
+   "d": "① such のあとは a＋形容詞＋名詞です。such heavy that とは言いません。 ② heavy thatを見ましょう。③ 正しくは so。The box was so heavy that I couldn't carry it."
+  },
+  "retryHintJa": "so＋形容詞＋that ～「とても…なので～」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-049",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "so ～ that と接続詞の使い分け",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "It was so cold (　) the lake froze.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "how"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was so cold that the lake froze.",
+  "explanationJa": "so ～ that。",
+  "translationJa": "とても寒かったので湖がこおりました。",
+  "clueJa": "so cold",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② so coldを見ましょう。③ 正しくは that。It was so cold that the lake froze.",
+   "c": "① which はここでは文がつながりません。 ② so coldを見ましょう。③ 正しくは that。It was so cold that the lake froze.",
+   "d": "① how はここでは文がつながりません。 ② so coldを見ましょう。③ 正しくは that。It was so cold that the lake froze."
+  },
+  "retryHintJa": "so＋形容詞＋that ～「とても…なので～」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-050",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "When I (　) free, I read books.",
+  "options": [
+   {
+    "id": "a",
+    "text": "am"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When I am free, I read books.",
+  "explanationJa": "I なので am。",
+  "translationJa": "ひまなとき、私は本を読みます。",
+  "clueJa": "When I",
+  "feedbackByOptionId": {
+   "b": "① is は he／she／it のときです。 ② When Iを見ましょう。③ 正しくは am。When I am free, I read books.",
+   "c": "① are は you・複数のときです。 ② When Iを見ましょう。③ 正しくは am。When I am free, I read books.",
+   "d": "① be は原形です。 ② When Iを見ましょう。③ 正しくは am。When I am free, I read books."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-051",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "when（～するとき）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Text me when the movie (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "ends"
+   },
+   {
+    "id": "b",
+    "text": "will end"
+   },
+   {
+    "id": "c",
+    "text": "ended"
+   },
+   {
+    "id": "d",
+    "text": "ending"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Text me when the movie ends.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 the movie なので ends。",
+  "translationJa": "映画が終わったらメッセージを送って。",
+  "clueJa": "when（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② when（時を表す）を見ましょう。③ 正しくは ends。Text me when the movie ends.",
+   "c": "① ended は過去形です。これからのことなので現在形。 ② when（時を表す）を見ましょう。③ 正しくは ends。Text me when the movie ends.",
+   "d": "① ending だけでは文の動詞になりません。 ② when（時を表す）を見ましょう。③ 正しくは ends。Text me when the movie ends."
+  },
+  "retryHintJa": "when＋主語＋動詞で「～するとき」。未来のことでも when の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-052",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If you (　) tired, take a rest.",
+  "options": [
+   {
+    "id": "a",
+    "text": "feel"
+   },
+   {
+    "id": "b",
+    "text": "feels"
+   },
+   {
+    "id": "c",
+    "text": "felt"
+   },
+   {
+    "id": "d",
+    "text": "feeling"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you feel tired, take a rest.",
+  "explanationJa": "if の中は現在形。you なので feel。",
+  "translationJa": "疲れたら休みなさい。",
+  "clueJa": "If you",
+  "feedbackByOptionId": {
+   "b": "① feels は he／she／it のときです。 ② If youを見ましょう。③ 正しくは feel。If you feel tired, take a rest.",
+   "c": "① felt は過去形です。命令文と合いません。 ② If youを見ましょう。③ 正しくは feel。If you feel tired, take a rest.",
+   "d": "① feeling だけでは文の動詞になりません。 ② If youを見ましょう。③ 正しくは feel。If you feel tired, take a rest."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-053",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "if（もし～なら）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "If you (　) the button, the door will open.",
+  "options": [
+   {
+    "id": "a",
+    "text": "push"
+   },
+   {
+    "id": "b",
+    "text": "will push"
+   },
+   {
+    "id": "c",
+    "text": "pushed"
+   },
+   {
+    "id": "d",
+    "text": "pushing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If you push the button, the door will open.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "ボタンを押せばドアが開きます。",
+  "clueJa": "If と will open",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② If と will openを見ましょう。③ 正しくは push。If you push the button, the door will open.",
+   "c": "① pushed は過去形です。 ② If と will openを見ましょう。③ 正しくは push。If you push the button, the door will open.",
+   "d": "① pushing だけでは文の動詞になりません。 ② If と will openを見ましょう。③ 正しくは push。If you push the button, the door will open."
+  },
+  "retryHintJa": "if＋主語＋動詞で「もし～なら」。未来のことでも if の中は現在形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-054",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "that（～ということ）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Everyone knows that the earth (　) around the sun.",
+  "options": [
+   {
+    "id": "a",
+    "text": "goes"
+   },
+   {
+    "id": "b",
+    "text": "go"
+   },
+   {
+    "id": "c",
+    "text": "went"
+   },
+   {
+    "id": "d",
+    "text": "going"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Everyone knows that the earth goes around the sun.",
+  "explanationJa": "いつも正しいことは現在形。the earth なので goes。",
+  "translationJa": "地球が太陽のまわりを回っていることはだれでも知っています。",
+  "clueJa": "that the earth（いつも正しいこと）",
+  "feedbackByOptionId": {
+   "b": "① go は I・you・複数のときの形です。 ② that the earth（いつも正しいこと）を見ましょう。③ 正しくは goes。Everyone knows that the earth goes around the sun.",
+   "c": "① went は過去形です。いつも正しいことは現在形。 ② that the earth（いつも正しいこと）を見ましょう。③ 正しくは goes。Everyone knows that the earth goes around the sun.",
+   "d": "① going だけでは文の動詞になりません。 ② that the earth（いつも正しいこと）を見ましょう。③ 正しくは goes。Everyone knows that the earth goes around the sun."
+  },
+  "retryHintJa": "think／know／hope／I'm sure などのあとに that＋主語＋動詞。that は省略できる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-055",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "and／but／or／so と both／either",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "It started to rain, (　) we went home.",
+  "options": [
+   {
+    "id": "a",
+    "text": "so"
+   },
+   {
+    "id": "b",
+    "text": "because of"
+   },
+   {
+    "id": "c",
+    "text": "during"
+   },
+   {
+    "id": "d",
+    "text": "why"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It started to rain, so we went home.",
+  "explanationJa": "文と文を「だから」でつなぐのは so。",
+  "translationJa": "雨が降り出したので、私たちは家に帰りました。",
+  "clueJa": "文と文をつなぐ",
+  "feedbackByOptionId": {
+   "b": "① because of のあとは名詞です。 ② 文と文をつなぐを見ましょう。③ 正しくは so。It started to rain, so we went home.",
+   "c": "① during のあとは名詞です。 ② 文と文をつなぐを見ましょう。③ 正しくは so。It started to rain, so we went home.",
+   "d": "① why はここでは文がつながりません。 ② 文と文をつなぐを見ましょう。③ 正しくは so。It started to rain, so we went home."
+  },
+  "retryHintJa": "語と語、文と文をつなぐ。both A and B、either A or B。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-056",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He didn't come to school (　) he had a fever.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because"
+   },
+   {
+    "id": "b",
+    "text": "because of"
+   },
+   {
+    "id": "c",
+    "text": "during"
+   },
+   {
+    "id": "d",
+    "text": "why"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He didn't come to school because he had a fever.",
+  "explanationJa": "主語＋動詞が続くので because。",
+  "translationJa": "彼は熱があったので学校に来ませんでした。",
+  "clueJa": "he had（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① because of のあとは名詞です。 ② he had（主語＋動詞）を見ましょう。③ 正しくは because。He didn't come to school because he had a fever.",
+   "c": "① during のあとは名詞です。 ② he had（主語＋動詞）を見ましょう。③ 正しくは because。He didn't come to school because he had a fever.",
+   "d": "① why はここでは文がつながりません。 ② he had（主語＋動詞）を見ましょう。③ 正しくは because。He didn't come to school because he had a fever."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-057",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'll wait (　) you're ready.",
+  "options": [
+   {
+    "id": "a",
+    "text": "until"
+   },
+   {
+    "id": "b",
+    "text": "during"
+   },
+   {
+    "id": "c",
+    "text": "because of"
+   },
+   {
+    "id": "d",
+    "text": "what"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'll wait until you're ready.",
+  "explanationJa": "主語＋動詞が続く「～するまで」は until。",
+  "translationJa": "あなたの準備ができるまで待ちます。",
+  "clueJa": "you're ready（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① during のあとは名詞です。 ② you're ready（主語＋動詞）を見ましょう。③ 正しくは until。I'll wait until you're ready.",
+   "c": "① because of のあとは名詞です。 ② you're ready（主語＋動詞）を見ましょう。③ 正しくは until。I'll wait until you're ready.",
+   "d": "① what はここでは文がつながりません。 ② you're ready（主語＋動詞）を見ましょう。③ 正しくは until。I'll wait until you're ready."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-058",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) I was in London, I visited the British Museum.",
+  "options": [
+   {
+    "id": "a",
+    "text": "While"
+   },
+   {
+    "id": "b",
+    "text": "During"
+   },
+   {
+    "id": "c",
+    "text": "Because of"
+   },
+   {
+    "id": "d",
+    "text": "What"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "While I was in London, I visited the British Museum.",
+  "explanationJa": "主語＋動詞が続くので While。",
+  "translationJa": "ロンドンにいる間に大英博物館を訪れました。",
+  "clueJa": "I was in London（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① During のあとは名詞（during my stay）です。 ② I was in London（主語＋動詞）を見ましょう。③ 正しくは While。While I was in London, I visited the British Museum.",
+   "c": "① Because of のあとは名詞です。 ② I was in London（主語＋動詞）を見ましょう。③ 正しくは While。While I was in London, I visited the British Museum.",
+   "d": "① What はここでは文がつながりません。 ② I was in London（主語＋動詞）を見ましょう。③ 正しくは While。While I was in London, I visited the British Museum."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-059",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Both Ken and Mike (　) the guitar.",
+  "options": [
+   {
+    "id": "a",
+    "text": "play"
+   },
+   {
+    "id": "b",
+    "text": "plays"
+   },
+   {
+    "id": "c",
+    "text": "playing"
+   },
+   {
+    "id": "d",
+    "text": "to play"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Both Ken and Mike play the guitar.",
+  "explanationJa": "both A and B は複数あつかい。play。",
+  "translationJa": "ケンもマイクもギターをひきます。",
+  "clueJa": "Both A and B（2人）",
+  "feedbackByOptionId": {
+   "b": "① plays は主語が1人（三人称単数）のときです。 ② Both A and B（2人）を見ましょう。③ 正しくは play。Both Ken and Mike play the guitar.",
+   "c": "① playing だけでは文の動詞になりません。 ② Both A and B（2人）を見ましょう。③ 正しくは play。Both Ken and Mike play the guitar.",
+   "d": "① to play では文の動詞がなくなります。 ② Both A and B（2人）を見ましょう。③ 正しくは play。Both Ken and Mike play the guitar."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-060",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "because（～なので）と because of",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I hope (　) it will be sunny tomorrow.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I hope that it will be sunny tomorrow.",
+  "explanationJa": "hope that＋主語＋動詞。",
+  "translationJa": "明日晴れるといいな。",
+  "clueJa": "I hope のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② I hope のあとを見ましょう。③ 正しくは that。I hope that it will be sunny tomorrow.",
+   "c": "① it を入れると文が成り立ちません。 ② I hope のあとを見ましょう。③ 正しくは that。I hope that it will be sunny tomorrow.",
+   "d": "① this を入れると文が成り立ちません。 ② I hope のあとを見ましょう。③ 正しくは that。I hope that it will be sunny tomorrow."
+  },
+  "retryHintJa": "because＋主語＋動詞、because of＋名詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-061",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Why do you like summer?\nB: (　) I can swim in the sea.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Because"
+   },
+   {
+    "id": "b",
+    "text": "Because of"
+   },
+   {
+    "id": "c",
+    "text": "Why"
+   },
+   {
+    "id": "d",
+    "text": "During"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Because I can swim in the sea.",
+  "explanationJa": "Because＋主語＋動詞。",
+  "translationJa": "A：なぜ夏が好きなの？ B：海で泳げるからだよ。",
+  "clueJa": "Why への答えと I can swim（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① Because of のあとは名詞です。 ② Why への答えと I can swim（主語＋動詞）を見ましょう。③ 正しくは Because。Because I can swim in the sea.",
+   "c": "① Why は理由をたずねる語です。答えには Because。 ② Why への答えと I can swim（主語＋動詞）を見ましょう。③ 正しくは Because。Because I can swim in the sea.",
+   "d": "① During のあとは名詞です。 ② Why への答えと I can swim（主語＋動詞）を見ましょう。③ 正しくは Because。Because I can swim in the sea."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-062",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What will you do if it (　) tomorrow?\nB: I'll read at home.",
+  "options": [
+   {
+    "id": "a",
+    "text": "rains"
+   },
+   {
+    "id": "b",
+    "text": "will rain"
+   },
+   {
+    "id": "c",
+    "text": "rained"
+   },
+   {
+    "id": "d",
+    "text": "raining"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What will you do if it rains tomorrow?",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "A：明日雨が降ったらどうする？ B：家で本を読むよ。",
+  "clueJa": "if と tomorrow",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② if と tomorrowを見ましょう。③ 正しくは rains。What will you do if it rains tomorrow?",
+   "c": "① rained は過去形です。tomorrow と合いません。 ② if と tomorrowを見ましょう。③ 正しくは rains。What will you do if it rains tomorrow?",
+   "d": "① raining だけでは文の動詞になりません。 ② if と tomorrowを見ましょう。③ 正しくは rains。What will you do if it rains tomorrow?"
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-063",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you think (　) Ken will come?\nB: Yes, I do.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you think that Ken will come?",
+  "explanationJa": "think that＋主語＋動詞。",
+  "translationJa": "A：ケンは来ると思う？ B：うん、思うよ。",
+  "clueJa": "Do you think のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② Do you think のあとを見ましょう。③ 正しくは that。Do you think that Ken will come?",
+   "c": "① it を入れると文が成り立ちません。 ② Do you think のあとを見ましょう。③ 正しくは that。Do you think that Ken will come?",
+   "d": "① this を入れると文が成り立ちません。 ② Do you think のあとを見ましょう。③ 正しくは that。Do you think that Ken will come?"
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-064",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: When did you start playing tennis?\nB: When I (　) ten.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "am"
+   },
+   {
+    "id": "c",
+    "text": "were"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When I was ten.",
+  "explanationJa": "過去のことで主語 I なので was。",
+  "translationJa": "A：いつテニスを始めたの？ B：10歳のときだよ。",
+  "clueJa": "did you start（過去）と I",
+  "feedbackByOptionId": {
+   "b": "① am は現在形です。過去のことなので was。 ② did you start（過去）と Iを見ましょう。③ 正しくは was。When I was ten.",
+   "c": "① were は you・複数のときです。 ② did you start（過去）と Iを見ましょう。③ 正しくは was。When I was ten.",
+   "d": "① be は原形です。 ② did you start（過去）と Iを見ましょう。③ 正しくは was。When I was ten."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-065",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Which do you want, an apple (　) an orange?\nB: An orange, please.",
+  "options": [
+   {
+    "id": "a",
+    "text": "or"
+   },
+   {
+    "id": "b",
+    "text": "and"
+   },
+   {
+    "id": "c",
+    "text": "but"
+   },
+   {
+    "id": "d",
+    "text": "so"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Which do you want, an apple or an orange?",
+  "explanationJa": "Which ～, A or B?。",
+  "translationJa": "A：リンゴとオレンジ、どちらがほしい？ B：オレンジをください。",
+  "clueJa": "Which ～（どちらか）",
+  "feedbackByOptionId": {
+   "b": "① Which でたずねるときは A or B です。and は使いません。 ② Which ～（どちらか）を見ましょう。③ 正しくは or。Which do you want, an apple or an orange?",
+   "c": "① but は名詞と名詞をこの形ではつなぎません。 ② Which ～（どちらか）を見ましょう。③ 正しくは or。Which do you want, an apple or an orange?",
+   "d": "① so は文と文をつなぐ語です。 ② Which ～（どちらか）を見ましょう。③ 正しくは or。Which do you want, an apple or an orange?"
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-066",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you help me?\nB: Sure. I'll help you after I (　) this.",
+  "options": [
+   {
+    "id": "a",
+    "text": "finish"
+   },
+   {
+    "id": "b",
+    "text": "will finish"
+   },
+   {
+    "id": "c",
+    "text": "finished"
+   },
+   {
+    "id": "d",
+    "text": "finishing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sure. I'll help you after I finish this.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "A：手伝ってくれる？ B：いいよ。これを終えたら手伝うね。",
+  "clueJa": "after（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② after（時を表す）を見ましょう。③ 正しくは finish。Sure. I'll help you after I finish this.",
+   "c": "① finished は過去形です。これからのことなので現在形。 ② after（時を表す）を見ましょう。③ 正しくは finish。Sure. I'll help you after I finish this.",
+   "d": "① finishing だけでは文の動詞になりません。 ② after（時を表す）を見ましょう。③ 正しくは finish。Sure. I'll help you after I finish this."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-067",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I'm sure (　) you'll pass the test.\nB: Thanks.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm sure that you'll pass the test.",
+  "explanationJa": "I'm sure that＋主語＋動詞。",
+  "translationJa": "A：きっとテストに受かるよ。B：ありがとう。",
+  "clueJa": "I'm sure のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② I'm sure のあとを見ましょう。③ 正しくは that。I'm sure that you'll pass the test.",
+   "c": "① it を入れると文が成り立ちません。 ② I'm sure のあとを見ましょう。③ 正しくは that。I'm sure that you'll pass the test.",
+   "d": "① this を入れると文が成り立ちません。 ② I'm sure のあとを見ましょう。③ 正しくは that。I'm sure that you'll pass the test."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-068",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you go to the park?\nB: No. We stayed home (　) the rain.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because of"
+   },
+   {
+    "id": "b",
+    "text": "because"
+   },
+   {
+    "id": "c",
+    "text": "when"
+   },
+   {
+    "id": "d",
+    "text": "if"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No. We stayed home because of the rain.",
+  "explanationJa": "名詞が続くので because of。",
+  "translationJa": "A：公園に行った？ B：ううん。雨のせいで家にいたよ。",
+  "clueJa": "the rain（名詞）",
+  "feedbackByOptionId": {
+   "b": "① because のあとは主語＋動詞です。 ② the rain（名詞）を見ましょう。③ 正しくは because of。No. We stayed home because of the rain.",
+   "c": "① when のあとは主語＋動詞です。 ② the rain（名詞）を見ましょう。③ 正しくは because of。No. We stayed home because of the rain.",
+   "d": "① if のあとは主語＋動詞です。 ② the rain（名詞）を見ましょう。③ 正しくは because of。No. We stayed home because of the rain."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-069",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can I use your dictionary?\nB: Sure. Give it back when you (　) it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "finish"
+   },
+   {
+    "id": "b",
+    "text": "will finish"
+   },
+   {
+    "id": "c",
+    "text": "finished"
+   },
+   {
+    "id": "d",
+    "text": "finishing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sure. Give it back when you finish it.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "A：辞書を使ってもいい？ B：いいよ。使い終わったら返してね。",
+  "clueJa": "when（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② when（時を表す）を見ましょう。③ 正しくは finish。Sure. Give it back when you finish it.",
+   "c": "① finished は過去形です。これからのことなので現在形。 ② when（時を表す）を見ましょう。③ 正しくは finish。Sure. Give it back when you finish it.",
+   "d": "① finishing だけでは文の動詞になりません。 ② when（時を表す）を見ましょう。③ 正しくは finish。Sure. Give it back when you finish it."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-070",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I heard (　) you're moving to Tokyo.\nB: Yes. Next month.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I heard that you're moving to Tokyo.",
+  "explanationJa": "hear that＋主語＋動詞で「～と聞いた」。",
+  "translationJa": "A：東京に引っこすって聞いたよ。B：うん。来月なんだ。",
+  "clueJa": "I heard のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② I heard のあとを見ましょう。③ 正しくは that。I heard that you're moving to Tokyo.",
+   "c": "① it を入れると文が成り立ちません。 ② I heard のあとを見ましょう。③ 正しくは that。I heard that you're moving to Tokyo.",
+   "d": "① this を入れると文が成り立ちません。 ② I heard のあとを見ましょう。③ 正しくは that。I heard that you're moving to Tokyo."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-071",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you speak both English (　) Chinese?\nB: Yes, a little.",
+  "options": [
+   {
+    "id": "a",
+    "text": "and"
+   },
+   {
+    "id": "b",
+    "text": "or"
+   },
+   {
+    "id": "c",
+    "text": "but"
+   },
+   {
+    "id": "d",
+    "text": "so"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you speak both English and Chinese?",
+  "explanationJa": "both A and B。",
+  "translationJa": "A：英語も中国語も話せるの？ B：うん、少しね。",
+  "clueJa": "both",
+  "feedbackByOptionId": {
+   "b": "① both のあとは and です。or は使いません。 ② bothを見ましょう。③ 正しくは and。Can you speak both English and Chinese?",
+   "c": "① both のあとは and です。 ② bothを見ましょう。③ 正しくは and。Can you speak both English and Chinese?",
+   "d": "① both のあとは and です。 ② bothを見ましょう。③ 正しくは and。Can you speak both English and Chinese?"
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-072",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you call me last night?\nB: Yes. I called (　) you were having dinner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "while"
+   },
+   {
+    "id": "b",
+    "text": "during"
+   },
+   {
+    "id": "c",
+    "text": "because of"
+   },
+   {
+    "id": "d",
+    "text": "what"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. I called while you were having dinner.",
+  "explanationJa": "主語＋動詞が続くので while。",
+  "translationJa": "A：昨日の夜、電話くれた？ B：うん。あなたが夕食を食べている間にかけたよ。",
+  "clueJa": "you were having（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① during のあとは名詞です。 ② you were having（主語＋動詞）を見ましょう。③ 正しくは while。Yes. I called while you were having dinner.",
+   "c": "① because of のあとは名詞です。 ② you were having（主語＋動詞）を見ましょう。③ 正しくは while。Yes. I called while you were having dinner.",
+   "d": "① what はここでは文がつながりません。 ② you were having（主語＋動詞）を見ましょう。③ 正しくは while。Yes. I called while you were having dinner."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-073",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Let's go out!\nB: Wait. Let's stay here until the rain (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "stops"
+   },
+   {
+    "id": "b",
+    "text": "will stop"
+   },
+   {
+    "id": "c",
+    "text": "stopped"
+   },
+   {
+    "id": "d",
+    "text": "stopping"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Wait. Let's stay here until the rain stops.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 the rain なので stops。",
+  "translationJa": "A：出かけよう！ B：待って。雨がやむまでここにいよう。",
+  "clueJa": "until（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② until（時を表す）を見ましょう。③ 正しくは stops。Wait. Let's stay here until the rain stops.",
+   "c": "① stopped は過去形です。 ② until（時を表す）を見ましょう。③ 正しくは stops。Wait. Let's stay here until the rain stops.",
+   "d": "① stopping だけでは文の動詞になりません。 ② until（時を表す）を見ましょう。③ 正しくは stops。Wait. Let's stay here until the rain stops."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-074",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: You look happy.\nB: I am! I was so happy (　) I couldn't sleep last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "how"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I am! I was so happy that I couldn't sleep last night.",
+  "explanationJa": "so ～ that。",
+  "translationJa": "A：うれしそうだね。B：うん！うれしすぎて昨日の夜は眠れなかったよ。",
+  "clueJa": "so happy",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② so happyを見ましょう。③ 正しくは that。I am! I was so happy that I couldn't sleep last night.",
+   "c": "① which はここでは文がつながりません。 ② so happyを見ましょう。③ 正しくは that。I am! I was so happy that I couldn't sleep last night.",
+   "d": "① how はここでは文がつながりません。 ② so happyを見ましょう。③ 正しくは that。I am! I was so happy that I couldn't sleep last night."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-075",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Was the test difficult?\nB: Yes, it was. (　) I think I did well.",
+  "options": [
+   {
+    "id": "a",
+    "text": "But"
+   },
+   {
+    "id": "b",
+    "text": "Because of"
+   },
+   {
+    "id": "c",
+    "text": "During"
+   },
+   {
+    "id": "d",
+    "text": "Why"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, it was. But I think I did well.",
+  "explanationJa": "前の文とつないで「でも」は But。",
+  "translationJa": "A：テストは難しかった？ B：うん。でも、よくできたと思う。",
+  "clueJa": "文と文をつなぐ",
+  "feedbackByOptionId": {
+   "b": "① Because of のあとは名詞です。 ② 文と文をつなぐを見ましょう。③ 正しくは But。Yes, it was. But I think I did well.",
+   "c": "① During のあとは名詞です。 ② 文と文をつなぐを見ましょう。③ 正しくは But。Yes, it was. But I think I did well.",
+   "d": "① Why は理由をたずねる語です。ここでは文がつながりません。 ② 文と文をつなぐを見ましょう。③ 正しくは But。Yes, it was. But I think I did well."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-076",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Should I bring an umbrella?\nB: Yes. If you (　) one, you'll get wet.",
+  "options": [
+   {
+    "id": "a",
+    "text": "don't bring"
+   },
+   {
+    "id": "b",
+    "text": "won't bring"
+   },
+   {
+    "id": "c",
+    "text": "didn't bring"
+   },
+   {
+    "id": "d",
+    "text": "not bring"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. If you don't bring one, you'll get wet.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 否定は don't。",
+  "translationJa": "A：かさを持って行ったほうがいい？ B：うん。持って行かないとぬれるよ。",
+  "clueJa": "If と you'll get wet",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② If と you'll get wetを見ましょう。③ 正しくは don't bring。Yes. If you don't bring one, you'll get wet.",
+   "c": "① didn't は過去です。これからのことなので現在形 don't。 ② If と you'll get wetを見ましょう。③ 正しくは don't bring。Yes. If you don't bring one, you'll get wet.",
+   "d": "① not だけでは否定文になりません。don't が必要です。 ② If と you'll get wetを見ましょう。③ 正しくは don't bring。Yes. If you don't bring one, you'll get wet."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-077",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Either Mom or Dad (　) going to pick you up.\nB: OK. I'll wait at the gate.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "be"
+   },
+   {
+    "id": "d",
+    "text": "am"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Either Mom or Dad is going to pick you up.",
+  "explanationJa": "either A or B は B（Dad）に合わせて is。",
+  "translationJa": "A：お母さんかお父さんのどちらかが迎えに行くよ。B：わかった。門で待ってるね。",
+  "clueJa": "Either A or B（B に合わせる）",
+  "feedbackByOptionId": {
+   "b": "① either A or B の動詞は B（Dad＝1人）に合わせます。 ② Either A or B（B に合わせる）を見ましょう。③ 正しくは is。Either Mom or Dad is going to pick you up.",
+   "c": "① be は原形です。 ② Either A or B（B に合わせる）を見ましょう。③ 正しくは is。Either Mom or Dad is going to pick you up.",
+   "d": "① am は I のときです。 ② Either A or B（B に合わせる）を見ましょう。③ 正しくは is。Either Mom or Dad is going to pick you up."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-078",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Why didn't you come to practice?\nB: Sorry. I couldn't come (　) my bad cold.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because of"
+   },
+   {
+    "id": "b",
+    "text": "because"
+   },
+   {
+    "id": "c",
+    "text": "when"
+   },
+   {
+    "id": "d",
+    "text": "if"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sorry. I couldn't come because of my bad cold.",
+  "explanationJa": "名詞が続くので because of。",
+  "translationJa": "A：なんで練習に来なかったの？ B：ごめん。ひどいかぜのせいで行けなかったんだ。",
+  "clueJa": "my bad cold（名詞）",
+  "feedbackByOptionId": {
+   "b": "① because のあとは主語＋動詞です。 ② my bad cold（名詞）を見ましょう。③ 正しくは because of。Sorry. I couldn't come because of my bad cold.",
+   "c": "① when のあとは主語＋動詞です。 ② my bad cold（名詞）を見ましょう。③ 正しくは because of。Sorry. I couldn't come because of my bad cold.",
+   "d": "① if のあとは主語＋動詞です。 ② my bad cold（名詞）を見ましょう。③ 正しくは because of。Sorry. I couldn't come because of my bad cold."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-079",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Not only Ken but also his sisters (　) coming to the party.\nB: Great!",
+  "options": [
+   {
+    "id": "a",
+    "text": "are"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "am"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Not only Ken but also his sisters are coming to the party.",
+  "explanationJa": "動詞は B（his sisters＝複数）に合わせて are。",
+  "translationJa": "A：ケンだけでなく彼の姉妹もパーティーに来るよ。B：いいね！",
+  "clueJa": "not only A but also B（B に合わせる）",
+  "feedbackByOptionId": {
+   "b": "① is は1人のときです。B の his sisters は複数。 ② not only A but also B（B に合わせる）を見ましょう。③ 正しくは are。Not only Ken but also his sisters are coming to the party.",
+   "c": "① am は I のときです。 ② not only A but also B（B に合わせる）を見ましょう。③ 正しくは are。Not only Ken but also his sisters are coming to the party.",
+   "d": "① be は原形です。 ② not only A but also B（B に合わせる）を見ましょう。③ 正しくは are。Not only Ken but also his sisters are coming to the party."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-080",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "会話の中の接続詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What did your teacher say?\nB: She said (　) we have a test on Friday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She said that we have a test on Friday.",
+  "explanationJa": "say that＋主語＋動詞。",
+  "translationJa": "A：先生は何て言ってたの？ B：金曜日にテストがあるって言ってたよ。",
+  "clueJa": "She said のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② She said のあとを見ましょう。③ 正しくは that。She said that we have a test on Friday.",
+   "c": "① it を入れると文が成り立ちません。 ② She said のあとを見ましょう。③ 正しくは that。She said that we have a test on Friday.",
+   "d": "① this を入れると文が成り立ちません。 ② She said のあとを見ましょう。③ 正しくは that。She said that we have a test on Friday."
+  },
+  "retryHintJa": "when・if・because・that・and／but／so を会話で使う。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-081",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "When I (　) up this morning, it was snowing.",
+  "context": "When I (　) up this morning, it was snowing. Everything was white.",
+  "options": [
+   {
+    "id": "a",
+    "text": "woke"
+   },
+   {
+    "id": "b",
+    "text": "wake"
+   },
+   {
+    "id": "c",
+    "text": "will wake"
+   },
+   {
+    "id": "d",
+    "text": "waking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When I woke up this morning, it was snowing.",
+  "explanationJa": "過去のことなので woke。",
+  "translationJa": "今朝起きたとき、雪が降っていました。外は真っ白でした。",
+  "clueJa": "this morning と was snowing",
+  "feedbackByOptionId": {
+   "b": "① wake は現在形です。過去のことなので woke。 ② this morning と was snowingを見ましょう。③ 正しくは woke。When I woke up this morning, it was snowing.",
+   "c": "① will wake は未来です。 ② this morning と was snowingを見ましょう。③ 正しくは woke。When I woke up this morning, it was snowing.",
+   "d": "① waking だけでは文の動詞になりません。 ② this morning と was snowingを見ましょう。③ 正しくは woke。When I woke up this morning, it was snowing."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-082",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I was late (　) the train stopped.",
+  "context": "I was late for school today. I was late (　) the train stopped.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because"
+   },
+   {
+    "id": "b",
+    "text": "because of"
+   },
+   {
+    "id": "c",
+    "text": "during"
+   },
+   {
+    "id": "d",
+    "text": "why"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was late because the train stopped.",
+  "explanationJa": "主語＋動詞が続くので because。",
+  "translationJa": "今日は学校に遅刻しました。電車が止まったので遅れました。",
+  "clueJa": "the train stopped（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① because of のあとは名詞です。 ② the train stopped（主語＋動詞）を見ましょう。③ 正しくは because。I was late because the train stopped.",
+   "c": "① during のあとは名詞です。 ② the train stopped（主語＋動詞）を見ましょう。③ 正しくは because。I was late because the train stopped.",
+   "d": "① why はここでは文がつながりません。 ② the train stopped（主語＋動詞）を見ましょう。③ 正しくは because。I was late because the train stopped."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-083",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "If it (　) sunny tomorrow, we will have a picnic.",
+  "context": "Our class has a trip tomorrow. If it (　) sunny tomorrow, we will have a picnic.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "will be"
+   },
+   {
+    "id": "c",
+    "text": "was"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "If it is sunny tomorrow, we will have a picnic.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "明日はクラスで遠足があります。晴れたらピクニックをします。",
+  "clueJa": "If と tomorrow",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② If と tomorrowを見ましょう。③ 正しくは is。If it is sunny tomorrow, we will have a picnic.",
+   "c": "① was は過去形です。 ② If と tomorrowを見ましょう。③ 正しくは is。If it is sunny tomorrow, we will have a picnic.",
+   "d": "① be は原形です。 ② If と tomorrowを見ましょう。③ 正しくは is。If it is sunny tomorrow, we will have a picnic."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-084",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I think (　) she is the best player on our team.",
+  "context": "Yui practices every day. I think (　) she is the best player on our team.",
+  "options": [
+   {
+    "id": "a",
+    "text": "that"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "it"
+   },
+   {
+    "id": "d",
+    "text": "this"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I think that she is the best player on our team.",
+  "explanationJa": "think that＋主語＋動詞。",
+  "translationJa": "ユイは毎日練習します。彼女はチームでいちばんの選手だと思います。",
+  "clueJa": "I think のあと",
+  "feedbackByOptionId": {
+   "b": "① what はここでは文がつながりません。 ② I think のあとを見ましょう。③ 正しくは that。I think that she is the best player on our team.",
+   "c": "① it を入れると文が成り立ちません。 ② I think のあとを見ましょう。③ 正しくは that。I think that she is the best player on our team.",
+   "d": "① this を入れると文が成り立ちません。 ② I think のあとを見ましょう。③ 正しくは that。I think that she is the best player on our team."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-085",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "It was very hot, (　) we went to the pool.",
+  "context": "It was very hot, (　) we went to the pool.",
+  "options": [
+   {
+    "id": "a",
+    "text": "so"
+   },
+   {
+    "id": "b",
+    "text": "because of"
+   },
+   {
+    "id": "c",
+    "text": "during"
+   },
+   {
+    "id": "d",
+    "text": "why"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was very hot, so we went to the pool.",
+  "explanationJa": "「だから」と文をつなぐのは so。",
+  "translationJa": "夏休みのある日のことです。とても暑かったのでプールに行きました。",
+  "clueJa": "文と文をつなぐ",
+  "feedbackByOptionId": {
+   "b": "① because of のあとは名詞です。 ② 文と文をつなぐを見ましょう。③ 正しくは so。It was very hot, so we went to the pool.",
+   "c": "① during のあとは名詞です。 ② 文と文をつなぐを見ましょう。③ 正しくは so。It was very hot, so we went to the pool.",
+   "d": "① why はここでは文がつながりません。 ② 文と文をつなぐを見ましょう。③ 正しくは so。It was very hot, so we went to the pool."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-086",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Please turn off the lights before you (　) the room.",
+  "context": "Let's save energy. Please turn off the lights before you (　) the room.",
+  "options": [
+   {
+    "id": "a",
+    "text": "leave"
+   },
+   {
+    "id": "b",
+    "text": "will leave"
+   },
+   {
+    "id": "c",
+    "text": "left"
+   },
+   {
+    "id": "d",
+    "text": "leaving"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please turn off the lights before you leave the room.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "電気を大切に使いましょう。部屋を出る前に電気を消してください。",
+  "clueJa": "before（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② before（時を表す）を見ましょう。③ 正しくは leave。Please turn off the lights before you leave the room.",
+   "c": "① left は過去形です。 ② before（時を表す）を見ましょう。③ 正しくは leave。Please turn off the lights before you leave the room.",
+   "d": "① leaving だけでは文の動詞になりません。 ② before（時を表す）を見ましょう。③ 正しくは leave。Please turn off the lights before you leave the room."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-087",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The festival was canceled (　) the typhoon.",
+  "context": "Our town has a festival every September. The festival was canceled (　) the typhoon.",
+  "options": [
+   {
+    "id": "a",
+    "text": "because of"
+   },
+   {
+    "id": "b",
+    "text": "because"
+   },
+   {
+    "id": "c",
+    "text": "when"
+   },
+   {
+    "id": "d",
+    "text": "if"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The festival was canceled because of the typhoon.",
+  "explanationJa": "名詞が続くので because of。",
+  "translationJa": "毎年9月に町で祭りがあります。今年は台風のため中止になりました。",
+  "clueJa": "the typhoon（名詞）",
+  "feedbackByOptionId": {
+   "b": "① because のあとは主語＋動詞です。 ② the typhoon（名詞）を見ましょう。③ 正しくは because of。The festival was canceled because of the typhoon.",
+   "c": "① when のあとは主語＋動詞です。 ② the typhoon（名詞）を見ましょう。③ 正しくは because of。The festival was canceled because of the typhoon.",
+   "d": "① if のあとは主語＋動詞です。 ② the typhoon（名詞）を見ましょう。③ 正しくは because of。The festival was canceled because of the typhoon."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-088",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Both the students and the teachers (　) the new library.",
+  "context": "Our school has a new library. Both the students and the teachers (　) the new library.",
+  "options": [
+   {
+    "id": "a",
+    "text": "love"
+   },
+   {
+    "id": "b",
+    "text": "loves"
+   },
+   {
+    "id": "c",
+    "text": "loving"
+   },
+   {
+    "id": "d",
+    "text": "to love"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Both the students and the teachers love the new library.",
+  "explanationJa": "both A and B は複数あつかい。love。",
+  "translationJa": "学校に新しい図書館ができました。生徒も先生も新しい図書館が大好きです。",
+  "clueJa": "Both A and B（複数）",
+  "feedbackByOptionId": {
+   "b": "① loves は主語が1人（三人称単数）のときです。 ② Both A and B（複数）を見ましょう。③ 正しくは love。Both the students and the teachers love the new library.",
+   "c": "① loving だけでは文の動詞になりません。 ② Both A and B（複数）を見ましょう。③ 正しくは love。Both the students and the teachers love the new library.",
+   "d": "① to love では文の動詞がなくなります。 ② Both A and B（複数）を見ましょう。③ 正しくは love。Both the students and the teachers love the new library."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-089",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "While we (　) the beach, we found a lot of plastic.",
+  "context": "I joined a volunteer group. While we (　) the beach, we found a lot of plastic.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were cleaning"
+   },
+   {
+    "id": "b",
+    "text": "cleaning"
+   },
+   {
+    "id": "c",
+    "text": "cleaned were"
+   },
+   {
+    "id": "d",
+    "text": "was cleaning"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "While we were cleaning the beach, we found a lot of plastic.",
+  "explanationJa": "過去進行形。we なので were cleaning。",
+  "translationJa": "ボランティアに参加しました。浜辺をそうじしている間に、プラスチックをたくさん見つけました。",
+  "clueJa": "While we と found（過去）",
+  "feedbackByOptionId": {
+   "b": "① cleaning だけでは we のあとの動詞になりません。 ② While we と found（過去）を見ましょう。③ 正しくは were cleaning。While we were cleaning the beach, we found a lot of plastic.",
+   "c": "① cleaned were という語順はありません。 ② While we と found（過去）を見ましょう。③ 正しくは were cleaning。While we were cleaning the beach, we found a lot of plastic.",
+   "d": "① was は I・he・she・it のときです。we には were。 ② While we と found（過去）を見ましょう。③ 正しくは were cleaning。While we were cleaning the beach, we found a lot of plastic."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-090",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "文脈の中の接続詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "When you (　) Japan, please visit our school.",
+  "context": "Dear Mike, Thank you for your letter. When you (　) Japan, please visit our school.",
+  "options": [
+   {
+    "id": "a",
+    "text": "come to"
+   },
+   {
+    "id": "b",
+    "text": "will come to"
+   },
+   {
+    "id": "c",
+    "text": "came to"
+   },
+   {
+    "id": "d",
+    "text": "coming to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When you come to Japan, please visit our school.",
+  "explanationJa": "時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。",
+  "translationJa": "マイクへ。手紙ありがとう。日本に来たら、ぜひ私たちの学校に来てください。",
+  "clueJa": "When（時を表す）",
+  "feedbackByOptionId": {
+   "b": "① 時や条件を表す when／if／before／after／until の節の中では、未来のことでも現在形を使います。will は使いません。 ② When（時を表す）を見ましょう。③ 正しくは come to。When you come to Japan, please visit our school.",
+   "c": "① came は過去形です。これからのことなので現在形。 ② When（時を表す）を見ましょう。③ 正しくは come to。When you come to Japan, please visit our school.",
+   "d": "① coming だけでは文の動詞になりません。 ② When（時を表す）を見ましょう。③ 正しくは come to。When you come to Japan, please visit our school."
+  },
+  "retryHintJa": "前後の文の関係（時・条件・理由・内容）を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-091",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は子どものころ、大阪に住んでいました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "When"
+   },
+   {
+    "id": "t2",
+    "text": "I was a child,"
+   },
+   {
+    "id": "t3",
+    "text": "I"
+   },
+   {
+    "id": "t4",
+    "text": "lived in Osaka."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "When I was a child, I lived in Osaka.",
+  "explanationJa": "When → I was a child, → I → lived ～。",
+  "translationJa": "私は子どものころ、大阪に住んでいました。",
+  "clueJa": "When＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：I was a child when, I lived ～（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-092",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "もしひまなら、手伝ってください。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "If"
+   },
+   {
+    "id": "t2",
+    "text": "you are free,"
+   },
+   {
+    "id": "t3",
+    "text": "please"
+   },
+   {
+    "id": "t4",
+    "text": "help me."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "If you are free, please help me.",
+  "explanationJa": "If → you are free, → please help me。",
+  "translationJa": "もしひまなら、手伝ってください。",
+  "clueJa": "If＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：You are if free, ～（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-093",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼は親切だと思います。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "think"
+   },
+   {
+    "id": "t3",
+    "text": "that"
+   },
+   {
+    "id": "t4",
+    "text": "he is kind."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I think that he is kind.",
+  "explanationJa": "think → that → he is kind。",
+  "translationJa": "彼は親切だと思います。",
+  "clueJa": "think that",
+  "orderFeedbackJa": "まちがえやすい例：I that think he is kind.（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-094",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "雨が降っていたので、家にいました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "stayed home"
+   },
+   {
+    "id": "t3",
+    "text": "because"
+   },
+   {
+    "id": "t4",
+    "text": "it was raining."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I stayed home because it was raining.",
+  "explanationJa": "stayed home → because → it was raining。",
+  "translationJa": "雨が降っていたので、家にいました。",
+  "clueJa": "because＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：I stayed home it was raining because.（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-095",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "寝る前に歯をみがきなさい。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Brush your teeth"
+   },
+   {
+    "id": "t2",
+    "text": "before"
+   },
+   {
+    "id": "t3",
+    "text": "you"
+   },
+   {
+    "id": "t4",
+    "text": "go to bed."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Brush your teeth before you go to bed.",
+  "explanationJa": "Brush your teeth → before → you → go to bed。",
+  "translationJa": "寝る前に歯をみがきなさい。",
+  "clueJa": "before＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：Brush your teeth you before go to bed.（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-096",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私はネコも犬も好きです。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "like"
+   },
+   {
+    "id": "t3",
+    "text": "both cats"
+   },
+   {
+    "id": "t4",
+    "text": "and dogs."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I like both cats and dogs.",
+  "explanationJa": "like → both cats → and dogs。",
+  "translationJa": "私はネコも犬も好きです。",
+  "clueJa": "both A and B",
+  "orderFeedbackJa": "まちがえやすい例：I like and dogs both cats.（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-097",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "とても疲れていたので早く寝ました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I was"
+   },
+   {
+    "id": "t2",
+    "text": "so tired"
+   },
+   {
+    "id": "t3",
+    "text": "that"
+   },
+   {
+    "id": "t4",
+    "text": "I went to bed early."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I was so tired that I went to bed early.",
+  "explanationJa": "so tired → that → I went ～。",
+  "translationJa": "とても疲れていたので早く寝ました。",
+  "clueJa": "so ～ that",
+  "orderFeedbackJa": "まちがえやすい例：I was that so tired ～（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-098",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "明日晴れたら、海に行きます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "If"
+   },
+   {
+    "id": "t2",
+    "text": "it is sunny tomorrow,"
+   },
+   {
+    "id": "t3",
+    "text": "we"
+   },
+   {
+    "id": "t4",
+    "text": "will go to the sea."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "If it is sunny tomorrow, we will go to the sea.",
+  "explanationJa": "If → it is sunny tomorrow, → we → will go ～。",
+  "translationJa": "明日晴れたら、海に行きます。",
+  "clueJa": "If＋現在形",
+  "orderFeedbackJa": "まちがえやすい例：If it will be sunny tomorrow ～（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-099",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼女が帰ってくるまでここで待ちましょう。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Let's"
+   },
+   {
+    "id": "t2",
+    "text": "wait here"
+   },
+   {
+    "id": "t3",
+    "text": "until"
+   },
+   {
+    "id": "t4",
+    "text": "she comes back."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Let's wait here until she comes back.",
+  "explanationJa": "wait here → until → she comes back。",
+  "translationJa": "彼女が帰ってくるまでここで待ちましょう。",
+  "clueJa": "until＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：Let's until wait here she comes back.（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M19-100",
+  "level": "junior",
+  "unitId": "M19",
+  "subtopic": "接続詞の文の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "大雨のため試合は中止になりました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The game"
+   },
+   {
+    "id": "t2",
+    "text": "was canceled"
+   },
+   {
+    "id": "t3",
+    "text": "because of"
+   },
+   {
+    "id": "t4",
+    "text": "the heavy rain."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "The game was canceled because of the heavy rain.",
+  "explanationJa": "was canceled → because of → the heavy rain。",
+  "translationJa": "大雨のため試合は中止になりました。",
+  "clueJa": "because of＋名詞",
+  "orderFeedbackJa": "まちがえやすい例：The game because of was canceled ～（×）",
+  "retryHintJa": "接続詞＋主語＋動詞のまとまりを作る。"
+ }
+]

@@ -1,0 +1,4027 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-001",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) tennis yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "played"
+   },
+   {
+    "id": "b",
+    "text": "play"
+   },
+   {
+    "id": "c",
+    "text": "plays"
+   },
+   {
+    "id": "d",
+    "text": "playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I played tennis yesterday.",
+  "explanationJa": "過去なので played。",
+  "translationJa": "私は昨日テニスをしました。",
+  "clueJa": "yesterday（昨日）",
+  "feedbackByOptionId": {
+   "b": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday（昨日）を見ましょう。③ 正しくは played。I played tennis yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday（昨日）を見ましょう。③ 正しくは played。I played tennis yesterday.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② yesterday（昨日）を見ましょう。③ 正しくは played。I played tennis yesterday."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-002",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) TV last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "watched"
+   },
+   {
+    "id": "b",
+    "text": "watch"
+   },
+   {
+    "id": "c",
+    "text": "watches"
+   },
+   {
+    "id": "d",
+    "text": "watching"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We watched TV last night.",
+  "explanationJa": "過去なので watched。",
+  "translationJa": "私たちは昨夜テレビを見ました。",
+  "clueJa": "last night（昨夜）",
+  "feedbackByOptionId": {
+   "b": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last night（昨夜）を見ましょう。③ 正しくは watched。We watched TV last night.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last night（昨夜）を見ましょう。③ 正しくは watched。We watched TV last night.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② last night（昨夜）を見ましょう。③ 正しくは watched。We watched TV last night."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-003",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) her room two days ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "cleaned"
+   },
+   {
+    "id": "b",
+    "text": "cleans"
+   },
+   {
+    "id": "c",
+    "text": "clean"
+   },
+   {
+    "id": "d",
+    "text": "cleaning"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She cleaned her room two days ago.",
+  "explanationJa": "過去なので cleaned。",
+  "translationJa": "彼女は2日前に部屋をそうじしました。",
+  "clueJa": "two days ago（2日前）",
+  "feedbackByOptionId": {
+   "b": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② two days ago（2日前）を見ましょう。③ 正しくは cleaned。She cleaned her room two days ago.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② two days ago（2日前）を見ましょう。③ 正しくは cleaned。She cleaned her room two days ago.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② two days ago（2日前）を見ましょう。③ 正しくは cleaned。She cleaned her room two days ago."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-004",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My father (　) in Tokyo ten years ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "lived"
+   },
+   {
+    "id": "b",
+    "text": "lives"
+   },
+   {
+    "id": "c",
+    "text": "liveed"
+   },
+   {
+    "id": "d",
+    "text": "living"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My father lived in Tokyo ten years ago.",
+  "explanationJa": "e で終わる動詞は -d だけ。lived。",
+  "translationJa": "父は10年前東京に住んでいました。",
+  "clueJa": "ten years ago と live（e で終わる）",
+  "feedbackByOptionId": {
+   "b": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② ten years ago と live（e で終わる）を見ましょう。③ 正しくは lived。My father lived in Tokyo ten years ago.",
+   "c": "① liveed という形はありません。過去形は lived。 ② ten years ago と live（e で終わる）を見ましょう。③ 正しくは lived。My father lived in Tokyo ten years ago.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② ten years ago と live（e で終わる）を見ましょう。③ 正しくは lived。My father lived in Tokyo ten years ago."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-005",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) English for two hours last Sunday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "studied"
+   },
+   {
+    "id": "b",
+    "text": "studyed"
+   },
+   {
+    "id": "c",
+    "text": "studies"
+   },
+   {
+    "id": "d",
+    "text": "study"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I studied English for two hours last Sunday.",
+  "explanationJa": "子音字＋y は y を i にかえて -ed。studied。",
+  "translationJa": "先週の日曜日、私は2時間英語を勉強しました。",
+  "clueJa": "last Sunday と study（子音字＋y）",
+  "feedbackByOptionId": {
+   "b": "① studyed という形はありません。過去形は studied。 ② last Sunday と study（子音字＋y）を見ましょう。③ 正しくは studied。I studied English for two hours last Sunday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last Sunday と study（子音字＋y）を見ましょう。③ 正しくは studied。I studied English for two hours last Sunday.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last Sunday と study（子音字＋y）を見ましょう。③ 正しくは studied。I studied English for two hours last Sunday."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-006",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The bus (　) at the station five minutes ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "stopped"
+   },
+   {
+    "id": "b",
+    "text": "stoped"
+   },
+   {
+    "id": "c",
+    "text": "stops"
+   },
+   {
+    "id": "d",
+    "text": "stopping"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The bus stopped at the station five minutes ago.",
+  "explanationJa": "最後の p を重ねて stopped。",
+  "translationJa": "バスは5分前に駅に止まりました。",
+  "clueJa": "stop（短い母音＋p）",
+  "feedbackByOptionId": {
+   "b": "① stoped という形はありません。過去形は stopped。 ② stop（短い母音＋p）を見ましょう。③ 正しくは stopped。The bus stopped at the station five minutes ago.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② stop（短い母音＋p）を見ましょう。③ 正しくは stopped。The bus stopped at the station five minutes ago.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② stop（短い母音＋p）を見ましょう。③ 正しくは stopped。The bus stopped at the station five minutes ago."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-007",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They (　) the game last week.",
+  "options": [
+   {
+    "id": "a",
+    "text": "enjoyed"
+   },
+   {
+    "id": "b",
+    "text": "enjoied"
+   },
+   {
+    "id": "c",
+    "text": "enjoys"
+   },
+   {
+    "id": "d",
+    "text": "enjoying"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They enjoyed the game last week.",
+  "explanationJa": "母音字＋y はそのまま -ed。enjoyed。",
+  "translationJa": "彼らは先週試合を楽しみました。",
+  "clueJa": "last week と enjoy（母音字＋y）",
+  "feedbackByOptionId": {
+   "b": "① enjoied という形はありません。過去形は enjoyed。 ② last week と enjoy（母音字＋y）を見ましょう。③ 正しくは enjoyed。They enjoyed the game last week.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last week と enjoy（母音字＋y）を見ましょう。③ 正しくは enjoyed。They enjoyed the game last week.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② last week と enjoy（母音字＋y）を見ましょう。③ 正しくは enjoyed。They enjoyed the game last week."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-008",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) my grandmother last summer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "visited"
+   },
+   {
+    "id": "b",
+    "text": "visitted"
+   },
+   {
+    "id": "c",
+    "text": "visits"
+   },
+   {
+    "id": "d",
+    "text": "visit"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I visited my grandmother last summer.",
+  "explanationJa": "過去なので visited。visit は t を重ねない。",
+  "translationJa": "私は去年の夏、祖母をたずねました。",
+  "clueJa": "last summer",
+  "feedbackByOptionId": {
+   "b": "① visitted という形はありません。過去形は visited。 ② last summerを見ましょう。③ 正しくは visited。I visited my grandmother last summer.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last summerを見ましょう。③ 正しくは visited。I visited my grandmother last summer.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last summerを見ましょう。③ 正しくは visited。I visited my grandmother last summer."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-009",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The baby (　) all night yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "cried"
+   },
+   {
+    "id": "b",
+    "text": "cryed"
+   },
+   {
+    "id": "c",
+    "text": "cries"
+   },
+   {
+    "id": "d",
+    "text": "crying"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The baby cried all night yesterday.",
+  "explanationJa": "子音字＋y は -ied。cried。",
+  "translationJa": "赤ちゃんは昨日一晩中泣きました。",
+  "clueJa": "yesterday と cry",
+  "feedbackByOptionId": {
+   "b": "① cryed という形はありません。過去形は cried。 ② yesterday と cryを見ましょう。③ 正しくは cried。The baby cried all night yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と cryを見ましょう。③ 正しくは cried。The baby cried all night yesterday.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② yesterday と cryを見ましょう。③ 正しくは cried。The baby cried all night yesterday."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-010",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) for the bus for twenty minutes this morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "waited"
+   },
+   {
+    "id": "b",
+    "text": "waitted"
+   },
+   {
+    "id": "c",
+    "text": "wait"
+   },
+   {
+    "id": "d",
+    "text": "waits"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We waited for the bus for twenty minutes this morning.",
+  "explanationJa": "過去なので waited。",
+  "translationJa": "今朝、私たちはバスを20分待ちました。",
+  "clueJa": "this morning（今朝・もう終わったこと）",
+  "feedbackByOptionId": {
+   "b": "① waitted という形はありません。過去形は waited。 ② this morning（今朝・もう終わったこと）を見ましょう。③ 正しくは waited。We waited for the bus for twenty minutes this morning.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② this morning（今朝・もう終わったこと）を見ましょう。③ 正しくは waited。We waited for the bus for twenty minutes this morning.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② this morning（今朝・もう終わったこと）を見ましょう。③ 正しくは waited。We waited for the bus for twenty minutes this morning."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-011",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He (　) the door and went out.",
+  "options": [
+   {
+    "id": "a",
+    "text": "opened"
+   },
+   {
+    "id": "b",
+    "text": "openned"
+   },
+   {
+    "id": "c",
+    "text": "opens"
+   },
+   {
+    "id": "d",
+    "text": "opening"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He opened the door and went out.",
+  "explanationJa": "went（過去）と並ぶので opened。",
+  "translationJa": "彼はドアを開けて、外に出ました。",
+  "clueJa": "and went out（過去）",
+  "feedbackByOptionId": {
+   "b": "① openned という形はありません。過去形は opened。 ② and went out（過去）を見ましょう。③ 正しくは opened。He opened the door and went out.",
+   "c": "① opens は現在形で、あとの went（過去）と合いません。 ② and went out（過去）を見ましょう。③ 正しくは opened。He opened the door and went out.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② and went out（過去）を見ましょう。③ 正しくは opened。He opened the door and went out."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-012",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) about the problem last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "worried"
+   },
+   {
+    "id": "b",
+    "text": "worryed"
+   },
+   {
+    "id": "c",
+    "text": "worries"
+   },
+   {
+    "id": "d",
+    "text": "worry"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She worried about the problem last night.",
+  "explanationJa": "worried。",
+  "translationJa": "彼女は昨夜その問題を心配しました。",
+  "clueJa": "worry（子音字＋y）と last night",
+  "feedbackByOptionId": {
+   "b": "① worryed という形はありません。過去形は worried。 ② worry（子音字＋y）と last nightを見ましょう。③ 正しくは worried。She worried about the problem last night.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② worry（子音字＋y）と last nightを見ましょう。③ 正しくは worried。She worried about the problem last night.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② worry（子音字＋y）と last nightを見ましょう。③ 正しくは worried。She worried about the problem last night."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-013",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The train (　) the station at 7:05 this morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "left"
+   },
+   {
+    "id": "b",
+    "text": "leaved"
+   },
+   {
+    "id": "c",
+    "text": "leaves"
+   },
+   {
+    "id": "d",
+    "text": "leaving"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The train left the station at 7:05 this morning.",
+  "explanationJa": "leave の過去形は left（不規則）。",
+  "translationJa": "電車は今朝7時5分に駅を出ました。",
+  "clueJa": "leave（不規則）",
+  "feedbackByOptionId": {
+   "b": "① leaved という形はありません。過去形は left。 ② leave（不規則）を見ましょう。③ 正しくは left。The train left the station at 7:05 this morning.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② leave（不規則）を見ましょう。③ 正しくは left。The train left the station at 7:05 this morning.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② leave（不規則）を見ましょう。③ 正しくは left。The train left the station at 7:05 this morning."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-014",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "規則動詞の過去形 -ed",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) the first prize in the contest last year.",
+  "options": [
+   {
+    "id": "a",
+    "text": "won"
+   },
+   {
+    "id": "b",
+    "text": "winned"
+   },
+   {
+    "id": "c",
+    "text": "win"
+   },
+   {
+    "id": "d",
+    "text": "wins"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I won the first prize in the contest last year.",
+  "explanationJa": "win の過去形は won。",
+  "translationJa": "私は去年コンテストで1等をとりました。",
+  "clueJa": "win（不規則）",
+  "feedbackByOptionId": {
+   "b": "① winned という形はありません。過去形は won。 ② win（不規則）を見ましょう。③ 正しくは won。I won the first prize in the contest last year.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② win（不規則）を見ましょう。③ 正しくは won。I won the first prize in the contest last year.",
+   "d": "① wins は3人称単数の現在形で、主語 I に合いません。 ② win（不規則）を見ましょう。③ 正しくは won。I won the first prize in the contest last year."
+  },
+  "retryHintJa": "過去のことは動詞に -ed。e で終わる語は -d、子音字＋y は -ied、短い母音＋子音字は子音字を重ねる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-015",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) to Kyoto last month.",
+  "options": [
+   {
+    "id": "a",
+    "text": "went"
+   },
+   {
+    "id": "b",
+    "text": "goed"
+   },
+   {
+    "id": "c",
+    "text": "go"
+   },
+   {
+    "id": "d",
+    "text": "going"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I went to Kyoto last month.",
+  "explanationJa": "go の過去形は went。",
+  "translationJa": "私は先月京都へ行きました。",
+  "clueJa": "last month と go",
+  "feedbackByOptionId": {
+   "b": "① goed という形はありません。過去形は went。 ② last month と goを見ましょう。③ 正しくは went。I went to Kyoto last month.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last month と goを見ましょう。③ 正しくは went。I went to Kyoto last month.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② last month と goを見ましょう。③ 正しくは went。I went to Kyoto last month."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-016",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) curry for dinner yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "ate"
+   },
+   {
+    "id": "b",
+    "text": "eated"
+   },
+   {
+    "id": "c",
+    "text": "eat"
+   },
+   {
+    "id": "d",
+    "text": "eats"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We ate curry for dinner yesterday.",
+  "explanationJa": "eat の過去形は ate。",
+  "translationJa": "昨日の夕食にカレーを食べました。",
+  "clueJa": "yesterday と eat",
+  "feedbackByOptionId": {
+   "b": "① eated という形はありません。過去形は ate。 ② yesterday と eatを見ましょう。③ 正しくは ate。We ate curry for dinner yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と eatを見ましょう。③ 正しくは ate。We ate curry for dinner yesterday.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と eatを見ましょう。③ 正しくは ate。We ate curry for dinner yesterday."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-017",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) a new bag last Saturday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "bought"
+   },
+   {
+    "id": "b",
+    "text": "buyed"
+   },
+   {
+    "id": "c",
+    "text": "buys"
+   },
+   {
+    "id": "d",
+    "text": "buying"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She bought a new bag last Saturday.",
+  "explanationJa": "buy の過去形は bought。",
+  "translationJa": "彼女は先週の土曜日に新しいかばんを買いました。",
+  "clueJa": "last Saturday と buy",
+  "feedbackByOptionId": {
+   "b": "① buyed という形はありません。過去形は bought。 ② last Saturday と buyを見ましょう。③ 正しくは bought。She bought a new bag last Saturday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last Saturday と buyを見ましょう。③ 正しくは bought。She bought a new bag last Saturday.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② last Saturday と buyを見ましょう。③ 正しくは bought。She bought a new bag last Saturday."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-018",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) up at six this morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "got"
+   },
+   {
+    "id": "b",
+    "text": "getted"
+   },
+   {
+    "id": "c",
+    "text": "get"
+   },
+   {
+    "id": "d",
+    "text": "gets"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I got up at six this morning.",
+  "explanationJa": "get の過去形は got。",
+  "translationJa": "今朝は6時に起きました。",
+  "clueJa": "this morning と get",
+  "feedbackByOptionId": {
+   "b": "① getted という形はありません。過去形は got。 ② this morning と getを見ましょう。③ 正しくは got。I got up at six this morning.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② this morning と getを見ましょう。③ 正しくは got。I got up at six this morning.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② this morning と getを見ましょう。③ 正しくは got。I got up at six this morning."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-019",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He (　) a letter to his friend yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wrote"
+   },
+   {
+    "id": "b",
+    "text": "writed"
+   },
+   {
+    "id": "c",
+    "text": "writes"
+   },
+   {
+    "id": "d",
+    "text": "writing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He wrote a letter to his friend yesterday.",
+  "explanationJa": "write の過去形は wrote。",
+  "translationJa": "彼は昨日友だちに手紙を書きました。",
+  "clueJa": "yesterday と write",
+  "feedbackByOptionId": {
+   "b": "① writed という形はありません。過去形は wrote。 ② yesterday と writeを見ましょう。③ 正しくは wrote。He wrote a letter to his friend yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と writeを見ましょう。③ 正しくは wrote。He wrote a letter to his friend yesterday.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② yesterday と writeを見ましょう。③ 正しくは wrote。He wrote a letter to his friend yesterday."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-020",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) a strange dream last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "haved"
+   },
+   {
+    "id": "c",
+    "text": "have"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I had a strange dream last night.",
+  "explanationJa": "have の過去形は had。",
+  "translationJa": "昨夜、変な夢を見ました。",
+  "clueJa": "last night と have",
+  "feedbackByOptionId": {
+   "b": "① haved という形はありません。過去形は had。 ② last night と haveを見ましょう。③ 正しくは had。I had a strange dream last night.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last night と haveを見ましょう。③ 正しくは had。I had a strange dream last night.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last night と haveを見ましょう。③ 正しくは had。I had a strange dream last night."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-021",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They (　) home late yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "came"
+   },
+   {
+    "id": "b",
+    "text": "comed"
+   },
+   {
+    "id": "c",
+    "text": "come"
+   },
+   {
+    "id": "d",
+    "text": "comes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They came home late yesterday.",
+  "explanationJa": "come の過去形は came。",
+  "translationJa": "彼らは昨日遅く帰ってきました。",
+  "clueJa": "yesterday と come",
+  "feedbackByOptionId": {
+   "b": "① comed という形はありません。過去形は came。 ② yesterday と comeを見ましょう。③ 正しくは came。They came home late yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と comeを見ましょう。③ 正しくは came。They came home late yesterday.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と comeを見ましょう。③ 正しくは came。They came home late yesterday."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-022",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) my friend at the station an hour ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "met"
+   },
+   {
+    "id": "b",
+    "text": "meeted"
+   },
+   {
+    "id": "c",
+    "text": "meet"
+   },
+   {
+    "id": "d",
+    "text": "meets"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I met my friend at the station an hour ago.",
+  "explanationJa": "meet の過去形は met。",
+  "translationJa": "1時間前、駅で友だちに会いました。",
+  "clueJa": "an hour ago と meet",
+  "feedbackByOptionId": {
+   "b": "① meeted という形はありません。過去形は met。 ② an hour ago と meetを見ましょう。③ 正しくは met。I met my friend at the station an hour ago.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② an hour ago と meetを見ましょう。③ 正しくは met。I met my friend at the station an hour ago.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② an hour ago と meetを見ましょう。③ 正しくは met。I met my friend at the station an hour ago."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-023",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) me a nice present last year.",
+  "options": [
+   {
+    "id": "a",
+    "text": "gave"
+   },
+   {
+    "id": "b",
+    "text": "gived"
+   },
+   {
+    "id": "c",
+    "text": "gives"
+   },
+   {
+    "id": "d",
+    "text": "give"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She gave me a nice present last year.",
+  "explanationJa": "give の過去形は gave。",
+  "translationJa": "彼女は去年すてきなプレゼントをくれました。",
+  "clueJa": "last year と give",
+  "feedbackByOptionId": {
+   "b": "① gived という形はありません。過去形は gave。 ② last year と giveを見ましょう。③ 正しくは gave。She gave me a nice present last year.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last year と giveを見ましょう。③ 正しくは gave。She gave me a nice present last year.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last year と giveを見ましょう。③ 正しくは gave。She gave me a nice present last year."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-024",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) a lot of pictures on the trip last summer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "took"
+   },
+   {
+    "id": "b",
+    "text": "taked"
+   },
+   {
+    "id": "c",
+    "text": "take"
+   },
+   {
+    "id": "d",
+    "text": "takes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We took a lot of pictures on the trip last summer.",
+  "explanationJa": "take の過去形は took。",
+  "translationJa": "去年の夏、旅行中にたくさん写真をとりました。",
+  "clueJa": "on the trip（終わった旅行）と take",
+  "feedbackByOptionId": {
+   "b": "① taked という形はありません。過去形は took。 ② on the trip（終わった旅行）と takeを見ましょう。③ 正しくは took。We took a lot of pictures on the trip last summer.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② on the trip（終わった旅行）と takeを見ましょう。③ 正しくは took。We took a lot of pictures on the trip last summer.",
+   "d": "① takes は3人称単数の現在形で、we と合いません。 ② on the trip（終わった旅行）と takeを見ましょう。③ 正しくは took。We took a lot of pictures on the trip last summer."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-025",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) your sister at the store yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "saw"
+   },
+   {
+    "id": "b",
+    "text": "seed"
+   },
+   {
+    "id": "c",
+    "text": "see"
+   },
+   {
+    "id": "d",
+    "text": "sees"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I saw your sister at the store yesterday.",
+  "explanationJa": "see の過去形は saw。",
+  "translationJa": "昨日お店であなたのお姉さんを見かけました。",
+  "clueJa": "yesterday と see",
+  "feedbackByOptionId": {
+   "b": "① seed という形はありません。過去形は saw。 ② yesterday と seeを見ましょう。③ 正しくは saw。I saw your sister at the store yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と seeを見ましょう。③ 正しくは saw。I saw your sister at the store yesterday.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と seeを見ましょう。③ 正しくは saw。I saw your sister at the store yesterday."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-026",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He (　) his bike to school this morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "rode"
+   },
+   {
+    "id": "b",
+    "text": "rided"
+   },
+   {
+    "id": "c",
+    "text": "rides"
+   },
+   {
+    "id": "d",
+    "text": "ride"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He rode his bike to school this morning.",
+  "explanationJa": "ride の過去形は rode。",
+  "translationJa": "彼は今朝自転車で学校に来ました。",
+  "clueJa": "this morning と ride",
+  "feedbackByOptionId": {
+   "b": "① rided という形はありません。過去形は rode。 ② this morning と rideを見ましょう。③ 正しくは rode。He rode his bike to school this morning.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② this morning と rideを見ましょう。③ 正しくは rode。He rode his bike to school this morning.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② this morning と rideを見ましょう。③ 正しくは rode。He rode his bike to school this morning."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-027",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My mother (　) a cake for my birthday last week.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "maked"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "making"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My mother made a cake for my birthday last week.",
+  "explanationJa": "make の過去形は made。",
+  "translationJa": "母は先週、私の誕生日にケーキを作ってくれました。",
+  "clueJa": "make（不規則）",
+  "feedbackByOptionId": {
+   "b": "① maked という形はありません。過去形は made。 ② make（不規則）を見ましょう。③ 正しくは made。My mother made a cake for my birthday last week.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② make（不規則）を見ましょう。③ 正しくは made。My mother made a cake for my birthday last week.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② make（不規則）を見ましょう。③ 正しくは made。My mother made a cake for my birthday last week."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-028",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) a book about space last week.",
+  "options": [
+   {
+    "id": "a",
+    "text": "read"
+   },
+   {
+    "id": "b",
+    "text": "readed"
+   },
+   {
+    "id": "c",
+    "text": "reads"
+   },
+   {
+    "id": "d",
+    "text": "reading"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I read a book about space last week.",
+  "explanationJa": "read の過去形はつづりが同じ read（発音は「レッド」）。",
+  "translationJa": "先週、宇宙についての本を読みました。",
+  "clueJa": "last week と read",
+  "feedbackByOptionId": {
+   "b": "① readed という形はありません。過去形は read。 ② last week と readを見ましょう。③ 正しくは read。I read a book about space last week.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last week と readを見ましょう。③ 正しくは read。I read a book about space last week.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② last week と readを見ましょう。③ 正しくは read。I read a book about space last week."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-029",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) a big fish in the river last weekend.",
+  "options": [
+   {
+    "id": "a",
+    "text": "caught"
+   },
+   {
+    "id": "b",
+    "text": "catched"
+   },
+   {
+    "id": "c",
+    "text": "catch"
+   },
+   {
+    "id": "d",
+    "text": "catches"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We caught a big fish in the river last weekend.",
+  "explanationJa": "catch の過去形は caught。",
+  "translationJa": "先週末、川で大きな魚をつりました。",
+  "clueJa": "last weekend と catch",
+  "feedbackByOptionId": {
+   "b": "① catched という形はありません。過去形は caught。 ② last weekend と catchを見ましょう。③ 正しくは caught。We caught a big fish in the river last weekend.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last weekend と catchを見ましょう。③ 正しくは caught。We caught a big fish in the river last weekend.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last weekend と catchを見ましょう。③ 正しくは caught。We caught a big fish in the river last weekend."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-030",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He (　) the answer, but he didn't say it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "knew"
+   },
+   {
+    "id": "b",
+    "text": "knowed"
+   },
+   {
+    "id": "c",
+    "text": "knows"
+   },
+   {
+    "id": "d",
+    "text": "know"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He knew the answer, but he didn't say it.",
+  "explanationJa": "know の過去形は knew。",
+  "translationJa": "彼は答えを知っていましたが、言いませんでした。",
+  "clueJa": "didn't say（過去）と know",
+  "feedbackByOptionId": {
+   "b": "① knowed という形はありません。過去形は knew。 ② didn't say（過去）と knowを見ましょう。③ 正しくは knew。He knew the answer, but he didn't say it.",
+   "c": "① knows は現在形で、後ろの didn't（過去）と合いません。 ② didn't say（過去）と knowを見ましょう。③ 正しくは knew。He knew the answer, but he didn't say it.",
+   "d": "① know は he に合わない現在形です。 ② didn't say（過去）と knowを見ましょう。③ 正しくは knew。He knew the answer, but he didn't say it."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-031",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The concert (　) at seven and ended at nine.",
+  "options": [
+   {
+    "id": "a",
+    "text": "began"
+   },
+   {
+    "id": "b",
+    "text": "beginned"
+   },
+   {
+    "id": "c",
+    "text": "begins"
+   },
+   {
+    "id": "d",
+    "text": "begin"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The concert began at seven and ended at nine.",
+  "explanationJa": "begin の過去形は began。",
+  "translationJa": "コンサートは7時に始まって9時に終わりました。",
+  "clueJa": "ended（過去）と begin",
+  "feedbackByOptionId": {
+   "b": "① beginned という形はありません。過去形は began。 ② ended（過去）と beginを見ましょう。③ 正しくは began。The concert began at seven and ended at nine.",
+   "c": "① begins は現在形で、ended（過去）と合いません。 ② ended（過去）と beginを見ましょう。③ 正しくは began。The concert began at seven and ended at nine.",
+   "d": "① begin は現在形で、concert（単数）にも合いません。 ② ended（過去）と beginを見ましょう。③ 正しくは began。The concert began at seven and ended at nine."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-032",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) my umbrella on the train yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "left"
+   },
+   {
+    "id": "b",
+    "text": "leaved"
+   },
+   {
+    "id": "c",
+    "text": "leave"
+   },
+   {
+    "id": "d",
+    "text": "leaves"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I left my umbrella on the train yesterday.",
+  "explanationJa": "leave の過去形は left。",
+  "translationJa": "昨日電車にかさを忘れました。",
+  "clueJa": "yesterday と leave（置き忘れる）",
+  "feedbackByOptionId": {
+   "b": "① leaved という形はありません。過去形は left。 ② yesterday と leave（置き忘れる）を見ましょう。③ 正しくは left。I left my umbrella on the train yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と leave（置き忘れる）を見ましょう。③ 正しくは left。I left my umbrella on the train yesterday.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と leave（置き忘れる）を見ましょう。③ 正しくは left。I left my umbrella on the train yesterday."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-033",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "不規則動詞の過去形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) a speech in front of the whole school yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "gave"
+   },
+   {
+    "id": "b",
+    "text": "gived"
+   },
+   {
+    "id": "c",
+    "text": "gives"
+   },
+   {
+    "id": "d",
+    "text": "give"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She gave a speech in front of the whole school yesterday.",
+  "explanationJa": "give の過去形は gave。",
+  "translationJa": "彼女は昨日、全校の前でスピーチをしました。",
+  "clueJa": "give a speech（終わった出来事）",
+  "feedbackByOptionId": {
+   "b": "① gived という形はありません。過去形は gave。 ② give a speech（終わった出来事）を見ましょう。③ 正しくは gave。She gave a speech in front of the whole school yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② give a speech（終わった出来事）を見ましょう。③ 正しくは gave。She gave a speech in front of the whole school yesterday.",
+   "d": "① give は she に合わない現在形です。 ② give a speech（終わった出来事）を見ましょう。③ 正しくは gave。She gave a speech in front of the whole school yesterday."
+  },
+  "retryHintJa": "go→went、eat→ate など形が変わる動詞をおぼえる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-034",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "be動詞の過去形 was／were",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) busy yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "am"
+   },
+   {
+    "id": "d",
+    "text": "is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I was busy yesterday.",
+  "explanationJa": "I の過去は was。",
+  "translationJa": "昨日は忙しかったです。",
+  "clueJa": "yesterday と主語 I",
+  "feedbackByOptionId": {
+   "b": "① were は you や複数の主語のときです。 ② yesterday と主語 Iを見ましょう。③ 正しくは was。I was busy yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と主語 Iを見ましょう。③ 正しくは was。I was busy yesterday.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と主語 Iを見ましょう。③ 正しくは was。I was busy yesterday."
+  },
+  "retryHintJa": "I・he・she・it は was、you・we・they・複数は were。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-035",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "be動詞の過去形 was／were",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They (　) at home last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They were at home last night.",
+  "explanationJa": "they の過去は were。",
+  "translationJa": "彼らは昨夜家にいました。",
+  "clueJa": "last night と They",
+  "feedbackByOptionId": {
+   "b": "① was は主語が1人・1つのときです。 ② last night と Theyを見ましょう。③ 正しくは were。They were at home last night.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last night と Theyを見ましょう。③ 正しくは were。They were at home last night.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last night と Theyを見ましょう。③ 正しくは were。They were at home last night."
+  },
+  "retryHintJa": "I・he・she・it は was、you・we・they・複数は were。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-036",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "be動詞の過去形 was／were",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "It (　) sunny yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "is"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was sunny yesterday.",
+  "explanationJa": "it の過去は was。",
+  "translationJa": "昨日は晴れでした。",
+  "clueJa": "yesterday と It",
+  "feedbackByOptionId": {
+   "b": "① were は you や複数の主語のときです。 ② yesterday と Itを見ましょう。③ 正しくは was。It was sunny yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と Itを見ましょう。③ 正しくは was。It was sunny yesterday.",
+   "d": "① be はそのままでは文の動詞になりません。 ② yesterday と Itを見ましょう。③ 正しくは was。It was sunny yesterday."
+  },
+  "retryHintJa": "I・he・she・it は was、you・we・they・複数は were。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-037",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "be動詞の過去形 was／were",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You (　) late this morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You were late this morning.",
+  "explanationJa": "you の過去は were。",
+  "translationJa": "あなたは今朝遅刻しました。",
+  "clueJa": "this morning と You",
+  "feedbackByOptionId": {
+   "b": "① was は I や he／she／it のときです。you には were。 ② this morning と Youを見ましょう。③ 正しくは were。You were late this morning.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② this morning と Youを見ましょう。③ 正しくは were。You were late this morning.",
+   "d": "① be はそのままでは文の動詞になりません。 ② this morning と Youを見ましょう。③ 正しくは were。You were late this morning."
+  },
+  "retryHintJa": "I・he・she・it は was、you・we・they・複数は were。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-038",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "be動詞の過去形 was／were",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The movie we saw yesterday (　) very interesting.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "is being"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The movie we saw yesterday was very interesting.",
+  "explanationJa": "過去の感想なので was。movie は1つ。",
+  "translationJa": "昨日見た映画はとてもおもしろかったです。",
+  "clueJa": "we saw yesterday（過去）",
+  "feedbackByOptionId": {
+   "b": "① were は複数の主語のときです。 ② we saw yesterday（過去）を見ましょう。③ 正しくは was。The movie we saw yesterday was very interesting.",
+   "c": "① is being はここでは使いません。 ② we saw yesterday（過去）を見ましょう。③ 正しくは was。The movie we saw yesterday was very interesting.",
+   "d": "① be はそのままでは文の動詞になりません。 ② we saw yesterday（過去）を見ましょう。③ 正しくは was。The movie we saw yesterday was very interesting."
+  },
+  "retryHintJa": "I・he・she・it は was、you・we・they・複数は were。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-039",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "be動詞の過去形 was／were",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My parents (　) in Kyoto last weekend.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My parents were in Kyoto last weekend.",
+  "explanationJa": "複数の過去は were。",
+  "translationJa": "両親は先週末、京都にいました。",
+  "clueJa": "last weekend と My parents（複数）",
+  "feedbackByOptionId": {
+   "b": "① was は主語が1人・1つのときです。 ② last weekend と My parents（複数）を見ましょう。③ 正しくは were。My parents were in Kyoto last weekend.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last weekend と My parents（複数）を見ましょう。③ 正しくは were。My parents were in Kyoto last weekend.",
+   "d": "① be はそのままでは文の動詞になりません。 ② last weekend と My parents（複数）を見ましょう。③ 正しくは were。My parents were in Kyoto last weekend."
+  },
+  "retryHintJa": "I・he・she・it は was、you・we・they・複数は were。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-040",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "be動詞の過去形 was／were",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There (　) many people at the festival.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "are be"
+   },
+   {
+    "id": "d",
+    "text": "is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There were many people at the festival.",
+  "explanationJa": "There were ＋複数。",
+  "translationJa": "お祭りには人がたくさんいました。",
+  "clueJa": "many people（複数）とお祭り（終わったこと）",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。people は複数です。 ② many people（複数）とお祭り（終わったこと）を見ましょう。③ 正しくは were。There were many people at the festival.",
+   "c": "① are be という形はありません。 ② many people（複数）とお祭り（終わったこと）を見ましょう。③ 正しくは were。There were many people at the festival.",
+   "d": "① is は単数で現在です。 ② many people（複数）とお祭り（終わったこと）を見ましょう。③ 正しくは were。There were many people at the festival."
+  },
+  "retryHintJa": "I・he・she・it は was、you・we・they・複数は were。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-041",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "be動詞の過去形 was／were",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ken and I (　) classmates in elementary school.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ken and I were classmates in elementary school.",
+  "explanationJa": "複数の過去は were。",
+  "translationJa": "ケンと私は小学校で同級生でした。",
+  "clueJa": "in elementary school（過去）と Ken and I（複数）",
+  "feedbackByOptionId": {
+   "b": "① was は主語が1人・1つのときです。Ken and I は2人です。 ② in elementary school（過去）と Ken and I（複数）を見ましょう。③ 正しくは were。Ken and I were classmates in elementary school.",
+   "c": "① are は現在形です。小学校のころの話です。 ② in elementary school（過去）と Ken and I（複数）を見ましょう。③ 正しくは were。Ken and I were classmates in elementary school.",
+   "d": "① be はそのままでは文の動詞になりません。 ② in elementary school（過去）と Ken and I（複数）を見ましょう。③ 正しくは were。Ken and I were classmates in elementary school."
+  },
+  "retryHintJa": "I・he・she・it は was、you・we・they・複数は were。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-042",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "be動詞の過去形 was／were",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Everyone (　) excited about the trip yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Everyone was excited about the trip yesterday.",
+  "explanationJa": "everyone は単数あつかいなので was。",
+  "translationJa": "昨日、みんな旅行にわくわくしていました。",
+  "clueJa": "Everyone（単数あつかい）",
+  "feedbackByOptionId": {
+   "b": "① were は複数のときです。everyone は単数あつかいです。 ② Everyone（単数あつかい）を見ましょう。③ 正しくは was。Everyone was excited about the trip yesterday.",
+   "c": "① are は現在形で、複数の形です。 ② Everyone（単数あつかい）を見ましょう。③ 正しくは was。Everyone was excited about the trip yesterday.",
+   "d": "① be はそのままでは文の動詞になりません。 ② Everyone（単数あつかい）を見ましょう。③ 正しくは was。Everyone was excited about the trip yesterday."
+  },
+  "retryHintJa": "I・he・she・it は was、you・we・they・複数は were。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-043",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) go to school yesterday. I was sick.",
+  "options": [
+   {
+    "id": "a",
+    "text": "didn't"
+   },
+   {
+    "id": "b",
+    "text": "don't"
+   },
+   {
+    "id": "c",
+    "text": "wasn't"
+   },
+   {
+    "id": "d",
+    "text": "not"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I didn't go to school yesterday. I was sick.",
+  "explanationJa": "過去の一般動詞の否定は didn't＋原形。",
+  "translationJa": "昨日は学校に行きませんでした。病気でした。",
+  "clueJa": "yesterday と一般動詞 go",
+  "feedbackByOptionId": {
+   "b": "① don't は現在の否定です。yesterday と合いません。 ② yesterday と一般動詞 goを見ましょう。③ 正しくは didn't。I didn't go to school yesterday. I was sick.",
+   "c": "① wasn't のあとに一般動詞 go は続けられません。 ② yesterday と一般動詞 goを見ましょう。③ 正しくは didn't。I didn't go to school yesterday. I was sick.",
+   "d": "① not だけでは否定文になりません。 ② yesterday と一般動詞 goを見ましょう。③ 正しくは didn't。I didn't go to school yesterday. I was sick."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-044",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She didn't (　) breakfast this morning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "eat"
+   },
+   {
+    "id": "b",
+    "text": "ate"
+   },
+   {
+    "id": "c",
+    "text": "eats"
+   },
+   {
+    "id": "d",
+    "text": "eating"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She didn't eat breakfast this morning.",
+  "explanationJa": "didn't のあとは原形 eat。",
+  "translationJa": "彼女は今朝朝ごはんを食べませんでした。",
+  "clueJa": "didn't のあと",
+  "feedbackByOptionId": {
+   "b": "① ate は過去形です。過去は didn't が表すので、あとは原形。 ② didn't のあとを見ましょう。③ 正しくは eat。She didn't eat breakfast this morning.",
+   "c": "① eats は3人称単数の現在形です。didn't のあとは原形。 ② didn't のあとを見ましょう。③ 正しくは eat。She didn't eat breakfast this morning.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② didn't のあとを見ましょう。③ 正しくは eat。She didn't eat breakfast this morning."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-045",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) you watch the soccer game last night?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Did"
+   },
+   {
+    "id": "b",
+    "text": "Do"
+   },
+   {
+    "id": "c",
+    "text": "Were"
+   },
+   {
+    "id": "d",
+    "text": "Are"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Did you watch the soccer game last night?",
+  "explanationJa": "過去の一般動詞の疑問文は Did。",
+  "translationJa": "昨夜サッカーの試合を見ましたか。",
+  "clueJa": "last night と一般動詞 watch",
+  "feedbackByOptionId": {
+   "b": "① Do は現在の疑問文です。last night と合いません。 ② last night と一般動詞 watchを見ましょう。③ 正しくは Did。Did you watch the soccer game last night?",
+   "c": "① Were のあとに一般動詞 watch は続けられません。 ② last night と一般動詞 watchを見ましょう。③ 正しくは Did。Did you watch the soccer game last night?",
+   "d": "① Are は現在の be動詞です。 ② last night と一般動詞 watchを見ましょう。③ 正しくは Did。Did you watch the soccer game last night?"
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-046",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Did you (　) the bus?",
+  "options": [
+   {
+    "id": "a",
+    "text": "take"
+   },
+   {
+    "id": "b",
+    "text": "took"
+   },
+   {
+    "id": "c",
+    "text": "takes"
+   },
+   {
+    "id": "d",
+    "text": "taking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Did you take the bus?",
+  "explanationJa": "Did のあとは原形 take。",
+  "translationJa": "バスに乗りましたか。",
+  "clueJa": "Did のあと",
+  "feedbackByOptionId": {
+   "b": "① took は過去形です。Did ～? のあとは原形。 ② Did のあとを見ましょう。③ 正しくは take。Did you take the bus?",
+   "c": "① takes は3人称単数の現在形です。 ② Did のあとを見ましょう。③ 正しくは take。Did you take the bus?",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② Did のあとを見ましょう。③ 正しくは take。Did you take the bus?"
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-047",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Did your brother pass the test? — Yes, he (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "did"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "passed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Did your brother pass the test? — Yes, he did.",
+  "explanationJa": "Did ～? には did で答える。",
+  "translationJa": "お兄さんはテストに合格しましたか。— はい、しました。",
+  "clueJa": "Did の質問",
+  "feedbackByOptionId": {
+   "b": "① was は Was ～? への答え方です。 ② Did の質問を見ましょう。③ 正しくは did。Did your brother pass the test? — Yes, he did.",
+   "c": "① does は Does ～? への答え方です。 ② Did の質問を見ましょう。③ 正しくは did。Did your brother pass the test? — Yes, he did.",
+   "d": "① Yes, he passed. とはふつう答えません。did を使います。 ② Did の質問を見ましょう。③ 正しくは did。Did your brother pass the test? — Yes, he did."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-048",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) you tired after the game?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Were"
+   },
+   {
+    "id": "b",
+    "text": "Did"
+   },
+   {
+    "id": "c",
+    "text": "Was"
+   },
+   {
+    "id": "d",
+    "text": "Do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Were you tired after the game?",
+  "explanationJa": "形容詞は be動詞。you の過去は Were。",
+  "translationJa": "試合のあと疲れていましたか。",
+  "clueJa": "tired（形容詞）と you",
+  "feedbackByOptionId": {
+   "b": "① Did のあとに一般動詞が必要です。tired は形容詞です。 ② tired（形容詞）と youを見ましょう。③ 正しくは Were。Were you tired after the game?",
+   "c": "① Was は I や he／she／it のときです。 ② tired（形容詞）と youを見ましょう。③ 正しくは Were。Were you tired after the game?",
+   "d": "① Do は現在の一般動詞の疑問文です。 ② tired（形容詞）と youを見ましょう。③ 正しくは Were。Were you tired after the game?"
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-049",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The test (　) difficult. I got 95.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wasn't"
+   },
+   {
+    "id": "b",
+    "text": "didn't"
+   },
+   {
+    "id": "c",
+    "text": "weren't"
+   },
+   {
+    "id": "d",
+    "text": "doesn't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The test wasn't difficult. I got 95.",
+  "explanationJa": "形容詞は be動詞。単数の過去否定は wasn't。",
+  "translationJa": "テストは難しくありませんでした。95点でした。",
+  "clueJa": "difficult（形容詞）と test（単数）",
+  "feedbackByOptionId": {
+   "b": "① didn't のあとには一般動詞が必要です。difficult は形容詞です。 ② difficult（形容詞）と test（単数）を見ましょう。③ 正しくは wasn't。The test wasn't difficult. I got 95.",
+   "c": "① weren't は複数や you のときです。 ② difficult（形容詞）と test（単数）を見ましょう。③ 正しくは wasn't。The test wasn't difficult. I got 95.",
+   "d": "① doesn't は現在の一般動詞の否定です。 ② difficult（形容詞）と test（単数）を見ましょう。③ 正しくは wasn't。The test wasn't difficult. I got 95."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-050",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Where did you (　) your summer vacation?",
+  "options": [
+   {
+    "id": "a",
+    "text": "spend"
+   },
+   {
+    "id": "b",
+    "text": "spent"
+   },
+   {
+    "id": "c",
+    "text": "spends"
+   },
+   {
+    "id": "d",
+    "text": "spending"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Where did you spend your summer vacation?",
+  "explanationJa": "did のあとは原形 spend。",
+  "translationJa": "夏休みはどこで過ごしましたか。",
+  "clueJa": "did のあと",
+  "feedbackByOptionId": {
+   "b": "① spent は過去形です。did のあとは原形。 ② did のあとを見ましょう。③ 正しくは spend。Where did you spend your summer vacation?",
+   "c": "① spends は3人称単数の現在形です。 ② did のあとを見ましょう。③ 正しくは spend。Where did you spend your summer vacation?",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② did のあとを見ましょう。③ 正しくは spend。Where did you spend your summer vacation?"
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-051",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "What time did you (　) to bed last night?",
+  "options": [
+   {
+    "id": "a",
+    "text": "go"
+   },
+   {
+    "id": "b",
+    "text": "went"
+   },
+   {
+    "id": "c",
+    "text": "goes"
+   },
+   {
+    "id": "d",
+    "text": "going"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What time did you go to bed last night?",
+  "explanationJa": "did のあとは原形 go。",
+  "translationJa": "昨夜は何時に寝ましたか。",
+  "clueJa": "did のあと",
+  "feedbackByOptionId": {
+   "b": "① went は過去形です。did のあとは原形。 ② did のあとを見ましょう。③ 正しくは go。What time did you go to bed last night?",
+   "c": "① goes は3人称単数の現在形です。 ② did のあとを見ましょう。③ 正しくは go。What time did you go to bed last night?",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② did のあとを見ましょう。③ 正しくは go。What time did you go to bed last night?"
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-052",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) at home last Sunday. We went to the zoo.",
+  "options": [
+   {
+    "id": "a",
+    "text": "weren't"
+   },
+   {
+    "id": "b",
+    "text": "didn't"
+   },
+   {
+    "id": "c",
+    "text": "wasn't"
+   },
+   {
+    "id": "d",
+    "text": "aren't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We weren't at home last Sunday. We went to the zoo.",
+  "explanationJa": "「家にいる」は be動詞。we の過去否定は weren't。",
+  "translationJa": "先週の日曜日は家にいませんでした。動物園に行きました。",
+  "clueJa": "at home（場所）と We",
+  "feedbackByOptionId": {
+   "b": "① didn't のあとには一般動詞が必要です。at home の前は be動詞です。 ② at home（場所）と Weを見ましょう。③ 正しくは weren't。We weren't at home last Sunday. We went to the zoo.",
+   "c": "① wasn't は I や he／she／it のときです。 ② at home（場所）と Weを見ましょう。③ 正しくは weren't。We weren't at home last Sunday. We went to the zoo.",
+   "d": "① aren't は現在形です。 ② at home（場所）と Weを見ましょう。③ 正しくは weren't。We weren't at home last Sunday. We went to the zoo."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-053",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Who (　) this picture? — My sister did.",
+  "options": [
+   {
+    "id": "a",
+    "text": "painted"
+   },
+   {
+    "id": "b",
+    "text": "did painted"
+   },
+   {
+    "id": "c",
+    "text": "paints"
+   },
+   {
+    "id": "d",
+    "text": "paint"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Who painted this picture? — My sister did.",
+  "explanationJa": "Who が主語の過去の疑問文はふつうの語順。painted。",
+  "translationJa": "この絵はだれがかいたのですか。— 姉です。",
+  "clueJa": "答えの My sister did（過去）と Who が主語",
+  "feedbackByOptionId": {
+   "b": "① did のあとは原形です。did painted という形はありません。 ② 答えの My sister did（過去）と Who が主語を見ましょう。③ 正しくは painted。Who painted this picture? — My sister did.",
+   "c": "① paints は現在形です。答えは did（過去）です。 ② 答えの My sister did（過去）と Who が主語を見ましょう。③ 正しくは painted。Who painted this picture? — My sister did.",
+   "d": "① paint は現在形です。 ② 答えの My sister did（過去）と Who が主語を見ましょう。③ 正しくは painted。Who painted this picture? — My sister did."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-054",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "How (　) your trip to Okinawa?",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "did"
+   },
+   {
+    "id": "c",
+    "text": "were"
+   },
+   {
+    "id": "d",
+    "text": "does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "How was your trip to Okinawa?",
+  "explanationJa": "「～はどうでしたか」は How was ～?。",
+  "translationJa": "沖縄旅行はどうでしたか。",
+  "clueJa": "your trip（単数）と終わった旅行",
+  "feedbackByOptionId": {
+   "b": "① did のあとには一般動詞が必要です。 ② your trip（単数）と終わった旅行を見ましょう。③ 正しくは was。How was your trip to Okinawa?",
+   "c": "① were は複数のときです。trip は1つです。 ② your trip（単数）と終わった旅行を見ましょう。③ 正しくは was。How was your trip to Okinawa?",
+   "d": "① does は現在の一般動詞の疑問文です。 ② your trip（単数）と終わった旅行を見ましょう。③ 正しくは was。How was your trip to Okinawa?"
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-055",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) in the park yesterday afternoon.",
+  "options": [
+   {
+    "id": "a",
+    "text": "walked"
+   },
+   {
+    "id": "b",
+    "text": "walk"
+   },
+   {
+    "id": "c",
+    "text": "walks"
+   },
+   {
+    "id": "d",
+    "text": "walking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We walked in the park yesterday afternoon.",
+  "explanationJa": "過去なので walked。",
+  "translationJa": "私たちは昨日の午後、公園を歩きました。",
+  "clueJa": "yesterday afternoon",
+  "feedbackByOptionId": {
+   "b": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday afternoonを見ましょう。③ 正しくは walked。We walked in the park yesterday afternoon.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday afternoonを見ましょう。③ 正しくは walked。We walked in the park yesterday afternoon.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② yesterday afternoonを見ましょう。③ 正しくは walked。We walked in the park yesterday afternoon."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-056",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) a cold last week.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "haved"
+   },
+   {
+    "id": "c",
+    "text": "have"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I had a cold last week.",
+  "explanationJa": "have の過去形は had。",
+  "translationJa": "先週かぜをひいていました。",
+  "clueJa": "last week と have",
+  "feedbackByOptionId": {
+   "b": "① haved という形はありません。過去形は had。 ② last week と haveを見ましょう。③ 正しくは had。I had a cold last week.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last week と haveを見ましょう。③ 正しくは had。I had a cold last week.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last week と haveを見ましょう。③ 正しくは had。I had a cold last week."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-057",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He (　) the piano at the concert last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "played"
+   },
+   {
+    "id": "b",
+    "text": "plaied"
+   },
+   {
+    "id": "c",
+    "text": "plays"
+   },
+   {
+    "id": "d",
+    "text": "playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He played the piano at the concert last night.",
+  "explanationJa": "母音字＋y はそのまま -ed。played。",
+  "translationJa": "彼は昨夜のコンサートでピアノをひきました。",
+  "clueJa": "last night と play（母音字＋y）",
+  "feedbackByOptionId": {
+   "b": "① plaied という形はありません。過去形は played。 ② last night と play（母音字＋y）を見ましょう。③ 正しくは played。He played the piano at the concert last night.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last night と play（母音字＋y）を見ましょう。③ 正しくは played。He played the piano at the concert last night.",
+   "d": "① -ing 形だけでは文の動詞になりません。 ② last night と play（母音字＋y）を見ましょう。③ 正しくは played。He played the piano at the concert last night."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-058",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They (　) the mountain last August.",
+  "options": [
+   {
+    "id": "a",
+    "text": "climbed"
+   },
+   {
+    "id": "b",
+    "text": "climbbed"
+   },
+   {
+    "id": "c",
+    "text": "climb"
+   },
+   {
+    "id": "d",
+    "text": "climbs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They climbed the mountain last August.",
+  "explanationJa": "過去なので climbed。",
+  "translationJa": "彼らは去年の8月にその山に登りました。",
+  "clueJa": "last August",
+  "feedbackByOptionId": {
+   "b": "① climbbed という形はありません。過去形は climbed。 ② last Augustを見ましょう。③ 正しくは climbed。They climbed the mountain last August.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last Augustを見ましょう。③ 正しくは climbed。They climbed the mountain last August.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② last Augustを見ましょう。③ 正しくは climbed。They climbed the mountain last August."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-059",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) to me in English yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "spoke"
+   },
+   {
+    "id": "b",
+    "text": "speaked"
+   },
+   {
+    "id": "c",
+    "text": "speaks"
+   },
+   {
+    "id": "d",
+    "text": "speak"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She spoke to me in English yesterday.",
+  "explanationJa": "speak の過去形は spoke。",
+  "translationJa": "彼女は昨日英語で私に話しかけました。",
+  "clueJa": "yesterday と speak",
+  "feedbackByOptionId": {
+   "b": "① speaked という形はありません。過去形は spoke。 ② yesterday と speakを見ましょう。③ 正しくは spoke。She spoke to me in English yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と speakを見ましょう。③ 正しくは spoke。She spoke to me in English yesterday.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と speakを見ましょう。③ 正しくは spoke。She spoke to me in English yesterday."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-060",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の否定文・疑問文 did",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) my wallet somewhere yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "lost"
+   },
+   {
+    "id": "b",
+    "text": "losed"
+   },
+   {
+    "id": "c",
+    "text": "lose"
+   },
+   {
+    "id": "d",
+    "text": "loses"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I lost my wallet somewhere yesterday.",
+  "explanationJa": "lose の過去形は lost。",
+  "translationJa": "昨日どこかで財布をなくしました。",
+  "clueJa": "yesterday と lose",
+  "feedbackByOptionId": {
+   "b": "① losed という形はありません。過去形は lost。 ② yesterday と loseを見ましょう。③ 正しくは lost。I lost my wallet somewhere yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と loseを見ましょう。③ 正しくは lost。I lost my wallet somewhere yesterday.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と loseを見ましょう。③ 正しくは lost。I lost my wallet somewhere yesterday."
+  },
+  "retryHintJa": "didn't＋原形、Did＋主語＋原形 ～?。be動詞は wasn't／weren't、Was／Were ～?。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-061",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What did you do yesterday?\nB: I (　) to the library.",
+  "options": [
+   {
+    "id": "a",
+    "text": "went"
+   },
+   {
+    "id": "b",
+    "text": "go"
+   },
+   {
+    "id": "c",
+    "text": "goed"
+   },
+   {
+    "id": "d",
+    "text": "goes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I went to the library.",
+  "explanationJa": "過去なので went。",
+  "translationJa": "A：昨日何をした？ B：図書館に行ったよ。",
+  "clueJa": "質問の did と yesterday",
+  "feedbackByOptionId": {
+   "b": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と yesterdayを見ましょう。③ 正しくは went。I went to the library.",
+   "c": "① goed という形はありません。過去形は went。 ② 質問の did と yesterdayを見ましょう。③ 正しくは went。I went to the library.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と yesterdayを見ましょう。③ 正しくは went。I went to the library."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-062",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you finish your homework?\nB: Yes, I (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "did"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "was"
+   },
+   {
+    "id": "d",
+    "text": "finished"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, I did.",
+  "explanationJa": "Did ～? には did で答える。",
+  "translationJa": "A：宿題終わった？ B：うん、終わったよ。",
+  "clueJa": "質問の Did",
+  "feedbackByOptionId": {
+   "b": "① do は Do ～? への答え方です。 ② 質問の Didを見ましょう。③ 正しくは did。Yes, I did.",
+   "c": "① was は Was ～? への答え方です。 ② 質問の Didを見ましょう。③ 正しくは did。Yes, I did.",
+   "d": "① Yes, I finished. とはふつう答えません。did を使います。 ② 質問の Didを見ましょう。③ 正しくは did。Yes, I did."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-063",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Were you at home last night?\nB: No, I (　). I was at my aunt's house.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wasn't"
+   },
+   {
+    "id": "b",
+    "text": "didn't"
+   },
+   {
+    "id": "c",
+    "text": "weren't"
+   },
+   {
+    "id": "d",
+    "text": "not"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, I wasn't. I was at my aunt's house.",
+  "explanationJa": "Were you ～? への No の答えは I wasn't。",
+  "translationJa": "A：昨夜は家にいた？ B：いいえ。おばの家にいたよ。",
+  "clueJa": "質問の Were と答えの主語 I",
+  "feedbackByOptionId": {
+   "b": "① didn't は Did ～? への答え方です。 ② 質問の Were と答えの主語 Iを見ましょう。③ 正しくは wasn't。No, I wasn't. I was at my aunt's house.",
+   "c": "① weren't は you や複数のときです。答えの主語は I です。 ② 質問の Were と答えの主語 Iを見ましょう。③ 正しくは wasn't。No, I wasn't. I was at my aunt's house.",
+   "d": "① not だけでは答えになりません。 ② 質問の Were と答えの主語 Iを見ましょう。③ 正しくは wasn't。No, I wasn't. I was at my aunt's house."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-064",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How was the movie?\nB: It (　) great!",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "is being"
+   },
+   {
+    "id": "d",
+    "text": "did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was great!",
+  "explanationJa": "過去の感想なので was。",
+  "translationJa": "A：映画どうだった？ B：最高だったよ！",
+  "clueJa": "質問の How（過去の感想）",
+  "feedbackByOptionId": {
+   "b": "① were は複数のときです。 ② 質問の How（過去の感想）を見ましょう。③ 正しくは was。It was great!",
+   "c": "① is being はここでは使いません。 ② 質問の How（過去の感想）を見ましょう。③ 正しくは was。It was great!",
+   "d": "① did のあとには一般動詞が必要です。 ② 質問の How（過去の感想）を見ましょう。③ 正しくは was。It was great!"
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-065",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: When did you come to Japan?\nB: I (　) here two years ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "came"
+   },
+   {
+    "id": "b",
+    "text": "come"
+   },
+   {
+    "id": "c",
+    "text": "comed"
+   },
+   {
+    "id": "d",
+    "text": "comes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I came here two years ago.",
+  "explanationJa": "come の過去形は came。",
+  "translationJa": "A：いつ日本に来ましたか。B：2年前に来ました。",
+  "clueJa": "two years ago と come",
+  "feedbackByOptionId": {
+   "b": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② two years ago と comeを見ましょう。③ 正しくは came。I came here two years ago.",
+   "c": "① comed という形はありません。過去形は came。 ② two years ago と comeを見ましょう。③ 正しくは came。I came here two years ago.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② two years ago と comeを見ましょう。③ 正しくは came。I came here two years ago."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-066",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you see Ken today?\nB: No, I (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "didn't"
+   },
+   {
+    "id": "b",
+    "text": "don't"
+   },
+   {
+    "id": "c",
+    "text": "wasn't"
+   },
+   {
+    "id": "d",
+    "text": "haven't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, I didn't.",
+  "explanationJa": "Did ～? への No の答えは didn't。",
+  "translationJa": "A：今日ケンを見た？ B：いいえ、見てない。",
+  "clueJa": "質問の Did",
+  "feedbackByOptionId": {
+   "b": "① don't は Do ～? への答え方です。 ② 質問の Didを見ましょう。③ 正しくは didn't。No, I didn't.",
+   "c": "① wasn't は Was ～? への答え方です。 ② 質問の Didを見ましょう。③ 正しくは didn't。No, I didn't.",
+   "d": "① haven't は Have you ～? への答え方です。 ② 質問の Didを見ましょう。③ 正しくは didn't。No, I didn't."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-067",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Where did you buy that hat?\nB: I (　) it at the mall.",
+  "options": [
+   {
+    "id": "a",
+    "text": "bought"
+   },
+   {
+    "id": "b",
+    "text": "buyed"
+   },
+   {
+    "id": "c",
+    "text": "buy"
+   },
+   {
+    "id": "d",
+    "text": "buys"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I bought it at the mall.",
+  "explanationJa": "buy の過去形は bought。",
+  "translationJa": "A：その帽子どこで買ったの？ B：ショッピングモールで買ったよ。",
+  "clueJa": "質問の did と buy",
+  "feedbackByOptionId": {
+   "b": "① buyed という形はありません。過去形は bought。 ② 質問の did と buyを見ましょう。③ 正しくは bought。I bought it at the mall.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と buyを見ましょう。③ 正しくは bought。I bought it at the mall.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と buyを見ましょう。③ 正しくは bought。I bought it at the mall."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-068",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What did you eat for lunch?\nB: I (　) a sandwich.",
+  "options": [
+   {
+    "id": "a",
+    "text": "ate"
+   },
+   {
+    "id": "b",
+    "text": "eated"
+   },
+   {
+    "id": "c",
+    "text": "eat"
+   },
+   {
+    "id": "d",
+    "text": "eats"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I ate a sandwich.",
+  "explanationJa": "eat の過去形は ate。",
+  "translationJa": "A：お昼に何を食べた？ B：サンドイッチを食べたよ。",
+  "clueJa": "質問の did と eat",
+  "feedbackByOptionId": {
+   "b": "① eated という形はありません。過去形は ate。 ② 質問の did と eatを見ましょう。③ 正しくは ate。I ate a sandwich.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と eatを見ましょう。③ 正しくは ate。I ate a sandwich.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と eatを見ましょう。③ 正しくは ate。I ate a sandwich."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-069",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you have a good time at the party?\nB: Yes. Everyone (　) very friendly.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "did"
+   },
+   {
+    "id": "d",
+    "text": "is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. Everyone was very friendly.",
+  "explanationJa": "everyone は単数あつかい。過去なので was。",
+  "translationJa": "A：パーティーは楽しかった？ B：うん。みんなとても親切だったよ。",
+  "clueJa": "Everyone（単数あつかい）と過去",
+  "feedbackByOptionId": {
+   "b": "① were は複数のときです。everyone は単数あつかいです。 ② Everyone（単数あつかい）と過去を見ましょう。③ 正しくは was。Yes. Everyone was very friendly.",
+   "c": "① did のあとには一般動詞が必要です。 ② Everyone（単数あつかい）と過去を見ましょう。③ 正しくは was。Yes. Everyone was very friendly.",
+   "d": "① is は現在形です。パーティーは終わっています。 ② Everyone（単数あつかい）と過去を見ましょう。③ 正しくは was。Yes. Everyone was very friendly."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-070",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Why were you late?\nB: I (　) the bus.",
+  "options": [
+   {
+    "id": "a",
+    "text": "missed"
+   },
+   {
+    "id": "b",
+    "text": "misseded"
+   },
+   {
+    "id": "c",
+    "text": "miss"
+   },
+   {
+    "id": "d",
+    "text": "misses"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I missed the bus.",
+  "explanationJa": "過去なので missed。",
+  "translationJa": "A：なぜ遅れたの？ B：バスに乗り遅れたんだ。",
+  "clueJa": "質問の were（過去）",
+  "feedbackByOptionId": {
+   "b": "① misseded という形はありません。過去形は missed。 ② 質問の were（過去）を見ましょう。③ 正しくは missed。I missed the bus.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の were（過去）を見ましょう。③ 正しくは missed。I missed the bus.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の were（過去）を見ましょう。③ 正しくは missed。I missed the bus."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-071",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did your sister enjoy the trip?\nB: Yes, she (　). She took many pictures.",
+  "options": [
+   {
+    "id": "a",
+    "text": "did"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "enjoyed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, she did. She took many pictures.",
+  "explanationJa": "Did ～? には did で答える。",
+  "translationJa": "A：お姉さんは旅行を楽しんだ？ B：うん。たくさん写真をとっていたよ。",
+  "clueJa": "質問の Did",
+  "feedbackByOptionId": {
+   "b": "① was は Was ～? への答え方です。 ② 質問の Didを見ましょう。③ 正しくは did。Yes, she did. She took many pictures.",
+   "c": "① does は Does ～? への答え方です。 ② 質問の Didを見ましょう。③ 正しくは did。Yes, she did. She took many pictures.",
+   "d": "① Yes, she enjoyed. とは答えません（enjoy のあとには目的語が必要）。 ② 質問の Didを見ましょう。③ 正しくは did。Yes, she did. She took many pictures."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-072",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Was the test easy?\nB: No, it (　). It was very hard.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wasn't"
+   },
+   {
+    "id": "b",
+    "text": "didn't"
+   },
+   {
+    "id": "c",
+    "text": "weren't"
+   },
+   {
+    "id": "d",
+    "text": "isn't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, it wasn't. It was very hard.",
+  "explanationJa": "Was ～? への No の答えは wasn't。",
+  "translationJa": "A：テストは簡単だった？ B：いいえ。とても難しかったよ。",
+  "clueJa": "質問の Was と答えの主語 it",
+  "feedbackByOptionId": {
+   "b": "① didn't は Did ～? への答え方です。 ② 質問の Was と答えの主語 itを見ましょう。③ 正しくは wasn't。No, it wasn't. It was very hard.",
+   "c": "① weren't は you や複数のときです。 ② 質問の Was と答えの主語 itを見ましょう。③ 正しくは wasn't。No, it wasn't. It was very hard.",
+   "d": "① isn't は現在形です。テストは終わっています。 ② 質問の Was と答えの主語 itを見ましょう。③ 正しくは wasn't。No, it wasn't. It was very hard."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-073",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What time did you get up this morning?\nB: I (　) up at 6:30.",
+  "options": [
+   {
+    "id": "a",
+    "text": "got"
+   },
+   {
+    "id": "b",
+    "text": "getted"
+   },
+   {
+    "id": "c",
+    "text": "get"
+   },
+   {
+    "id": "d",
+    "text": "gets"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I got up at 6:30.",
+  "explanationJa": "get の過去形は got。",
+  "translationJa": "A：今朝何時に起きた？ B：6時半に起きたよ。",
+  "clueJa": "this morning と get",
+  "feedbackByOptionId": {
+   "b": "① getted という形はありません。過去形は got。 ② this morning と getを見ましょう。③ 正しくは got。I got up at 6:30.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② this morning と getを見ましょう。③ 正しくは got。I got up at 6:30.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② this morning と getを見ましょう。③ 正しくは got。I got up at 6:30."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-074",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who did you go with?\nB: I (　) with my cousin.",
+  "options": [
+   {
+    "id": "a",
+    "text": "went"
+   },
+   {
+    "id": "b",
+    "text": "goed"
+   },
+   {
+    "id": "c",
+    "text": "go"
+   },
+   {
+    "id": "d",
+    "text": "goes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I went with my cousin.",
+  "explanationJa": "go の過去形は went。",
+  "translationJa": "A：だれと行ったの？ B：いとこと行ったよ。",
+  "clueJa": "質問の did と go",
+  "feedbackByOptionId": {
+   "b": "① goed という形はありません。過去形は went。 ② 質問の did と goを見ましょう。③ 正しくは went。I went with my cousin.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と goを見ましょう。③ 正しくは went。I went with my cousin.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と goを見ましょう。③ 正しくは went。I went with my cousin."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-075",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you call me last night?\nB: Yes. But you (　) answer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "didn't"
+   },
+   {
+    "id": "b",
+    "text": "don't"
+   },
+   {
+    "id": "c",
+    "text": "weren't"
+   },
+   {
+    "id": "d",
+    "text": "wasn't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. But you didn't answer.",
+  "explanationJa": "過去の一般動詞の否定は didn't。",
+  "translationJa": "A：昨夜電話した？ B：うん。でも出なかったね。",
+  "clueJa": "last night と一般動詞 answer",
+  "feedbackByOptionId": {
+   "b": "① don't は現在の否定です。 ② last night と一般動詞 answerを見ましょう。③ 正しくは didn't。Yes. But you didn't answer.",
+   "c": "① weren't のあとに一般動詞 answer は続けられません。 ② last night と一般動詞 answerを見ましょう。③ 正しくは didn't。Yes. But you didn't answer.",
+   "d": "① wasn't のあとに一般動詞 answer は続けられません。 ② last night と一般動詞 answerを見ましょう。③ 正しくは didn't。Yes. But you didn't answer."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-076",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I (　) you at the station yesterday.\nB: Really? I didn't see you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "saw"
+   },
+   {
+    "id": "b",
+    "text": "seed"
+   },
+   {
+    "id": "c",
+    "text": "see"
+   },
+   {
+    "id": "d",
+    "text": "sees"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I saw you at the station yesterday.",
+  "explanationJa": "see の過去形は saw。",
+  "translationJa": "A：昨日駅であなたを見かけたよ。B：本当？ 気づかなかった。",
+  "clueJa": "yesterday と see",
+  "feedbackByOptionId": {
+   "b": "① seed という形はありません。過去形は saw。 ② yesterday と seeを見ましょう。③ 正しくは saw。I saw you at the station yesterday.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と seeを見ましょう。③ 正しくは saw。I saw you at the station yesterday.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② yesterday と seeを見ましょう。③ 正しくは saw。I saw you at the station yesterday."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-077",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you two talk about the plan?\nB: Yes, we (　). We decided to go on Sunday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "did"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "do"
+   },
+   {
+    "id": "d",
+    "text": "talked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, we did. We decided to go on Sunday.",
+  "explanationJa": "Did ～? には did で答える。",
+  "translationJa": "A：2人で計画について話した？ B：うん。日曜日に行くことに決めたよ。",
+  "clueJa": "質問の Did",
+  "feedbackByOptionId": {
+   "b": "① were は Were ～? への答え方です。 ② 質問の Didを見ましょう。③ 正しくは did。Yes, we did. We decided to go on Sunday.",
+   "c": "① do は Do ～? への答え方です。 ② 質問の Didを見ましょう。③ 正しくは did。Yes, we did. We decided to go on Sunday.",
+   "d": "① Yes, we talked. とはふつう答えません。did を使います。 ② 質問の Didを見ましょう。③ 正しくは did。Yes, we did. We decided to go on Sunday."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-078",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Was your mother angry?\nB: Yes, she (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "did"
+   },
+   {
+    "id": "c",
+    "text": "were"
+   },
+   {
+    "id": "d",
+    "text": "is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, she was.",
+  "explanationJa": "Was ～? には was で答える。",
+  "translationJa": "A：お母さんは怒ってた？ B：うん、怒ってた。",
+  "clueJa": "質問の Was と答えの主語 she",
+  "feedbackByOptionId": {
+   "b": "① did は Did ～? への答え方です。 ② 質問の Was と答えの主語 sheを見ましょう。③ 正しくは was。Yes, she was.",
+   "c": "① were は you や複数のときです。 ② 質問の Was と答えの主語 sheを見ましょう。③ 正しくは was。Yes, she was.",
+   "d": "① is は現在形です。 ② 質問の Was と答えの主語 sheを見ましょう。③ 正しくは was。Yes, she was."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-079",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How did you know my birthday?\nB: Your sister (　) me.",
+  "options": [
+   {
+    "id": "a",
+    "text": "told"
+   },
+   {
+    "id": "b",
+    "text": "telled"
+   },
+   {
+    "id": "c",
+    "text": "tells"
+   },
+   {
+    "id": "d",
+    "text": "tell"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Your sister told me.",
+  "explanationJa": "tell の過去形は told。",
+  "translationJa": "A：どうして私の誕生日を知っていたの？ B：お姉さんが教えてくれたんだ。",
+  "clueJa": "質問の did と tell",
+  "feedbackByOptionId": {
+   "b": "① telled という形はありません。過去形は told。 ② 質問の did と tellを見ましょう。③ 正しくは told。Your sister told me.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と tellを見ましょう。③ 正しくは told。Your sister told me.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 質問の did と tellを見ましょう。③ 正しくは told。Your sister told me."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-080",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "会話の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did it rain in Kyoto?\nB: No, it (　). It was sunny.",
+  "options": [
+   {
+    "id": "a",
+    "text": "didn't"
+   },
+   {
+    "id": "b",
+    "text": "wasn't"
+   },
+   {
+    "id": "c",
+    "text": "doesn't"
+   },
+   {
+    "id": "d",
+    "text": "weren't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, it didn't. It was sunny.",
+  "explanationJa": "Did ～? への No の答えは didn't。",
+  "translationJa": "A：京都では雨が降った？ B：いいえ。晴れだったよ。",
+  "clueJa": "質問の Did と一般動詞 rain",
+  "feedbackByOptionId": {
+   "b": "① wasn't は Was ～? への答え方です。 ② 質問の Did と一般動詞 rainを見ましょう。③ 正しくは didn't。No, it didn't. It was sunny.",
+   "c": "① doesn't は現在の否定です。 ② 質問の Did と一般動詞 rainを見ましょう。③ 正しくは didn't。No, it didn't. It was sunny.",
+   "d": "① weren't は you や複数のときです。 ② 質問の Did と一般動詞 rainを見ましょう。③ 正しくは didn't。No, it didn't. It was sunny."
+  },
+  "retryHintJa": "過去のことを聞かれたら過去形で答える。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-081",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) to the beach.",
+  "context": "Last Sunday was sunny. We (　) to the beach. We swam and had fun.",
+  "options": [
+   {
+    "id": "a",
+    "text": "went"
+   },
+   {
+    "id": "b",
+    "text": "go"
+   },
+   {
+    "id": "c",
+    "text": "goed"
+   },
+   {
+    "id": "d",
+    "text": "goes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We went to the beach.",
+  "explanationJa": "過去の日記なので went。",
+  "translationJa": "先週の日曜日は晴れでした。家族と海に行きました。泳いで楽しみました。",
+  "clueJa": "Last Sunday と前後の過去形",
+  "feedbackByOptionId": {
+   "b": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② Last Sunday と前後の過去形を見ましょう。③ 正しくは went。We went to the beach.",
+   "c": "① goed という形はありません。過去形は went。 ② Last Sunday と前後の過去形を見ましょう。③ 正しくは went。We went to the beach.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② Last Sunday と前後の過去形を見ましょう。③ 正しくは went。We went to the beach."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-082",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) a lot of cookies.",
+  "context": "Yesterday was my mother's birthday. I (　) a lot of cookies. She was very happy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "maked"
+   },
+   {
+    "id": "c",
+    "text": "make"
+   },
+   {
+    "id": "d",
+    "text": "makes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I made a lot of cookies.",
+  "explanationJa": "make の過去形は made。",
+  "translationJa": "昨日は母の誕生日でした。私はクッキーをたくさん作りました。母は喜びました。",
+  "clueJa": "Yesterday と前後の過去形",
+  "feedbackByOptionId": {
+   "b": "① maked という形はありません。過去形は made。 ② Yesterday と前後の過去形を見ましょう。③ 正しくは made。I made a lot of cookies.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② Yesterday と前後の過去形を見ましょう。③ 正しくは made。I made a lot of cookies.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② Yesterday と前後の過去形を見ましょう。③ 正しくは made。I made a lot of cookies."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-083",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "It (　) very crowded, but we enjoyed the rides.",
+  "context": "During summer vacation, we went to an amusement park. It (　) very crowded, but we enjoyed the rides.",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "were"
+   },
+   {
+    "id": "c",
+    "text": "is"
+   },
+   {
+    "id": "d",
+    "text": "did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was very crowded, but we enjoyed the rides.",
+  "explanationJa": "過去なので was。",
+  "translationJa": "夏休みに遊園地へ行きました。とても混んでいましたが、乗り物を楽しみました。",
+  "clueJa": "enjoyed（過去）と It",
+  "feedbackByOptionId": {
+   "b": "① were は複数のときです。 ② enjoyed（過去）と Itを見ましょう。③ 正しくは was。It was very crowded, but we enjoyed the rides.",
+   "c": "① is は現在形で、enjoyed（過去）と合いません。 ② enjoyed（過去）と Itを見ましょう。③ 正しくは was。It was very crowded, but we enjoyed the rides.",
+   "d": "① did のあとには一般動詞が必要です。 ② enjoyed（過去）と Itを見ましょう。③ 正しくは was。It was very crowded, but we enjoyed the rides."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-084",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "But I (　) give up.",
+  "context": "In the marathon, I was very tired. But I (　) give up. I ran to the end.",
+  "options": [
+   {
+    "id": "a",
+    "text": "didn't"
+   },
+   {
+    "id": "b",
+    "text": "don't"
+   },
+   {
+    "id": "c",
+    "text": "wasn't"
+   },
+   {
+    "id": "d",
+    "text": "not"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "But I didn't give up.",
+  "explanationJa": "過去の一般動詞の否定は didn't。",
+  "translationJa": "マラソン大会で、とても疲れました。でもあきらめませんでした。最後まで走りました。",
+  "clueJa": "前後の過去形と一般動詞 give up",
+  "feedbackByOptionId": {
+   "b": "① don't は現在の否定です。 ② 前後の過去形と一般動詞 give upを見ましょう。③ 正しくは didn't。But I didn't give up.",
+   "c": "① wasn't のあとに一般動詞 give up は続けられません。 ② 前後の過去形と一般動詞 give upを見ましょう。③ 正しくは didn't。But I didn't give up.",
+   "d": "① not だけでは否定文になりません。 ② 前後の過去形と一般動詞 give upを見ましょう。③ 正しくは didn't。But I didn't give up."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-085",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "But he (　) me how to fold a paper crane.",
+  "context": "Last year, a friend came from Australia. I wanted to teach him origami. But he (　) me how to fold a paper crane.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taught"
+   },
+   {
+    "id": "b",
+    "text": "teached"
+   },
+   {
+    "id": "c",
+    "text": "teaches"
+   },
+   {
+    "id": "d",
+    "text": "teach"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "But he taught me how to fold a paper crane.",
+  "explanationJa": "teach の過去形は taught。",
+  "translationJa": "去年、オーストラリアから友だちが来ました。私は折り紙を教えたかったのですが、反対に彼がつるの折り方を教えてくれました。",
+  "clueJa": "前後の過去形と teach",
+  "feedbackByOptionId": {
+   "b": "① teached という形はありません。過去形は taught。 ② 前後の過去形と teachを見ましょう。③ 正しくは taught。But he taught me how to fold a paper crane.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 前後の過去形と teachを見ましょう。③ 正しくは taught。But he taught me how to fold a paper crane.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 前後の過去形と teachを見ましょう。③ 正しくは taught。But he taught me how to fold a paper crane."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-086",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) a big rainbow over the river.",
+  "context": "Yesterday evening, the rain stopped. We (　) a big rainbow over the river.",
+  "options": [
+   {
+    "id": "a",
+    "text": "saw"
+   },
+   {
+    "id": "b",
+    "text": "seed"
+   },
+   {
+    "id": "c",
+    "text": "see"
+   },
+   {
+    "id": "d",
+    "text": "sees"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We saw a big rainbow over the river.",
+  "explanationJa": "see の過去形は saw。",
+  "translationJa": "昨日の夕方、雨がやみました。川の上に大きなにじが見えました。",
+  "clueJa": "Yesterday evening と前後の過去形",
+  "feedbackByOptionId": {
+   "b": "① seed という形はありません。過去形は saw。 ② Yesterday evening と前後の過去形を見ましょう。③ 正しくは saw。We saw a big rainbow over the river.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② Yesterday evening と前後の過去形を見ましょう。③ 正しくは saw。We saw a big rainbow over the river.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② Yesterday evening と前後の過去形を見ましょう。③ 正しくは saw。We saw a big rainbow over the river."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-087",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Many people (　) to help after the earthquake.",
+  "context": "In 1995, a big earthquake hit Kobe. Many people (　) to help after the earthquake.",
+  "options": [
+   {
+    "id": "a",
+    "text": "came"
+   },
+   {
+    "id": "b",
+    "text": "comed"
+   },
+   {
+    "id": "c",
+    "text": "come"
+   },
+   {
+    "id": "d",
+    "text": "comes"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many people came to help after the earthquake.",
+  "explanationJa": "come の過去形は came。",
+  "translationJa": "1995年、大きな地震が神戸をおそいました。地震のあと、多くの人が手伝いに来ました。",
+  "clueJa": "1995 と前後の過去形",
+  "feedbackByOptionId": {
+   "b": "① comed という形はありません。過去形は came。 ② 1995 と前後の過去形を見ましょう。③ 正しくは came。Many people came to help after the earthquake.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 1995 と前後の過去形を見ましょう。③ 正しくは came。Many people came to help after the earthquake.",
+   "d": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② 1995 と前後の過去形を見ましょう。③ 正しくは came。Many people came to help after the earthquake."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-088",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "At first, I (　) understand anything.",
+  "context": "I came to Japan when I was five. At first, I (　) understand anything. But now I speak Japanese well.",
+  "options": [
+   {
+    "id": "a",
+    "text": "couldn't"
+   },
+   {
+    "id": "b",
+    "text": "can't"
+   },
+   {
+    "id": "c",
+    "text": "didn't could"
+   },
+   {
+    "id": "d",
+    "text": "wasn't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "At first, I couldn't understand anything.",
+  "explanationJa": "can の過去の否定は couldn't。",
+  "translationJa": "私は5歳のときに日本に来ました。最初は何も分かりませんでした。でも今は日本語を上手に話します。",
+  "clueJa": "At first（最初は＝過去）",
+  "feedbackByOptionId": {
+   "b": "① can't は現在の否定です。At first は過去です。 ② At first（最初は＝過去）を見ましょう。③ 正しくは couldn't。At first, I couldn't understand anything.",
+   "c": "① didn't could という形はありません。 ② At first（最初は＝過去）を見ましょう。③ 正しくは couldn't。At first, I couldn't understand anything.",
+   "d": "① wasn't のあとに一般動詞 understand は続けられません。 ② At first（最初は＝過去）を見ましょう。③ 正しくは couldn't。At first, I couldn't understand anything."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-089",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) my homework after dinner.",
+  "context": "Yesterday was a busy day. I (　) my homework after dinner. I went to bed at eleven.",
+  "options": [
+   {
+    "id": "a",
+    "text": "did"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "doed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I did my homework after dinner.",
+  "explanationJa": "do の過去形は did。",
+  "translationJa": "昨日はとても忙しかったです。夕食のあとに宿題をしました。11時に寝ました。",
+  "clueJa": "Yesterday と前後の過去形",
+  "feedbackByOptionId": {
+   "b": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② Yesterday と前後の過去形を見ましょう。③ 正しくは did。I did my homework after dinner.",
+   "c": "① 現在形です。文の中の過去を表す語（yesterday・last ～・ago など）と合いません。 ② Yesterday と前後の過去形を見ましょう。③ 正しくは did。I did my homework after dinner.",
+   "d": "① doed という形はありません。過去形は did。 ② Yesterday と前後の過去形を見ましょう。③ 正しくは did。I did my homework after dinner."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-090",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "文脈の中の過去形",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The people there (　) very kind to us.",
+  "context": "Last winter, my family traveled to Taiwan. The people there (　) very kind to us.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The people there were very kind to us.",
+  "explanationJa": "複数の過去は were。",
+  "translationJa": "去年の冬、家族で台湾を旅行しました。そこの人々はとても親切でした。",
+  "clueJa": "The people（複数）と過去の旅行",
+  "feedbackByOptionId": {
+   "b": "① was は単数のときです。people は複数です。 ② The people（複数）と過去の旅行を見ましょう。③ 正しくは were。The people there were very kind to us.",
+   "c": "① are は現在形です。旅行は去年です。 ② The people（複数）と過去の旅行を見ましょう。③ 正しくは were。The people there were very kind to us.",
+   "d": "① did のあとには一般動詞が必要です。 ② The people（複数）と過去の旅行を見ましょう。③ 正しくは were。The people there were very kind to us."
+  },
+  "retryHintJa": "日記・体験談では過去形で書く。前後の動詞の時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-091",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は昨日公園へ行きました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "went"
+   },
+   {
+    "id": "t3",
+    "text": "to the park"
+   },
+   {
+    "id": "t4",
+    "text": "yesterday."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I went to the park yesterday.",
+  "explanationJa": "I → went → to the park → yesterday。",
+  "translationJa": "私は昨日公園へ行きました。",
+  "clueJa": "went と yesterday",
+  "orderFeedbackJa": "時は最後。まちがえやすい例：I yesterday went to the park.（×）",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-092",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼女は昨夜テレビを見ませんでした。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "She"
+   },
+   {
+    "id": "t2",
+    "text": "didn't"
+   },
+   {
+    "id": "t3",
+    "text": "watch"
+   },
+   {
+    "id": "t4",
+    "text": "TV"
+   },
+   {
+    "id": "t5",
+    "text": "last night."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "She didn't watch TV last night.",
+  "explanationJa": "didn't → watch（原形）。",
+  "translationJa": "彼女は昨夜テレビを見ませんでした。",
+  "clueJa": "didn't と原形",
+  "orderFeedbackJa": "まちがえやすい例：She didn't watched TV ～（×）→ 原形 watch。",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-093",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "あなたは昨日忙しかったですか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Were"
+   },
+   {
+    "id": "t2",
+    "text": "you"
+   },
+   {
+    "id": "t3",
+    "text": "busy"
+   },
+   {
+    "id": "t4",
+    "text": "yesterday?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Were you busy yesterday?",
+  "explanationJa": "Were → you → busy → yesterday。",
+  "translationJa": "あなたは昨日忙しかったですか。",
+  "clueJa": "Were で始まる疑問文",
+  "orderFeedbackJa": "busy は形容詞なので be動詞の Were。まちがえやすい例：Did you busy yesterday?（×）",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-094",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "あなたはどこでその本を買いましたか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Where"
+   },
+   {
+    "id": "t2",
+    "text": "did"
+   },
+   {
+    "id": "t3",
+    "text": "you"
+   },
+   {
+    "id": "t4",
+    "text": "buy"
+   },
+   {
+    "id": "t5",
+    "text": "the book?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "Where did you buy the book?",
+  "explanationJa": "Where → did → you → buy（原形）。",
+  "translationJa": "あなたはどこでその本を買いましたか。",
+  "clueJa": "Where did ～",
+  "orderFeedbackJa": "まちがえやすい例：Where did you bought ～（×）→ 原形 buy。",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-095",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私たちは去年の夏、沖縄にいました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "We"
+   },
+   {
+    "id": "t2",
+    "text": "were"
+   },
+   {
+    "id": "t3",
+    "text": "in Okinawa"
+   },
+   {
+    "id": "t4",
+    "text": "last summer."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "We were in Okinawa last summer.",
+  "explanationJa": "were → in Okinawa → last summer。",
+  "translationJa": "私たちは去年の夏、沖縄にいました。",
+  "clueJa": "were と last summer",
+  "orderFeedbackJa": "「いた」は be動詞 were。まちがえやすい例：We did in Okinawa ～（×）",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-096",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "兄は今朝早く起きました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "My brother"
+   },
+   {
+    "id": "t2",
+    "text": "got up"
+   },
+   {
+    "id": "t3",
+    "text": "early"
+   },
+   {
+    "id": "t4",
+    "text": "this morning."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "My brother got up early this morning.",
+  "explanationJa": "got up → early → this morning。",
+  "translationJa": "兄は今朝早く起きました。",
+  "clueJa": "got up（過去）",
+  "orderFeedbackJa": "まちがえやすい例：My brother early got up ～（×）",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-097",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "その映画はおもしろくありませんでした。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The movie"
+   },
+   {
+    "id": "t2",
+    "text": "wasn't"
+   },
+   {
+    "id": "t3",
+    "text": "interesting."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3"
+  ],
+  "completedSentence": "The movie wasn't interesting.",
+  "explanationJa": "wasn't → interesting。",
+  "translationJa": "その映画はおもしろくありませんでした。",
+  "clueJa": "wasn't と形容詞",
+  "orderFeedbackJa": "interesting は形容詞なので wasn't。まちがえやすい例：The movie didn't interesting.（×）",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-098",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "あなたは昨夜何時に寝ましたか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "What time"
+   },
+   {
+    "id": "t2",
+    "text": "did"
+   },
+   {
+    "id": "t3",
+    "text": "you"
+   },
+   {
+    "id": "t4",
+    "text": "go to bed"
+   },
+   {
+    "id": "t5",
+    "text": "last night?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "What time did you go to bed last night?",
+  "explanationJa": "What time → did → you → go to bed → last night。",
+  "translationJa": "あなたは昨夜何時に寝ましたか。",
+  "clueJa": "What time did ～",
+  "orderFeedbackJa": "まちがえやすい例：What time you went to bed ～（×）",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-099",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "だれがこの手紙を書いたのですか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Who"
+   },
+   {
+    "id": "t2",
+    "text": "wrote"
+   },
+   {
+    "id": "t3",
+    "text": "this letter?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3"
+  ],
+  "completedSentence": "Who wrote this letter?",
+  "explanationJa": "Who（主語）→ wrote。",
+  "translationJa": "だれがこの手紙を書いたのですか。",
+  "clueJa": "Who が主語",
+  "orderFeedbackJa": "Who が主語のときは did を使わない。まちがえやすい例：Who did write ～（×）",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M09-100",
+  "level": "junior",
+  "unitId": "M09",
+  "subtopic": "過去の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私たちは昨日サッカーをしました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "We"
+   },
+   {
+    "id": "t2",
+    "text": "played"
+   },
+   {
+    "id": "t3",
+    "text": "soccer"
+   },
+   {
+    "id": "t4",
+    "text": "yesterday."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "We played soccer yesterday.",
+  "explanationJa": "We → played → soccer → yesterday。",
+  "translationJa": "私たちは昨日サッカーをしました。",
+  "clueJa": "played（過去）",
+  "orderFeedbackJa": "まちがえやすい例：We soccer played yesterday.（×）",
+  "retryHintJa": "主語 → 過去形 → 目的語 → 場所 → 時。否定は didn't＋原形、疑問は Did＋主語＋原形。"
+ }
+]

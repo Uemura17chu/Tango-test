@@ -1,0 +1,4045 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-001",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know where (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ken is"
+   },
+   {
+    "id": "b",
+    "text": "is Ken"
+   },
+   {
+    "id": "c",
+    "text": "does Ken"
+   },
+   {
+    "id": "d",
+    "text": "Ken does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know where Ken is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "ケンがどこにいるか知っていますか。",
+  "clueJa": "Do you know where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② Do you know where のあとを見ましょう。③ 正しくは Ken is。Do you know where Ken is?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② Do you know where のあとを見ましょう。③ 正しくは Ken is。Do you know where Ken is?",
+   "d": "① Ken does では「いる」の意味の動詞がありません。is が必要です。 ② Do you know where のあとを見ましょう。③ 正しくは Ken is。Do you know where Ken is?"
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-002",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know who (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "she is"
+   },
+   {
+    "id": "b",
+    "text": "is she"
+   },
+   {
+    "id": "c",
+    "text": "does she"
+   },
+   {
+    "id": "d",
+    "text": "she does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know who she is.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼女がだれなのか知りません。",
+  "clueJa": "I don't know who のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② I don't know who のあとを見ましょう。③ 正しくは she is。I don't know who she is.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② I don't know who のあとを見ましょう。③ 正しくは she is。I don't know who she is.",
+   "d": "① she does では be動詞がなく、「だれである」の意味になりません。 ② I don't know who のあとを見ましょう。③ 正しくは she is。I don't know who she is."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-003",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Tell me what (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "this is"
+   },
+   {
+    "id": "b",
+    "text": "is this"
+   },
+   {
+    "id": "c",
+    "text": "does this"
+   },
+   {
+    "id": "d",
+    "text": "this are"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Tell me what this is.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "これが何か教えてください。",
+  "clueJa": "Tell me what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② Tell me what のあとを見ましょう。③ 正しくは this is。Tell me what this is.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② Tell me what のあとを見ましょう。③ 正しくは this is。Tell me what this is.",
+   "d": "① this は単数なので are ではなく is です。 ② Tell me what のあとを見ましょう。③ 正しくは this is。Tell me what this is."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-004",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know what time (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "it is"
+   },
+   {
+    "id": "b",
+    "text": "is it"
+   },
+   {
+    "id": "c",
+    "text": "does it"
+   },
+   {
+    "id": "d",
+    "text": "it does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know what time it is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "今何時か知っていますか。",
+  "clueJa": "what time のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what time のあとを見ましょう。③ 正しくは it is。Do you know what time it is?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② what time のあとを見ましょう。③ 正しくは it is。Do you know what time it is?",
+   "d": "① it does では be動詞がなく、時刻を表せません。 ② what time のあとを見ましょう。③ 正しくは it is。Do you know what time it is?"
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-005",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wonder how old (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "the tree is"
+   },
+   {
+    "id": "b",
+    "text": "is the tree"
+   },
+   {
+    "id": "c",
+    "text": "does the tree"
+   },
+   {
+    "id": "d",
+    "text": "the tree does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wonder how old the tree is.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "その木は樹齢何年なのだろう。",
+  "clueJa": "how old のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how old のあとを見ましょう。③ 正しくは the tree is。I wonder how old the tree is.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② how old のあとを見ましょう。③ 正しくは the tree is。I wonder how old the tree is.",
+   "d": "① the tree does では be動詞がなく、年れいを表せません。 ② how old のあとを見ましょう。③ 正しくは the tree is。I wonder how old the tree is."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-006",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know whose bag (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "this is"
+   },
+   {
+    "id": "b",
+    "text": "is this"
+   },
+   {
+    "id": "c",
+    "text": "does this"
+   },
+   {
+    "id": "d",
+    "text": "this does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know whose bag this is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "これがだれのかばんか知っていますか。",
+  "clueJa": "whose bag のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② whose bag のあとを見ましょう。③ 正しくは this is。Do you know whose bag this is?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② whose bag のあとを見ましょう。③ 正しくは this is。Do you know whose bag this is?",
+   "d": "① this does では be動詞がありません。 ② whose bag のあとを見ましょう。③ 正しくは this is。Do you know whose bag this is?"
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-007",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I want to know why (　) angry.",
+  "options": [
+   {
+    "id": "a",
+    "text": "he was"
+   },
+   {
+    "id": "b",
+    "text": "was he"
+   },
+   {
+    "id": "c",
+    "text": "did he"
+   },
+   {
+    "id": "d",
+    "text": "he did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I want to know why he was angry.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼がなぜ怒っていたのか知りたいです。",
+  "clueJa": "why のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② why のあとを見ましょう。③ 正しくは he was。I want to know why he was angry.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② why のあとを見ましょう。③ 正しくは he was。I want to know why he was angry.",
+   "d": "① he did では angry とつながりません。be動詞 was が必要です。 ② why のあとを見ましょう。③ 正しくは he was。I want to know why he was angry."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-008",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can you tell me where (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "the nearest station is"
+   },
+   {
+    "id": "b",
+    "text": "is the nearest station"
+   },
+   {
+    "id": "c",
+    "text": "does the nearest station"
+   },
+   {
+    "id": "d",
+    "text": "the nearest station does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you tell me where the nearest station is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "いちばん近い駅がどこか教えてくれますか。",
+  "clueJa": "Can you tell me where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② Can you tell me where のあとを見ましょう。③ 正しくは the nearest station is。Can you tell me where the nearest station is?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② Can you tell me where のあとを見ましょう。③ 正しくは the nearest station is。Can you tell me where the nearest station is?",
+   "d": "① the nearest station does では be動詞がありません。 ② Can you tell me where のあとを見ましょう。③ 正しくは the nearest station is。Can you tell me where the nearest station is?"
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-009",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Nobody knows how deep (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "the lake is"
+   },
+   {
+    "id": "b",
+    "text": "is the lake"
+   },
+   {
+    "id": "c",
+    "text": "does the lake"
+   },
+   {
+    "id": "d",
+    "text": "the lake does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Nobody knows how deep the lake is.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "その湖がどのくらい深いかだれも知りません。",
+  "clueJa": "how deep のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how deep のあとを見ましょう。③ 正しくは the lake is。Nobody knows how deep the lake is.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② how deep のあとを見ましょう。③ 正しくは the lake is。Nobody knows how deep the lake is.",
+   "d": "① the lake does では be動詞がありません。 ② how deep のあとを見ましょう。③ 正しくは the lake is。Nobody knows how deep the lake is."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-010",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I know where (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "he lives"
+   },
+   {
+    "id": "b",
+    "text": "does he live"
+   },
+   {
+    "id": "c",
+    "text": "he living"
+   },
+   {
+    "id": "d",
+    "text": "lives he"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I know where he lives.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼がどこに住んでいるか知っています。",
+  "clueJa": "I know where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② I know where のあとを見ましょう。③ 正しくは he lives。I know where he lives.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② I know where のあとを見ましょう。③ 正しくは he lives。I know where he lives.",
+   "d": "① lives he は語順が逆です。主語 he のあとに動詞。 ② I know where のあとを見ましょう。③ 正しくは he lives。I know where he lives."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞（三単現・過去形も主語の動詞で表す）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-011",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know what (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "she likes"
+   },
+   {
+    "id": "b",
+    "text": "does she like"
+   },
+   {
+    "id": "c",
+    "text": "she liking"
+   },
+   {
+    "id": "d",
+    "text": "likes she"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know what she likes?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼女が何を好きか知っていますか。",
+  "clueJa": "Do you know what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② Do you know what のあとを見ましょう。③ 正しくは she likes。Do you know what she likes?",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② Do you know what のあとを見ましょう。③ 正しくは she likes。Do you know what she likes?",
+   "d": "① likes she は語順が逆です。 ② Do you know what のあとを見ましょう。③ 正しくは she likes。Do you know what she likes?"
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞（三単現・過去形も主語の動詞で表す）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-012",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Tell me when (　) home.",
+  "options": [
+   {
+    "id": "a",
+    "text": "you came"
+   },
+   {
+    "id": "b",
+    "text": "did you come"
+   },
+   {
+    "id": "c",
+    "text": "you coming"
+   },
+   {
+    "id": "d",
+    "text": "came you"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Tell me when you came home.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "いつ家に帰ってきたのか教えて。",
+  "clueJa": "Tell me when のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② Tell me when のあとを見ましょう。③ 正しくは you came。Tell me when you came home.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② Tell me when のあとを見ましょう。③ 正しくは you came。Tell me when you came home.",
+   "d": "① came you は語順が逆です。 ② Tell me when のあとを見ましょう。③ 正しくは you came。Tell me when you came home."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞（三単現・過去形も主語の動詞で表す）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-013",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know what (　) for lunch.",
+  "options": [
+   {
+    "id": "a",
+    "text": "he ate"
+   },
+   {
+    "id": "b",
+    "text": "did he eat"
+   },
+   {
+    "id": "c",
+    "text": "he eating"
+   },
+   {
+    "id": "d",
+    "text": "ate he"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know what he ate for lunch.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼が昼食に何を食べたのか知りません。",
+  "clueJa": "I don't know what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② I don't know what のあとを見ましょう。③ 正しくは he ate。I don't know what he ate for lunch.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② I don't know what のあとを見ましょう。③ 正しくは he ate。I don't know what he ate for lunch.",
+   "d": "① ate he は語順が逆です。 ② I don't know what のあとを見ましょう。③ 正しくは he ate。I don't know what he ate for lunch."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞（三単現・過去形も主語の動詞で表す）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-014",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know how (　) to school?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Yumi goes"
+   },
+   {
+    "id": "b",
+    "text": "does Yumi go"
+   },
+   {
+    "id": "c",
+    "text": "Yumi going"
+   },
+   {
+    "id": "d",
+    "text": "goes Yumi"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know how Yumi goes to school?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "ユミがどうやって学校へ行くか知っていますか。",
+  "clueJa": "how のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how のあとを見ましょう。③ 正しくは Yumi goes。Do you know how Yumi goes to school?",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② how のあとを見ましょう。③ 正しくは Yumi goes。Do you know how Yumi goes to school?",
+   "d": "① goes Yumi は語順が逆です。 ② how のあとを見ましょう。③ 正しくは Yumi goes。Do you know how Yumi goes to school?"
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞（三単現・過去形も主語の動詞で表す）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-015",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Please tell me why (　) the club.",
+  "options": [
+   {
+    "id": "a",
+    "text": "she left"
+   },
+   {
+    "id": "b",
+    "text": "did she leave"
+   },
+   {
+    "id": "c",
+    "text": "she leaving"
+   },
+   {
+    "id": "d",
+    "text": "left she"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please tell me why she left the club.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼女がなぜ部をやめたのか教えてください。",
+  "clueJa": "why のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② why のあとを見ましょう。③ 正しくは she left。Please tell me why she left the club.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② why のあとを見ましょう。③ 正しくは she left。Please tell me why she left the club.",
+   "d": "① left she は語順が逆です。 ② why のあとを見ましょう。③ 正しくは she left。Please tell me why she left the club."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞（三単現・過去形も主語の動詞で表す）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-016",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wonder what time (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "the store opens"
+   },
+   {
+    "id": "b",
+    "text": "does the store open"
+   },
+   {
+    "id": "c",
+    "text": "the store opening"
+   },
+   {
+    "id": "d",
+    "text": "opens the store"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wonder what time the store opens.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "店は何時に開くのだろう。",
+  "clueJa": "what time のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what time のあとを見ましょう。③ 正しくは the store opens。I wonder what time the store opens.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② what time のあとを見ましょう。③ 正しくは the store opens。I wonder what time the store opens.",
+   "d": "① opens the store は語順が逆です。 ② what time のあとを見ましょう。③ 正しくは the store opens。I wonder what time the store opens."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞（三単現・過去形も主語の動詞で表す）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-017",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can you guess how many books (　) last year?",
+  "options": [
+   {
+    "id": "a",
+    "text": "I read"
+   },
+   {
+    "id": "b",
+    "text": "did I read"
+   },
+   {
+    "id": "c",
+    "text": "I reading"
+   },
+   {
+    "id": "d",
+    "text": "read I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you guess how many books I read last year?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "私が去年何冊本を読んだかわかりますか。",
+  "clueJa": "how many books のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how many books のあとを見ましょう。③ 正しくは I read。Can you guess how many books I read last year?",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② how many books のあとを見ましょう。③ 正しくは I read。Can you guess how many books I read last year?",
+   "d": "① read I は語順が逆です。 ② how many books のあとを見ましょう。③ 正しくは I read。Can you guess how many books I read last year?"
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞（三単現・過去形も主語の動詞で表す）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-018",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Scientists don't know exactly how (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "dinosaurs died out"
+   },
+   {
+    "id": "b",
+    "text": "did dinosaurs die out"
+   },
+   {
+    "id": "c",
+    "text": "dinosaurs dying out"
+   },
+   {
+    "id": "d",
+    "text": "died out dinosaurs"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Scientists don't know exactly how dinosaurs died out.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "科学者たちは恐竜がどのように絶滅したか正確にはわかっていません。",
+  "clueJa": "how のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how のあとを見ましょう。③ 正しくは dinosaurs died out。Scientists don't know exactly how dinosaurs died out.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② how のあとを見ましょう。③ 正しくは dinosaurs died out。Scientists don't know exactly how dinosaurs died out.",
+   "d": "① died out dinosaurs は語順が逆です。 ② how のあとを見ましょう。③ 正しくは dinosaurs died out。Scientists don't know exactly how dinosaurs died out."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞（三単現・過去形も主語の動詞で表す）。",
+  "glossary": {
+   "die out": "絶滅する"
+  }
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-019",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I know where she (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "lives"
+   },
+   {
+    "id": "b",
+    "text": "live"
+   },
+   {
+    "id": "c",
+    "text": "living"
+   },
+   {
+    "id": "d",
+    "text": "to live"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I know where she lives.",
+  "explanationJa": "主語 she なので lives。",
+  "translationJa": "彼女がどこに住んでいるか知っています。",
+  "clueJa": "she（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① live は I・you・複数のときの形です。she には lives。 ② she（三人称単数）を見ましょう。③ 正しくは lives。I know where she lives.",
+   "c": "① living だけでは文の動詞になりません。 ② she（三人称単数）を見ましょう。③ 正しくは lives。I know where she lives.",
+   "d": "① 間接疑問では does を使わず lives にします。 ② she（三人称単数）を見ましょう。③ 正しくは lives。I know where she lives."
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-020",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know what he (　) yesterday?",
+  "options": [
+   {
+    "id": "a",
+    "text": "bought"
+   },
+   {
+    "id": "b",
+    "text": "buys"
+   },
+   {
+    "id": "c",
+    "text": "buy"
+   },
+   {
+    "id": "d",
+    "text": "to buy"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know what he bought yesterday?",
+  "explanationJa": "過去のことなので bought。",
+  "translationJa": "彼が昨日何を買ったか知っていますか。",
+  "clueJa": "yesterday",
+  "feedbackByOptionId": {
+   "b": "① buys は現在形です。yesterday と合いません。 ② yesterdayを見ましょう。③ 正しくは bought。Do you know what he bought yesterday?",
+   "c": "① buy は原形です。 ② yesterdayを見ましょう。③ 正しくは bought。Do you know what he bought yesterday?",
+   "d": "① to＋原形では文の動詞になりません。bought にします。 ② yesterdayを見ましょう。③ 正しくは bought。Do you know what he bought yesterday?"
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-021",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I didn't know where my keys (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I didn't know where my keys were.",
+  "explanationJa": "複数の過去なので were。",
+  "translationJa": "かぎがどこにあるのかわかりませんでした。",
+  "clueJa": "my keys（複数）と didn't know（過去）",
+  "feedbackByOptionId": {
+   "b": "① was は単数の主語のときです。keys は複数。 ② my keys（複数）と didn't know（過去）を見ましょう。③ 正しくは were。I didn't know where my keys were.",
+   "c": "① are は現在です。didn't know に合わせて過去。 ② my keys（複数）と didn't know（過去）を見ましょう。③ 正しくは were。I didn't know where my keys were.",
+   "d": "① be は原形です。 ② my keys（複数）と didn't know（過去）を見ましょう。③ 正しくは were。I didn't know where my keys were."
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-022",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can you tell me what time the movie (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "starts"
+   },
+   {
+    "id": "b",
+    "text": "start"
+   },
+   {
+    "id": "c",
+    "text": "starting"
+   },
+   {
+    "id": "d",
+    "text": "to start"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you tell me what time the movie starts?",
+  "explanationJa": "主語 the movie なので starts。",
+  "translationJa": "映画が何時に始まるか教えてくれますか。",
+  "clueJa": "the movie（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① start は I・you・複数のときの形です。 ② the movie（三人称単数）を見ましょう。③ 正しくは starts。Can you tell me what time the movie starts?",
+   "c": "① starting だけでは文の動詞になりません。 ② the movie（三人称単数）を見ましょう。③ 正しくは starts。Can you tell me what time the movie starts?",
+   "d": "① 間接疑問では does を使わず starts にします。 ② the movie（三人称単数）を見ましょう。③ 正しくは starts。Can you tell me what time the movie starts?"
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-023",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I want to know how long you (　) in Japan.",
+  "options": [
+   {
+    "id": "a",
+    "text": "have lived"
+   },
+   {
+    "id": "b",
+    "text": "has lived"
+   },
+   {
+    "id": "c",
+    "text": "living"
+   },
+   {
+    "id": "d",
+    "text": "lived have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I want to know how long you have lived in Japan.",
+  "explanationJa": "you なので have lived。",
+  "translationJa": "あなたが日本にどのくらい住んでいるのか知りたいです。",
+  "clueJa": "how long と you",
+  "feedbackByOptionId": {
+   "b": "① has は he／she／it のときです。 ② how long と youを見ましょう。③ 正しくは have lived。I want to know how long you have lived in Japan.",
+   "c": "① living だけでは文の動詞になりません。 ② how long と youを見ましょう。③ 正しくは have lived。I want to know how long you have lived in Japan.",
+   "d": "① lived have は語順が逆です。 ② how long と youを見ましょう。③ 正しくは have lived。I want to know how long you have lived in Japan."
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-024",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know who (　) this picture last year?",
+  "options": [
+   {
+    "id": "a",
+    "text": "painted"
+   },
+   {
+    "id": "b",
+    "text": "did painted"
+   },
+   {
+    "id": "c",
+    "text": "paint"
+   },
+   {
+    "id": "d",
+    "text": "painting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know who painted this picture last year?",
+  "explanationJa": "who が主語のときは who＋動詞。過去なので painted。",
+  "translationJa": "だれがこの絵をかいたか知っていますか。",
+  "clueJa": "who が主語と last year",
+  "feedbackByOptionId": {
+   "b": "① who が主語の間接疑問では did を使わず painted。 ② who が主語と last yearを見ましょう。③ 正しくは painted。Do you know who painted this picture last year?",
+   "c": "① did のあとは原形です。did painted という形はありません。 ② who が主語と last yearを見ましょう。③ 正しくは painted。Do you know who painted this picture last year?",
+   "d": "① painting だけでは文の動詞になりません。 ② who が主語と last yearを見ましょう。③ 正しくは painted。Do you know who painted this picture last year?"
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-025",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "if（～かどうか）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know (　) he will come.",
+  "options": [
+   {
+    "id": "a",
+    "text": "if"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know if he will come.",
+  "explanationJa": "「～かどうか」は if。",
+  "translationJa": "彼が来るかどうかわかりません。",
+  "clueJa": "he will come（文が完成している）",
+  "feedbackByOptionId": {
+   "b": "① what を入れると、will come の目的語が足りない形になります。文がすでに完成しているので if。 ② he will come（文が完成している）を見ましょう。③ 正しくは if。I don't know if he will come.",
+   "c": "① which を入れても文がつながりません。 ② he will come（文が完成している）を見ましょう。③ 正しくは if。I don't know if he will come.",
+   "d": "① who を入れても文がつながりません。he がすでに主語です。 ② he will come（文が完成している）を見ましょう。③ 正しくは if。I don't know if he will come."
+  },
+  "retryHintJa": "「～かどうか」は if＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-026",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "if（～かどうか）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ask her (　) she can join us.",
+  "options": [
+   {
+    "id": "a",
+    "text": "if"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ask her if she can join us.",
+  "explanationJa": "「～かどうか」は if。",
+  "translationJa": "彼女にいっしょに来られるか聞いてみて。",
+  "clueJa": "she can join us（文が完成している）",
+  "feedbackByOptionId": {
+   "b": "① what を入れても文がつながりません。 ② she can join us（文が完成している）を見ましょう。③ 正しくは if。Ask her if she can join us.",
+   "c": "① which を入れても文がつながりません。 ② she can join us（文が完成している）を見ましょう。③ 正しくは if。Ask her if she can join us.",
+   "d": "① who を入れても文がつながりません。 ② she can join us（文が完成している）を見ましょう。③ 正しくは if。Ask her if she can join us."
+  },
+  "retryHintJa": "「～かどうか」は if＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-027",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "if（～かどうか）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wonder (　) it will snow tomorrow.",
+  "options": [
+   {
+    "id": "a",
+    "text": "if"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wonder if it will snow tomorrow.",
+  "explanationJa": "「～かどうか」は if。",
+  "translationJa": "明日雪が降るかどうか。",
+  "clueJa": "it will snow（文が完成している）",
+  "feedbackByOptionId": {
+   "b": "① what を入れても文がつながりません。 ② it will snow（文が完成している）を見ましょう。③ 正しくは if。I wonder if it will snow tomorrow.",
+   "c": "① which を入れても文がつながりません。 ② it will snow（文が完成している）を見ましょう。③ 正しくは if。I wonder if it will snow tomorrow.",
+   "d": "① who を入れても文がつながりません。 ② it will snow（文が完成している）を見ましょう。③ 正しくは if。I wonder if it will snow tomorrow."
+  },
+  "retryHintJa": "「～かどうか」は if＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-028",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "if（～かどうか）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know if the library (　) open on Sundays?",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know if the library is open on Sundays?",
+  "explanationJa": "be動詞 is。",
+  "translationJa": "図書館が日曜日に開いているかどうか知っていますか。",
+  "clueJa": "the library と open",
+  "feedbackByOptionId": {
+   "b": "① are は複数の主語のときです。 ② the library と openを見ましょう。③ 正しくは is。Do you know if the library is open on Sundays?",
+   "c": "① does を入れると be動詞がなくなります。open（開いている）には is。 ② the library と openを見ましょう。③ 正しくは is。Do you know if the library is open on Sundays?",
+   "d": "① do は I・you・複数のときで、ここでは be動詞 is。 ② the library と openを見ましょう。③ 正しくは is。Do you know if the library is open on Sundays?"
+  },
+  "retryHintJa": "「～かどうか」は if＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-029",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know where (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "my phone is"
+   },
+   {
+    "id": "b",
+    "text": "is my phone"
+   },
+   {
+    "id": "c",
+    "text": "does my phone"
+   },
+   {
+    "id": "d",
+    "text": "my phone does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know where my phone is.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "スマホがどこにあるかわかりません。",
+  "clueJa": "where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② where のあとを見ましょう。③ 正しくは my phone is。I don't know where my phone is.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② where のあとを見ましょう。③ 正しくは my phone is。I don't know where my phone is.",
+   "d": "① my phone does では be動詞がありません。 ② where のあとを見ましょう。③ 正しくは my phone is。I don't know where my phone is."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-030",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you remember what (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "her name was"
+   },
+   {
+    "id": "b",
+    "text": "was her name"
+   },
+   {
+    "id": "c",
+    "text": "did her name"
+   },
+   {
+    "id": "d",
+    "text": "her name did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you remember what her name was?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼女の名前が何だったか覚えていますか。",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは her name was。Do you remember what her name was?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② what のあとを見ましょう。③ 正しくは her name was。Do you remember what her name was?",
+   "d": "① her name did では be動詞がありません。 ② what のあとを見ましょう。③ 正しくは her name was。Do you remember what her name was?"
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-031",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Let me check how much (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "the ticket is"
+   },
+   {
+    "id": "b",
+    "text": "is the ticket"
+   },
+   {
+    "id": "c",
+    "text": "does the ticket"
+   },
+   {
+    "id": "d",
+    "text": "the ticket does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Let me check how much the ticket is.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "チケットがいくらか確認させてください。",
+  "clueJa": "how much のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how much のあとを見ましょう。③ 正しくは the ticket is。Let me check how much the ticket is.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② how much のあとを見ましょう。③ 正しくは the ticket is。Let me check how much the ticket is.",
+   "d": "① the ticket does では be動詞がありません。 ② how much のあとを見ましょう。③ 正しくは the ticket is。Let me check how much the ticket is."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-032",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I know what (　) for her birthday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "she wants"
+   },
+   {
+    "id": "b",
+    "text": "does she want"
+   },
+   {
+    "id": "c",
+    "text": "she wanting"
+   },
+   {
+    "id": "d",
+    "text": "wants she"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I know what she wants for her birthday.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼女が誕生日に何がほしいか知っています。",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは she wants。I know what she wants for her birthday.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② what のあとを見ましょう。③ 正しくは she wants。I know what she wants for her birthday.",
+   "d": "① wants she は語順が逆です。 ② what のあとを見ましょう。③ 正しくは she wants。I know what she wants for her birthday."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-033",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know where (　) this cake?",
+  "options": [
+   {
+    "id": "a",
+    "text": "he bought"
+   },
+   {
+    "id": "b",
+    "text": "did he buy"
+   },
+   {
+    "id": "c",
+    "text": "he buying"
+   },
+   {
+    "id": "d",
+    "text": "bought he"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know where he bought this cake?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼がどこでこのケーキを買ったか知っていますか。",
+  "clueJa": "where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② where のあとを見ましょう。③ 正しくは he bought。Do you know where he bought this cake?",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② where のあとを見ましょう。③ 正しくは he bought。Do you know where he bought this cake?",
+   "d": "① bought he は語順が逆です。 ② where のあとを見ましょう。③ 正しくは he bought。Do you know where he bought this cake?"
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-034",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The teacher asked us what (　) in the future.",
+  "options": [
+   {
+    "id": "a",
+    "text": "we wanted to do"
+   },
+   {
+    "id": "b",
+    "text": "did we want to do"
+   },
+   {
+    "id": "c",
+    "text": "we wanting to do"
+   },
+   {
+    "id": "d",
+    "text": "wanted we to do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The teacher asked us what we wanted to do in the future.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "先生は私たちに将来何をしたいかたずねました。",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは we wanted to do。The teacher asked us what we wanted to do in the future.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② what のあとを見ましょう。③ 正しくは we wanted to do。The teacher asked us what we wanted to do in the future.",
+   "d": "① wanted we to do は語順が逆です。 ② what のあとを見ましょう。③ 正しくは we wanted to do。The teacher asked us what we wanted to do in the future."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-035",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Tell me what your brother (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "likes"
+   },
+   {
+    "id": "b",
+    "text": "like"
+   },
+   {
+    "id": "c",
+    "text": "liking"
+   },
+   {
+    "id": "d",
+    "text": "to like"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Tell me what your brother likes.",
+  "explanationJa": "主語に合わせて likes。",
+  "translationJa": "お兄さんが何を好きか教えて。",
+  "clueJa": "your brother（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① like は I・you・複数のときの形です。 ② your brother（三人称単数）を見ましょう。③ 正しくは likes。Tell me what your brother likes.",
+   "c": "① liking だけでは文の動詞になりません。 ② your brother（三人称単数）を見ましょう。③ 正しくは likes。Tell me what your brother likes.",
+   "d": "① 間接疑問では does を使わず likes にします。 ② your brother（三人称単数）を見ましょう。③ 正しくは likes。Tell me what your brother likes."
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-036",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know why they (　) late.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "was"
+   },
+   {
+    "id": "c",
+    "text": "did"
+   },
+   {
+    "id": "d",
+    "text": "does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know why they were late.",
+  "explanationJa": "they の過去の be動詞は were。",
+  "translationJa": "なぜ彼らが遅れたのかわかりません。",
+  "clueJa": "they と late",
+  "feedbackByOptionId": {
+   "b": "① was は単数の主語のときです。they には were。 ② they と lateを見ましょう。③ 正しくは were。I don't know why they were late.",
+   "c": "① did では late とつながりません。be動詞が必要です。 ② they と lateを見ましょう。③ 正しくは were。I don't know why they were late.",
+   "d": "① does では late とつながりません。be動詞が必要です。 ② they と lateを見ましょう。③ 正しくは were。I don't know why they were late."
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-037",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Does anyone know who (　) the window?",
+  "options": [
+   {
+    "id": "a",
+    "text": "broke"
+   },
+   {
+    "id": "b",
+    "text": "did broke"
+   },
+   {
+    "id": "c",
+    "text": "break"
+   },
+   {
+    "id": "d",
+    "text": "breaking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Does anyone know who broke the window?",
+  "explanationJa": "who が主語のときは who＋動詞。過去なので broke。",
+  "translationJa": "だれが窓を割ったかだれか知っていますか。",
+  "clueJa": "who が主語",
+  "feedbackByOptionId": {
+   "b": "① did のあとは原形です。did broke という形はありません。 ② who が主語を見ましょう。③ 正しくは broke。Does anyone know who broke the window?",
+   "c": "① break は現在形で、who（三人称単数あつかい）にも合いません。 ② who が主語を見ましょう。③ 正しくは broke。Does anyone know who broke the window?",
+   "d": "① breaking だけでは文の動詞になりません。 ② who が主語を見ましょう。③ 正しくは broke。Does anyone know who broke the window?"
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-038",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know where (　) now?",
+  "options": [
+   {
+    "id": "a",
+    "text": "your parents are"
+   },
+   {
+    "id": "b",
+    "text": "are your parents"
+   },
+   {
+    "id": "c",
+    "text": "do your parents"
+   },
+   {
+    "id": "d",
+    "text": "your parents do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know where your parents are now?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "ご両親が今どこにいるか知っていますか。",
+  "clueJa": "where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② where のあとを見ましょう。③ 正しくは your parents are。Do you know where your parents are now?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② where のあとを見ましょう。③ 正しくは your parents are。Do you know where your parents are now?",
+   "d": "① your parents do では be動詞がありません。 ② where のあとを見ましょう。③ 正しくは your parents are。Do you know where your parents are now?"
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-039",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know what (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "his name is"
+   },
+   {
+    "id": "b",
+    "text": "is his name"
+   },
+   {
+    "id": "c",
+    "text": "does his name"
+   },
+   {
+    "id": "d",
+    "text": "his name does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know what his name is.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼の名前が何か知りません。",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは his name is。I don't know what his name is.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② what のあとを見ましょう。③ 正しくは his name is。I don't know what his name is.",
+   "d": "① his name does では be動詞がありません。 ② what のあとを見ましょう。③ 正しくは his name is。I don't know what his name is."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-040",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can you tell me which (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "your seat is"
+   },
+   {
+    "id": "b",
+    "text": "is your seat"
+   },
+   {
+    "id": "c",
+    "text": "does your seat"
+   },
+   {
+    "id": "d",
+    "text": "your seat does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you tell me which your seat is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "どれがあなたの席か教えてくれますか。",
+  "clueJa": "which のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② which のあとを見ましょう。③ 正しくは your seat is。Can you tell me which your seat is?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② which のあとを見ましょう。③ 正しくは your seat is。Can you tell me which your seat is?",
+   "d": "① your seat does では be動詞がありません。 ② which のあとを見ましょう。③ 正しくは your seat is。Can you tell me which your seat is?"
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-041",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I asked him how tall (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "he was"
+   },
+   {
+    "id": "b",
+    "text": "was he"
+   },
+   {
+    "id": "c",
+    "text": "did he"
+   },
+   {
+    "id": "d",
+    "text": "he did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I asked him how tall he was.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "私は彼に身長がどのくらいかたずねました。",
+  "clueJa": "how tall のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how tall のあとを見ましょう。③ 正しくは he was。I asked him how tall he was.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② how tall のあとを見ましょう。③ 正しくは he was。I asked him how tall he was.",
+   "d": "① he did では be動詞がありません。 ② how tall のあとを見ましょう。③ 正しくは he was。I asked him how tall he was."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-042",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We need to find out when (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "the next bus is"
+   },
+   {
+    "id": "b",
+    "text": "is the next bus"
+   },
+   {
+    "id": "c",
+    "text": "does the next bus"
+   },
+   {
+    "id": "d",
+    "text": "the next bus does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We need to find out when the next bus is.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "次のバスがいつなのか調べる必要があります。",
+  "clueJa": "when のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② when のあとを見ましょう。③ 正しくは the next bus is。We need to find out when the next bus is.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② when のあとを見ましょう。③ 正しくは the next bus is。We need to find out when the next bus is.",
+   "d": "① the next bus does では be動詞がありません。 ② when のあとを見ましょう。③ 正しくは the next bus is。We need to find out when the next bus is."
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-043",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋be動詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know what (　) famous for?",
+  "options": [
+   {
+    "id": "a",
+    "text": "this town is"
+   },
+   {
+    "id": "b",
+    "text": "is this town"
+   },
+   {
+    "id": "c",
+    "text": "does this town"
+   },
+   {
+    "id": "d",
+    "text": "this town does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know what this town is famous for?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "この町が何で有名か知っていますか。",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは this town is。Do you know what this town is famous for?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② what のあとを見ましょう。③ 正しくは this town is。Do you know what this town is famous for?",
+   "d": "① this town does では be動詞がありません。 ② what のあとを見ましょう。③ 正しくは this town is。Do you know what this town is famous for?"
+  },
+  "retryHintJa": "I know／Do you know のあとに 疑問詞＋主語＋be動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-044",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know where (　) the key?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Mom put"
+   },
+   {
+    "id": "b",
+    "text": "did Mom put"
+   },
+   {
+    "id": "c",
+    "text": "Mom putting"
+   },
+   {
+    "id": "d",
+    "text": "put Mom"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know where Mom put the key?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "お母さんがかぎをどこに置いたか知ってる？",
+  "clueJa": "where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② where のあとを見ましょう。③ 正しくは Mom put。Do you know where Mom put the key?",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② where のあとを見ましょう。③ 正しくは Mom put。Do you know where Mom put the key?",
+   "d": "① put Mom は語順が逆です。 ② where のあとを見ましょう。③ 正しくは Mom put。Do you know where Mom put the key?"
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-045",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know what time (　) up.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ken gets"
+   },
+   {
+    "id": "b",
+    "text": "does Ken get"
+   },
+   {
+    "id": "c",
+    "text": "Ken getting"
+   },
+   {
+    "id": "d",
+    "text": "gets Ken"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know what time Ken gets up.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "ケンが何時に起きるか知りません。",
+  "clueJa": "what time のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what time のあとを見ましょう。③ 正しくは Ken gets。I don't know what time Ken gets up.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② what time のあとを見ましょう。③ 正しくは Ken gets。I don't know what time Ken gets up.",
+   "d": "① gets Ken は語順が逆です。 ② what time のあとを見ましょう。③ 正しくは Ken gets。I don't know what time Ken gets up."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-046",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can you tell me what (　) at the party?",
+  "options": [
+   {
+    "id": "a",
+    "text": "they did"
+   },
+   {
+    "id": "b",
+    "text": "did they do"
+   },
+   {
+    "id": "c",
+    "text": "did they"
+   },
+   {
+    "id": "d",
+    "text": "did do they"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you tell me what they did at the party?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "パーティーで彼らが何をしたか教えてくれますか。",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは they did。Can you tell me what they did at the party?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② what のあとを見ましょう。③ 正しくは they did。Can you tell me what they did at the party?",
+   "d": "① did do they という形はありません。 ② what のあとを見ましょう。③ 正しくは they did。Can you tell me what they did at the party?"
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-047",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wonder why (　) so hard.",
+  "options": [
+   {
+    "id": "a",
+    "text": "he studies"
+   },
+   {
+    "id": "b",
+    "text": "does he study"
+   },
+   {
+    "id": "c",
+    "text": "he studying"
+   },
+   {
+    "id": "d",
+    "text": "studies he"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wonder why he studies so hard.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼はなぜあんなに一生けんめい勉強するのだろう。",
+  "clueJa": "why のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② why のあとを見ましょう。③ 正しくは he studies。I wonder why he studies so hard.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② why のあとを見ましょう。③ 正しくは he studies。I wonder why he studies so hard.",
+   "d": "① studies he は語順が逆です。 ② why のあとを見ましょう。③ 正しくは he studies。I wonder why he studies so hard."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-048",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you remember where (　) your bike?",
+  "options": [
+   {
+    "id": "a",
+    "text": "you parked"
+   },
+   {
+    "id": "b",
+    "text": "did you park"
+   },
+   {
+    "id": "c",
+    "text": "you parking"
+   },
+   {
+    "id": "d",
+    "text": "parked you"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you remember where you parked your bike?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "自転車をどこにとめたか覚えていますか。",
+  "clueJa": "where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② where のあとを見ましょう。③ 正しくは you parked。Do you remember where you parked your bike?",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② where のあとを見ましょう。③ 正しくは you parked。Do you remember where you parked your bike?",
+   "d": "① parked you は語順が逆です。 ② where のあとを見ましょう。③ 正しくは you parked。Do you remember where you parked your bike?"
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-049",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "疑問詞＋主語＋一般動詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I want to know how (　) such a beautiful garden.",
+  "options": [
+   {
+    "id": "a",
+    "text": "she keeps"
+   },
+   {
+    "id": "b",
+    "text": "does she keep"
+   },
+   {
+    "id": "c",
+    "text": "she keeping"
+   },
+   {
+    "id": "d",
+    "text": "keeps she"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I want to know how she keeps such a beautiful garden.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "彼女がどうやってあんなに美しい庭を保っているのか知りたいです。",
+  "clueJa": "how のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how のあとを見ましょう。③ 正しくは she keeps。I want to know how she keeps such a beautiful garden.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② how のあとを見ましょう。③ 正しくは she keeps。I want to know how she keeps such a beautiful garden.",
+   "d": "① keeps she は語順が逆です。 ② how のあとを見ましょう。③ 正しくは she keeps。I want to know how she keeps such a beautiful garden."
+  },
+  "retryHintJa": "do／does／did を使わず、疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-050",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know where Tom (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "works"
+   },
+   {
+    "id": "b",
+    "text": "work"
+   },
+   {
+    "id": "c",
+    "text": "working"
+   },
+   {
+    "id": "d",
+    "text": "to work"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know where Tom works?",
+  "explanationJa": "主語 Tom なので works。",
+  "translationJa": "トムがどこで働いているか知っていますか。",
+  "clueJa": "Tom（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① work は I・you・複数のときの形です。 ② Tom（三人称単数）を見ましょう。③ 正しくは works。Do you know where Tom works?",
+   "c": "① working だけでは文の動詞になりません。 ② Tom（三人称単数）を見ましょう。③ 正しくは works。Do you know where Tom works?",
+   "d": "① 間接疑問では does を使わず works にします。 ② Tom（三人称単数）を見ましょう。③ 正しくは works。Do you know where Tom works?"
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-051",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Tell me what you (　) last Sunday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "did"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "doing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Tell me what you did last Sunday.",
+  "explanationJa": "過去のことなので did。",
+  "translationJa": "先週の日曜日に何をしたか教えて。",
+  "clueJa": "last Sunday",
+  "feedbackByOptionId": {
+   "b": "① do は現在形です。last Sunday と合いません。 ② last Sundayを見ましょう。③ 正しくは did。Tell me what you did last Sunday.",
+   "c": "① does は三人称単数の現在形です。 ② last Sundayを見ましょう。③ 正しくは did。Tell me what you did last Sunday.",
+   "d": "① doing だけでは文の動詞になりません。 ② last Sundayを見ましょう。③ 正しくは did。Tell me what you did last Sunday."
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-052",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know where the station (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know where the station is.",
+  "explanationJa": "the station なので is。",
+  "translationJa": "駅がどこにあるのかわかりません。",
+  "clueJa": "the station（単数）",
+  "feedbackByOptionId": {
+   "b": "① are は複数の主語のときです。 ② the station（単数）を見ましょう。③ 正しくは is。I don't know where the station is.",
+   "c": "① does では be動詞がありません。 ② the station（単数）を見ましょう。③ 正しくは is。I don't know where the station is.",
+   "d": "① be は原形です。 ② the station（単数）を見ましょう。③ 正しくは is。I don't know where the station is."
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-053",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know when the festival (　) place?",
+  "options": [
+   {
+    "id": "a",
+    "text": "takes"
+   },
+   {
+    "id": "b",
+    "text": "take"
+   },
+   {
+    "id": "c",
+    "text": "taking"
+   },
+   {
+    "id": "d",
+    "text": "to take"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know when the festival takes place?",
+  "explanationJa": "主語に合わせて takes。",
+  "translationJa": "お祭りがいつ行われるか知っていますか。",
+  "clueJa": "the festival（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① take は I・you・複数のときの形です。 ② the festival（三人称単数）を見ましょう。③ 正しくは takes。Do you know when the festival takes place?",
+   "c": "① taking だけでは文の動詞になりません。 ② the festival（三人称単数）を見ましょう。③ 正しくは takes。Do you know when the festival takes place?",
+   "d": "① 間接疑問では does を使わず takes にします。 ② the festival（三人称単数）を見ましょう。③ 正しくは takes。Do you know when the festival takes place?"
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。",
+  "glossary": {
+   "take place": "行われる"
+  }
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-054",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の動詞の形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wonder how many languages she (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "speaks"
+   },
+   {
+    "id": "b",
+    "text": "speak"
+   },
+   {
+    "id": "c",
+    "text": "speaking"
+   },
+   {
+    "id": "d",
+    "text": "to speak"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wonder how many languages she speaks.",
+  "explanationJa": "主語に合わせて speaks。",
+  "translationJa": "彼女は何か国語話すのだろう。",
+  "clueJa": "she（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① speak は I・you・複数のときの形です。 ② she（三人称単数）を見ましょう。③ 正しくは speaks。I wonder how many languages she speaks.",
+   "c": "① speaking だけでは文の動詞になりません。 ② she（三人称単数）を見ましょう。③ 正しくは speaks。I wonder how many languages she speaks.",
+   "d": "① 間接疑問では does を使わず speaks にします。 ② she（三人称単数）を見ましょう。③ 正しくは speaks。I wonder how many languages she speaks."
+  },
+  "retryHintJa": "主語に合わせて三単現の -s、過去なら過去形にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-055",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "if（～かどうか）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm not sure (　) I can come.",
+  "options": [
+   {
+    "id": "a",
+    "text": "if"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm not sure if I can come.",
+  "explanationJa": "「～かどうか」は if。",
+  "translationJa": "行けるかどうかわかりません。",
+  "clueJa": "I can come（文が完成している）",
+  "feedbackByOptionId": {
+   "b": "① what を入れても文がつながりません。 ② I can come（文が完成している）を見ましょう。③ 正しくは if。I'm not sure if I can come.",
+   "c": "① which を入れても文がつながりません。 ② I can come（文が完成している）を見ましょう。③ 正しくは if。I'm not sure if I can come.",
+   "d": "① who を入れても文がつながりません。 ② I can come（文が完成している）を見ましょう。③ 正しくは if。I'm not sure if I can come."
+  },
+  "retryHintJa": "「～かどうか」は if＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-056",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "if（～かどうか）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'll ask Ken if he (　) a pen.",
+  "options": [
+   {
+    "id": "a",
+    "text": "has"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "to have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'll ask Ken if he has a pen.",
+  "explanationJa": "if のあとは主語＋動詞。he なので has。",
+  "translationJa": "ケンにペンを持っているか聞いてみます。",
+  "clueJa": "if he",
+  "feedbackByOptionId": {
+   "b": "① have は he には合いません。 ② if heを見ましょう。③ 正しくは has。I'll ask Ken if he has a pen.",
+   "c": "① having だけでは文の動詞になりません。 ② if heを見ましょう。③ 正しくは has。I'll ask Ken if he has a pen.",
+   "d": "① to＋原形では文の動詞になりません。has にします。 ② if heを見ましょう。③ 正しくは has。I'll ask Ken if he has a pen."
+  },
+  "retryHintJa": "「～かどうか」は if＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-057",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "if（～かどうか）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can you check if the shop (　) open today?",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you check if the shop is open today?",
+  "explanationJa": "be動詞 is。",
+  "translationJa": "今日その店が開いているか確かめてくれますか。",
+  "clueJa": "the shop と open",
+  "feedbackByOptionId": {
+   "b": "① are は複数の主語のときです。 ② the shop と openを見ましょう。③ 正しくは is。Can you check if the shop is open today?",
+   "c": "① does を入れると be動詞がなくなります。 ② the shop と openを見ましょう。③ 正しくは is。Can you check if the shop is open today?",
+   "d": "① do を入れると be動詞がなくなります。 ② the shop と openを見ましょう。③ 正しくは is。Can you check if the shop is open today?"
+  },
+  "retryHintJa": "「～かどうか」は if＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-058",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順（文全体）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) you know where she went?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Do"
+   },
+   {
+    "id": "b",
+    "text": "Are"
+   },
+   {
+    "id": "c",
+    "text": "Is"
+   },
+   {
+    "id": "d",
+    "text": "Does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know where she went?",
+  "explanationJa": "一般動詞 know の疑問文は Do you know。",
+  "translationJa": "彼女がどこへ行ったか知っていますか。",
+  "clueJa": "you と know",
+  "feedbackByOptionId": {
+   "b": "① Are you know とは言いません。know は一般動詞です。 ② you と knowを見ましょう。③ 正しくは Do。Do you know where she went?",
+   "c": "① Is は you に使いません。 ② you と knowを見ましょう。③ 正しくは Do。Do you know where she went?",
+   "d": "① Does は he／she／it のときです。 ② you と knowを見ましょう。③ 正しくは Do。Do you know where she went?"
+  },
+  "retryHintJa": "Do you know ～? の文では、Do you know のあとをふつうの文の語順にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-059",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順（文全体）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Does your sister know (　) I live?",
+  "options": [
+   {
+    "id": "a",
+    "text": "where"
+   },
+   {
+    "id": "b",
+    "text": "does"
+   },
+   {
+    "id": "c",
+    "text": "is"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Does your sister know where I live?",
+  "explanationJa": "疑問詞＋主語＋動詞。where。",
+  "translationJa": "お姉さんは私がどこに住んでいるか知っていますか。",
+  "clueJa": "I live（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① does を入れると know のあとがつながりません。 ② I live（主語＋動詞）を見ましょう。③ 正しくは where。Does your sister know where I live?",
+   "c": "① is を入れると know のあとがつながりません。 ② I live（主語＋動詞）を見ましょう。③ 正しくは where。Does your sister know where I live?",
+   "d": "① do を入れると know のあとがつながりません。 ② I live（主語＋動詞）を見ましょう。③ 正しくは where。Does your sister know where I live?"
+  },
+  "retryHintJa": "Do you know ～? の文では、Do you know のあとをふつうの文の語順にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-060",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順（文全体）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Could you tell me (　) the museum opens?",
+  "options": [
+   {
+    "id": "a",
+    "text": "what time"
+   },
+   {
+    "id": "b",
+    "text": "what does"
+   },
+   {
+    "id": "c",
+    "text": "when does"
+   },
+   {
+    "id": "d",
+    "text": "does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Could you tell me what time the museum opens?",
+  "explanationJa": "疑問詞＋主語＋動詞。what time。",
+  "translationJa": "博物館が何時に開くか教えていただけますか。",
+  "clueJa": "the museum opens（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① what does では does が入り、間接疑問の語順になりません。 ② the museum opens（主語＋動詞）を見ましょう。③ 正しくは what time。Could you tell me what time the museum opens?",
+   "c": "① when does では does が入り、間接疑問の語順になりません。 ② the museum opens（主語＋動詞）を見ましょう。③ 正しくは what time。Could you tell me what time the museum opens?",
+   "d": "① does を入れると tell me のあとがつながりません。 ② the museum opens（主語＋動詞）を見ましょう。③ 正しくは what time。Could you tell me what time the museum opens?"
+  },
+  "retryHintJa": "Do you know ～? の文では、Do you know のあとをふつうの文の語順にする。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-061",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know where (　)?\nB: He's in the gym.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Mr. Ito is"
+   },
+   {
+    "id": "b",
+    "text": "is Mr. Ito"
+   },
+   {
+    "id": "c",
+    "text": "does Mr. Ito"
+   },
+   {
+    "id": "d",
+    "text": "Mr. Ito does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know where Mr. Ito is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：伊藤先生がどこにいるか知ってる？ B：体育館にいるよ。",
+  "clueJa": "Do you know where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② Do you know where のあとを見ましょう。③ 正しくは Mr. Ito is。Do you know where Mr. Ito is?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② Do you know where のあとを見ましょう。③ 正しくは Mr. Ito is。Do you know where Mr. Ito is?",
+   "d": "① Mr. Ito does では be動詞がありません。 ② Do you know where のあとを見ましょう。③ 正しくは Mr. Ito is。Do you know where Mr. Ito is?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-062",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know what (　)?\nB: It's 3:30.",
+  "options": [
+   {
+    "id": "a",
+    "text": "time it is"
+   },
+   {
+    "id": "b",
+    "text": "time is it"
+   },
+   {
+    "id": "c",
+    "text": "time iting"
+   },
+   {
+    "id": "d",
+    "text": "it is time"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know what time it is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：今何時かわかる？ B：3時半だよ。",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは time it is。Do you know what time it is?",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② what のあとを見ましょう。③ 正しくは time it is。Do you know what time it is?",
+   "d": "① it is time では what time のまとまりがくずれています。 ② what のあとを見ましょう。③ 正しくは time it is。Do you know what time it is?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-063",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know where (　)?\nB: Yes. He lives near the park.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ken lives"
+   },
+   {
+    "id": "b",
+    "text": "does Ken live"
+   },
+   {
+    "id": "c",
+    "text": "Ken living"
+   },
+   {
+    "id": "d",
+    "text": "lives Ken"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know where Ken lives?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：ケンがどこに住んでいるか知ってる？ B：うん。公園の近くに住んでいるよ。",
+  "clueJa": "where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② where のあとを見ましょう。③ 正しくは Ken lives。Do you know where Ken lives?",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② where のあとを見ましょう。③ 正しくは Ken lives。Do you know where Ken lives?",
+   "d": "① lives Ken は語順が逆です。 ② where のあとを見ましょう。③ 正しくは Ken lives。Do you know where Ken lives?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-064",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I don't know what (　) for Mom.\nB: How about flowers?",
+  "options": [
+   {
+    "id": "a",
+    "text": "I should buy"
+   },
+   {
+    "id": "b",
+    "text": "should I buy"
+   },
+   {
+    "id": "c",
+    "text": "I buying"
+   },
+   {
+    "id": "d",
+    "text": "buy I should"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know what I should buy for Mom.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：お母さんに何を買えばいいかわからない。B：花はどう？",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは I should buy。I don't know what I should buy for Mom.",
+   "c": "① -ing だけでは文の動詞になりません。疑問詞＋主語＋動詞 の形にします。 ② what のあとを見ましょう。③ 正しくは I should buy。I don't know what I should buy for Mom.",
+   "d": "① buy I should は語順が逆です。 ② what のあとを見ましょう。③ 正しくは I should buy。I don't know what I should buy for Mom."
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-065",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know (　) she is?\nB: She's our new English teacher.",
+  "options": [
+   {
+    "id": "a",
+    "text": "who"
+   },
+   {
+    "id": "b",
+    "text": "does"
+   },
+   {
+    "id": "c",
+    "text": "is"
+   },
+   {
+    "id": "d",
+    "text": "do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know who she is?",
+  "explanationJa": "疑問詞＋主語＋動詞。who。",
+  "translationJa": "A：彼女がだれか知ってる？ B：新しい英語の先生だよ。",
+  "clueJa": "she is（主語＋動詞）",
+  "feedbackByOptionId": {
+   "b": "① does を入れると know のあとがつながりません。 ② she is（主語＋動詞）を見ましょう。③ 正しくは who。Do you know who she is?",
+   "c": "① is を入れると know のあとがつながりません。 ② she is（主語＋動詞）を見ましょう。③ 正しくは who。Do you know who she is?",
+   "d": "① do を入れると know のあとがつながりません。 ② she is（主語＋動詞）を見ましょう。③ 正しくは who。Do you know who she is?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-066",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you tell me where the restroom (　)?\nB: It's on the second floor.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you tell me where the restroom is?",
+  "explanationJa": "the restroom なので is。",
+  "translationJa": "A：トイレがどこか教えてくれますか。B：2階です。",
+  "clueJa": "the restroom（単数）",
+  "feedbackByOptionId": {
+   "b": "① are は複数の主語のときです。 ② the restroom（単数）を見ましょう。③ 正しくは is。Can you tell me where the restroom is?",
+   "c": "① does では be動詞がありません。 ② the restroom（単数）を見ましょう。③ 正しくは is。Can you tell me where the restroom is?",
+   "d": "① be は原形です。 ② the restroom（単数）を見ましょう。③ 正しくは is。Can you tell me where the restroom is?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-067",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you remember when (　)?\nB: It's on June 5.",
+  "options": [
+   {
+    "id": "a",
+    "text": "her birthday is"
+   },
+   {
+    "id": "b",
+    "text": "is her birthday"
+   },
+   {
+    "id": "c",
+    "text": "does her birthday"
+   },
+   {
+    "id": "d",
+    "text": "her birthday does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you remember when her birthday is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：彼女の誕生日がいつか覚えてる？ B：6月5日だよ。",
+  "clueJa": "when のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② when のあとを見ましょう。③ 正しくは her birthday is。Do you remember when her birthday is?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② when のあとを見ましょう。③ 正しくは her birthday is。Do you remember when her birthday is?",
+   "d": "① her birthday does では be動詞がありません。 ② when のあとを見ましょう。③ 正しくは her birthday is。Do you remember when her birthday is?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-068",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know why (　) absent today?\nB: I heard she has a cold.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Yuki is"
+   },
+   {
+    "id": "b",
+    "text": "is Yuki"
+   },
+   {
+    "id": "c",
+    "text": "does Yuki"
+   },
+   {
+    "id": "d",
+    "text": "Yuki does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know why Yuki is absent today?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：ユキが今日なぜ休みか知ってる？ B：かぜをひいたって聞いたよ。",
+  "clueJa": "why のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② why のあとを見ましょう。③ 正しくは Yuki is。Do you know why Yuki is absent today?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② why のあとを見ましょう。③ 正しくは Yuki is。Do you know why Yuki is absent today?",
+   "d": "① Yuki does では be動詞がありません。 ② why のあとを見ましょう。③ 正しくは Yuki is。Do you know why Yuki is absent today?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-069",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you tell me how (　) to the station?\nB: Sure. Turn right at the corner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "I can get"
+   },
+   {
+    "id": "b",
+    "text": "can I get"
+   },
+   {
+    "id": "c",
+    "text": "I getting"
+   },
+   {
+    "id": "d",
+    "text": "get I can"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you tell me how I can get to the station?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：駅への行き方を教えてもらえますか。B：いいですよ。角を右に曲がってください。",
+  "clueJa": "how のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how のあとを見ましょう。③ 正しくは I can get。Can you tell me how I can get to the station?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② how のあとを見ましょう。③ 正しくは I can get。Can you tell me how I can get to the station?",
+   "d": "① get I can は語順が逆です。 ② how のあとを見ましょう。③ 正しくは I can get。Can you tell me how I can get to the station?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-070",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know what time the concert (　)?\nB: At seven.",
+  "options": [
+   {
+    "id": "a",
+    "text": "starts"
+   },
+   {
+    "id": "b",
+    "text": "start"
+   },
+   {
+    "id": "c",
+    "text": "starting"
+   },
+   {
+    "id": "d",
+    "text": "to start"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know what time the concert starts?",
+  "explanationJa": "主語に合わせて starts。",
+  "translationJa": "A：コンサートが何時に始まるか知ってる？ B：7時だよ。",
+  "clueJa": "the concert（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① start は I・you・複数のときの形です。 ② the concert（三人称単数）を見ましょう。③ 正しくは starts。Do you know what time the concert starts?",
+   "c": "① starting だけでは文の動詞になりません。 ② the concert（三人称単数）を見ましょう。③ 正しくは starts。Do you know what time the concert starts?",
+   "d": "① to start では文の動詞になりません。 ② the concert（三人称単数）を見ましょう。③ 正しくは starts。Do you know what time the concert starts?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-071",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I wonder (　) to the party.\nB: Maybe about twenty people.",
+  "options": [
+   {
+    "id": "a",
+    "text": "how many people will come"
+   },
+   {
+    "id": "b",
+    "text": "how many people will they come"
+   },
+   {
+    "id": "c",
+    "text": "will how many people come"
+   },
+   {
+    "id": "d",
+    "text": "how many will people come"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wonder how many people will come to the party.",
+  "explanationJa": "how many people が主語。そのあとに will come。",
+  "translationJa": "A：パーティーに何人来るのかな。B：20人くらいかな。",
+  "clueJa": "how many people（主語）",
+  "feedbackByOptionId": {
+   "b": "① they を入れると主語が2つになります。how many people が主語です。 ② how many people（主語）を見ましょう。③ 正しくは how many people will come。I wonder how many people will come to the party.",
+   "c": "① will が前に出るのはふつうの疑問文の語順です。 ② how many people（主語）を見ましょう。③ 正しくは how many people will come。I wonder how many people will come to the party.",
+   "d": "① how many people のまとまりがくずれています。 ② how many people（主語）を見ましょう。③ 正しくは how many people will come。I wonder how many people will come to the party."
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-072",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know (　) Tom can come tomorrow?\nB: I'll ask him.",
+  "options": [
+   {
+    "id": "a",
+    "text": "if"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know if Tom can come tomorrow?",
+  "explanationJa": "「～かどうか」は if。",
+  "translationJa": "A：トムが明日来られるかどうか知ってる？ B：聞いてみるね。",
+  "clueJa": "Tom can come（文が完成している）",
+  "feedbackByOptionId": {
+   "b": "① what を入れても文がつながりません。 ② Tom can come（文が完成している）を見ましょう。③ 正しくは if。Do you know if Tom can come tomorrow?",
+   "c": "① which を入れても文がつながりません。 ② Tom can come（文が完成している）を見ましょう。③ 正しくは if。Do you know if Tom can come tomorrow?",
+   "d": "① who を入れても文がつながりません。 ② Tom can come（文が完成している）を見ましょう。③ 正しくは if。Do you know if Tom can come tomorrow?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-073",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you hear what the teacher (　)?\nB: No. Could you tell me?",
+  "options": [
+   {
+    "id": "a",
+    "text": "said"
+   },
+   {
+    "id": "b",
+    "text": "says"
+   },
+   {
+    "id": "c",
+    "text": "say"
+   },
+   {
+    "id": "d",
+    "text": "saying"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Did you hear what the teacher said?",
+  "explanationJa": "過去のことなので said。",
+  "translationJa": "A：先生が何て言ったか聞いた？ B：ううん。教えてくれる？",
+  "clueJa": "Did you hear（過去）",
+  "feedbackByOptionId": {
+   "b": "① says は現在形です。Did you hear（過去）と合いません。 ② Did you hear（過去）を見ましょう。③ 正しくは said。Did you hear what the teacher said?",
+   "c": "① say は原形です。 ② Did you hear（過去）を見ましょう。③ 正しくは said。Did you hear what the teacher said?",
+   "d": "① saying だけでは文の動詞になりません。 ② Did you hear（過去）を見ましょう。③ 正しくは said。Did you hear what the teacher said?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-074",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know how much (　)?\nB: It's 3,000 yen.",
+  "options": [
+   {
+    "id": "a",
+    "text": "this hat is"
+   },
+   {
+    "id": "b",
+    "text": "is this hat"
+   },
+   {
+    "id": "c",
+    "text": "does this hat"
+   },
+   {
+    "id": "d",
+    "text": "this hat does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know how much this hat is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：このぼうしがいくらか知ってる？ B：3000円だよ。",
+  "clueJa": "how much のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how much のあとを見ましょう。③ 正しくは this hat is。Do you know how much this hat is?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② how much のあとを見ましょう。③ 正しくは this hat is。Do you know how much this hat is?",
+   "d": "① this hat does では be動詞がありません。 ② how much のあとを見ましょう。③ 正しくは this hat is。Do you know how much this hat is?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-075",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I don't remember where (　) my glasses.\nB: Look on your head!",
+  "options": [
+   {
+    "id": "a",
+    "text": "I put"
+   },
+   {
+    "id": "b",
+    "text": "did I put"
+   },
+   {
+    "id": "c",
+    "text": "I putting"
+   },
+   {
+    "id": "d",
+    "text": "put I"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't remember where I put my glasses.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：めがねをどこに置いたか思い出せない。B：頭の上を見て！",
+  "clueJa": "where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② where のあとを見ましょう。③ 正しくは I put。I don't remember where I put my glasses.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② where のあとを見ましょう。③ 正しくは I put。I don't remember where I put my glasses.",
+   "d": "① put I は語順が逆です。 ② where のあとを見ましょう。③ 正しくは I put。I don't remember where I put my glasses."
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-076",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know which train (　) to Nara?\nB: The one on Track 3.",
+  "options": [
+   {
+    "id": "a",
+    "text": "goes"
+   },
+   {
+    "id": "b",
+    "text": "go"
+   },
+   {
+    "id": "c",
+    "text": "going"
+   },
+   {
+    "id": "d",
+    "text": "to go"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know which train goes to Nara?",
+  "explanationJa": "which train が主語。単数なので goes。",
+  "translationJa": "A：どの電車が奈良に行くか知ってる？ B：3番線の電車だよ。",
+  "clueJa": "which train（主語）",
+  "feedbackByOptionId": {
+   "b": "① go は which train（単数）に合いません。 ② which train（主語）を見ましょう。③ 正しくは goes。Do you know which train goes to Nara?",
+   "c": "① going だけでは文の動詞になりません。 ② which train（主語）を見ましょう。③ 正しくは goes。Do you know which train goes to Nara?",
+   "d": "① to go では文の動詞になりません。 ② which train（主語）を見ましょう。③ 正しくは goes。Do you know which train goes to Nara?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-077",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you tell me how long it (　) to get there?\nB: About ten minutes by bike.",
+  "options": [
+   {
+    "id": "a",
+    "text": "takes"
+   },
+   {
+    "id": "b",
+    "text": "take"
+   },
+   {
+    "id": "c",
+    "text": "taking"
+   },
+   {
+    "id": "d",
+    "text": "to take"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you tell me how long it takes to get there?",
+  "explanationJa": "主語 it なので takes。",
+  "translationJa": "A：そこまでどのくらい時間がかかるか教えてくれる？ B：自転車で10分くらいだよ。",
+  "clueJa": "it（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① take は I・you・複数のときの形です。 ② it（三人称単数）を見ましょう。③ 正しくは takes。Can you tell me how long it takes to get there?",
+   "c": "① taking だけでは文の動詞になりません。 ② it（三人称単数）を見ましょう。③ 正しくは takes。Can you tell me how long it takes to get there?",
+   "d": "① to take では文の動詞になりません。 ② it（三人称単数）を見ましょう。③ 正しくは takes。Can you tell me how long it takes to get there?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-078",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know who (　) this song?\nB: Yes. A high school student did.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wrote"
+   },
+   {
+    "id": "b",
+    "text": "did wrote"
+   },
+   {
+    "id": "c",
+    "text": "writing"
+   },
+   {
+    "id": "d",
+    "text": "write"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know who wrote this song?",
+  "explanationJa": "who が主語のときは who＋動詞。過去なので wrote。",
+  "translationJa": "A：だれがこの歌を作ったか知ってる？ B：うん。高校生が作ったんだよ。",
+  "clueJa": "who（主語）と答えの did",
+  "feedbackByOptionId": {
+   "b": "① did のあとは原形です。did wrote という形はありません。 ② who（主語）と答えの didを見ましょう。③ 正しくは wrote。Do you know who wrote this song?",
+   "c": "① writing だけでは文の動詞になりません。 ② who（主語）と答えの didを見ましょう。③ 正しくは wrote。Do you know who wrote this song?",
+   "d": "① write は who（単数あつかい）に合わず、答えの did（過去）とも合いません。 ② who（主語）と答えの didを見ましょう。③ 正しくは wrote。Do you know who wrote this song?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-079",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Let's ask the guide (　) we can take pictures here.\nB: Good idea.",
+  "options": [
+   {
+    "id": "a",
+    "text": "if"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Let's ask the guide if we can take pictures here.",
+  "explanationJa": "「～かどうか」は if。",
+  "translationJa": "A：ここで写真をとってもいいかガイドさんに聞こう。B：いい考えだね。",
+  "clueJa": "we can take（文が完成している）",
+  "feedbackByOptionId": {
+   "b": "① what を入れても文がつながりません。 ② we can take（文が完成している）を見ましょう。③ 正しくは if。Let's ask the guide if we can take pictures here.",
+   "c": "① which を入れても文がつながりません。 ② we can take（文が完成している）を見ましょう。③ 正しくは if。Let's ask the guide if we can take pictures here.",
+   "d": "① who を入れても文がつながりません。 ② we can take（文が完成している）を見ましょう。③ 正しくは if。Let's ask the guide if we can take pictures here."
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-080",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "会話の中の間接疑問",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know what (　) doing now?\nB: She's studying in her room.",
+  "options": [
+   {
+    "id": "a",
+    "text": "your sister is"
+   },
+   {
+    "id": "b",
+    "text": "is your sister"
+   },
+   {
+    "id": "c",
+    "text": "does your sister"
+   },
+   {
+    "id": "d",
+    "text": "your sister does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know what your sister is doing now?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "A：お姉さんが今何をしているか知ってる？ B：部屋で勉強しているよ。",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは your sister is。Do you know what your sister is doing now?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② what のあとを見ましょう。③ 正しくは your sister is。Do you know what your sister is doing now?",
+   "d": "① your sister does では doing とつながりません。be動詞 is が必要です。 ② what のあとを見ましょう。③ 正しくは your sister is。Do you know what your sister is doing now?"
+  },
+  "retryHintJa": "Do you know ～? / I don't know ～ のあとは 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-081",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I didn't know where (　).",
+  "context": "I got lost in a new town. I didn't know where (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "I was"
+   },
+   {
+    "id": "b",
+    "text": "was I"
+   },
+   {
+    "id": "c",
+    "text": "did I"
+   },
+   {
+    "id": "d",
+    "text": "I did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I didn't know where I was.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "見知らぬ町で道に迷いました。自分がどこにいるのかわかりませんでした。",
+  "clueJa": "where のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② where のあとを見ましょう。③ 正しくは I was。I didn't know where I was.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② where のあとを見ましょう。③ 正しくは I was。I didn't know where I was.",
+   "d": "① I did では be動詞がありません。 ② where のあとを見ましょう。③ 正しくは I was。I didn't know where I was."
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-082",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know what (　)?",
+  "context": "This is an old tool. Do you know what (　)? It was used for making rice.",
+  "options": [
+   {
+    "id": "a",
+    "text": "this is"
+   },
+   {
+    "id": "b",
+    "text": "is this"
+   },
+   {
+    "id": "c",
+    "text": "does this"
+   },
+   {
+    "id": "d",
+    "text": "this are"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know what this is?",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "これは古い道具です。これが何か知っていますか。米を作るのに使われました。",
+  "clueJa": "what のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② what のあとを見ましょう。③ 正しくは this is。Do you know what this is?",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② what のあとを見ましょう。③ 正しくは this is。Do you know what this is?",
+   "d": "① this は単数なので are ではなく is です。 ② what のあとを見ましょう。③ 正しくは this is。Do you know what this is?"
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-083",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I don't know when the next bus (　).",
+  "context": "I'm waiting at the bus stop. I don't know when the next bus (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "comes"
+   },
+   {
+    "id": "b",
+    "text": "come"
+   },
+   {
+    "id": "c",
+    "text": "coming"
+   },
+   {
+    "id": "d",
+    "text": "to come"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know when the next bus comes.",
+  "explanationJa": "主語に合わせて comes。",
+  "translationJa": "バス停で待っています。次のバスがいつ来るのかわかりません。",
+  "clueJa": "the next bus（三人称単数）",
+  "feedbackByOptionId": {
+   "b": "① come は I・you・複数のときの形です。 ② the next bus（三人称単数）を見ましょう。③ 正しくは comes。I don't know when the next bus comes.",
+   "c": "① coming だけでは文の動詞になりません。 ② the next bus（三人称単数）を見ましょう。③ 正しくは comes。I don't know when the next bus comes.",
+   "d": "① to come では文の動詞になりません。 ② the next bus（三人称単数）を見ましょう。③ 正しくは comes。I don't know when the next bus comes."
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-084",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Nobody knows who (　).",
+  "context": "A man cleans the park every morning. Nobody knows who (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "he is"
+   },
+   {
+    "id": "b",
+    "text": "is he"
+   },
+   {
+    "id": "c",
+    "text": "does he"
+   },
+   {
+    "id": "d",
+    "text": "he does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Nobody knows who he is.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "毎朝公園をそうじしている男の人がいます。彼がだれなのかだれも知りません。",
+  "clueJa": "who のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② who のあとを見ましょう。③ 正しくは he is。Nobody knows who he is.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② who のあとを見ましょう。③ 正しくは he is。Nobody knows who he is.",
+   "d": "① he does では be動詞がありません。 ② who のあとを見ましょう。③ 正しくは he is。Nobody knows who he is."
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-085",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I asked her why (　) to Japan.",
+  "context": "I talked with Ana, an exchange student. I asked her why (　) to Japan. She said she loves anime.",
+  "options": [
+   {
+    "id": "a",
+    "text": "she came"
+   },
+   {
+    "id": "b",
+    "text": "did she come"
+   },
+   {
+    "id": "c",
+    "text": "she coming"
+   },
+   {
+    "id": "d",
+    "text": "came she"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I asked her why she came to Japan.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "留学生のアナと話しました。なぜ日本に来たのかたずねました。",
+  "clueJa": "why のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② why のあとを見ましょう。③ 正しくは she came。I asked her why she came to Japan.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② why のあとを見ましょう。③ 正しくは she came。I asked her why she came to Japan.",
+   "d": "① came she は語順が逆です。 ② why のあとを見ましょう。③ 正しくは she came。I asked her why she came to Japan."
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-086",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I wondered (　) I could finish it in time.",
+  "context": "I had a lot of homework. I wondered (　) I could finish it in time.",
+  "options": [
+   {
+    "id": "a",
+    "text": "if"
+   },
+   {
+    "id": "b",
+    "text": "what"
+   },
+   {
+    "id": "c",
+    "text": "which"
+   },
+   {
+    "id": "d",
+    "text": "who"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wondered if I could finish it in time.",
+  "explanationJa": "「～かどうか」は if。",
+  "translationJa": "宿題がたくさんありました。時間内に終わらせられるかどうか心配でした。",
+  "clueJa": "I could finish（文が完成している）",
+  "feedbackByOptionId": {
+   "b": "① what を入れても文がつながりません。 ② I could finish（文が完成している）を見ましょう。③ 正しくは if。I wondered if I could finish it in time.",
+   "c": "① which を入れても文がつながりません。 ② I could finish（文が完成している）を見ましょう。③ 正しくは if。I wondered if I could finish it in time.",
+   "d": "① who を入れても文がつながりません。 ② I could finish（文が完成している）を見ましょう。③ 正しくは if。I wondered if I could finish it in time."
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-087",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "We learned how (　) the town after the earthquake.",
+  "context": "We studied the history of our town in class. We learned how (　) the town after the earthquake.",
+  "options": [
+   {
+    "id": "a",
+    "text": "people rebuilt"
+   },
+   {
+    "id": "b",
+    "text": "did people rebuild"
+   },
+   {
+    "id": "c",
+    "text": "people rebuilding"
+   },
+   {
+    "id": "d",
+    "text": "rebuilt people"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We learned how people rebuilt the town after the earthquake.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "授業で町の歴史を学びました。地震のあと人々がどのように町を立て直したかを学びました。",
+  "clueJa": "how のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② how のあとを見ましょう。③ 正しくは people rebuilt。We learned how people rebuilt the town after the earthquake.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② how のあとを見ましょう。③ 正しくは people rebuilt。We learned how people rebuilt the town after the earthquake.",
+   "d": "① rebuilt people は語順が逆です。 ② how のあとを見ましょう。③ 正しくは people rebuilt。We learned how people rebuilt the town after the earthquake."
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-088",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Scientists are trying to find out why (　) so fast.",
+  "context": "The ice in the Arctic is melting. Scientists are trying to find out why (　) so fast.",
+  "options": [
+   {
+    "id": "a",
+    "text": "the ice is melting"
+   },
+   {
+    "id": "b",
+    "text": "is the ice melting"
+   },
+   {
+    "id": "c",
+    "text": "does the ice melt"
+   },
+   {
+    "id": "d",
+    "text": "the ice does melting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Scientists are trying to find out why the ice is melting so fast.",
+  "explanationJa": "間接疑問は 疑問詞＋主語＋動詞 の語順。",
+  "translationJa": "北極の氷がとけています。科学者たちはなぜ氷がそんなに速くとけているのか調べようとしています。",
+  "clueJa": "why のあと",
+  "feedbackByOptionId": {
+   "b": "① ふつうの疑問文の語順です。文の中に入る疑問文（間接疑問）は 疑問詞＋主語＋動詞 の語順にします。 ② why のあとを見ましょう。③ 正しくは the ice is melting。Scientists are trying to find out why the ice is melting so fast.",
+   "c": "① 間接疑問では do／does／did を使わず、疑問詞＋主語＋動詞 にします。 ② why のあとを見ましょう。③ 正しくは the ice is melting。Scientists are trying to find out why the ice is melting so fast.",
+   "d": "① the ice does melting という形はありません。 ② why のあとを見ましょう。③ 正しくは the ice is melting。Scientists are trying to find out why the ice is melting so fast."
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。",
+  "glossary": {
+   "Arctic": "北極",
+   "melt": "とける"
+  }
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-089",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The map shows where each shelter (　).",
+  "context": "The town made a new disaster map. The map shows where each shelter (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The map shows where each shelter is.",
+  "explanationJa": "each＋単数名詞は単数あつかい。is。",
+  "translationJa": "町は新しい防災マップを作りました。その地図はそれぞれの避難所がどこにあるかを示しています。",
+  "clueJa": "each shelter（単数）",
+  "feedbackByOptionId": {
+   "b": "① are は複数の主語のときです。each shelter は単数あつかい。 ② each shelter（単数）を見ましょう。③ 正しくは is。The map shows where each shelter is.",
+   "c": "① does では be動詞がありません。 ② each shelter（単数）を見ましょう。③ 正しくは is。The map shows where each shelter is.",
+   "d": "① be は原形です。 ② each shelter（単数）を見ましょう。③ 正しくは is。The map shows where each shelter is."
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。",
+  "glossary": {
+   "shelter": "避難所"
+  }
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-090",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "文脈の中の間接疑問",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know how many kinds of birds (　) in this forest?",
+  "context": "This forest is famous for birds. Do you know how many kinds of birds (　) in this forest?",
+  "options": [
+   {
+    "id": "a",
+    "text": "live"
+   },
+   {
+    "id": "b",
+    "text": "lives"
+   },
+   {
+    "id": "c",
+    "text": "living"
+   },
+   {
+    "id": "d",
+    "text": "to live"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know how many kinds of birds live in this forest?",
+  "explanationJa": "主語は birds（複数）なので live。",
+  "translationJa": "この森は鳥で有名です。この森に何種類の鳥が住んでいるか知っていますか。",
+  "clueJa": "how many kinds of birds（主語）",
+  "feedbackByOptionId": {
+   "b": "① lives は単数の主語のときの形です。birds は複数。 ② how many kinds of birds（主語）を見ましょう。③ 正しくは live。Do you know how many kinds of birds live in this forest?",
+   "c": "① living だけでは文の動詞になりません。 ② how many kinds of birds（主語）を見ましょう。③ 正しくは live。Do you know how many kinds of birds live in this forest?",
+   "d": "① to live では文の動詞になりません。 ② how many kinds of birds（主語）を見ましょう。③ 正しくは live。Do you know how many kinds of birds live in this forest?"
+  },
+  "retryHintJa": "文の中の疑問は 疑問詞＋主語＋動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-091",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "あなたは彼がどこに住んでいるか知っていますか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Do you know"
+   },
+   {
+    "id": "t2",
+    "text": "where"
+   },
+   {
+    "id": "t3",
+    "text": "he"
+   },
+   {
+    "id": "t4",
+    "text": "lives?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Do you know where he lives?",
+  "explanationJa": "Do you know → where → he → lives。",
+  "translationJa": "あなたは彼がどこに住んでいるか知っていますか。",
+  "clueJa": "疑問詞＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：Do you know where does he live?（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-092",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私はこれが何かわかりません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "don't know"
+   },
+   {
+    "id": "t3",
+    "text": "what"
+   },
+   {
+    "id": "t4",
+    "text": "this is."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I don't know what this is.",
+  "explanationJa": "don't know → what → this is。",
+  "translationJa": "私はこれが何かわかりません。",
+  "clueJa": "what＋主語＋be動詞",
+  "orderFeedbackJa": "まちがえやすい例：I don't know what is this.（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-093",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "今何時か教えてください。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Please"
+   },
+   {
+    "id": "t2",
+    "text": "tell me"
+   },
+   {
+    "id": "t3",
+    "text": "what time"
+   },
+   {
+    "id": "t4",
+    "text": "it is."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Please tell me what time it is.",
+  "explanationJa": "tell me → what time → it is。",
+  "translationJa": "今何時か教えてください。",
+  "clueJa": "what time＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：Please tell me what time is it.（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-094",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼女がだれか知っていますか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Do you know"
+   },
+   {
+    "id": "t2",
+    "text": "who"
+   },
+   {
+    "id": "t3",
+    "text": "she"
+   },
+   {
+    "id": "t4",
+    "text": "is?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Do you know who she is?",
+  "explanationJa": "Do you know → who → she → is。",
+  "translationJa": "彼女がだれか知っていますか。",
+  "clueJa": "who＋主語＋be動詞",
+  "orderFeedbackJa": "まちがえやすい例：Do you know who is she?（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-095",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼がなぜ遅れたのかわかりません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "don't know"
+   },
+   {
+    "id": "t3",
+    "text": "why"
+   },
+   {
+    "id": "t4",
+    "text": "he was late."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I don't know why he was late.",
+  "explanationJa": "don't know → why → he was late。",
+  "translationJa": "彼がなぜ遅れたのかわかりません。",
+  "clueJa": "why＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：I don't know why was he late.（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-096",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "駅への行き方を教えてくれますか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Can you"
+   },
+   {
+    "id": "t2",
+    "text": "tell me"
+   },
+   {
+    "id": "t3",
+    "text": "how"
+   },
+   {
+    "id": "t4",
+    "text": "I can get to the station?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Can you tell me how I can get to the station?",
+  "explanationJa": "tell me → how → I can get ～。",
+  "translationJa": "駅への行き方を教えてくれますか。",
+  "clueJa": "how＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：Can you tell me how can I get ～（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-097",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "明日雨が降るかどうかわかりません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I'm not sure"
+   },
+   {
+    "id": "t2",
+    "text": "if"
+   },
+   {
+    "id": "t3",
+    "text": "it will rain"
+   },
+   {
+    "id": "t4",
+    "text": "tomorrow."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I'm not sure if it will rain tomorrow.",
+  "explanationJa": "I'm not sure → if → it will rain → tomorrow。",
+  "translationJa": "明日雨が降るかどうかわかりません。",
+  "clueJa": "if（～かどうか）",
+  "orderFeedbackJa": "まちがえやすい例：I'm not sure it will rain if tomorrow.（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-098",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼女が昨日何を買ったか知っていますか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Do you know"
+   },
+   {
+    "id": "t2",
+    "text": "what"
+   },
+   {
+    "id": "t3",
+    "text": "she"
+   },
+   {
+    "id": "t4",
+    "text": "bought"
+   },
+   {
+    "id": "t5",
+    "text": "yesterday?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "Do you know what she bought yesterday?",
+  "explanationJa": "Do you know → what → she → bought → yesterday。",
+  "translationJa": "彼女が昨日何を買ったか知っていますか。",
+  "clueJa": "what＋主語＋過去形",
+  "orderFeedbackJa": "まちがえやすい例：Do you know what did she buy yesterday?（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-099",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "そのお祭りがいつ行われるか教えてください。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Please"
+   },
+   {
+    "id": "t2",
+    "text": "tell me"
+   },
+   {
+    "id": "t3",
+    "text": "when"
+   },
+   {
+    "id": "t4",
+    "text": "the festival"
+   },
+   {
+    "id": "t5",
+    "text": "will be held."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "Please tell me when the festival will be held.",
+  "explanationJa": "tell me → when → the festival → will be held。",
+  "translationJa": "そのお祭りがいつ行われるか教えてください。",
+  "clueJa": "when＋主語＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：Please tell me when will the festival be held.（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M23-100",
+  "level": "junior",
+  "unitId": "M23",
+  "subtopic": "間接疑問の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "この町に何人住んでいるか知っていますか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Do you know"
+   },
+   {
+    "id": "t2",
+    "text": "how many people"
+   },
+   {
+    "id": "t3",
+    "text": "live"
+   },
+   {
+    "id": "t4",
+    "text": "in this town?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Do you know how many people live in this town?",
+  "explanationJa": "how many people → live → in this town。",
+  "translationJa": "この町に何人住んでいるか知っていますか。",
+  "clueJa": "how many people（主語）＋動詞",
+  "orderFeedbackJa": "まちがえやすい例：Do you know how many people do live in this town?（×）",
+  "retryHintJa": "Do you know／I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞。"
+ }
+]

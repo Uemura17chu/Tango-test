@@ -1,0 +1,4043 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-001",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の -ing（～している）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Look at that (　) baby.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sleeping"
+   },
+   {
+    "id": "b",
+    "text": "sleeps"
+   },
+   {
+    "id": "c",
+    "text": "sleep"
+   },
+   {
+    "id": "d",
+    "text": "slept"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look at that sleeping baby.",
+  "explanationJa": "「眠っている」は sleeping。",
+  "translationJa": "あの眠っている赤ちゃんを見て。",
+  "clueJa": "baby の前（～している）",
+  "feedbackByOptionId": {
+   "b": "① sleeps は動詞の現在形です。名詞の前には sleeping。 ② baby の前（～している）を見ましょう。③ 正しくは sleeping。Look at that sleeping baby.",
+   "c": "① sleep は原形・名詞です。 ② baby の前（～している）を見ましょう。③ 正しくは sleeping。Look at that sleeping baby.",
+   "d": "① slept は過去形・過去分詞です。「眠っている」は sleeping。 ② baby の前（～している）を見ましょう。③ 正しくは sleeping。Look at that sleeping baby."
+  },
+  "retryHintJa": "1語の -ing は名詞の前に置いて「～している（名詞）」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-002",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の -ing（～している）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I heard a (　) dog last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "barking"
+   },
+   {
+    "id": "b",
+    "text": "barks"
+   },
+   {
+    "id": "c",
+    "text": "bark"
+   },
+   {
+    "id": "d",
+    "text": "barked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I heard a barking dog last night.",
+  "explanationJa": "「ほえている」は barking。",
+  "translationJa": "昨夜ほえている犬の声が聞こえました。",
+  "clueJa": "dog の前（～している）",
+  "feedbackByOptionId": {
+   "b": "① barks は動詞の現在形です。 ② dog の前（～している）を見ましょう。③ 正しくは barking。I heard a barking dog last night.",
+   "c": "① bark は原形・名詞です。 ② dog の前（～している）を見ましょう。③ 正しくは barking。I heard a barking dog last night.",
+   "d": "① barked は過去形です。名詞の前で「ほえている」は barking。 ② dog の前（～している）を見ましょう。③ 正しくは barking。I heard a barking dog last night."
+  },
+  "retryHintJa": "1語の -ing は名詞の前に置いて「～している（名詞）」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-003",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の -ing（～している）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The (　) girl is my sister.",
+  "options": [
+   {
+    "id": "a",
+    "text": "smiling"
+   },
+   {
+    "id": "b",
+    "text": "smiles"
+   },
+   {
+    "id": "c",
+    "text": "smile"
+   },
+   {
+    "id": "d",
+    "text": "smiled"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The smiling girl is my sister.",
+  "explanationJa": "「ほほえんでいる」は smiling。",
+  "translationJa": "ほほえんでいる女の子は私の妹です。",
+  "clueJa": "girl の前（～している）",
+  "feedbackByOptionId": {
+   "b": "① smiles は動詞の現在形です。 ② girl の前（～している）を見ましょう。③ 正しくは smiling。The smiling girl is my sister.",
+   "c": "① smile は原形・名詞です。 ② girl の前（～している）を見ましょう。③ 正しくは smiling。The smiling girl is my sister.",
+   "d": "① smiled は過去形です。「ほほえんでいる」は smiling。 ② girl の前（～している）を見ましょう。③ 正しくは smiling。The smiling girl is my sister."
+  },
+  "retryHintJa": "1語の -ing は名詞の前に置いて「～している（名詞）」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-004",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の -ing（～している）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Don't touch the (　) water.",
+  "options": [
+   {
+    "id": "a",
+    "text": "boiling"
+   },
+   {
+    "id": "b",
+    "text": "boils"
+   },
+   {
+    "id": "c",
+    "text": "boil"
+   },
+   {
+    "id": "d",
+    "text": "boiled is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Don't touch the boiling water.",
+  "explanationJa": "「沸とうしている」は boiling。",
+  "translationJa": "沸とうしているお湯にさわらないで。",
+  "clueJa": "water の前（～している）",
+  "feedbackByOptionId": {
+   "b": "① boils は動詞の現在形です。 ② water の前（～している）を見ましょう。③ 正しくは boiling。Don't touch the boiling water.",
+   "c": "① boil は原形です。 ② water の前（～している）を見ましょう。③ 正しくは boiling。Don't touch the boiling water.",
+   "d": "① boiled is という形はここには入りません。 ② water の前（～している）を見ましょう。③ 正しくは boiling。Don't touch the boiling water."
+  },
+  "retryHintJa": "1語の -ing は名詞の前に置いて「～している（名詞）」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-005",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の -ing（～している）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "A (　) stone gathers no moss.",
+  "options": [
+   {
+    "id": "a",
+    "text": "rolling"
+   },
+   {
+    "id": "b",
+    "text": "rolls"
+   },
+   {
+    "id": "c",
+    "text": "roll"
+   },
+   {
+    "id": "d",
+    "text": "rolled is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "A rolling stone gathers no moss.",
+  "explanationJa": "「転がっている」は rolling。",
+  "translationJa": "転がる石にこけはつかない。",
+  "clueJa": "stone の前（～している）",
+  "feedbackByOptionId": {
+   "b": "① rolls は動詞の現在形です。 ② stone の前（～している）を見ましょう。③ 正しくは rolling。A rolling stone gathers no moss.",
+   "c": "① roll は原形・名詞です。 ② stone の前（～している）を見ましょう。③ 正しくは rolling。A rolling stone gathers no moss.",
+   "d": "① rolled is という形はここには入りません。 ② stone の前（～している）を見ましょう。③ 正しくは rolling。A rolling stone gathers no moss."
+  },
+  "retryHintJa": "1語の -ing は名詞の前に置いて「～している（名詞）」。",
+  "glossary": {
+   "moss": "こけ"
+  }
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-006",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の -ing（～している）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There are many (　) countries in Asia.",
+  "options": [
+   {
+    "id": "a",
+    "text": "developing"
+   },
+   {
+    "id": "b",
+    "text": "develops"
+   },
+   {
+    "id": "c",
+    "text": "develop"
+   },
+   {
+    "id": "d",
+    "text": "develop is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There are many developing countries in Asia.",
+  "explanationJa": "「発展している（途上の）」は developing。",
+  "translationJa": "アジアには発展している国がたくさんあります。",
+  "clueJa": "countries の前（～している）",
+  "feedbackByOptionId": {
+   "b": "① develops は動詞の現在形です。 ② countries の前（～している）を見ましょう。③ 正しくは developing。There are many developing countries in Asia.",
+   "c": "① develop は原形です。 ② countries の前（～している）を見ましょう。③ 正しくは developing。There are many developing countries in Asia.",
+   "d": "① develop is という形はありません。 ② countries の前（～している）を見ましょう。③ 正しくは developing。There are many developing countries in Asia."
+  },
+  "retryHintJa": "1語の -ing は名詞の前に置いて「～している（名詞）」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-007",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の過去分詞（～された）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My father bought a (　) car.",
+  "options": [
+   {
+    "id": "a",
+    "text": "used"
+   },
+   {
+    "id": "b",
+    "text": "using"
+   },
+   {
+    "id": "c",
+    "text": "uses"
+   },
+   {
+    "id": "d",
+    "text": "use"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My father bought a used car.",
+  "explanationJa": "車は「使われた」側なので used。",
+  "translationJa": "父は中古車（使われた車）を買いました。",
+  "clueJa": "car の前（～された）",
+  "feedbackByOptionId": {
+   "b": "① using だと車が「使っている」ことになります。 ② car の前（～された）を見ましょう。③ 正しくは used。My father bought a used car.",
+   "c": "① uses は動詞の現在形です。 ② car の前（～された）を見ましょう。③ 正しくは used。My father bought a used car.",
+   "d": "① use は原形・名詞です。 ② car の前（～された）を見ましょう。③ 正しくは used。My father bought a used car."
+  },
+  "retryHintJa": "1語の過去分詞は名詞の前に置いて「～された（名詞）」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-008",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の過去分詞（～された）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They found (　) treasure in the cave.",
+  "options": [
+   {
+    "id": "a",
+    "text": "hidden"
+   },
+   {
+    "id": "b",
+    "text": "hiding"
+   },
+   {
+    "id": "c",
+    "text": "hides"
+   },
+   {
+    "id": "d",
+    "text": "hid"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They found hidden treasure in the cave.",
+  "explanationJa": "宝は「かくされた」側なので hidden。",
+  "translationJa": "彼らは洞くつでかくされた宝を見つけました。",
+  "clueJa": "treasure の前（～された）",
+  "feedbackByOptionId": {
+   "b": "① hiding だと宝が自分で「かくれている・かくしている」ことになります。宝はかくされる側。 ② treasure の前（～された）を見ましょう。③ 正しくは hidden。They found hidden treasure in the cave.",
+   "c": "① hides は動詞の現在形です。 ② treasure の前（～された）を見ましょう。③ 正しくは hidden。They found hidden treasure in the cave.",
+   "d": "① hid は過去形です。名詞の前には過去分詞 hidden。 ② treasure の前（～された）を見ましょう。③ 正しくは hidden。They found hidden treasure in the cave."
+  },
+  "retryHintJa": "1語の過去分詞は名詞の前に置いて「～された（名詞）」。",
+  "glossary": {
+   "cave": "洞くつ"
+  }
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-009",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の過去分詞（～された）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I like (　) eggs better than raw ones.",
+  "options": [
+   {
+    "id": "a",
+    "text": "boiled"
+   },
+   {
+    "id": "b",
+    "text": "boils"
+   },
+   {
+    "id": "c",
+    "text": "boil"
+   },
+   {
+    "id": "d",
+    "text": "boiled is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I like boiled eggs better than raw ones.",
+  "explanationJa": "卵は「ゆでられた」側なので boiled。",
+  "translationJa": "生卵よりゆで卵のほうが好きです。",
+  "clueJa": "eggs の前と raw（生の）との比べ",
+  "feedbackByOptionId": {
+   "b": "① boils は動詞の現在形です。 ② eggs の前と raw（生の）との比べを見ましょう。③ 正しくは boiled。I like boiled eggs better than raw ones.",
+   "c": "① boil は原形です。 ② eggs の前と raw（生の）との比べを見ましょう。③ 正しくは boiled。I like boiled eggs better than raw ones.",
+   "d": "① boiled is という形はここには入りません。 ② eggs の前と raw（生の）との比べを見ましょう。③ 正しくは boiled。I like boiled eggs better than raw ones."
+  },
+  "retryHintJa": "1語の過去分詞は名詞の前に置いて「～された（名詞）」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-010",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の過去分詞（～された）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The police found the (　) bike.",
+  "options": [
+   {
+    "id": "a",
+    "text": "stolen"
+   },
+   {
+    "id": "b",
+    "text": "stealing"
+   },
+   {
+    "id": "c",
+    "text": "steals"
+   },
+   {
+    "id": "d",
+    "text": "stole"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The police found the stolen bike.",
+  "explanationJa": "自転車は「盗まれた」側なので stolen。",
+  "translationJa": "警察は盗まれた自転車を見つけました。",
+  "clueJa": "bike の前（～された）",
+  "feedbackByOptionId": {
+   "b": "① stealing だと自転車が「盗んでいる」ことになります。 ② bike の前（～された）を見ましょう。③ 正しくは stolen。The police found the stolen bike.",
+   "c": "① steals は動詞の現在形です。 ② bike の前（～された）を見ましょう。③ 正しくは stolen。The police found the stolen bike.",
+   "d": "① stole は過去形です。名詞の前には過去分詞 stolen。 ② bike の前（～された）を見ましょう。③ 正しくは stolen。The police found the stolen bike."
+  },
+  "retryHintJa": "1語の過去分詞は名詞の前に置いて「～された（名詞）」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-011",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞の前の過去分詞（～された）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Some people use only (　) paper.",
+  "options": [
+   {
+    "id": "a",
+    "text": "recycled"
+   },
+   {
+    "id": "b",
+    "text": "recycles"
+   },
+   {
+    "id": "c",
+    "text": "recycle is"
+   },
+   {
+    "id": "d",
+    "text": "to recycle"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Some people use only recycled paper.",
+  "explanationJa": "紙は「リサイクルされた」側なので recycled。",
+  "translationJa": "再生紙（リサイクルされた紙）だけを使う人もいます。",
+  "clueJa": "paper の前（～された）",
+  "feedbackByOptionId": {
+   "b": "① recycles は動詞の現在形です。名詞の前には過去分詞 recycled。 ② paper の前（～された）を見ましょう。③ 正しくは recycled。Some people use only recycled paper.",
+   "c": "① recycle is という形はありません。 ② paper の前（～された）を見ましょう。③ 正しくは recycled。Some people use only recycled paper.",
+   "d": "① use only to recycle paper とは言いません。名詞の前には recycled。 ② paper の前（～された）を見ましょう。③ 正しくは recycled。Some people use only recycled paper."
+  },
+  "retryHintJa": "1語の過去分詞は名詞の前に置いて「～された（名詞）」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-012",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The boy (　) soccer is my brother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "playing"
+   },
+   {
+    "id": "b",
+    "text": "plays"
+   },
+   {
+    "id": "c",
+    "text": "play"
+   },
+   {
+    "id": "d",
+    "text": "is playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The boy playing soccer is my brother.",
+  "explanationJa": "少年が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "サッカーをしている少年は私の兄です。",
+  "clueJa": "The boy と is（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① plays は動詞の現在形です。名詞を説明するときは -ing。 ② The boy と is（文の動詞）を見ましょう。③ 正しくは playing。The boy playing soccer is my brother.",
+   "c": "① play は原形です。名詞を説明するときは -ing。 ② The boy と is（文の動詞）を見ましょう。③ 正しくは playing。The boy playing soccer is my brother.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは playing だけ。 ② The boy と is（文の動詞）を見ましょう。③ 正しくは playing。The boy playing soccer is my brother."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-013",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Who is the girl (　) the piano?",
+  "options": [
+   {
+    "id": "a",
+    "text": "playing"
+   },
+   {
+    "id": "b",
+    "text": "plays"
+   },
+   {
+    "id": "c",
+    "text": "play"
+   },
+   {
+    "id": "d",
+    "text": "is playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Who is the girl playing the piano?",
+  "explanationJa": "女の子が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "ピアノをひいている女の子はだれですか。",
+  "clueJa": "the girl のあと",
+  "feedbackByOptionId": {
+   "b": "① plays は動詞の現在形です。名詞を説明するときは -ing。 ② the girl のあとを見ましょう。③ 正しくは playing。Who is the girl playing the piano?",
+   "c": "① play は原形です。名詞を説明するときは -ing。 ② the girl のあとを見ましょう。③ 正しくは playing。Who is the girl playing the piano?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは playing だけ。 ② the girl のあとを見ましょう。③ 正しくは playing。Who is the girl playing the piano?"
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-014",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know the man (　) by the door?",
+  "options": [
+   {
+    "id": "a",
+    "text": "standing"
+   },
+   {
+    "id": "b",
+    "text": "stands"
+   },
+   {
+    "id": "c",
+    "text": "stand"
+   },
+   {
+    "id": "d",
+    "text": "is standing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know the man standing by the door?",
+  "explanationJa": "男の人が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "ドアのそばに立っている男の人を知っていますか。",
+  "clueJa": "the man のあと",
+  "feedbackByOptionId": {
+   "b": "① stands は動詞の現在形です。名詞を説明するときは -ing。 ② the man のあとを見ましょう。③ 正しくは standing。Do you know the man standing by the door?",
+   "c": "① stand は原形です。名詞を説明するときは -ing。 ② the man のあとを見ましょう。③ 正しくは standing。Do you know the man standing by the door?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは standing だけ。 ② the man のあとを見ましょう。③ 正しくは standing。Do you know the man standing by the door?"
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-015",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The students (　) in the library are quiet.",
+  "options": [
+   {
+    "id": "a",
+    "text": "studying"
+   },
+   {
+    "id": "b",
+    "text": "studies"
+   },
+   {
+    "id": "c",
+    "text": "study"
+   },
+   {
+    "id": "d",
+    "text": "is studying"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The students studying in the library are quiet.",
+  "explanationJa": "生徒たちが「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "図書館で勉強している生徒たちは静かです。",
+  "clueJa": "The students と are（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① studies は動詞の現在形です。名詞を説明するときは -ing。 ② The students と are（文の動詞）を見ましょう。③ 正しくは studying。The students studying in the library are quiet.",
+   "c": "① study は原形です。名詞を説明するときは -ing。 ② The students と are（文の動詞）を見ましょう。③ 正しくは studying。The students studying in the library are quiet.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは studying だけ。 ② The students と are（文の動詞）を見ましょう。③ 正しくは studying。The students studying in the library are quiet."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-016",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Look at the cat (　) on the sofa.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sleeping"
+   },
+   {
+    "id": "b",
+    "text": "sleeps"
+   },
+   {
+    "id": "c",
+    "text": "sleep"
+   },
+   {
+    "id": "d",
+    "text": "is sleeping"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look at the cat sleeping on the sofa.",
+  "explanationJa": "ネコが「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "ソファで寝ているネコを見て。",
+  "clueJa": "the cat のあと",
+  "feedbackByOptionId": {
+   "b": "① sleeps は動詞の現在形です。名詞を説明するときは -ing。 ② the cat のあとを見ましょう。③ 正しくは sleeping。Look at the cat sleeping on the sofa.",
+   "c": "① sleep は原形です。名詞を説明するときは -ing。 ② the cat のあとを見ましょう。③ 正しくは sleeping。Look at the cat sleeping on the sofa.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは sleeping だけ。 ② the cat のあとを見ましょう。③ 正しくは sleeping。Look at the cat sleeping on the sofa."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-017",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The woman (　) a red coat is our teacher.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wearing"
+   },
+   {
+    "id": "b",
+    "text": "wears"
+   },
+   {
+    "id": "c",
+    "text": "wear"
+   },
+   {
+    "id": "d",
+    "text": "is wearing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The woman wearing a red coat is our teacher.",
+  "explanationJa": "女性が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "赤いコートを着ている女性は私たちの先生です。",
+  "clueJa": "The woman と is（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① wears は動詞の現在形です。名詞を説明するときは -ing。 ② The woman と is（文の動詞）を見ましょう。③ 正しくは wearing。The woman wearing a red coat is our teacher.",
+   "c": "① wear は原形です。名詞を説明するときは -ing。 ② The woman と is（文の動詞）を見ましょう。③ 正しくは wearing。The woman wearing a red coat is our teacher.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは wearing だけ。 ② The woman と is（文の動詞）を見ましょう。③ 正しくは wearing。The woman wearing a red coat is our teacher."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-018",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have a friend (　) in Canada.",
+  "options": [
+   {
+    "id": "a",
+    "text": "living"
+   },
+   {
+    "id": "b",
+    "text": "lives"
+   },
+   {
+    "id": "c",
+    "text": "live"
+   },
+   {
+    "id": "d",
+    "text": "is living"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have a friend living in Canada.",
+  "explanationJa": "友だちが「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "カナダに住んでいる友だちがいます。",
+  "clueJa": "a friend のあと",
+  "feedbackByOptionId": {
+   "b": "① lives は動詞の現在形です。名詞を説明するときは -ing。 ② a friend のあとを見ましょう。③ 正しくは living。I have a friend living in Canada.",
+   "c": "① live は原形です。名詞を説明するときは -ing。 ② a friend のあとを見ましょう。③ 正しくは living。I have a friend living in Canada.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは living だけ。 ② a friend のあとを見ましょう。③ 正しくは living。I have a friend living in Canada."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-019",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The children (　) in the park look happy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "running"
+   },
+   {
+    "id": "b",
+    "text": "runs"
+   },
+   {
+    "id": "c",
+    "text": "run"
+   },
+   {
+    "id": "d",
+    "text": "is running"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The children running in the park look happy.",
+  "explanationJa": "子どもたちが「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "公園で走っている子どもたちは楽しそうです。",
+  "clueJa": "The children と look（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① runs は動詞の現在形です。名詞を説明するときは -ing。 ② The children と look（文の動詞）を見ましょう。③ 正しくは running。The children running in the park look happy.",
+   "c": "① run は原形です。名詞を説明するときは -ing。 ② The children と look（文の動詞）を見ましょう。③ 正しくは running。The children running in the park look happy.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは running だけ。 ② The children と look（文の動詞）を見ましょう。③ 正しくは running。The children running in the park look happy."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-020",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The man (　) to Ms. Kato is the principal.",
+  "options": [
+   {
+    "id": "a",
+    "text": "talking"
+   },
+   {
+    "id": "b",
+    "text": "talks"
+   },
+   {
+    "id": "c",
+    "text": "talk"
+   },
+   {
+    "id": "d",
+    "text": "is talking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The man talking to Ms. Kato is the principal.",
+  "explanationJa": "男の人が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "加藤先生と話している男の人は校長先生です。",
+  "clueJa": "The man と is（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① talks は動詞の現在形です。名詞を説明するときは -ing。 ② The man と is（文の動詞）を見ましょう。③ 正しくは talking。The man talking to Ms. Kato is the principal.",
+   "c": "① talk は原形です。名詞を説明するときは -ing。 ② The man と is（文の動詞）を見ましょう。③ 正しくは talking。The man talking to Ms. Kato is the principal.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは talking だけ。 ② The man と is（文の動詞）を見ましょう。③ 正しくは talking。The man talking to Ms. Kato is the principal."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-021",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "There is a bird (　) on the roof.",
+  "options": [
+   {
+    "id": "a",
+    "text": "singing"
+   },
+   {
+    "id": "b",
+    "text": "sings"
+   },
+   {
+    "id": "c",
+    "text": "sing"
+   },
+   {
+    "id": "d",
+    "text": "is singing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "There is a bird singing on the roof.",
+  "explanationJa": "鳥が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "屋根の上で歌っている鳥がいます。",
+  "clueJa": "a bird のあと",
+  "feedbackByOptionId": {
+   "b": "① sings は動詞の現在形です。名詞を説明するときは -ing。 ② a bird のあとを見ましょう。③ 正しくは singing。There is a bird singing on the roof.",
+   "c": "① sing は原形です。名詞を説明するときは -ing。 ② a bird のあとを見ましょう。③ 正しくは singing。There is a bird singing on the roof.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは singing だけ。 ② a bird のあとを見ましょう。③ 正しくは singing。There is a bird singing on the roof."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-022",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "People (　) near the sea should know where to go in a tsunami.",
+  "options": [
+   {
+    "id": "a",
+    "text": "living"
+   },
+   {
+    "id": "b",
+    "text": "lives"
+   },
+   {
+    "id": "c",
+    "text": "live"
+   },
+   {
+    "id": "d",
+    "text": "is living"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "People living near the sea should know where to go in a tsunami.",
+  "explanationJa": "人々が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "海の近くに住んでいる人は、津波のときどこへ逃げるか知っておくべきです。",
+  "clueJa": "People と should know（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① lives は動詞の現在形です。名詞を説明するときは -ing。 ② People と should know（文の動詞）を見ましょう。③ 正しくは living。People living near the sea should know where to go in a tsunami.",
+   "c": "① live は原形です。名詞を説明するときは -ing。 ② People と should know（文の動詞）を見ましょう。③ 正しくは living。People living near the sea should know where to go in a tsunami.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは living だけ。 ② People と should know（文の動詞）を見ましょう。③ 正しくは living。People living near the sea should know where to go in a tsunami."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-023",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The volunteers (　) the river get up early every Sunday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "cleaning"
+   },
+   {
+    "id": "b",
+    "text": "cleans"
+   },
+   {
+    "id": "c",
+    "text": "clean"
+   },
+   {
+    "id": "d",
+    "text": "is cleaning"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The volunteers cleaning the river get up early every Sunday.",
+  "explanationJa": "ボランティアが「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "川をそうじしているボランティアは毎週日曜日に早起きします。",
+  "clueJa": "The volunteers と get up（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① cleans は動詞の現在形です。名詞を説明するときは -ing。 ② The volunteers と get up（文の動詞）を見ましょう。③ 正しくは cleaning。The volunteers cleaning the river get up early every Sunday.",
+   "c": "① clean は原形です。名詞を説明するときは -ing。 ② The volunteers と get up（文の動詞）を見ましょう。③ 正しくは cleaning。The volunteers cleaning the river get up early every Sunday.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは cleaning だけ。 ② The volunteers と get up（文の動詞）を見ましょう。③ 正しくは cleaning。The volunteers cleaning the river get up early every Sunday."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-024",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Scientists (　) robots for hospitals are working hard.",
+  "options": [
+   {
+    "id": "a",
+    "text": "developing"
+   },
+   {
+    "id": "b",
+    "text": "develops"
+   },
+   {
+    "id": "c",
+    "text": "develop"
+   },
+   {
+    "id": "d",
+    "text": "is developing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Scientists developing robots for hospitals are working hard.",
+  "explanationJa": "科学者たちが「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "病院用のロボットを開発している科学者たちは懸命に働いています。",
+  "clueJa": "Scientists と are working（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① develops は動詞の現在形です。名詞を説明するときは -ing。 ② Scientists と are working（文の動詞）を見ましょう。③ 正しくは developing。Scientists developing robots for hospitals are working hard.",
+   "c": "① develop は原形です。名詞を説明するときは -ing。 ② Scientists と are working（文の動詞）を見ましょう。③ 正しくは developing。Scientists developing robots for hospitals are working hard.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは developing だけ。 ② Scientists と are working（文の動詞）を見ましょう。③ 正しくは developing。Scientists developing robots for hospitals are working hard."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-025",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの -ing（～している…）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The number of tourists (　) Osaka is increasing.",
+  "options": [
+   {
+    "id": "a",
+    "text": "visiting"
+   },
+   {
+    "id": "b",
+    "text": "visits"
+   },
+   {
+    "id": "c",
+    "text": "visit"
+   },
+   {
+    "id": "d",
+    "text": "is visiting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The number of tourists visiting Osaka is increasing.",
+  "explanationJa": "観光客が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "大阪を訪れる観光客の数は増えています。",
+  "clueJa": "tourists と is increasing（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① visits は動詞の現在形です。名詞を説明するときは -ing。 ② tourists と is increasing（文の動詞）を見ましょう。③ 正しくは visiting。The number of tourists visiting Osaka is increasing.",
+   "c": "① visit は原形です。名詞を説明するときは -ing。 ② tourists と is increasing（文の動詞）を見ましょう。③ 正しくは visiting。The number of tourists visiting Osaka is increasing.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは visiting だけ。 ② tourists と is increasing（文の動詞）を見ましょう。③ 正しくは visiting。The number of tourists visiting Osaka is increasing."
+  },
+  "retryHintJa": "-ing に語句が続くときは名詞のあとに置く。the boy playing soccer「サッカーをしている少年」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-026",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This is a car (　) in Japan.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "making"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "is made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This is a car made in Japan.",
+  "explanationJa": "車は「～される」側なので過去分詞 made を名詞のあとに置く。",
+  "translationJa": "これは日本で作られた車です。",
+  "clueJa": "a car のあと",
+  "feedbackByOptionId": {
+   "b": "① making だと車が自分で「～している」ことになります。車は「～される」側なので過去分詞。 ② a car のあとを見ましょう。③ 正しくは made。This is a car made in Japan.",
+   "c": "① makes は動詞の現在形です。名詞を説明するときは過去分詞。 ② a car のあとを見ましょう。③ 正しくは made。This is a car made in Japan.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは made だけ。 ② a car のあとを見ましょう。③ 正しくは made。This is a car made in Japan."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-027",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I read a letter (　) in English.",
+  "options": [
+   {
+    "id": "a",
+    "text": "written"
+   },
+   {
+    "id": "b",
+    "text": "writing"
+   },
+   {
+    "id": "c",
+    "text": "writes"
+   },
+   {
+    "id": "d",
+    "text": "is written"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I read a letter written in English.",
+  "explanationJa": "手紙は「～される」側なので過去分詞 written を名詞のあとに置く。",
+  "translationJa": "英語で書かれた手紙を読みました。",
+  "clueJa": "a letter のあと",
+  "feedbackByOptionId": {
+   "b": "① writing だと手紙が自分で「～している」ことになります。手紙は「～される」側なので過去分詞。 ② a letter のあとを見ましょう。③ 正しくは written。I read a letter written in English.",
+   "c": "① writes は動詞の現在形です。名詞を説明するときは過去分詞。 ② a letter のあとを見ましょう。③ 正しくは written。I read a letter written in English.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは written だけ。 ② a letter のあとを見ましょう。③ 正しくは written。I read a letter written in English."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-028",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "English is a language (　) all over the world.",
+  "options": [
+   {
+    "id": "a",
+    "text": "spoken"
+   },
+   {
+    "id": "b",
+    "text": "speaking"
+   },
+   {
+    "id": "c",
+    "text": "speaks"
+   },
+   {
+    "id": "d",
+    "text": "is spoken"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "English is a language spoken all over the world.",
+  "explanationJa": "言語は「～される」側なので過去分詞 spoken を名詞のあとに置く。",
+  "translationJa": "英語は世界中で話されている言語です。",
+  "clueJa": "a language のあと",
+  "feedbackByOptionId": {
+   "b": "① speaking だと言語が自分で「～している」ことになります。言語は「～される」側なので過去分詞。 ② a language のあとを見ましょう。③ 正しくは spoken。English is a language spoken all over the world.",
+   "c": "① speaks は動詞の現在形です。名詞を説明するときは過去分詞。 ② a language のあとを見ましょう。③ 正しくは spoken。English is a language spoken all over the world.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは spoken だけ。 ② a language のあとを見ましょう。③ 正しくは spoken。English is a language spoken all over the world."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-029",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Look at the picture (　) by my sister.",
+  "options": [
+   {
+    "id": "a",
+    "text": "painted"
+   },
+   {
+    "id": "b",
+    "text": "painting"
+   },
+   {
+    "id": "c",
+    "text": "paints"
+   },
+   {
+    "id": "d",
+    "text": "is painted"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look at the picture painted by my sister.",
+  "explanationJa": "絵は「～される」側なので過去分詞 painted を名詞のあとに置く。",
+  "translationJa": "姉がかいた絵を見て。",
+  "clueJa": "the picture のあと",
+  "feedbackByOptionId": {
+   "b": "① painting だと絵が自分で「～している」ことになります。絵は「～される」側なので過去分詞。 ② the picture のあとを見ましょう。③ 正しくは painted。Look at the picture painted by my sister.",
+   "c": "① paints は動詞の現在形です。名詞を説明するときは過去分詞。 ② the picture のあとを見ましょう。③ 正しくは painted。Look at the picture painted by my sister.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは painted だけ。 ② the picture のあとを見ましょう。③ 正しくは painted。Look at the picture painted by my sister."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-030",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The temple (　) 1,000 years ago is famous.",
+  "options": [
+   {
+    "id": "a",
+    "text": "built"
+   },
+   {
+    "id": "b",
+    "text": "building"
+   },
+   {
+    "id": "c",
+    "text": "builds"
+   },
+   {
+    "id": "d",
+    "text": "is built"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The temple built 1,000 years ago is famous.",
+  "explanationJa": "寺は「～される」側なので過去分詞 built を名詞のあとに置く。",
+  "translationJa": "1000年前に建てられたその寺は有名です。",
+  "clueJa": "The temple と is（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① building だと寺が自分で「～している」ことになります。寺は「～される」側なので過去分詞。 ② The temple と is（文の動詞）を見ましょう。③ 正しくは built。The temple built 1,000 years ago is famous.",
+   "c": "① builds は動詞の現在形です。名詞を説明するときは過去分詞。 ② The temple と is（文の動詞）を見ましょう。③ 正しくは built。The temple built 1,000 years ago is famous.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは built だけ。 ② The temple と is（文の動詞）を見ましょう。③ 正しくは built。The temple built 1,000 years ago is famous."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-031",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She has a bag (　) in Italy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "making"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "is made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She has a bag made in Italy.",
+  "explanationJa": "かばんは「～される」側なので過去分詞 made を名詞のあとに置く。",
+  "translationJa": "彼女はイタリア製のかばんを持っています。",
+  "clueJa": "a bag のあと",
+  "feedbackByOptionId": {
+   "b": "① making だとかばんが自分で「～している」ことになります。かばんは「～される」側なので過去分詞。 ② a bag のあとを見ましょう。③ 正しくは made。She has a bag made in Italy.",
+   "c": "① makes は動詞の現在形です。名詞を説明するときは過去分詞。 ② a bag のあとを見ましょう。③ 正しくは made。She has a bag made in Italy.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは made だけ。 ② a bag のあとを見ましょう。③ 正しくは made。She has a bag made in Italy."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-032",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The book (　) by the student became popular.",
+  "options": [
+   {
+    "id": "a",
+    "text": "written"
+   },
+   {
+    "id": "b",
+    "text": "writing"
+   },
+   {
+    "id": "c",
+    "text": "writes"
+   },
+   {
+    "id": "d",
+    "text": "is written"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The book written by the student became popular.",
+  "explanationJa": "本は「～される」側なので過去分詞 written を名詞のあとに置く。",
+  "translationJa": "その生徒が書いた本は人気になりました。",
+  "clueJa": "The book と became（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① writing だと本が自分で「～している」ことになります。本は「～される」側なので過去分詞。 ② The book と became（文の動詞）を見ましょう。③ 正しくは written。The book written by the student became popular.",
+   "c": "① writes は動詞の現在形です。名詞を説明するときは過去分詞。 ② The book と became（文の動詞）を見ましょう。③ 正しくは written。The book written by the student became popular.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは written だけ。 ② The book と became（文の動詞）を見ましょう。③ 正しくは written。The book written by the student became popular."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-033",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We ate fish (　) in the river.",
+  "options": [
+   {
+    "id": "a",
+    "text": "caught"
+   },
+   {
+    "id": "b",
+    "text": "catching"
+   },
+   {
+    "id": "c",
+    "text": "catches"
+   },
+   {
+    "id": "d",
+    "text": "is caught"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We ate fish caught in the river.",
+  "explanationJa": "魚は「～される」側なので過去分詞 caught を名詞のあとに置く。",
+  "translationJa": "私たちは川でとれた魚を食べました。",
+  "clueJa": "fish のあと",
+  "feedbackByOptionId": {
+   "b": "① catching だと魚が自分で「～している」ことになります。魚は「～される」側なので過去分詞。 ② fish のあとを見ましょう。③ 正しくは caught。We ate fish caught in the river.",
+   "c": "① catches は動詞の現在形です。名詞を説明するときは過去分詞。 ② fish のあとを見ましょう。③ 正しくは caught。We ate fish caught in the river.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは caught だけ。 ② fish のあとを見ましょう。③ 正しくは caught。We ate fish caught in the river."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-034",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The dog (　) Pochi is very smart.",
+  "options": [
+   {
+    "id": "a",
+    "text": "named"
+   },
+   {
+    "id": "b",
+    "text": "naming"
+   },
+   {
+    "id": "c",
+    "text": "names"
+   },
+   {
+    "id": "d",
+    "text": "is named"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The dog named Pochi is very smart.",
+  "explanationJa": "犬は「～される」側なので過去分詞 named を名詞のあとに置く。",
+  "translationJa": "ポチという名前の犬はとても賢いです。",
+  "clueJa": "The dog と is（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① naming だと犬が自分で「～している」ことになります。犬は「～される」側なので過去分詞。 ② The dog と is（文の動詞）を見ましょう。③ 正しくは named。The dog named Pochi is very smart.",
+   "c": "① names は動詞の現在形です。名詞を説明するときは過去分詞。 ② The dog と is（文の動詞）を見ましょう。③ 正しくは named。The dog named Pochi is very smart.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは named だけ。 ② The dog と is（文の動詞）を見ましょう。③ 正しくは named。The dog named Pochi is very smart."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-035",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "These are photos (　) during the trip.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taken"
+   },
+   {
+    "id": "b",
+    "text": "taking"
+   },
+   {
+    "id": "c",
+    "text": "takes"
+   },
+   {
+    "id": "d",
+    "text": "is taken"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "These are photos taken during the trip.",
+  "explanationJa": "写真は「～される」側なので過去分詞 taken を名詞のあとに置く。",
+  "translationJa": "これらは旅行中にとられた写真です。",
+  "clueJa": "photos のあと",
+  "feedbackByOptionId": {
+   "b": "① taking だと写真が自分で「～している」ことになります。写真は「～される」側なので過去分詞。 ② photos のあとを見ましょう。③ 正しくは taken。These are photos taken during the trip.",
+   "c": "① takes は動詞の現在形です。名詞を説明するときは過去分詞。 ② photos のあとを見ましょう。③ 正しくは taken。These are photos taken during the trip.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは taken だけ。 ② photos のあとを見ましょう。③ 正しくは taken。These are photos taken during the trip."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-036",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The bridge (　) last year is very strong.",
+  "options": [
+   {
+    "id": "a",
+    "text": "repaired"
+   },
+   {
+    "id": "b",
+    "text": "repairing"
+   },
+   {
+    "id": "c",
+    "text": "repairs"
+   },
+   {
+    "id": "d",
+    "text": "is repaired"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The bridge repaired last year is very strong.",
+  "explanationJa": "橋は「～される」側なので過去分詞 repaired を名詞のあとに置く。",
+  "translationJa": "去年修理された橋はとても丈夫です。",
+  "clueJa": "The bridge と is（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① repairing だと橋が自分で「～している」ことになります。橋は「～される」側なので過去分詞。 ② The bridge と is（文の動詞）を見ましょう。③ 正しくは repaired。The bridge repaired last year is very strong.",
+   "c": "① repairs は動詞の現在形です。名詞を説明するときは過去分詞。 ② The bridge と is（文の動詞）を見ましょう。③ 正しくは repaired。The bridge repaired last year is very strong.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは repaired だけ。 ② The bridge と is（文の動詞）を見ましょう。③ 正しくは repaired。The bridge repaired last year is very strong."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-037",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Most of the trash (　) on the beach was plastic.",
+  "options": [
+   {
+    "id": "a",
+    "text": "found"
+   },
+   {
+    "id": "b",
+    "text": "finding"
+   },
+   {
+    "id": "c",
+    "text": "finds"
+   },
+   {
+    "id": "d",
+    "text": "is found"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Most of the trash found on the beach was plastic.",
+  "explanationJa": "ごみは「～される」側なので過去分詞 found を名詞のあとに置く。",
+  "translationJa": "浜辺で見つかったごみのほとんどはプラスチックでした。",
+  "clueJa": "the trash と was（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① finding だとごみが自分で「～している」ことになります。ごみは「～される」側なので過去分詞。 ② the trash と was（文の動詞）を見ましょう。③ 正しくは found。Most of the trash found on the beach was plastic.",
+   "c": "① finds は動詞の現在形です。名詞を説明するときは過去分詞。 ② the trash と was（文の動詞）を見ましょう。③ 正しくは found。Most of the trash found on the beach was plastic.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは found だけ。 ② the trash と was（文の動詞）を見ましょう。③ 正しくは found。Most of the trash found on the beach was plastic."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-038",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Rice (　) in this area is sold all over Japan.",
+  "options": [
+   {
+    "id": "a",
+    "text": "grown"
+   },
+   {
+    "id": "b",
+    "text": "growing"
+   },
+   {
+    "id": "c",
+    "text": "grows"
+   },
+   {
+    "id": "d",
+    "text": "is grown"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Rice grown in this area is sold all over Japan.",
+  "explanationJa": "米は「～される」側なので過去分詞 grown を名詞のあとに置く。",
+  "translationJa": "この地域で育てられた米は日本中で売られています。",
+  "clueJa": "Rice と is sold（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① growing だと米が自分で「～している」ことになります。米は「～される」側なので過去分詞。 ② Rice と is sold（文の動詞）を見ましょう。③ 正しくは grown。Rice grown in this area is sold all over Japan.",
+   "c": "① grows は動詞の現在形です。名詞を説明するときは過去分詞。 ② Rice と is sold（文の動詞）を見ましょう。③ 正しくは grown。Rice grown in this area is sold all over Japan.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは grown だけ。 ② Rice と is sold（文の動詞）を見ましょう。③ 正しくは grown。Rice grown in this area is sold all over Japan."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-039",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "名詞のあとの過去分詞（～された…）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The song (　) by the students moved everyone.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sung"
+   },
+   {
+    "id": "b",
+    "text": "singing"
+   },
+   {
+    "id": "c",
+    "text": "sings"
+   },
+   {
+    "id": "d",
+    "text": "is sung"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The song sung by the students moved everyone.",
+  "explanationJa": "歌は「～される」側なので過去分詞 sung を名詞のあとに置く。",
+  "translationJa": "生徒たちが歌った歌はみんなを感動させました。",
+  "clueJa": "The song と moved（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① singing だと歌が自分で「～している」ことになります。歌は「～される」側なので過去分詞。 ② The song と moved（文の動詞）を見ましょう。③ 正しくは sung。The song sung by the students moved everyone.",
+   "c": "① sings は動詞の現在形です。名詞を説明するときは過去分詞。 ② The song と moved（文の動詞）を見ましょう。③ 正しくは sung。The song sung by the students moved everyone.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは sung だけ。 ② The song と moved（文の動詞）を見ましょう。③ 正しくは sung。The song sung by the students moved everyone."
+  },
+  "retryHintJa": "過去分詞に語句が続くときは名詞のあとに置く。a car made in Japan「日本で作られた車」。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-040",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The man (　) a book is my uncle.",
+  "options": [
+   {
+    "id": "a",
+    "text": "reading"
+   },
+   {
+    "id": "b",
+    "text": "read"
+   },
+   {
+    "id": "c",
+    "text": "reads"
+   },
+   {
+    "id": "d",
+    "text": "is reading"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The man reading a book is my uncle.",
+  "explanationJa": "男の人は「読んでいる」側なので reading。",
+  "translationJa": "本を読んでいる男の人は私のおじです。",
+  "clueJa": "The man と a book",
+  "feedbackByOptionId": {
+   "b": "① read（過去分詞）だと男の人が「読まれる」ことになります。 ② The man と a bookを見ましょう。③ 正しくは reading。The man reading a book is my uncle.",
+   "c": "① reads は動詞の現在形です。名詞を説明するときは -ing。 ② The man と a bookを見ましょう。③ 正しくは reading。The man reading a book is my uncle.",
+   "d": "① is を入れると文の動詞が2つになります。 ② The man と a bookを見ましょう。③ 正しくは reading。The man reading a book is my uncle."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-041",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have a cake (　) by my mother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "making"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "is made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have a cake made by my mother.",
+  "explanationJa": "ケーキは「作られる」側なので made。",
+  "translationJa": "母が作ったケーキがあります。",
+  "clueJa": "a cake と by my mother",
+  "feedbackByOptionId": {
+   "b": "① making だとケーキが「作っている」ことになります。 ② a cake と by my motherを見ましょう。③ 正しくは made。I have a cake made by my mother.",
+   "c": "① makes は動詞の現在形です。 ② a cake と by my motherを見ましょう。③ 正しくは made。I have a cake made by my mother.",
+   "d": "① is を入れると文の動詞が2つになります。 ② a cake と by my motherを見ましょう。③ 正しくは made。I have a cake made by my mother."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-042",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The girl (　) with Ken is Mika.",
+  "options": [
+   {
+    "id": "a",
+    "text": "dancing"
+   },
+   {
+    "id": "b",
+    "text": "danced"
+   },
+   {
+    "id": "c",
+    "text": "dances"
+   },
+   {
+    "id": "d",
+    "text": "is dancing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The girl dancing with Ken is Mika.",
+  "explanationJa": "女の子は「おどっている」側なので dancing。",
+  "translationJa": "ケンとおどっている女の子はミカです。",
+  "clueJa": "The girl と with Ken",
+  "feedbackByOptionId": {
+   "b": "① danced（過去分詞）だと女の子が「おどられる」ことになります。 ② The girl と with Kenを見ましょう。③ 正しくは dancing。The girl dancing with Ken is Mika.",
+   "c": "① dances は動詞の現在形です。 ② The girl と with Kenを見ましょう。③ 正しくは dancing。The girl dancing with Ken is Mika.",
+   "d": "① is を入れると文の動詞が2つになります。 ② The girl と with Kenを見ましょう。③ 正しくは dancing。The girl dancing with Ken is Mika."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-043",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The window (　) by the boy was expensive.",
+  "options": [
+   {
+    "id": "a",
+    "text": "broken"
+   },
+   {
+    "id": "b",
+    "text": "breaking"
+   },
+   {
+    "id": "c",
+    "text": "breaks"
+   },
+   {
+    "id": "d",
+    "text": "is broken"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The window broken by the boy was expensive.",
+  "explanationJa": "窓は「割られた」側なので broken。",
+  "translationJa": "少年が割った窓は高価でした。",
+  "clueJa": "The window と by the boy",
+  "feedbackByOptionId": {
+   "b": "① breaking だと窓が「割っている」ことになります。by the boy と合いません。 ② The window と by the boyを見ましょう。③ 正しくは broken。The window broken by the boy was expensive.",
+   "c": "① breaks は動詞の現在形です。 ② The window と by the boyを見ましょう。③ 正しくは broken。The window broken by the boy was expensive.",
+   "d": "① is を入れると文の動詞が2つになります。 ② The window と by the boyを見ましょう。③ 正しくは broken。The window broken by the boy was expensive."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-044",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do you know the boy (　) the bike?",
+  "options": [
+   {
+    "id": "a",
+    "text": "riding"
+   },
+   {
+    "id": "b",
+    "text": "ridden"
+   },
+   {
+    "id": "c",
+    "text": "rides"
+   },
+   {
+    "id": "d",
+    "text": "is riding"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know the boy riding the bike?",
+  "explanationJa": "少年は「乗っている」側なので riding。",
+  "translationJa": "自転車に乗っている少年を知っていますか。",
+  "clueJa": "the boy と the bike",
+  "feedbackByOptionId": {
+   "b": "① ridden だと少年が「乗られる」ことになります。 ② the boy と the bikeを見ましょう。③ 正しくは riding。Do you know the boy riding the bike?",
+   "c": "① rides は動詞の現在形です。 ② the boy と the bikeを見ましょう。③ 正しくは riding。Do you know the boy riding the bike?",
+   "d": "① is を入れると文の動詞が2つになります。 ② the boy と the bikeを見ましょう。③ 正しくは riding。Do you know the boy riding the bike?"
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-045",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This is a song (　) by many people.",
+  "options": [
+   {
+    "id": "a",
+    "text": "loved"
+   },
+   {
+    "id": "b",
+    "text": "loving"
+   },
+   {
+    "id": "c",
+    "text": "loves"
+   },
+   {
+    "id": "d",
+    "text": "is loved"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This is a song loved by many people.",
+  "explanationJa": "歌は「愛される」側なので loved。",
+  "translationJa": "これは多くの人に愛されている歌です。",
+  "clueJa": "a song と by many people",
+  "feedbackByOptionId": {
+   "b": "① loving だと歌が「愛している」ことになります。 ② a song と by many peopleを見ましょう。③ 正しくは loved。This is a song loved by many people.",
+   "c": "① loves は動詞の現在形です。 ② a song と by many peopleを見ましょう。③ 正しくは loved。This is a song loved by many people.",
+   "d": "① is を入れると文の動詞が2つになります。 ② a song と by many peopleを見ましょう。③ 正しくは loved。This is a song loved by many people."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-046",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The festival (　) every summer attracts many visitors.",
+  "options": [
+   {
+    "id": "a",
+    "text": "held"
+   },
+   {
+    "id": "b",
+    "text": "holding"
+   },
+   {
+    "id": "c",
+    "text": "holds"
+   },
+   {
+    "id": "d",
+    "text": "is held"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The festival held every summer attracts many visitors.",
+  "explanationJa": "祭りは「開かれる」側なので held。",
+  "translationJa": "毎年夏に開かれる祭りは多くの観光客を集めます。",
+  "clueJa": "The festival と attracts（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① holding だと祭りが「開いている」ことになります。 ② The festival と attracts（文の動詞）を見ましょう。③ 正しくは held。The festival held every summer attracts many visitors.",
+   "c": "① holds は動詞の現在形です。 ② The festival と attracts（文の動詞）を見ましょう。③ 正しくは held。The festival held every summer attracts many visitors.",
+   "d": "① is を入れると文の動詞が2つになります。 ② The festival と attracts（文の動詞）を見ましょう。③ 正しくは held。The festival held every summer attracts many visitors."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-047",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The people (　) for the bus looked cold.",
+  "options": [
+   {
+    "id": "a",
+    "text": "waiting"
+   },
+   {
+    "id": "b",
+    "text": "waited"
+   },
+   {
+    "id": "c",
+    "text": "waits"
+   },
+   {
+    "id": "d",
+    "text": "were waiting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The people waiting for the bus looked cold.",
+  "explanationJa": "人々は「待っている」側なので waiting。",
+  "translationJa": "バスを待っている人々は寒そうでした。",
+  "clueJa": "The people と looked（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① waited（過去分詞）だと人々が「待たれる」ことになります。 ② The people と looked（文の動詞）を見ましょう。③ 正しくは waiting。The people waiting for the bus looked cold.",
+   "c": "① waits は動詞の現在形です。 ② The people と looked（文の動詞）を見ましょう。③ 正しくは waiting。The people waiting for the bus looked cold.",
+   "d": "① were を入れると文の動詞が2つになります。 ② The people と looked（文の動詞）を見ましょう。③ 正しくは waiting。The people waiting for the bus looked cold."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-048",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Medicine (　) from this plant helps many patients.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "making"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "is made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Medicine made from this plant helps many patients.",
+  "explanationJa": "薬は「作られる」側なので made。",
+  "translationJa": "この植物から作られた薬は多くの患者を助けています。",
+  "clueJa": "Medicine と helps（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① making だと薬が「作っている」ことになります。 ② Medicine と helps（文の動詞）を見ましょう。③ 正しくは made。Medicine made from this plant helps many patients.",
+   "c": "① makes は動詞の現在形です。 ② Medicine と helps（文の動詞）を見ましょう。③ 正しくは made。Medicine made from this plant helps many patients.",
+   "d": "① is を入れると文の動詞が2つになります。 ② Medicine と helps（文の動詞）を見ましょう。③ 正しくは made。Medicine made from this plant helps many patients."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-049",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The girl (　) next to me on the train was reading a comic.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sitting"
+   },
+   {
+    "id": "b",
+    "text": "sit"
+   },
+   {
+    "id": "c",
+    "text": "sits"
+   },
+   {
+    "id": "d",
+    "text": "was sitting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The girl sitting next to me on the train was reading a comic.",
+  "explanationJa": "女の子は「座っている」側なので sitting。",
+  "translationJa": "電車で私のとなりに座っていた女の子はマンガを読んでいました。",
+  "clueJa": "The girl と was reading（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① sit は原形です。名詞を説明するときは -ing。 ② The girl と was reading（文の動詞）を見ましょう。③ 正しくは sitting。The girl sitting next to me on the train was reading a comic.",
+   "c": "① sits は動詞の現在形です。 ② The girl と was reading（文の動詞）を見ましょう。③ 正しくは sitting。The girl sitting next to me on the train was reading a comic.",
+   "d": "① was を入れると文の動詞が2つになります。 ② The girl と was reading（文の動詞）を見ましょう。③ 正しくは sitting。The girl sitting next to me on the train was reading a comic."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-050",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The boy (　) in the pool is Taro.",
+  "options": [
+   {
+    "id": "a",
+    "text": "swimming"
+   },
+   {
+    "id": "b",
+    "text": "swims"
+   },
+   {
+    "id": "c",
+    "text": "swim"
+   },
+   {
+    "id": "d",
+    "text": "is swimming"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The boy swimming in the pool is Taro.",
+  "explanationJa": "少年が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "プールで泳いでいる少年はタロウです。",
+  "clueJa": "The boy と is（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① swims は動詞の現在形です。名詞を説明するときは -ing。 ② The boy と is（文の動詞）を見ましょう。③ 正しくは swimming。The boy swimming in the pool is Taro.",
+   "c": "① swim は原形です。名詞を説明するときは -ing。 ② The boy と is（文の動詞）を見ましょう。③ 正しくは swimming。The boy swimming in the pool is Taro.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは swimming だけ。 ② The boy と is（文の動詞）を見ましょう。③ 正しくは swimming。The boy swimming in the pool is Taro."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-051",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I want a T-shirt (　) by her.",
+  "options": [
+   {
+    "id": "a",
+    "text": "designed"
+   },
+   {
+    "id": "b",
+    "text": "designing"
+   },
+   {
+    "id": "c",
+    "text": "designs"
+   },
+   {
+    "id": "d",
+    "text": "is designed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I want a T-shirt designed by her.",
+  "explanationJa": "Tシャツは「～される」側なので過去分詞 designed を名詞のあとに置く。",
+  "translationJa": "彼女がデザインしたTシャツがほしいです。",
+  "clueJa": "a T-shirt と by her",
+  "feedbackByOptionId": {
+   "b": "① designing だとTシャツが自分で「～している」ことになります。Tシャツは「～される」側なので過去分詞。 ② a T-shirt と by herを見ましょう。③ 正しくは designed。I want a T-shirt designed by her.",
+   "c": "① designs は動詞の現在形です。名詞を説明するときは過去分詞。 ② a T-shirt と by herを見ましょう。③ 正しくは designed。I want a T-shirt designed by her.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは designed だけ。 ② a T-shirt と by herを見ましょう。③ 正しくは designed。I want a T-shirt designed by her."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-052",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The (　) child wanted his mother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "crying"
+   },
+   {
+    "id": "b",
+    "text": "cries"
+   },
+   {
+    "id": "c",
+    "text": "cry"
+   },
+   {
+    "id": "d",
+    "text": "cried"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The crying child wanted his mother.",
+  "explanationJa": "「泣いている」は crying。",
+  "translationJa": "泣いている子どもはお母さんをさがしていました。",
+  "clueJa": "child の前（～している）",
+  "feedbackByOptionId": {
+   "b": "① cries は動詞の現在形です。 ② child の前（～している）を見ましょう。③ 正しくは crying。The crying child wanted his mother.",
+   "c": "① cry は原形・名詞です。 ② child の前（～している）を見ましょう。③ 正しくは crying。The crying child wanted his mother.",
+   "d": "① cried は過去形です。「泣いている」は crying。 ② child の前（～している）を見ましょう。③ 正しくは crying。The crying child wanted his mother."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-053",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I found the (　) wallet under my bed.",
+  "options": [
+   {
+    "id": "a",
+    "text": "lost"
+   },
+   {
+    "id": "b",
+    "text": "losing"
+   },
+   {
+    "id": "c",
+    "text": "loses"
+   },
+   {
+    "id": "d",
+    "text": "lose"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I found the lost wallet under my bed.",
+  "explanationJa": "財布は「なくされた」側なので lost。",
+  "translationJa": "なくした財布をベッドの下で見つけました。",
+  "clueJa": "wallet の前（～された）",
+  "feedbackByOptionId": {
+   "b": "① losing だと財布が「なくしている」ことになります。 ② wallet の前（～された）を見ましょう。③ 正しくは lost。I found the lost wallet under my bed.",
+   "c": "① loses は動詞の現在形です。 ② wallet の前（～された）を見ましょう。③ 正しくは lost。I found the lost wallet under my bed.",
+   "d": "① lose は原形です。 ② wallet の前（～された）を見ましょう。③ 正しくは lost。I found the lost wallet under my bed."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-054",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The lady (　) flowers at the station is kind.",
+  "options": [
+   {
+    "id": "a",
+    "text": "selling"
+   },
+   {
+    "id": "b",
+    "text": "sells"
+   },
+   {
+    "id": "c",
+    "text": "sell"
+   },
+   {
+    "id": "d",
+    "text": "is selling"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The lady selling flowers at the station is kind.",
+  "explanationJa": "女性が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "駅で花を売っている女性は親切です。",
+  "clueJa": "The lady と is（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① sells は動詞の現在形です。名詞を説明するときは -ing。 ② The lady と is（文の動詞）を見ましょう。③ 正しくは selling。The lady selling flowers at the station is kind.",
+   "c": "① sell は原形です。名詞を説明するときは -ing。 ② The lady と is（文の動詞）を見ましょう。③ 正しくは selling。The lady selling flowers at the station is kind.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは selling だけ。 ② The lady と is（文の動詞）を見ましょう。③ 正しくは selling。The lady selling flowers at the station is kind."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-055",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Is this the key (　) for the gym?",
+  "options": [
+   {
+    "id": "a",
+    "text": "used"
+   },
+   {
+    "id": "b",
+    "text": "using"
+   },
+   {
+    "id": "c",
+    "text": "uses"
+   },
+   {
+    "id": "d",
+    "text": "is used"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is this the key used for the gym?",
+  "explanationJa": "かぎは「～される」側なので過去分詞 used を名詞のあとに置く。",
+  "translationJa": "これは体育館に使われるかぎですか。",
+  "clueJa": "the key のあと",
+  "feedbackByOptionId": {
+   "b": "① using だとかぎが自分で「～している」ことになります。かぎは「～される」側なので過去分詞。 ② the key のあとを見ましょう。③ 正しくは used。Is this the key used for the gym?",
+   "c": "① uses は動詞の現在形です。名詞を説明するときは過去分詞。 ② the key のあとを見ましょう。③ 正しくは used。Is this the key used for the gym?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは used だけ。 ② the key のあとを見ましょう。③ 正しくは used。Is this the key used for the gym?"
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-056",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Products (　) at this shop are made by local people.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sold"
+   },
+   {
+    "id": "b",
+    "text": "selling"
+   },
+   {
+    "id": "c",
+    "text": "sells"
+   },
+   {
+    "id": "d",
+    "text": "is sold"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Products sold at this shop are made by local people.",
+  "explanationJa": "商品は「～される」側なので過去分詞 sold を名詞のあとに置く。",
+  "translationJa": "この店で売られている商品は地元の人が作っています。",
+  "clueJa": "Products と are made（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① selling だと商品が自分で「～している」ことになります。商品は「～される」側なので過去分詞。 ② Products と are made（文の動詞）を見ましょう。③ 正しくは sold。Products sold at this shop are made by local people.",
+   "c": "① sells は動詞の現在形です。名詞を説明するときは過去分詞。 ② Products と are made（文の動詞）を見ましょう。③ 正しくは sold。Products sold at this shop are made by local people.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは sold だけ。 ② Products と are made（文の動詞）を見ましょう。③ 正しくは sold。Products sold at this shop are made by local people."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-057",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Children (　) outside in summer need a lot of water.",
+  "options": [
+   {
+    "id": "a",
+    "text": "playing"
+   },
+   {
+    "id": "b",
+    "text": "plays"
+   },
+   {
+    "id": "c",
+    "text": "play"
+   },
+   {
+    "id": "d",
+    "text": "is playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Children playing outside in summer need a lot of water.",
+  "explanationJa": "子どもたちが「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "夏に外で遊ぶ子どもたちはたくさんの水が必要です。",
+  "clueJa": "Children と need（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① plays は動詞の現在形です。名詞を説明するときは -ing。 ② Children と need（文の動詞）を見ましょう。③ 正しくは playing。Children playing outside in summer need a lot of water.",
+   "c": "① play は原形です。名詞を説明するときは -ing。 ② Children と need（文の動詞）を見ましょう。③ 正しくは playing。Children playing outside in summer need a lot of water.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは playing だけ。 ② Children と need（文の動詞）を見ましょう。③ 正しくは playing。Children playing outside in summer need a lot of water."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-058",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "This is a picture (　) in Okinawa.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taken"
+   },
+   {
+    "id": "b",
+    "text": "taking"
+   },
+   {
+    "id": "c",
+    "text": "takes"
+   },
+   {
+    "id": "d",
+    "text": "is taken"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This is a picture taken in Okinawa.",
+  "explanationJa": "写真は「～される」側なので過去分詞 taken を名詞のあとに置く。",
+  "translationJa": "これは沖縄でとられた写真です。",
+  "clueJa": "a picture のあと",
+  "feedbackByOptionId": {
+   "b": "① taking だと写真が自分で「～している」ことになります。写真は「～される」側なので過去分詞。 ② a picture のあとを見ましょう。③ 正しくは taken。This is a picture taken in Okinawa.",
+   "c": "① takes は動詞の現在形です。名詞を説明するときは過去分詞。 ② a picture のあとを見ましょう。③ 正しくは taken。This is a picture taken in Okinawa.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは taken だけ。 ② a picture のあとを見ましょう。③ 正しくは taken。This is a picture taken in Okinawa."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-059",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Look at that (　) bird.",
+  "options": [
+   {
+    "id": "a",
+    "text": "flying"
+   },
+   {
+    "id": "b",
+    "text": "flies"
+   },
+   {
+    "id": "c",
+    "text": "fly"
+   },
+   {
+    "id": "d",
+    "text": "flew"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look at that flying bird.",
+  "explanationJa": "「飛んでいる」は flying。",
+  "translationJa": "あの飛んでいる鳥を見て。",
+  "clueJa": "bird の前（～している）",
+  "feedbackByOptionId": {
+   "b": "① flies は動詞の現在形です。 ② bird の前（～している）を見ましょう。③ 正しくは flying。Look at that flying bird.",
+   "c": "① fly は原形・名詞です。 ② bird の前（～している）を見ましょう。③ 正しくは flying。Look at that flying bird.",
+   "d": "① flew は過去形です。 ② bird の前（～している）を見ましょう。③ 正しくは flying。Look at that flying bird."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-060",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "-ing か過去分詞か",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The email (　) by the teacher was very long.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sent"
+   },
+   {
+    "id": "b",
+    "text": "sending"
+   },
+   {
+    "id": "c",
+    "text": "sends"
+   },
+   {
+    "id": "d",
+    "text": "is sent"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The email sent by the teacher was very long.",
+  "explanationJa": "メールは「～される」側なので過去分詞 sent を名詞のあとに置く。",
+  "translationJa": "先生から送られたメールはとても長かったです。",
+  "clueJa": "The email と was（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① sending だとメールが自分で「～している」ことになります。メールは「～される」側なので過去分詞。 ② The email と was（文の動詞）を見ましょう。③ 正しくは sent。The email sent by the teacher was very long.",
+   "c": "① sends は動詞の現在形です。名詞を説明するときは過去分詞。 ② The email と was（文の動詞）を見ましょう。③ 正しくは sent。The email sent by the teacher was very long.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは sent だけ。 ② The email と was（文の動詞）を見ましょう。③ 正しくは sent。The email sent by the teacher was very long."
+  },
+  "retryHintJa": "名詞が「～している」なら -ing、「～される」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-061",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who is that boy?\nB: The boy (　) with Yuki? He's my cousin.",
+  "options": [
+   {
+    "id": "a",
+    "text": "talking"
+   },
+   {
+    "id": "b",
+    "text": "talks"
+   },
+   {
+    "id": "c",
+    "text": "talk"
+   },
+   {
+    "id": "d",
+    "text": "is talking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The boy talking with Yuki? He's my cousin.",
+  "explanationJa": "男の子が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "A：あの男の子はだれ？ B：ユキと話している男の子？ 私のいとこだよ。",
+  "clueJa": "The boy のあと",
+  "feedbackByOptionId": {
+   "b": "① talks は動詞の現在形です。名詞を説明するときは -ing。 ② The boy のあとを見ましょう。③ 正しくは talking。The boy talking with Yuki? He's my cousin.",
+   "c": "① talk は原形です。名詞を説明するときは -ing。 ② The boy のあとを見ましょう。③ 正しくは talking。The boy talking with Yuki? He's my cousin.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは talking だけ。 ② The boy のあとを見ましょう。③ 正しくは talking。The boy talking with Yuki? He's my cousin."
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-062",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What a nice watch!\nB: Thanks. It's a watch (　) in Switzerland.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "making"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "is made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Thanks. It's a watch made in Switzerland.",
+  "explanationJa": "時計は「～される」側なので過去分詞 made を名詞のあとに置く。",
+  "translationJa": "A：すてきな時計だね！ B：ありがとう。スイス製の時計なんだ。",
+  "clueJa": "a watch のあと",
+  "feedbackByOptionId": {
+   "b": "① making だと時計が自分で「～している」ことになります。時計は「～される」側なので過去分詞。 ② a watch のあとを見ましょう。③ 正しくは made。Thanks. It's a watch made in Switzerland.",
+   "c": "① makes は動詞の現在形です。名詞を説明するときは過去分詞。 ② a watch のあとを見ましょう。③ 正しくは made。Thanks. It's a watch made in Switzerland.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは made だけ。 ② a watch のあとを見ましょう。③ 正しくは made。Thanks. It's a watch made in Switzerland."
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-063",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Which is your mother?\nB: The woman (　) a white hat.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wearing"
+   },
+   {
+    "id": "b",
+    "text": "wears"
+   },
+   {
+    "id": "c",
+    "text": "wear"
+   },
+   {
+    "id": "d",
+    "text": "is wearing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The woman wearing a white hat.",
+  "explanationJa": "女の人が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "A：どの人がお母さん？ B：白いぼうしをかぶっている女の人だよ。",
+  "clueJa": "The woman のあと",
+  "feedbackByOptionId": {
+   "b": "① wears は動詞の現在形です。名詞を説明するときは -ing。 ② The woman のあとを見ましょう。③ 正しくは wearing。The woman wearing a white hat.",
+   "c": "① wear は原形です。名詞を説明するときは -ing。 ② The woman のあとを見ましょう。③ 正しくは wearing。The woman wearing a white hat.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは wearing だけ。 ② The woman のあとを見ましょう。③ 正しくは wearing。The woman wearing a white hat."
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-064",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Be quiet. There's a (　) baby.\nB: Oh, sorry.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sleeping"
+   },
+   {
+    "id": "b",
+    "text": "sleeps"
+   },
+   {
+    "id": "c",
+    "text": "sleep"
+   },
+   {
+    "id": "d",
+    "text": "slept"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Be quiet. There's a sleeping baby.",
+  "explanationJa": "「寝ている」は sleeping。",
+  "translationJa": "A：静かに。赤ちゃんが寝ているよ。B：あ、ごめん。",
+  "clueJa": "baby の前（～している）",
+  "feedbackByOptionId": {
+   "b": "① sleeps は動詞の現在形です。 ② baby の前（～している）を見ましょう。③ 正しくは sleeping。Be quiet. There's a sleeping baby.",
+   "c": "① sleep は原形・名詞です。 ② baby の前（～している）を見ましょう。③ 正しくは sleeping。Be quiet. There's a sleeping baby.",
+   "d": "① slept は過去形です。 ② baby の前（～している）を見ましょう。③ 正しくは sleeping。Be quiet. There's a sleeping baby."
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-065",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What are you reading?\nB: A book (　) by a famous scientist.",
+  "options": [
+   {
+    "id": "a",
+    "text": "written"
+   },
+   {
+    "id": "b",
+    "text": "writing"
+   },
+   {
+    "id": "c",
+    "text": "writes"
+   },
+   {
+    "id": "d",
+    "text": "is written"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "A book written by a famous scientist.",
+  "explanationJa": "本は「～される」側なので過去分詞 written を名詞のあとに置く。",
+  "translationJa": "A：何を読んでいるの？ B：有名な科学者が書いた本だよ。",
+  "clueJa": "A book のあと",
+  "feedbackByOptionId": {
+   "b": "① writing だと本が自分で「～している」ことになります。本は「～される」側なので過去分詞。 ② A book のあとを見ましょう。③ 正しくは written。A book written by a famous scientist.",
+   "c": "① writes は動詞の現在形です。名詞を説明するときは過去分詞。 ② A book のあとを見ましょう。③ 正しくは written。A book written by a famous scientist.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは written だけ。 ② A book のあとを見ましょう。③ 正しくは written。A book written by a famous scientist."
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-066",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know the students (　) over there?\nB: Yes. They're in my class.",
+  "options": [
+   {
+    "id": "a",
+    "text": "dancing"
+   },
+   {
+    "id": "b",
+    "text": "dances"
+   },
+   {
+    "id": "c",
+    "text": "dance"
+   },
+   {
+    "id": "d",
+    "text": "is dancing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know the students dancing over there?",
+  "explanationJa": "生徒たちが「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "A：あそこでおどっている生徒たちを知ってる？ B：うん。同じクラスだよ。",
+  "clueJa": "the students のあと",
+  "feedbackByOptionId": {
+   "b": "① dances は動詞の現在形です。名詞を説明するときは -ing。 ② the students のあとを見ましょう。③ 正しくは dancing。Do you know the students dancing over there?",
+   "c": "① dance は原形です。名詞を説明するときは -ing。 ② the students のあとを見ましょう。③ 正しくは dancing。Do you know the students dancing over there?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは dancing だけ。 ② the students のあとを見ましょう。③ 正しくは dancing。Do you know the students dancing over there?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-067",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is this your bike?\nB: No. It's a bike (　) by my brother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "used"
+   },
+   {
+    "id": "b",
+    "text": "using"
+   },
+   {
+    "id": "c",
+    "text": "uses"
+   },
+   {
+    "id": "d",
+    "text": "is used"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No. It's a bike used by my brother.",
+  "explanationJa": "自転車は「～される」側なので過去分詞 used を名詞のあとに置く。",
+  "translationJa": "A：これはあなたの自転車？ B：ううん。兄が使っている自転車だよ。",
+  "clueJa": "a bike と by my brother",
+  "feedbackByOptionId": {
+   "b": "① using だと自転車が自分で「～している」ことになります。自転車は「～される」側なので過去分詞。 ② a bike と by my brotherを見ましょう。③ 正しくは used。No. It's a bike used by my brother.",
+   "c": "① uses は動詞の現在形です。名詞を説明するときは過去分詞。 ② a bike と by my brotherを見ましょう。③ 正しくは used。No. It's a bike used by my brother.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは used だけ。 ② a bike と by my brotherを見ましょう。③ 正しくは used。No. It's a bike used by my brother."
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-068",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What's the language (　) in Brazil?\nB: It's Portuguese.",
+  "options": [
+   {
+    "id": "a",
+    "text": "spoken"
+   },
+   {
+    "id": "b",
+    "text": "speaking"
+   },
+   {
+    "id": "c",
+    "text": "speaks"
+   },
+   {
+    "id": "d",
+    "text": "is spoken"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What's the language spoken in Brazil?",
+  "explanationJa": "言語は「～される」側なので過去分詞 spoken を名詞のあとに置く。",
+  "translationJa": "A：ブラジルで話されている言語は何？ B：ポルトガル語だよ。",
+  "clueJa": "the language のあと",
+  "feedbackByOptionId": {
+   "b": "① speaking だと言語が自分で「～している」ことになります。言語は「～される」側なので過去分詞。 ② the language のあとを見ましょう。③ 正しくは spoken。What's the language spoken in Brazil?",
+   "c": "① speaks は動詞の現在形です。名詞を説明するときは過去分詞。 ② the language のあとを見ましょう。③ 正しくは spoken。What's the language spoken in Brazil?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは spoken だけ。 ② the language のあとを見ましょう。③ 正しくは spoken。What's the language spoken in Brazil?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-069",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who's the man (　) the guitar on the stage?\nB: That's Mr. Ito, our music teacher.",
+  "options": [
+   {
+    "id": "a",
+    "text": "playing"
+   },
+   {
+    "id": "b",
+    "text": "plays"
+   },
+   {
+    "id": "c",
+    "text": "play"
+   },
+   {
+    "id": "d",
+    "text": "is playing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Who's the man playing the guitar on the stage?",
+  "explanationJa": "男の人が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "A：ステージでギターをひいている男の人はだれ？ B：音楽の伊藤先生だよ。",
+  "clueJa": "the man のあと",
+  "feedbackByOptionId": {
+   "b": "① plays は動詞の現在形です。名詞を説明するときは -ing。 ② the man のあとを見ましょう。③ 正しくは playing。Who's the man playing the guitar on the stage?",
+   "c": "① play は原形です。名詞を説明するときは -ing。 ② the man のあとを見ましょう。③ 正しくは playing。Who's the man playing the guitar on the stage?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは playing だけ。 ② the man のあとを見ましょう。③ 正しくは playing。Who's the man playing the guitar on the stage?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-070",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Have you seen the movie (　) in Osaka?\nB: Yes! I saw my school in it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "filmed"
+   },
+   {
+    "id": "b",
+    "text": "filming"
+   },
+   {
+    "id": "c",
+    "text": "films"
+   },
+   {
+    "id": "d",
+    "text": "is filmed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Have you seen the movie filmed in Osaka?",
+  "explanationJa": "映画は「～される」側なので過去分詞 filmed を名詞のあとに置く。",
+  "translationJa": "A：大阪で撮影された映画を見た？ B：うん！自分の学校が映ってたよ。",
+  "clueJa": "the movie のあと",
+  "feedbackByOptionId": {
+   "b": "① filming だと映画が自分で「～している」ことになります。映画は「～される」側なので過去分詞。 ② the movie のあとを見ましょう。③ 正しくは filmed。Have you seen the movie filmed in Osaka?",
+   "c": "① films は動詞の現在形です。名詞を説明するときは過去分詞。 ② the movie のあとを見ましょう。③ 正しくは filmed。Have you seen the movie filmed in Osaka?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは filmed だけ。 ② the movie のあとを見ましょう。③ 正しくは filmed。Have you seen the movie filmed in Osaka?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-071",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you eat the (　) potatoes?\nB: Yes. They were delicious.",
+  "options": [
+   {
+    "id": "a",
+    "text": "baked"
+   },
+   {
+    "id": "b",
+    "text": "bakes"
+   },
+   {
+    "id": "c",
+    "text": "bake"
+   },
+   {
+    "id": "d",
+    "text": "to bake"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Did you eat the baked potatoes?",
+  "explanationJa": "じゃがいもは「焼かれた」側なので baked。",
+  "translationJa": "A：焼いたじゃがいも食べた？ B：うん。おいしかったよ。",
+  "clueJa": "potatoes の前（～された）",
+  "feedbackByOptionId": {
+   "b": "① bakes は動詞の現在形です。 ② potatoes の前（～された）を見ましょう。③ 正しくは baked。Did you eat the baked potatoes?",
+   "c": "① bake は原形です。 ② potatoes の前（～された）を見ましょう。③ 正しくは baked。Did you eat the baked potatoes?",
+   "d": "① to bake は名詞の前には置きません。 ② potatoes の前（～された）を見ましょう。③ 正しくは baked。Did you eat the baked potatoes?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-072",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Look at the dog (　) after the ball!\nB: It's so fast!",
+  "options": [
+   {
+    "id": "a",
+    "text": "running"
+   },
+   {
+    "id": "b",
+    "text": "runs"
+   },
+   {
+    "id": "c",
+    "text": "run"
+   },
+   {
+    "id": "d",
+    "text": "is running"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Look at the dog running after the ball!",
+  "explanationJa": "犬が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "A：ボールを追いかけて走っている犬を見て！ B：すごく速いね！",
+  "clueJa": "the dog のあと",
+  "feedbackByOptionId": {
+   "b": "① runs は動詞の現在形です。名詞を説明するときは -ing。 ② the dog のあとを見ましょう。③ 正しくは running。Look at the dog running after the ball!",
+   "c": "① run は原形です。名詞を説明するときは -ing。 ② the dog のあとを見ましょう。③ 正しくは running。Look at the dog running after the ball!",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは running だけ。 ② the dog のあとを見ましょう。③ 正しくは running。Look at the dog running after the ball!"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-073",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: This is a temple (　) about 1,300 years ago.\nB: Wow, it's so old!",
+  "options": [
+   {
+    "id": "a",
+    "text": "built"
+   },
+   {
+    "id": "b",
+    "text": "building"
+   },
+   {
+    "id": "c",
+    "text": "builds"
+   },
+   {
+    "id": "d",
+    "text": "is built"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "This is a temple built about 1,300 years ago.",
+  "explanationJa": "寺は「～される」側なので過去分詞 built を名詞のあとに置く。",
+  "translationJa": "A：これは約1300年前に建てられたお寺です。B：わあ、とても古いね！",
+  "clueJa": "a temple のあと",
+  "feedbackByOptionId": {
+   "b": "① building だと寺が自分で「～している」ことになります。寺は「～される」側なので過去分詞。 ② a temple のあとを見ましょう。③ 正しくは built。This is a temple built about 1,300 years ago.",
+   "c": "① builds は動詞の現在形です。名詞を説明するときは過去分詞。 ② a temple のあとを見ましょう。③ 正しくは built。This is a temple built about 1,300 years ago.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは built だけ。 ② a temple のあとを見ましょう。③ 正しくは built。This is a temple built about 1,300 years ago."
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-074",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you know anyone (　) French?\nB: Yes. My aunt can.",
+  "options": [
+   {
+    "id": "a",
+    "text": "speaking"
+   },
+   {
+    "id": "b",
+    "text": "speaks"
+   },
+   {
+    "id": "c",
+    "text": "speak"
+   },
+   {
+    "id": "d",
+    "text": "is speaking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do you know anyone speaking French?",
+  "explanationJa": "人が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "A：フランス語を話す人を知ってる？ B：うん。おばが話せるよ。",
+  "clueJa": "anyone のあと",
+  "feedbackByOptionId": {
+   "b": "① speaks は動詞の現在形です。名詞を説明するときは -ing。 ② anyone のあとを見ましょう。③ 正しくは speaking。Do you know anyone speaking French?",
+   "c": "① speak は原形です。名詞を説明するときは -ing。 ② anyone のあとを見ましょう。③ 正しくは speaking。Do you know anyone speaking French?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは speaking だけ。 ② anyone のあとを見ましょう。③ 正しくは speaking。Do you know anyone speaking French?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-075",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who is the girl (　) at us?\nB: I don't know. Maybe she knows you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "looking"
+   },
+   {
+    "id": "b",
+    "text": "looked"
+   },
+   {
+    "id": "c",
+    "text": "looks"
+   },
+   {
+    "id": "d",
+    "text": "is looking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Who is the girl looking at us?",
+  "explanationJa": "女の子は「見ている」側なので looking。",
+  "translationJa": "A：私たちを見ているあの女の子はだれ？ B：わからない。あなたのことを知ってるのかも。",
+  "clueJa": "the girl と at us",
+  "feedbackByOptionId": {
+   "b": "① looked（過去分詞）だと女の子が「見られる」ことになります。 ② the girl と at usを見ましょう。③ 正しくは looking。Who is the girl looking at us?",
+   "c": "① looks は動詞の現在形です。 ② the girl と at usを見ましょう。③ 正しくは looking。Who is the girl looking at us?",
+   "d": "① is を入れると文の動詞が2つになります。 ② the girl と at usを見ましょう。③ 正しくは looking。Who is the girl looking at us?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-076",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you buy anything at the market?\nB: Yes. Some vegetables (　) by local farmers.",
+  "options": [
+   {
+    "id": "a",
+    "text": "grown"
+   },
+   {
+    "id": "b",
+    "text": "growing"
+   },
+   {
+    "id": "c",
+    "text": "grows"
+   },
+   {
+    "id": "d",
+    "text": "is grown"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes. Some vegetables grown by local farmers.",
+  "explanationJa": "野菜は「～される」側なので過去分詞 grown を名詞のあとに置く。",
+  "translationJa": "A：市場で何か買った？ B：うん。地元の農家が育てた野菜をね。",
+  "clueJa": "vegetables と by local farmers",
+  "feedbackByOptionId": {
+   "b": "① growing だと野菜が自分で「～している」ことになります。野菜は「～される」側なので過去分詞。 ② vegetables と by local farmersを見ましょう。③ 正しくは grown。Yes. Some vegetables grown by local farmers.",
+   "c": "① grows は動詞の現在形です。名詞を説明するときは過去分詞。 ② vegetables と by local farmersを見ましょう。③ 正しくは grown。Yes. Some vegetables grown by local farmers.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは grown だけ。 ② vegetables と by local farmersを見ましょう。③ 正しくは grown。Yes. Some vegetables grown by local farmers."
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-077",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How many people (　) in this city speak English?\nB: I'm not sure, but many do.",
+  "options": [
+   {
+    "id": "a",
+    "text": "living"
+   },
+   {
+    "id": "b",
+    "text": "lives"
+   },
+   {
+    "id": "c",
+    "text": "live"
+   },
+   {
+    "id": "d",
+    "text": "is living"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "How many people living in this city speak English?",
+  "explanationJa": "人々が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "A：この市に住んでいる人のうち、英語を話す人は何人いるの？ B：わからないけど、多くの人が話すよ。",
+  "clueJa": "people と speak（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① lives は動詞の現在形です。名詞を説明するときは -ing。 ② people と speak（文の動詞）を見ましょう。③ 正しくは living。How many people living in this city speak English?",
+   "c": "① live は原形です。名詞を説明するときは -ing。 ② people と speak（文の動詞）を見ましょう。③ 正しくは living。How many people living in this city speak English?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは living だけ。 ② people と speak（文の動詞）を見ましょう。③ 正しくは living。How many people living in this city speak English?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-078",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is that the bridge (　) in the earthquake?\nB: Yes. It's open again now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "damaged"
+   },
+   {
+    "id": "b",
+    "text": "damaging"
+   },
+   {
+    "id": "c",
+    "text": "damages"
+   },
+   {
+    "id": "d",
+    "text": "is damaged"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Is that the bridge damaged in the earthquake?",
+  "explanationJa": "橋は「～される」側なので過去分詞 damaged を名詞のあとに置く。",
+  "translationJa": "A：あれが地震でこわれた橋？ B：うん。今はまた通れるよ。",
+  "clueJa": "the bridge のあと",
+  "feedbackByOptionId": {
+   "b": "① damaging だと橋が自分で「～している」ことになります。橋は「～される」側なので過去分詞。 ② the bridge のあとを見ましょう。③ 正しくは damaged。Is that the bridge damaged in the earthquake?",
+   "c": "① damages は動詞の現在形です。名詞を説明するときは過去分詞。 ② the bridge のあとを見ましょう。③ 正しくは damaged。Is that the bridge damaged in the earthquake?",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは damaged だけ。 ② the bridge のあとを見ましょう。③ 正しくは damaged。Is that the bridge damaged in the earthquake?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-079",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Who are those people (　) for the train?\nB: They're tourists from Korea.",
+  "options": [
+   {
+    "id": "a",
+    "text": "waiting"
+   },
+   {
+    "id": "b",
+    "text": "waited"
+   },
+   {
+    "id": "c",
+    "text": "waits"
+   },
+   {
+    "id": "d",
+    "text": "are waiting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Who are those people waiting for the train?",
+  "explanationJa": "人々は「待っている」側なので waiting。",
+  "translationJa": "A：電車を待っているあの人たちはだれ？ B：韓国からの観光客だよ。",
+  "clueJa": "those people と for the train",
+  "feedbackByOptionId": {
+   "b": "① waited（過去分詞）だと人々が「待たれる」ことになります。 ② those people と for the trainを見ましょう。③ 正しくは waiting。Who are those people waiting for the train?",
+   "c": "① waits は動詞の現在形です。 ② those people と for the trainを見ましょう。③ 正しくは waiting。Who are those people waiting for the train?",
+   "d": "① are を入れると文の動詞が2つになります。 ② those people と for the trainを見ましょう。③ 正しくは waiting。Who are those people waiting for the train?"
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-080",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "会話の中の分詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I want to read a book (　) in easy English.\nB: Try this one.",
+  "options": [
+   {
+    "id": "a",
+    "text": "written"
+   },
+   {
+    "id": "b",
+    "text": "writing"
+   },
+   {
+    "id": "c",
+    "text": "writes"
+   },
+   {
+    "id": "d",
+    "text": "is written"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I want to read a book written in easy English.",
+  "explanationJa": "本は「～される」側なので過去分詞 written を名詞のあとに置く。",
+  "translationJa": "A：やさしい英語で書かれた本を読みたいな。B：これを読んでみて。",
+  "clueJa": "a book のあと",
+  "feedbackByOptionId": {
+   "b": "① writing だと本が自分で「～している」ことになります。本は「～される」側なので過去分詞。 ② a book のあとを見ましょう。③ 正しくは written。I want to read a book written in easy English.",
+   "c": "① writes は動詞の現在形です。名詞を説明するときは過去分詞。 ② a book のあとを見ましょう。③ 正しくは written。I want to read a book written in easy English.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは written だけ。 ② a book のあとを見ましょう。③ 正しくは written。I want to read a book written in easy English."
+  },
+  "retryHintJa": "人やものを「～している」「～された」で説明する。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-081",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The girl (　) next to him is his sister.",
+  "context": "This is a picture of Ken's family. The girl (　) next to him is his sister.",
+  "options": [
+   {
+    "id": "a",
+    "text": "standing"
+   },
+   {
+    "id": "b",
+    "text": "stands"
+   },
+   {
+    "id": "c",
+    "text": "stand"
+   },
+   {
+    "id": "d",
+    "text": "is standing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The girl standing next to him is his sister.",
+  "explanationJa": "女の子が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "これはケンの家族の写真です。ケンのとなりに立っている女の子は妹です。",
+  "clueJa": "The girl と is（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① stands は動詞の現在形です。名詞を説明するときは -ing。 ② The girl と is（文の動詞）を見ましょう。③ 正しくは standing。The girl standing next to him is his sister.",
+   "c": "① stand は原形です。名詞を説明するときは -ing。 ② The girl と is（文の動詞）を見ましょう。③ 正しくは standing。The girl standing next to him is his sister.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは standing だけ。 ② The girl と is（文の動詞）を見ましょう。③ 正しくは standing。The girl standing next to him is his sister."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-082",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "It was a present (　) by my grandmother.",
+  "context": "A package arrived yesterday. It was a present (　) by my grandmother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "sent"
+   },
+   {
+    "id": "b",
+    "text": "sending"
+   },
+   {
+    "id": "c",
+    "text": "sends"
+   },
+   {
+    "id": "d",
+    "text": "is sent"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It was a present sent by my grandmother.",
+  "explanationJa": "プレゼントは「～される」側なので過去分詞 sent を名詞のあとに置く。",
+  "translationJa": "昨日、小包が届きました。祖母から送られたプレゼントでした。",
+  "clueJa": "a present と by my grandmother",
+  "feedbackByOptionId": {
+   "b": "① sending だとプレゼントが自分で「～している」ことになります。プレゼントは「～される」側なので過去分詞。 ② a present と by my grandmotherを見ましょう。③ 正しくは sent。It was a present sent by my grandmother.",
+   "c": "① sends は動詞の現在形です。名詞を説明するときは過去分詞。 ② a present と by my grandmotherを見ましょう。③ 正しくは sent。It was a present sent by my grandmother.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは sent だけ。 ② a present と by my grandmotherを見ましょう。③ 正しくは sent。It was a present sent by my grandmother."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-083",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Many people (　) in the park were enjoying the cherry blossoms.",
+  "context": "Spring came. Many people (　) in the park were enjoying the cherry blossoms.",
+  "options": [
+   {
+    "id": "a",
+    "text": "walking"
+   },
+   {
+    "id": "b",
+    "text": "walks"
+   },
+   {
+    "id": "c",
+    "text": "walk"
+   },
+   {
+    "id": "d",
+    "text": "is walking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Many people walking in the park were enjoying the cherry blossoms.",
+  "explanationJa": "人々が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "春になりました。公園を歩いている多くの人が桜を楽しんでいました。",
+  "clueJa": "Many people と were enjoying（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① walks は動詞の現在形です。名詞を説明するときは -ing。 ② Many people と were enjoying（文の動詞）を見ましょう。③ 正しくは walking。Many people walking in the park were enjoying the cherry blossoms.",
+   "c": "① walk は原形です。名詞を説明するときは -ing。 ② Many people と were enjoying（文の動詞）を見ましょう。③ 正しくは walking。Many people walking in the park were enjoying the cherry blossoms.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは walking だけ。 ② Many people と were enjoying（文の動詞）を見ましょう。③ 正しくは walking。Many people walking in the park were enjoying the cherry blossoms."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-084",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "They ate curry (　) by the students.",
+  "context": "At the camp, the teachers were hungry. They ate curry (　) by the students.",
+  "options": [
+   {
+    "id": "a",
+    "text": "cooked"
+   },
+   {
+    "id": "b",
+    "text": "cooking"
+   },
+   {
+    "id": "c",
+    "text": "cooks"
+   },
+   {
+    "id": "d",
+    "text": "is cooked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They ate curry cooked by the students.",
+  "explanationJa": "カレーは「～される」側なので過去分詞 cooked を名詞のあとに置く。",
+  "translationJa": "キャンプで、先生たちは生徒が作ったカレーを食べました。",
+  "clueJa": "curry と by the students",
+  "feedbackByOptionId": {
+   "b": "① cooking だとカレーが自分で「～している」ことになります。カレーは「～される」側なので過去分詞。 ② curry と by the studentsを見ましょう。③ 正しくは cooked。They ate curry cooked by the students.",
+   "c": "① cooks は動詞の現在形です。名詞を説明するときは過去分詞。 ② curry と by the studentsを見ましょう。③ 正しくは cooked。They ate curry cooked by the students.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは cooked だけ。 ② curry と by the studentsを見ましょう。③ 正しくは cooked。They ate curry cooked by the students."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-085",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Most of the cars (　) in this factory go to other countries.",
+  "context": "There is a big factory in this town. Most of the cars (　) in this factory go to other countries.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "making"
+   },
+   {
+    "id": "c",
+    "text": "makes"
+   },
+   {
+    "id": "d",
+    "text": "is made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Most of the cars made in this factory go to other countries.",
+  "explanationJa": "車は「～される」側なので過去分詞 made を名詞のあとに置く。",
+  "translationJa": "この町には大きな工場があります。この工場で作られる車のほとんどは外国に行きます。",
+  "clueJa": "the cars と go（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① making だと車が自分で「～している」ことになります。車は「～される」側なので過去分詞。 ② the cars と go（文の動詞）を見ましょう。③ 正しくは made。Most of the cars made in this factory go to other countries.",
+   "c": "① makes は動詞の現在形です。名詞を説明するときは過去分詞。 ② the cars と go（文の動詞）を見ましょう。③ 正しくは made。Most of the cars made in this factory go to other countries.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは made だけ。 ② the cars と go（文の動詞）を見ましょう。③ 正しくは made。Most of the cars made in this factory go to other countries."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-086",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Students (　) the town can join the program.",
+  "context": "The town museum has a volunteer program. Students (　) the town can join the program.",
+  "options": [
+   {
+    "id": "a",
+    "text": "visiting"
+   },
+   {
+    "id": "b",
+    "text": "visits"
+   },
+   {
+    "id": "c",
+    "text": "visit"
+   },
+   {
+    "id": "d",
+    "text": "is visiting"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Students visiting the town can join the program.",
+  "explanationJa": "生徒が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "町の博物館にはボランティアプログラムがあります。町を訪れた生徒も参加できます。",
+  "clueJa": "Students と can join（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① visits は動詞の現在形です。名詞を説明するときは -ing。 ② Students と can join（文の動詞）を見ましょう。③ 正しくは visiting。Students visiting the town can join the program.",
+   "c": "① visit は原形です。名詞を説明するときは -ing。 ② Students と can join（文の動詞）を見ましょう。③ 正しくは visiting。Students visiting the town can join the program.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは visiting だけ。 ② Students と can join（文の動詞）を見ましょう。③ 正しくは visiting。Students visiting the town can join the program."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-087",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The pictures (　) by the children are on the wall.",
+  "context": "There is an art show in the library. The pictures (　) by the children are on the wall.",
+  "options": [
+   {
+    "id": "a",
+    "text": "drawn"
+   },
+   {
+    "id": "b",
+    "text": "drawing"
+   },
+   {
+    "id": "c",
+    "text": "draws"
+   },
+   {
+    "id": "d",
+    "text": "is drawn"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The pictures drawn by the children are on the wall.",
+  "explanationJa": "絵は「～される」側なので過去分詞 drawn を名詞のあとに置く。",
+  "translationJa": "図書館で美術展が開かれています。子どもたちがかいた絵がかべにはってあります。",
+  "clueJa": "The pictures と are（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① drawing だと絵が自分で「～している」ことになります。絵は「～される」側なので過去分詞。 ② The pictures と are（文の動詞）を見ましょう。③ 正しくは drawn。The pictures drawn by the children are on the wall.",
+   "c": "① draws は動詞の現在形です。名詞を説明するときは過去分詞。 ② The pictures と are（文の動詞）を見ましょう。③ 正しくは drawn。The pictures drawn by the children are on the wall.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは drawn だけ。 ② The pictures と are（文の動詞）を見ましょう。③ 正しくは drawn。The pictures drawn by the children are on the wall."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-088",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "The number of people (　) bikes to work is growing.",
+  "context": "Bikes are good for the environment. The number of people (　) bikes to work is growing.",
+  "options": [
+   {
+    "id": "a",
+    "text": "riding"
+   },
+   {
+    "id": "b",
+    "text": "rides"
+   },
+   {
+    "id": "c",
+    "text": "ride"
+   },
+   {
+    "id": "d",
+    "text": "is riding"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The number of people riding bikes to work is growing.",
+  "explanationJa": "人々が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "自転車は環境にやさしい乗り物です。自転車で通勤する人の数が増えています。",
+  "clueJa": "people と is growing（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① rides は動詞の現在形です。名詞を説明するときは -ing。 ② people と is growing（文の動詞）を見ましょう。③ 正しくは riding。The number of people riding bikes to work is growing.",
+   "c": "① ride は原形です。名詞を説明するときは -ing。 ② people と is growing（文の動詞）を見ましょう。③ 正しくは riding。The number of people riding bikes to work is growing.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは riding だけ。 ② people と is growing（文の動詞）を見ましょう。③ 正しくは riding。The number of people riding bikes to work is growing."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-089",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Plastic (　) into the sea hurts many animals.",
+  "context": "Sea animals are in trouble. Plastic (　) into the sea hurts many animals.",
+  "options": [
+   {
+    "id": "a",
+    "text": "thrown"
+   },
+   {
+    "id": "b",
+    "text": "throwing"
+   },
+   {
+    "id": "c",
+    "text": "throws"
+   },
+   {
+    "id": "d",
+    "text": "is thrown"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Plastic thrown into the sea hurts many animals.",
+  "explanationJa": "プラスチックは「～される」側なので過去分詞 thrown を名詞のあとに置く。",
+  "translationJa": "海の生き物が困っています。海に捨てられたプラスチックは多くの動物を傷つけます。",
+  "clueJa": "Plastic と hurts（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① throwing だとプラスチックが自分で「～している」ことになります。プラスチックは「～される」側なので過去分詞。 ② Plastic と hurts（文の動詞）を見ましょう。③ 正しくは thrown。Plastic thrown into the sea hurts many animals.",
+   "c": "① throws は動詞の現在形です。名詞を説明するときは過去分詞。 ② Plastic と hurts（文の動詞）を見ましょう。③ 正しくは thrown。Plastic thrown into the sea hurts many animals.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは thrown だけ。 ② Plastic と hurts（文の動詞）を見ましょう。③ 正しくは thrown。Plastic thrown into the sea hurts many animals."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-090",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "文脈の中の分詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Doctors (　) in small towns are very important.",
+  "context": "Some towns in Japan don't have many doctors. Doctors (　) in small towns are very important.",
+  "options": [
+   {
+    "id": "a",
+    "text": "working"
+   },
+   {
+    "id": "b",
+    "text": "works"
+   },
+   {
+    "id": "c",
+    "text": "work"
+   },
+   {
+    "id": "d",
+    "text": "is working"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Doctors working in small towns are very important.",
+  "explanationJa": "医者が「～している」ので -ing を名詞のあとに置く。",
+  "translationJa": "日本には医者の少ない町があります。小さな町で働く医者はとても大切です。",
+  "clueJa": "Doctors と are（文の動詞）",
+  "feedbackByOptionId": {
+   "b": "① works は動詞の現在形です。名詞を説明するときは -ing。 ② Doctors と are（文の動詞）を見ましょう。③ 正しくは working。Doctors working in small towns are very important.",
+   "c": "① work は原形です。名詞を説明するときは -ing。 ② Doctors と are（文の動詞）を見ましょう。③ 正しくは working。Doctors working in small towns are very important.",
+   "d": "① is を入れると文の動詞が2つになります。名詞のすぐあとは working だけ。 ② Doctors と are（文の動詞）を見ましょう。③ 正しくは working。Doctors working in small towns are very important."
+  },
+  "retryHintJa": "「～している」なら -ing、「～された」なら過去分詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-091",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "サッカーをしている少年はケンです。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The boy"
+   },
+   {
+    "id": "t2",
+    "text": "playing soccer"
+   },
+   {
+    "id": "t3",
+    "text": "is"
+   },
+   {
+    "id": "t4",
+    "text": "Ken."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "The boy playing soccer is Ken.",
+  "explanationJa": "The boy → playing soccer → is → Ken。",
+  "translationJa": "サッカーをしている少年はケンです。",
+  "clueJa": "名詞＋-ing ～",
+  "orderFeedbackJa": "まちがえやすい例：The boy is playing soccer Ken.（×）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-092",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "これは日本で作られた車です。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "This is"
+   },
+   {
+    "id": "t2",
+    "text": "a car"
+   },
+   {
+    "id": "t3",
+    "text": "made"
+   },
+   {
+    "id": "t4",
+    "text": "in Japan."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "This is a car made in Japan.",
+  "explanationJa": "a car → made → in Japan。",
+  "translationJa": "これは日本で作られた車です。",
+  "clueJa": "名詞＋過去分詞 ～",
+  "orderFeedbackJa": "まちがえやすい例：This is a made car in Japan.（×）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-093",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "眠っている赤ちゃんを見て。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Look at"
+   },
+   {
+    "id": "t2",
+    "text": "the"
+   },
+   {
+    "id": "t3",
+    "text": "sleeping"
+   },
+   {
+    "id": "t4",
+    "text": "baby."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Look at the sleeping baby.",
+  "explanationJa": "the → sleeping → baby（1語の -ing は名詞の前）。",
+  "translationJa": "眠っている赤ちゃんを見て。",
+  "clueJa": "-ing＋名詞",
+  "orderFeedbackJa": "まちがえやすい例：Look at the baby sleeping.（この問題では baby. が最後）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-094",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "ピアノをひいている女の子は私の妹です。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The girl"
+   },
+   {
+    "id": "t2",
+    "text": "playing the piano"
+   },
+   {
+    "id": "t3",
+    "text": "is"
+   },
+   {
+    "id": "t4",
+    "text": "my sister."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "The girl playing the piano is my sister.",
+  "explanationJa": "The girl → playing the piano → is → my sister。",
+  "translationJa": "ピアノをひいている女の子は私の妹です。",
+  "clueJa": "名詞＋-ing ～＋文の動詞",
+  "orderFeedbackJa": "まちがえやすい例：The girl is my sister playing the piano.（×）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-095",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は英語で書かれた本を読みました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "read"
+   },
+   {
+    "id": "t3",
+    "text": "a book"
+   },
+   {
+    "id": "t4",
+    "text": "written in English."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I read a book written in English.",
+  "explanationJa": "a book → written in English。",
+  "translationJa": "私は英語で書かれた本を読みました。",
+  "clueJa": "名詞＋過去分詞 ～",
+  "orderFeedbackJa": "まちがえやすい例：I read written a book in English.（×）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-096",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "カナダに住んでいる友だちがいます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "have"
+   },
+   {
+    "id": "t3",
+    "text": "a friend"
+   },
+   {
+    "id": "t4",
+    "text": "living in Canada."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I have a friend living in Canada.",
+  "explanationJa": "a friend → living in Canada。",
+  "translationJa": "カナダに住んでいる友だちがいます。",
+  "clueJa": "名詞＋-ing ～",
+  "orderFeedbackJa": "まちがえやすい例：I have living a friend in Canada.（×）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-097",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "ブラジルで話されている言語は何ですか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "What is"
+   },
+   {
+    "id": "t2",
+    "text": "the language"
+   },
+   {
+    "id": "t3",
+    "text": "spoken"
+   },
+   {
+    "id": "t4",
+    "text": "in Brazil?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "What is the language spoken in Brazil?",
+  "explanationJa": "the language → spoken → in Brazil。",
+  "translationJa": "ブラジルで話されている言語は何ですか。",
+  "clueJa": "名詞＋過去分詞 ～",
+  "orderFeedbackJa": "まちがえやすい例：What is spoken the language in Brazil?（×）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-098",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "赤い帽子をかぶっている男の人は私の父です。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The man"
+   },
+   {
+    "id": "t2",
+    "text": "wearing"
+   },
+   {
+    "id": "t3",
+    "text": "a red hat"
+   },
+   {
+    "id": "t4",
+    "text": "is"
+   },
+   {
+    "id": "t5",
+    "text": "my father."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "The man wearing a red hat is my father.",
+  "explanationJa": "The man → wearing → a red hat → is → my father。",
+  "translationJa": "赤い帽子をかぶっている男の人は私の父です。",
+  "clueJa": "名詞＋-ing ～＋文の動詞",
+  "orderFeedbackJa": "まちがえやすい例：The man is wearing a red hat my father.（×）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-099",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "100年前に建てられたその橋はまだ使われています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The bridge"
+   },
+   {
+    "id": "t2",
+    "text": "built"
+   },
+   {
+    "id": "t3",
+    "text": "100 years ago"
+   },
+   {
+    "id": "t4",
+    "text": "is"
+   },
+   {
+    "id": "t5",
+    "text": "still used."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "The bridge built 100 years ago is still used.",
+  "explanationJa": "The bridge → built → 100 years ago → is → still used。",
+  "translationJa": "100年前に建てられたその橋はまだ使われています。",
+  "clueJa": "名詞＋過去分詞 ～＋文の動詞",
+  "orderFeedbackJa": "まちがえやすい例：The bridge is built 100 years ago still used.（×）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M21-100",
+  "level": "junior",
+  "unitId": "M21",
+  "subtopic": "分詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "ベンチに座っている人たちは観光客です。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "The people"
+   },
+   {
+    "id": "t2",
+    "text": "sitting"
+   },
+   {
+    "id": "t3",
+    "text": "on the bench"
+   },
+   {
+    "id": "t4",
+    "text": "are"
+   },
+   {
+    "id": "t5",
+    "text": "tourists."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "The people sitting on the bench are tourists.",
+  "explanationJa": "The people → sitting → on the bench → are → tourists。",
+  "translationJa": "ベンチに座っている人たちは観光客です。",
+  "clueJa": "名詞＋-ing ～＋文の動詞",
+  "orderFeedbackJa": "まちがえやすい例：The people are sitting on the bench tourists.（×）",
+  "retryHintJa": "名詞＋-ing／過去分詞＋語句 で名詞を説明し、そのあとに文の動詞。"
+ }
+]

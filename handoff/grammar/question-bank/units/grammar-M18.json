@@ -1,0 +1,4035 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-001",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I enjoy (　) soccer with my friends.",
+  "options": [
+   {
+    "id": "a",
+    "text": "playing"
+   },
+   {
+    "id": "b",
+    "text": "play"
+   },
+   {
+    "id": "c",
+    "text": "to play"
+   },
+   {
+    "id": "d",
+    "text": "played"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I enjoy playing soccer with my friends.",
+  "explanationJa": "enjoy のあとは -ing（動名詞）です。",
+  "translationJa": "友だちとサッカーをするのを楽しみます。",
+  "clueJa": "enjoy",
+  "feedbackByOptionId": {
+   "b": "① play は原形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは playing。I enjoy playing soccer with my friends.",
+   "c": "① to play は不定詞です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは playing。I enjoy playing soccer with my friends.",
+   "d": "① played は過去形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは playing。I enjoy playing soccer with my friends."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-002",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Did you finish (　) the report?",
+  "options": [
+   {
+    "id": "a",
+    "text": "writing"
+   },
+   {
+    "id": "b",
+    "text": "write"
+   },
+   {
+    "id": "c",
+    "text": "to write"
+   },
+   {
+    "id": "d",
+    "text": "wrote"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Did you finish writing the report?",
+  "explanationJa": "finish のあとは -ing です。",
+  "translationJa": "レポートを書き終えましたか。",
+  "clueJa": "finish",
+  "feedbackByOptionId": {
+   "b": "① write は原形です。finish のあとは -ing です。 ② finishを見ましょう。③ 正しくは writing。Did you finish writing the report?",
+   "c": "① to write は不定詞です。finish のあとは -ing です。 ② finishを見ましょう。③ 正しくは writing。Did you finish writing the report?",
+   "d": "① wrote は過去形です。finish のあとは -ing です。 ② finishを見ましょう。③ 正しくは writing。Did you finish writing the report?"
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-003",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They enjoyed (　) in the river.",
+  "options": [
+   {
+    "id": "a",
+    "text": "swimming"
+   },
+   {
+    "id": "b",
+    "text": "swim"
+   },
+   {
+    "id": "c",
+    "text": "to swim"
+   },
+   {
+    "id": "d",
+    "text": "swam"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They enjoyed swimming in the river.",
+  "explanationJa": "enjoy のあとは -ing（動名詞）です。",
+  "translationJa": "彼らは川で泳ぐのを楽しみました。",
+  "clueJa": "enjoyed",
+  "feedbackByOptionId": {
+   "b": "① swim は原形です。enjoy のあとは -ing（動名詞）です。 ② enjoyedを見ましょう。③ 正しくは swimming。They enjoyed swimming in the river.",
+   "c": "① to swim は不定詞です。enjoy のあとは -ing（動名詞）です。 ② enjoyedを見ましょう。③ 正しくは swimming。They enjoyed swimming in the river.",
+   "d": "① swam は過去形です。enjoy のあとは -ing（動名詞）です。 ② enjoyedを見ましょう。③ 正しくは swimming。They enjoyed swimming in the river."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-004",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Please stop (　). It's too loud.",
+  "options": [
+   {
+    "id": "a",
+    "text": "talking"
+   },
+   {
+    "id": "b",
+    "text": "talk"
+   },
+   {
+    "id": "c",
+    "text": "talked"
+   },
+   {
+    "id": "d",
+    "text": "talks"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Please stop talking. It's too loud.",
+  "explanationJa": "stop＋-ing で「～するのをやめる」。",
+  "translationJa": "話すのをやめてください。うるさすぎます。",
+  "clueJa": "stop と It's too loud",
+  "feedbackByOptionId": {
+   "b": "① talk は原形です。stop のあとに -ing で「～するのをやめる」。 ② stop と It's too loudを見ましょう。③ 正しくは talking。Please stop talking. It's too loud.",
+   "c": "① talked は過去形です。stop のあとは -ing。 ② stop と It's too loudを見ましょう。③ 正しくは talking。Please stop talking. It's too loud.",
+   "d": "① 三人称単数の形です。stop のあとは -ing。 ② stop と It's too loudを見ましょう。③ 正しくは talking。Please stop talking. It's too loud."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-005",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My brother finished (　) dinner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "eating"
+   },
+   {
+    "id": "b",
+    "text": "eat"
+   },
+   {
+    "id": "c",
+    "text": "to eat"
+   },
+   {
+    "id": "d",
+    "text": "ate"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My brother finished eating dinner.",
+  "explanationJa": "finish のあとは -ing です。",
+  "translationJa": "弟は夕食を食べ終えました。",
+  "clueJa": "finished",
+  "feedbackByOptionId": {
+   "b": "① eat は原形です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは eating。My brother finished eating dinner.",
+   "c": "① to eat は不定詞です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは eating。My brother finished eating dinner.",
+   "d": "① ate は過去形です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは eating。My brother finished eating dinner."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-006",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We enjoyed (　) to music.",
+  "options": [
+   {
+    "id": "a",
+    "text": "listening"
+   },
+   {
+    "id": "b",
+    "text": "listen"
+   },
+   {
+    "id": "c",
+    "text": "to listen"
+   },
+   {
+    "id": "d",
+    "text": "listened"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We enjoyed listening to music.",
+  "explanationJa": "enjoy のあとは -ing（動名詞）です。",
+  "translationJa": "私たちは音楽を聞いて楽しみました。",
+  "clueJa": "enjoyed",
+  "feedbackByOptionId": {
+   "b": "① listen は原形です。enjoy のあとは -ing（動名詞）です。 ② enjoyedを見ましょう。③ 正しくは listening。We enjoyed listening to music.",
+   "c": "① to listen は不定詞です。enjoy のあとは -ing（動名詞）です。 ② enjoyedを見ましょう。③ 正しくは listening。We enjoyed listening to music.",
+   "d": "① listened は過去形です。enjoy のあとは -ing（動名詞）です。 ② enjoyedを見ましょう。③ 正しくは listening。We enjoyed listening to music."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-007",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "It stopped (　) an hour ago.",
+  "options": [
+   {
+    "id": "a",
+    "text": "raining"
+   },
+   {
+    "id": "b",
+    "text": "rain"
+   },
+   {
+    "id": "c",
+    "text": "rained"
+   },
+   {
+    "id": "d",
+    "text": "rains"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It stopped raining an hour ago.",
+  "explanationJa": "stop＋-ing。",
+  "translationJa": "1時間前に雨がやみました。",
+  "clueJa": "stopped と It（天気）",
+  "feedbackByOptionId": {
+   "b": "① rain は原形です。stop のあとに -ing で「～するのをやめる」。 ② stopped と It（天気）を見ましょう。③ 正しくは raining。It stopped raining an hour ago.",
+   "c": "① rained は過去形です。stop のあとは -ing。 ② stopped と It（天気）を見ましょう。③ 正しくは raining。It stopped raining an hour ago.",
+   "d": "① 三人称単数の形です。stop のあとは -ing。 ② stopped と It（天気）を見ましょう。③ 正しくは raining。It stopped raining an hour ago."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-008",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He gave up (　) sweets for his health.",
+  "options": [
+   {
+    "id": "a",
+    "text": "eating"
+   },
+   {
+    "id": "b",
+    "text": "eat"
+   },
+   {
+    "id": "c",
+    "text": "to eat"
+   },
+   {
+    "id": "d",
+    "text": "ate"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He gave up eating sweets for his health.",
+  "explanationJa": "give up＋-ing で「～するのをあきらめる・やめる」。",
+  "translationJa": "彼は健康のために甘いものを食べるのをやめました。",
+  "clueJa": "gave up",
+  "feedbackByOptionId": {
+   "b": "① eat は原形です。give up のあとは -ing です。 ② gave upを見ましょう。③ 正しくは eating。He gave up eating sweets for his health.",
+   "c": "① to eat は不定詞です。give up のあとは -ing です。 ② gave upを見ましょう。③ 正しくは eating。He gave up eating sweets for his health.",
+   "d": "① ate は過去形です。give up のあとは -ing です。 ② gave upを見ましょう。③ 正しくは eating。He gave up eating sweets for his health."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-009",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Would you mind (　) the window?",
+  "options": [
+   {
+    "id": "a",
+    "text": "opening"
+   },
+   {
+    "id": "b",
+    "text": "open"
+   },
+   {
+    "id": "c",
+    "text": "to open"
+   },
+   {
+    "id": "d",
+    "text": "opened"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Would you mind opening the window?",
+  "explanationJa": "mind＋-ing で「～するのをいやがる」。",
+  "translationJa": "窓を開けていただけますか。",
+  "clueJa": "Would you mind",
+  "feedbackByOptionId": {
+   "b": "① open は原形です。mind のあとは -ing です。 ② Would you mindを見ましょう。③ 正しくは opening。Would you mind opening the window?",
+   "c": "① to open は不定詞です。mind のあとは -ing です。 ② Would you mindを見ましょう。③ 正しくは opening。Would you mind opening the window?",
+   "d": "① opened は過去形です。mind のあとは -ing です。 ② Would you mindを見ましょう。③ 正しくは opening。Would you mind opening the window?"
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-010",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Have you finished (　) your room?",
+  "options": [
+   {
+    "id": "a",
+    "text": "cleaning"
+   },
+   {
+    "id": "b",
+    "text": "clean"
+   },
+   {
+    "id": "c",
+    "text": "to clean"
+   },
+   {
+    "id": "d",
+    "text": "cleaned"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Have you finished cleaning your room?",
+  "explanationJa": "finish のあとは -ing です。",
+  "translationJa": "部屋のそうじは終わりましたか。",
+  "clueJa": "finished",
+  "feedbackByOptionId": {
+   "b": "① clean は原形です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは cleaning。Have you finished cleaning your room?",
+   "c": "① to clean は不定詞です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは cleaning。Have you finished cleaning your room?",
+   "d": "① cleaned は過去形です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは cleaning。Have you finished cleaning your room?"
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-011",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ken enjoys (　) pictures of trains.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taking"
+   },
+   {
+    "id": "b",
+    "text": "take"
+   },
+   {
+    "id": "c",
+    "text": "to take"
+   },
+   {
+    "id": "d",
+    "text": "took"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ken enjoys taking pictures of trains.",
+  "explanationJa": "enjoy のあとは -ing（動名詞）です。",
+  "translationJa": "ケンは電車の写真をとるのを楽しんでいます。",
+  "clueJa": "enjoys",
+  "feedbackByOptionId": {
+   "b": "① take は原形です。enjoy のあとは -ing（動名詞）です。 ② enjoysを見ましょう。③ 正しくは taking。Ken enjoys taking pictures of trains.",
+   "c": "① to take は不定詞です。enjoy のあとは -ing（動名詞）です。 ② enjoysを見ましょう。③ 正しくは taking。Ken enjoys taking pictures of trains.",
+   "d": "① took は過去形です。enjoy のあとは -ing（動名詞）です。 ② enjoysを見ましょう。③ 正しくは taking。Ken enjoys taking pictures of trains."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-012",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The baby finally stopped (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "crying"
+   },
+   {
+    "id": "b",
+    "text": "cry"
+   },
+   {
+    "id": "c",
+    "text": "cried"
+   },
+   {
+    "id": "d",
+    "text": "crys"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The baby finally stopped crying.",
+  "explanationJa": "stop＋-ing。",
+  "translationJa": "赤ちゃんはやっと泣きやみました。",
+  "clueJa": "stopped",
+  "feedbackByOptionId": {
+   "b": "① cry は原形です。stop のあとに -ing で「～するのをやめる」。 ② stoppedを見ましょう。③ 正しくは crying。The baby finally stopped crying.",
+   "c": "① cried は過去形です。stop のあとは -ing。 ② stoppedを見ましょう。③ 正しくは crying。The baby finally stopped crying.",
+   "d": "① 三人称単数の形です。stop のあとは -ing。 ② stoppedを見ましょう。③ 正しくは crying。The baby finally stopped crying."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-013",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My grandfather gave up (　) last year.",
+  "options": [
+   {
+    "id": "a",
+    "text": "smoking"
+   },
+   {
+    "id": "b",
+    "text": "smoke"
+   },
+   {
+    "id": "c",
+    "text": "to smoke"
+   },
+   {
+    "id": "d",
+    "text": "smoked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My grandfather gave up smoking last year.",
+  "explanationJa": "give up＋-ing。",
+  "translationJa": "祖父は去年たばこをやめました。",
+  "clueJa": "gave up",
+  "feedbackByOptionId": {
+   "b": "① smoke は原形です。give up のあとは -ing です。 ② gave upを見ましょう。③ 正しくは smoking。My grandfather gave up smoking last year.",
+   "c": "① to smoke は不定詞です。give up のあとは -ing です。 ② gave upを見ましょう。③ 正しくは smoking。My grandfather gave up smoking last year.",
+   "d": "① smoked は過去形です。give up のあとは -ing です。 ② gave upを見ましょう。③ 正しくは smoking。My grandfather gave up smoking last year."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-014",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "The children enjoyed (　) sandcastles on the beach.",
+  "options": [
+   {
+    "id": "a",
+    "text": "building"
+   },
+   {
+    "id": "b",
+    "text": "build"
+   },
+   {
+    "id": "c",
+    "text": "to build"
+   },
+   {
+    "id": "d",
+    "text": "built"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "The children enjoyed building sandcastles on the beach.",
+  "explanationJa": "enjoy のあとは -ing（動名詞）です。",
+  "translationJa": "子どもたちは浜辺で砂の城を作って楽しみました。",
+  "clueJa": "enjoyed",
+  "feedbackByOptionId": {
+   "b": "① build は原形です。enjoy のあとは -ing（動名詞）です。 ② enjoyedを見ましょう。③ 正しくは building。The children enjoyed building sandcastles on the beach.",
+   "c": "① to build は不定詞です。enjoy のあとは -ing（動名詞）です。 ② enjoyedを見ましょう。③ 正しくは building。The children enjoyed building sandcastles on the beach.",
+   "d": "① built は過去形です。enjoy のあとは -ing（動名詞）です。 ② enjoyedを見ましょう。③ 正しくは building。The children enjoyed building sandcastles on the beach."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-015",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Keep (　) and you will get better.",
+  "options": [
+   {
+    "id": "a",
+    "text": "practicing"
+   },
+   {
+    "id": "b",
+    "text": "practice"
+   },
+   {
+    "id": "c",
+    "text": "to practice"
+   },
+   {
+    "id": "d",
+    "text": "practiced"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Keep practicing and you will get better.",
+  "explanationJa": "keep＋-ing で「～し続ける」。",
+  "translationJa": "練習を続ければ上手になりますよ。",
+  "clueJa": "Keep",
+  "feedbackByOptionId": {
+   "b": "① practice は原形です。keep のあとは -ing です。 ② Keepを見ましょう。③ 正しくは practicing。Keep practicing and you will get better.",
+   "c": "① to practice は不定詞です。keep のあとは -ing です。 ② Keepを見ましょう。③ 正しくは practicing。Keep practicing and you will get better.",
+   "d": "① practiced は過去形です。keep のあとは -ing です。 ② Keepを見ましょう。③ 正しくは practicing。Keep practicing and you will get better."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-016",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞か to不定詞か（動詞で決まる）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) talking with my friends.",
+  "options": [
+   {
+    "id": "a",
+    "text": "enjoy"
+   },
+   {
+    "id": "b",
+    "text": "want"
+   },
+   {
+    "id": "c",
+    "text": "hope"
+   },
+   {
+    "id": "d",
+    "text": "decide"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I enjoy talking with my friends.",
+  "explanationJa": "-ing をとる動詞は enjoy。",
+  "translationJa": "友だちと話すのを楽しみます。",
+  "clueJa": "talking（-ing）",
+  "feedbackByOptionId": {
+   "b": "① want のあとは to＋原形（want to talk）です。-ing は続けません。 ② talking（-ing）を見ましょう。③ 正しくは enjoy。I enjoy talking with my friends.",
+   "c": "① hope のあとは to＋原形です。-ing は続けません。 ② talking（-ing）を見ましょう。③ 正しくは enjoy。I enjoy talking with my friends.",
+   "d": "① decide のあとは to＋原形です。-ing は続けません。 ② talking（-ing）を見ましょう。③ 正しくは enjoy。I enjoy talking with my friends."
+  },
+  "retryHintJa": "enjoy・finish は -ing、want・hope・decide は to＋原形をとる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-017",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞か to不定詞か（動詞で決まる）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) to go to Hawaii.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wants"
+   },
+   {
+    "id": "b",
+    "text": "enjoys"
+   },
+   {
+    "id": "c",
+    "text": "finishes"
+   },
+   {
+    "id": "d",
+    "text": "minds"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She wants to go to Hawaii.",
+  "explanationJa": "to＋原形をとる動詞は want。",
+  "translationJa": "彼女はハワイに行きたがっています。",
+  "clueJa": "to go（to＋原形）",
+  "feedbackByOptionId": {
+   "b": "① enjoy のあとは -ing です。to＋原形は続けません。 ② to go（to＋原形）を見ましょう。③ 正しくは wants。She wants to go to Hawaii.",
+   "c": "① finish のあとは -ing です。to＋原形は続けません。 ② to go（to＋原形）を見ましょう。③ 正しくは wants。She wants to go to Hawaii.",
+   "d": "① mind のあとは -ing です。to＋原形は続けません。 ② to go（to＋原形）を見ましょう。③ 正しくは wants。She wants to go to Hawaii."
+  },
+  "retryHintJa": "enjoy・finish は -ing、want・hope・decide は to＋原形をとる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-018",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞か to不定詞か（動詞で決まる）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) cleaning the classroom at four.",
+  "options": [
+   {
+    "id": "a",
+    "text": "finished"
+   },
+   {
+    "id": "b",
+    "text": "decided"
+   },
+   {
+    "id": "c",
+    "text": "hoped"
+   },
+   {
+    "id": "d",
+    "text": "wanted"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We finished cleaning the classroom at four.",
+  "explanationJa": "-ing をとる動詞は finish。",
+  "translationJa": "私たちは4時に教室のそうじを終えました。",
+  "clueJa": "cleaning（-ing）",
+  "feedbackByOptionId": {
+   "b": "① decide のあとは to＋原形です。-ing は続けません。 ② cleaning（-ing）を見ましょう。③ 正しくは finished。We finished cleaning the classroom at four.",
+   "c": "① hope のあとは to＋原形です。-ing は続けません。 ② cleaning（-ing）を見ましょう。③ 正しくは finished。We finished cleaning the classroom at four.",
+   "d": "① want のあとは to＋原形です。-ing は続けません。 ② cleaning（-ing）を見ましょう。③ 正しくは finished。We finished cleaning the classroom at four."
+  },
+  "retryHintJa": "enjoy・finish は -ing、want・hope・decide は to＋原形をとる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-019",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞か to不定詞か（動詞で決まる）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Tom (　) to study in Japan next year.",
+  "options": [
+   {
+    "id": "a",
+    "text": "hopes"
+   },
+   {
+    "id": "b",
+    "text": "enjoys"
+   },
+   {
+    "id": "c",
+    "text": "finishes"
+   },
+   {
+    "id": "d",
+    "text": "gives up"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Tom hopes to study in Japan next year.",
+  "explanationJa": "to＋原形をとる動詞は hope。",
+  "translationJa": "トムは来年日本で勉強したいと思っています。",
+  "clueJa": "to study（to＋原形）",
+  "feedbackByOptionId": {
+   "b": "① enjoy のあとは -ing です。 ② to study（to＋原形）を見ましょう。③ 正しくは hopes。Tom hopes to study in Japan next year.",
+   "c": "① finish のあとは -ing です。 ② to study（to＋原形）を見ましょう。③ 正しくは hopes。Tom hopes to study in Japan next year.",
+   "d": "① give up のあとは -ing です。 ② to study（to＋原形）を見ましょう。③ 正しくは hopes。Tom hopes to study in Japan next year."
+  },
+  "retryHintJa": "enjoy・finish は -ing、want・hope・decide は to＋原形をとる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-020",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞か to不定詞か（動詞で決まる）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I want (　) a cake for my mother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to bake"
+   },
+   {
+    "id": "b",
+    "text": "baking"
+   },
+   {
+    "id": "c",
+    "text": "bake"
+   },
+   {
+    "id": "d",
+    "text": "baked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I want to bake a cake for my mother.",
+  "explanationJa": "want のあとは to＋原形。",
+  "translationJa": "母のためにケーキを焼きたいです。",
+  "clueJa": "want",
+  "feedbackByOptionId": {
+   "b": "① want のあとに -ing は使いません。to＋原形です。 ② wantを見ましょう。③ 正しくは to bake。I want to bake a cake for my mother.",
+   "c": "① bake は原形だけで to がありません。 ② wantを見ましょう。③ 正しくは to bake。I want to bake a cake for my mother.",
+   "d": "① baked は過去形です。to＋原形にします。 ② wantを見ましょう。③ 正しくは to bake。I want to bake a cake for my mother."
+  },
+  "retryHintJa": "enjoy・finish は -ing、want・hope・decide は to＋原形をとる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-021",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞か to不定詞か（動詞で決まる）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He decided (　) the tennis club.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to join"
+   },
+   {
+    "id": "b",
+    "text": "joining"
+   },
+   {
+    "id": "c",
+    "text": "join"
+   },
+   {
+    "id": "d",
+    "text": "joined"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He decided to join the tennis club.",
+  "explanationJa": "decide のあとは to＋原形。",
+  "translationJa": "彼はテニス部に入ることに決めました。",
+  "clueJa": "decided",
+  "feedbackByOptionId": {
+   "b": "① decide のあとに -ing は使いません。 ② decidedを見ましょう。③ 正しくは to join。He decided to join the tennis club.",
+   "c": "① join は原形だけで to がありません。 ② decidedを見ましょう。③ 正しくは to join。He decided to join the tennis club.",
+   "d": "① joined は過去形です。to＋原形にします。 ② decidedを見ましょう。③ 正しくは to join。He decided to join the tennis club."
+  },
+  "retryHintJa": "enjoy・finish は -ing、want・hope・decide は to＋原形をとる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-022",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞か to不定詞か（動詞で決まる）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Have you finished (　) the book?",
+  "options": [
+   {
+    "id": "a",
+    "text": "reading"
+   },
+   {
+    "id": "b",
+    "text": "to read"
+   },
+   {
+    "id": "c",
+    "text": "read"
+   },
+   {
+    "id": "d",
+    "text": "reads"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Have you finished reading the book?",
+  "explanationJa": "finish のあとは -ing。",
+  "translationJa": "その本を読み終えましたか。",
+  "clueJa": "finished",
+  "feedbackByOptionId": {
+   "b": "① finish のあとに to＋原形は使いません。 ② finishedを見ましょう。③ 正しくは reading。Have you finished reading the book?",
+   "c": "① read は原形です。finish のあとは -ing。 ② finishedを見ましょう。③ 正しくは reading。Have you finished reading the book?",
+   "d": "① reads は現在形です。finish のあとは -ing。 ② finishedを見ましょう。③ 正しくは reading。Have you finished reading the book?"
+  },
+  "retryHintJa": "enjoy・finish は -ing、want・hope・decide は to＋原形をとる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-023",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞か to不定詞か（動詞で決まる）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My father (　) to buy a new car.",
+  "options": [
+   {
+    "id": "a",
+    "text": "plans"
+   },
+   {
+    "id": "b",
+    "text": "enjoys"
+   },
+   {
+    "id": "c",
+    "text": "finishes"
+   },
+   {
+    "id": "d",
+    "text": "minds"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My father plans to buy a new car.",
+  "explanationJa": "to＋原形をとる動詞は plan。",
+  "translationJa": "父は新しい車を買うつもりです。",
+  "clueJa": "to buy（to＋原形）",
+  "feedbackByOptionId": {
+   "b": "① enjoy のあとは -ing です。 ② to buy（to＋原形）を見ましょう。③ 正しくは plans。My father plans to buy a new car.",
+   "c": "① finish のあとは -ing です。 ② to buy（to＋原形）を見ましょう。③ 正しくは plans。My father plans to buy a new car.",
+   "d": "① mind のあとは -ing です。 ② to buy（to＋原形）を見ましょう。③ 正しくは plans。My father plans to buy a new car."
+  },
+  "retryHintJa": "enjoy・finish は -ing、want・hope・decide は to＋原形をとる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-024",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She is good at (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "singing"
+   },
+   {
+    "id": "b",
+    "text": "sing"
+   },
+   {
+    "id": "c",
+    "text": "to sing"
+   },
+   {
+    "id": "d",
+    "text": "sang"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She is good at singing.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "彼女は歌うのが得意です。",
+  "clueJa": "good at",
+  "feedbackByOptionId": {
+   "b": "① sing は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは singing。She is good at singing.",
+   "c": "① to sing は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは singing。She is good at singing.",
+   "d": "① sang は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは singing。She is good at singing."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-025",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm interested in (　) Japanese history.",
+  "options": [
+   {
+    "id": "a",
+    "text": "learning"
+   },
+   {
+    "id": "b",
+    "text": "learn"
+   },
+   {
+    "id": "c",
+    "text": "to learn"
+   },
+   {
+    "id": "d",
+    "text": "learned"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm interested in learning Japanese history.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "日本の歴史を学ぶことに興味があります。",
+  "clueJa": "interested in",
+  "feedbackByOptionId": {
+   "b": "① learn は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② interested inを見ましょう。③ 正しくは learning。I'm interested in learning Japanese history.",
+   "c": "① to learn は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② interested inを見ましょう。③ 正しくは learning。I'm interested in learning Japanese history.",
+   "d": "① learned は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② interested inを見ましょう。③ 正しくは learning。I'm interested in learning Japanese history."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-026",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Thank you for (　) me.",
+  "options": [
+   {
+    "id": "a",
+    "text": "helping"
+   },
+   {
+    "id": "b",
+    "text": "help"
+   },
+   {
+    "id": "c",
+    "text": "to help"
+   },
+   {
+    "id": "d",
+    "text": "helped"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Thank you for helping me.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "手伝ってくれてありがとう。",
+  "clueJa": "Thank you for",
+  "feedbackByOptionId": {
+   "b": "① help は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは helping。Thank you for helping me.",
+   "c": "① to help は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは helping。Thank you for helping me.",
+   "d": "① helped は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは helping。Thank you for helping me."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-027",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Wash your hands before (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "eating"
+   },
+   {
+    "id": "b",
+    "text": "eat"
+   },
+   {
+    "id": "c",
+    "text": "to eat"
+   },
+   {
+    "id": "d",
+    "text": "ate"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Wash your hands before eating.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "食べる前に手を洗いなさい。",
+  "clueJa": "before（前置詞）",
+  "feedbackByOptionId": {
+   "b": "① eat は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② before（前置詞）を見ましょう。③ 正しくは eating。Wash your hands before eating.",
+   "c": "① to eat は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② before（前置詞）を見ましょう。③ 正しくは eating。Wash your hands before eating.",
+   "d": "① ate は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② before（前置詞）を見ましょう。③ 正しくは eating。Wash your hands before eating."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-028",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "How about (　) shopping this afternoon?",
+  "options": [
+   {
+    "id": "a",
+    "text": "going"
+   },
+   {
+    "id": "b",
+    "text": "go"
+   },
+   {
+    "id": "c",
+    "text": "to go"
+   },
+   {
+    "id": "d",
+    "text": "went"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "How about going shopping this afternoon?",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "今日の午後、買い物に行くのはどうですか。",
+  "clueJa": "How about",
+  "feedbackByOptionId": {
+   "b": "① go は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② How aboutを見ましょう。③ 正しくは going。How about going shopping this afternoon?",
+   "c": "① to go は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② How aboutを見ましょう。③ 正しくは going。How about going shopping this afternoon?",
+   "d": "① went は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② How aboutを見ましょう。③ 正しくは going。How about going shopping this afternoon?"
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-029",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He left without (　) goodbye.",
+  "options": [
+   {
+    "id": "a",
+    "text": "saying"
+   },
+   {
+    "id": "b",
+    "text": "say"
+   },
+   {
+    "id": "c",
+    "text": "to say"
+   },
+   {
+    "id": "d",
+    "text": "said"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He left without saying goodbye.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "彼はさよならを言わずに去りました。",
+  "clueJa": "without",
+  "feedbackByOptionId": {
+   "b": "① say は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② withoutを見ましょう。③ 正しくは saying。He left without saying goodbye.",
+   "c": "① to say は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② withoutを見ましょう。③ 正しくは saying。He left without saying goodbye.",
+   "d": "① said は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② withoutを見ましょう。③ 正しくは saying。He left without saying goodbye."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-030",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "After (　) my homework, I watched TV.",
+  "options": [
+   {
+    "id": "a",
+    "text": "finishing"
+   },
+   {
+    "id": "b",
+    "text": "finish"
+   },
+   {
+    "id": "c",
+    "text": "to finish"
+   },
+   {
+    "id": "d",
+    "text": "finished"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "After finishing my homework, I watched TV.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "宿題を終えたあと、テレビを見ました。",
+  "clueJa": "After（前置詞）",
+  "feedbackByOptionId": {
+   "b": "① finish は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② After（前置詞）を見ましょう。③ 正しくは finishing。After finishing my homework, I watched TV.",
+   "c": "① to finish は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② After（前置詞）を見ましょう。③ 正しくは finishing。After finishing my homework, I watched TV.",
+   "d": "① finished は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② After（前置詞）を見ましょう。③ 正しくは finishing。After finishing my homework, I watched TV."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-031",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm afraid of (　) mistakes.",
+  "options": [
+   {
+    "id": "a",
+    "text": "making"
+   },
+   {
+    "id": "b",
+    "text": "make"
+   },
+   {
+    "id": "c",
+    "text": "to make"
+   },
+   {
+    "id": "d",
+    "text": "made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm afraid of making mistakes.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "まちがえるのがこわいです。",
+  "clueJa": "afraid of",
+  "feedbackByOptionId": {
+   "b": "① make は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② afraid ofを見ましょう。③ 正しくは making。I'm afraid of making mistakes.",
+   "c": "① to make は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② afraid ofを見ましょう。③ 正しくは making。I'm afraid of making mistakes.",
+   "d": "① made は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② afraid ofを見ましょう。③ 正しくは making。I'm afraid of making mistakes."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-032",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Thank you for (　) me to the party.",
+  "options": [
+   {
+    "id": "a",
+    "text": "inviting"
+   },
+   {
+    "id": "b",
+    "text": "invite"
+   },
+   {
+    "id": "c",
+    "text": "to invite"
+   },
+   {
+    "id": "d",
+    "text": "invited"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Thank you for inviting me to the party.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "パーティーに招待してくれてありがとう。",
+  "clueJa": "Thank you for",
+  "feedbackByOptionId": {
+   "b": "① invite は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは inviting。Thank you for inviting me to the party.",
+   "c": "① to invite は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは inviting。Thank you for inviting me to the party.",
+   "d": "① invited は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは inviting。Thank you for inviting me to the party."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-033",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My sister is good at (　) pictures.",
+  "options": [
+   {
+    "id": "a",
+    "text": "drawing"
+   },
+   {
+    "id": "b",
+    "text": "draw"
+   },
+   {
+    "id": "c",
+    "text": "to draw"
+   },
+   {
+    "id": "d",
+    "text": "drew"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My sister is good at drawing pictures.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "姉は絵をかくのが得意です。",
+  "clueJa": "good at",
+  "feedbackByOptionId": {
+   "b": "① draw は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは drawing。My sister is good at drawing pictures.",
+   "c": "① to draw は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは drawing。My sister is good at drawing pictures.",
+   "d": "① drew は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは drawing。My sister is good at drawing pictures."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-034",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm looking forward to (　) you.",
+  "options": [
+   {
+    "id": "a",
+    "text": "seeing"
+   },
+   {
+    "id": "b",
+    "text": "see"
+   },
+   {
+    "id": "c",
+    "text": "saw"
+   },
+   {
+    "id": "d",
+    "text": "seen"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm looking forward to seeing you.",
+  "explanationJa": "look forward to の to は前置詞。あとは -ing。",
+  "translationJa": "あなたに会えるのを楽しみにしています。",
+  "clueJa": "look forward to（この to は前置詞）",
+  "feedbackByOptionId": {
+   "b": "① see は原形です。この to は前置詞なので -ing。 ② look forward to（この to は前置詞）を見ましょう。③ 正しくは seeing。I'm looking forward to seeing you.",
+   "c": "① saw は過去形です。 ② look forward to（この to は前置詞）を見ましょう。③ 正しくは seeing。I'm looking forward to seeing you.",
+   "d": "① seen は過去分詞です。 ② look forward to（この to は前置詞）を見ましょう。③ 正しくは seeing。I'm looking forward to seeing you."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-035",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He is proud of (　) the race.",
+  "options": [
+   {
+    "id": "a",
+    "text": "winning"
+   },
+   {
+    "id": "b",
+    "text": "win"
+   },
+   {
+    "id": "c",
+    "text": "to win"
+   },
+   {
+    "id": "d",
+    "text": "won"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He is proud of winning the race.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "彼はレースに勝ったことをほこりに思っています。",
+  "clueJa": "proud of",
+  "feedbackByOptionId": {
+   "b": "① win は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② proud ofを見ましょう。③ 正しくは winning。He is proud of winning the race.",
+   "c": "① to win は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② proud ofを見ましょう。③ 正しくは winning。He is proud of winning the race.",
+   "d": "① won は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② proud ofを見ましょう。③ 正しくは winning。He is proud of winning the race."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-036",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Instead of (　) the bus, we walked to school.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taking"
+   },
+   {
+    "id": "b",
+    "text": "take"
+   },
+   {
+    "id": "c",
+    "text": "to take"
+   },
+   {
+    "id": "d",
+    "text": "took"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Instead of taking the bus, we walked to school.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "バスに乗るかわりに、歩いて学校へ行きました。",
+  "clueJa": "Instead of",
+  "feedbackByOptionId": {
+   "b": "① take は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② Instead ofを見ましょう。③ 正しくは taking。Instead of taking the bus, we walked to school.",
+   "c": "① to take は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② Instead ofを見ましょう。③ 正しくは taking。Instead of taking the bus, we walked to school.",
+   "d": "① took は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② Instead ofを見ましょう。③ 正しくは taking。Instead of taking the bus, we walked to school."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-037",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She is famous for (　) beautiful songs.",
+  "options": [
+   {
+    "id": "a",
+    "text": "writing"
+   },
+   {
+    "id": "b",
+    "text": "write"
+   },
+   {
+    "id": "c",
+    "text": "to write"
+   },
+   {
+    "id": "d",
+    "text": "wrote"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She is famous for writing beautiful songs.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "彼女は美しい歌を作ることで有名です。",
+  "clueJa": "famous for",
+  "feedbackByOptionId": {
+   "b": "① write は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② famous forを見ましょう。③ 正しくは writing。She is famous for writing beautiful songs.",
+   "c": "① to write は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② famous forを見ましょう。③ 正しくは writing。She is famous for writing beautiful songs.",
+   "d": "① wrote は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② famous forを見ましょう。③ 正しくは writing。She is famous for writing beautiful songs."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-038",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We talked about (　) the town cleaner.",
+  "options": [
+   {
+    "id": "a",
+    "text": "making"
+   },
+   {
+    "id": "b",
+    "text": "make"
+   },
+   {
+    "id": "c",
+    "text": "to make"
+   },
+   {
+    "id": "d",
+    "text": "made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We talked about making the town cleaner.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "町をもっときれいにすることについて話し合いました。",
+  "clueJa": "talked about",
+  "feedbackByOptionId": {
+   "b": "① make は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② talked aboutを見ましょう。③ 正しくは making。We talked about making the town cleaner.",
+   "c": "① to make は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② talked aboutを見ましょう。③ 正しくは making。We talked about making the town cleaner.",
+   "d": "① made は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② talked aboutを見ましょう。③ 正しくは making。We talked about making the town cleaner."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-039",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) in the sea is fun.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Swimming"
+   },
+   {
+    "id": "b",
+    "text": "Swim"
+   },
+   {
+    "id": "c",
+    "text": "Swims"
+   },
+   {
+    "id": "d",
+    "text": "Swam"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Swimming in the sea is fun.",
+  "explanationJa": "主語「～すること」は -ing。",
+  "translationJa": "海で泳ぐのは楽しいです。",
+  "clueJa": "is fun（主語の部分）",
+  "feedbackByOptionId": {
+   "b": "① Swim は原形です。主語にするには Swimming。 ② is fun（主語の部分）を見ましょう。③ 正しくは Swimming。Swimming in the sea is fun.",
+   "c": "① Swims は三人称単数の形です。主語にはなりません。 ② is fun（主語の部分）を見ましょう。③ 正しくは Swimming。Swimming in the sea is fun.",
+   "d": "① Swam は過去形です。主語にはなりません。 ② is fun（主語の部分）を見ましょう。③ 正しくは Swimming。Swimming in the sea is fun."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-040",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My hobby is (　) stamps.",
+  "options": [
+   {
+    "id": "a",
+    "text": "collecting"
+   },
+   {
+    "id": "b",
+    "text": "collect"
+   },
+   {
+    "id": "c",
+    "text": "collects"
+   },
+   {
+    "id": "d",
+    "text": "collected"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My hobby is collecting stamps.",
+  "explanationJa": "is のあとに「～すること」は -ing。",
+  "translationJa": "私の趣味は切手を集めることです。",
+  "clueJa": "My hobby is",
+  "feedbackByOptionId": {
+   "b": "① collect は原形です。is のあとには collecting。 ② My hobby isを見ましょう。③ 正しくは collecting。My hobby is collecting stamps.",
+   "c": "① collects は三人称単数の形です。 ② My hobby isを見ましょう。③ 正しくは collecting。My hobby is collecting stamps.",
+   "d": "① collected だと「集められた」の意味になり、文が成り立ちません。 ② My hobby isを見ましょう。③ 正しくは collecting。My hobby is collecting stamps."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-041",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Reading books (　) interesting.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "am"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Reading books is interesting.",
+  "explanationJa": "動名詞の主語は単数あつかい。is。",
+  "translationJa": "本を読むことはおもしろいです。",
+  "clueJa": "Reading books（主語）",
+  "feedbackByOptionId": {
+   "b": "① are は複数の主語のときです。Reading books は「読むこと」で単数あつかい。 ② Reading books（主語）を見ましょう。③ 正しくは is。Reading books is interesting.",
+   "c": "① am は I のときです。 ② Reading books（主語）を見ましょう。③ 正しくは is。Reading books is interesting.",
+   "d": "① be は原形です。 ② Reading books（主語）を見ましょう。③ 正しくは is。Reading books is interesting."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-042",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) up early is good for your health.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Getting"
+   },
+   {
+    "id": "b",
+    "text": "Get"
+   },
+   {
+    "id": "c",
+    "text": "Gets"
+   },
+   {
+    "id": "d",
+    "text": "Got"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Getting up early is good for your health.",
+  "explanationJa": "主語「～すること」は -ing。",
+  "translationJa": "早起きは健康によいです。",
+  "clueJa": "is good（主語の部分）",
+  "feedbackByOptionId": {
+   "b": "① Get は原形です。主語にするには Getting。 ② is good（主語の部分）を見ましょう。③ 正しくは Getting。Getting up early is good for your health.",
+   "c": "① Gets は三人称単数の形です。 ② is good（主語の部分）を見ましょう。③ 正しくは Getting。Getting up early is good for your health.",
+   "d": "① Got は過去形です。 ② is good（主語の部分）を見ましょう。③ 正しくは Getting。Getting up early is good for your health."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-043",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Learning foreign languages (　) a lot of time.",
+  "options": [
+   {
+    "id": "a",
+    "text": "takes"
+   },
+   {
+    "id": "b",
+    "text": "take"
+   },
+   {
+    "id": "c",
+    "text": "taking"
+   },
+   {
+    "id": "d",
+    "text": "are taking"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Learning foreign languages takes a lot of time.",
+  "explanationJa": "動名詞の主語は単数あつかい。takes。",
+  "translationJa": "外国語を学ぶことには多くの時間がかかります。",
+  "clueJa": "Learning foreign languages（主語）",
+  "feedbackByOptionId": {
+   "b": "① take は複数の主語のときの形です。動名詞は単数あつかい。 ② Learning foreign languages（主語）を見ましょう。③ 正しくは takes。Learning foreign languages takes a lot of time.",
+   "c": "① taking だけでは文の動詞になりません。 ② Learning foreign languages（主語）を見ましょう。③ 正しくは takes。Learning foreign languages takes a lot of time.",
+   "d": "① are は複数の主語のときです。 ② Learning foreign languages（主語）を見ましょう。③ 正しくは takes。Learning foreign languages takes a lot of time."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-044",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "His job is (　) buses.",
+  "options": [
+   {
+    "id": "a",
+    "text": "driving"
+   },
+   {
+    "id": "b",
+    "text": "drive"
+   },
+   {
+    "id": "c",
+    "text": "drives"
+   },
+   {
+    "id": "d",
+    "text": "drove"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "His job is driving buses.",
+  "explanationJa": "is のあとに「～すること」は -ing。",
+  "translationJa": "彼の仕事はバスを運転することです。",
+  "clueJa": "His job is",
+  "feedbackByOptionId": {
+   "b": "① drive は原形です。is のあとには driving。 ② His job isを見ましょう。③ 正しくは driving。His job is driving buses.",
+   "c": "① drives は三人称単数の形です。 ② His job isを見ましょう。③ 正しくは driving。His job is driving buses.",
+   "d": "① drove は過去形です。 ② His job isを見ましょう。③ 正しくは driving。His job is driving buses."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-045",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) other people is important.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Helping"
+   },
+   {
+    "id": "b",
+    "text": "Help"
+   },
+   {
+    "id": "c",
+    "text": "Helps"
+   },
+   {
+    "id": "d",
+    "text": "Helped"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Helping other people is important.",
+  "explanationJa": "主語「～すること」は -ing。",
+  "translationJa": "他の人を助けることは大切です。",
+  "clueJa": "is important（主語の部分）",
+  "feedbackByOptionId": {
+   "b": "① Help は原形です。主語にするには Helping。 ② is important（主語の部分）を見ましょう。③ 正しくは Helping。Helping other people is important.",
+   "c": "① Helps は三人称単数の形です。 ② is important（主語の部分）を見ましょう。③ 正しくは Helping。Helping other people is important.",
+   "d": "① Helped だと文の主語がなくなります。 ② is important（主語の部分）を見ましょう。③ 正しくは Helping。Helping other people is important."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-046",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) too many video games is bad for your eyes.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Playing"
+   },
+   {
+    "id": "b",
+    "text": "Play"
+   },
+   {
+    "id": "c",
+    "text": "Plays"
+   },
+   {
+    "id": "d",
+    "text": "Played"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Playing too many video games is bad for your eyes.",
+  "explanationJa": "主語「～すること」は -ing。",
+  "translationJa": "テレビゲームをしすぎるのは目に悪いです。",
+  "clueJa": "is bad（主語の部分）",
+  "feedbackByOptionId": {
+   "b": "① Play は原形です。主語にするには Playing。 ② is bad（主語の部分）を見ましょう。③ 正しくは Playing。Playing too many video games is bad for your eyes.",
+   "c": "① Plays は三人称単数の形です。 ② is bad（主語の部分）を見ましょう。③ 正しくは Playing。Playing too many video games is bad for your eyes.",
+   "d": "① Played だと文の主語がなくなります。 ② is bad（主語の部分）を見ましょう。③ 正しくは Playing。Playing too many video games is bad for your eyes."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-047",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Saving energy (　) important for the future.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "were"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Saving energy is important for the future.",
+  "explanationJa": "動名詞の主語は単数あつかい。",
+  "translationJa": "エネルギーを節約することは未来のために大切です。",
+  "clueJa": "Saving energy（主語）",
+  "feedbackByOptionId": {
+   "b": "① are は複数の主語のときです。 ② Saving energy（主語）を見ましょう。③ 正しくは is。Saving energy is important for the future.",
+   "c": "① were は複数の主語の過去形です。 ② Saving energy（主語）を見ましょう。③ 正しくは is。Saving energy is important for the future.",
+   "d": "① be は原形です。 ② Saving energy（主語）を見ましょう。③ 正しくは is。Saving energy is important for the future."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-048",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "主語・補語になる動名詞",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "One of my hobbies is (　) old movies.",
+  "options": [
+   {
+    "id": "a",
+    "text": "watching"
+   },
+   {
+    "id": "b",
+    "text": "watch"
+   },
+   {
+    "id": "c",
+    "text": "watches"
+   },
+   {
+    "id": "d",
+    "text": "watched"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "One of my hobbies is watching old movies.",
+  "explanationJa": "is のあとに「～すること」は -ing。",
+  "translationJa": "私の趣味の1つは古い映画を見ることです。",
+  "clueJa": "One of my hobbies is",
+  "feedbackByOptionId": {
+   "b": "① watch は原形です。 ② One of my hobbies isを見ましょう。③ 正しくは watching。One of my hobbies is watching old movies.",
+   "c": "① watches は三人称単数の形です。 ② One of my hobbies isを見ましょう。③ 正しくは watching。One of my hobbies is watching old movies.",
+   "d": "① watched だと「見られた」の意味になり、文が成り立ちません。 ② One of my hobbies isを見ましょう。③ 正しくは watching。One of my hobbies is watching old movies."
+  },
+  "retryHintJa": "「～すること」は -ing で主語や補語にできる。主語の動名詞は単数あつかい。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-049",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Let's stop (　) and start working.",
+  "options": [
+   {
+    "id": "a",
+    "text": "chatting"
+   },
+   {
+    "id": "b",
+    "text": "chat"
+   },
+   {
+    "id": "c",
+    "text": "chatted"
+   },
+   {
+    "id": "d",
+    "text": "chats"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Let's stop chatting and start working.",
+  "explanationJa": "stop＋-ing。",
+  "translationJa": "おしゃべりはやめて作業を始めよう。",
+  "clueJa": "stop",
+  "feedbackByOptionId": {
+   "b": "① chat は原形です。stop のあとに -ing で「～するのをやめる」。 ② stopを見ましょう。③ 正しくは chatting。Let's stop chatting and start working.",
+   "c": "① chatted は過去形です。stop のあとは -ing。 ② stopを見ましょう。③ 正しくは chatting。Let's stop chatting and start working.",
+   "d": "① 三人称単数の形です。stop のあとは -ing。 ② stopを見ましょう。③ 正しくは chatting。Let's stop chatting and start working."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-050",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I finished (　) the dishes.",
+  "options": [
+   {
+    "id": "a",
+    "text": "washing"
+   },
+   {
+    "id": "b",
+    "text": "wash"
+   },
+   {
+    "id": "c",
+    "text": "to wash"
+   },
+   {
+    "id": "d",
+    "text": "washed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I finished washing the dishes.",
+  "explanationJa": "finish のあとは -ing です。",
+  "translationJa": "皿を洗い終えました。",
+  "clueJa": "finished",
+  "feedbackByOptionId": {
+   "b": "① wash は原形です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは washing。I finished washing the dishes.",
+   "c": "① to wash は不定詞です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは washing。I finished washing the dishes.",
+   "d": "① washed は過去形です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは washing。I finished washing the dishes."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-051",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Did you enjoy (　) the old temples?",
+  "options": [
+   {
+    "id": "a",
+    "text": "visiting"
+   },
+   {
+    "id": "b",
+    "text": "visit"
+   },
+   {
+    "id": "c",
+    "text": "to visit"
+   },
+   {
+    "id": "d",
+    "text": "visited"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Did you enjoy visiting the old temples?",
+  "explanationJa": "enjoy のあとは -ing（動名詞）です。",
+  "translationJa": "古いお寺を訪れて楽しかったですか。",
+  "clueJa": "enjoy",
+  "feedbackByOptionId": {
+   "b": "① visit は原形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは visiting。Did you enjoy visiting the old temples?",
+   "c": "① to visit は不定詞です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは visiting。Did you enjoy visiting the old temples?",
+   "d": "① visited は過去形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは visiting。Did you enjoy visiting the old temples?"
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-052",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He kept (　) for an hour.",
+  "options": [
+   {
+    "id": "a",
+    "text": "running"
+   },
+   {
+    "id": "b",
+    "text": "run"
+   },
+   {
+    "id": "c",
+    "text": "to run"
+   },
+   {
+    "id": "d",
+    "text": "ran"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He kept running for an hour.",
+  "explanationJa": "keep＋-ing で「～し続ける」。",
+  "translationJa": "彼は1時間走り続けました。",
+  "clueJa": "kept",
+  "feedbackByOptionId": {
+   "b": "① run は原形です。keep のあとは -ing です。 ② keptを見ましょう。③ 正しくは running。He kept running for an hour.",
+   "c": "① to run は不定詞です。keep のあとは -ing です。 ② keptを見ましょう。③ 正しくは running。He kept running for an hour.",
+   "d": "① ran は過去形です。keep のあとは -ing です。 ② keptを見ましょう。③ 正しくは running。He kept running for an hour."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-053",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "enjoy／finish／stop＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She didn't mind (　) for her friend.",
+  "options": [
+   {
+    "id": "a",
+    "text": "waiting"
+   },
+   {
+    "id": "b",
+    "text": "wait"
+   },
+   {
+    "id": "c",
+    "text": "to wait"
+   },
+   {
+    "id": "d",
+    "text": "waited"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She didn't mind waiting for her friend.",
+  "explanationJa": "mind＋-ing。",
+  "translationJa": "彼女は友だちを待つのをいやがりませんでした。",
+  "clueJa": "mind",
+  "feedbackByOptionId": {
+   "b": "① wait は原形です。mind のあとは -ing です。 ② mindを見ましょう。③ 正しくは waiting。She didn't mind waiting for her friend.",
+   "c": "① to wait は不定詞です。mind のあとは -ing です。 ② mindを見ましょう。③ 正しくは waiting。She didn't mind waiting for her friend.",
+   "d": "① waited は過去形です。mind のあとは -ing です。 ② mindを見ましょう。③ 正しくは waiting。She didn't mind waiting for her friend."
+  },
+  "retryHintJa": "enjoy・finish・stop・give up・mind のあとは動詞の -ing 形（動名詞）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-054",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Brush your teeth after (　) breakfast.",
+  "options": [
+   {
+    "id": "a",
+    "text": "having"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "to have"
+   },
+   {
+    "id": "d",
+    "text": "had"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Brush your teeth after having breakfast.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "朝食を食べたあと、歯をみがきなさい。",
+  "clueJa": "after（前置詞）",
+  "feedbackByOptionId": {
+   "b": "① have は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② after（前置詞）を見ましょう。③ 正しくは having。Brush your teeth after having breakfast.",
+   "c": "① to have は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② after（前置詞）を見ましょう。③ 正しくは having。Brush your teeth after having breakfast.",
+   "d": "① had は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② after（前置詞）を見ましょう。③ 正しくは having。Brush your teeth after having breakfast."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-055",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ken is interested in (　) robots.",
+  "options": [
+   {
+    "id": "a",
+    "text": "making"
+   },
+   {
+    "id": "b",
+    "text": "make"
+   },
+   {
+    "id": "c",
+    "text": "to make"
+   },
+   {
+    "id": "d",
+    "text": "made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ken is interested in making robots.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "ケンはロボットを作ることに興味があります。",
+  "clueJa": "interested in",
+  "feedbackByOptionId": {
+   "b": "① make は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② interested inを見ましょう。③ 正しくは making。Ken is interested in making robots.",
+   "c": "① to make は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② interested inを見ましょう。③ 正しくは making。Ken is interested in making robots.",
+   "d": "① made は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② interested inを見ましょう。③ 正しくは making。Ken is interested in making robots."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-056",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Mika went out without (　) her umbrella.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taking"
+   },
+   {
+    "id": "b",
+    "text": "take"
+   },
+   {
+    "id": "c",
+    "text": "to take"
+   },
+   {
+    "id": "d",
+    "text": "took"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Mika went out without taking her umbrella.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "ミカはかさを持たずに出かけました。",
+  "clueJa": "without",
+  "feedbackByOptionId": {
+   "b": "① take は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② withoutを見ましょう。③ 正しくは taking。Mika went out without taking her umbrella.",
+   "c": "① to take は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② withoutを見ましょう。③ 正しくは taking。Mika went out without taking her umbrella.",
+   "d": "① took は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② withoutを見ましょう。③ 正しくは taking。Mika went out without taking her umbrella."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-057",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He got the job by (　) hard.",
+  "options": [
+   {
+    "id": "a",
+    "text": "working"
+   },
+   {
+    "id": "b",
+    "text": "work"
+   },
+   {
+    "id": "c",
+    "text": "to work"
+   },
+   {
+    "id": "d",
+    "text": "worked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He got the job by working hard.",
+  "explanationJa": "by＋-ing で「～することによって」。",
+  "translationJa": "彼は一生けんめい働くことでその仕事を得ました。",
+  "clueJa": "by（前置詞）",
+  "feedbackByOptionId": {
+   "b": "① work は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② by（前置詞）を見ましょう。③ 正しくは working。He got the job by working hard.",
+   "c": "① to work は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② by（前置詞）を見ましょう。③ 正しくは working。He got the job by working hard.",
+   "d": "① worked は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② by（前置詞）を見ましょう。③ 正しくは working。He got the job by working hard."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-058",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Are you good at (　)?",
+  "options": [
+   {
+    "id": "a",
+    "text": "cooking"
+   },
+   {
+    "id": "b",
+    "text": "cook"
+   },
+   {
+    "id": "c",
+    "text": "to cook"
+   },
+   {
+    "id": "d",
+    "text": "cooked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Are you good at cooking?",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "あなたは料理が得意ですか。",
+  "clueJa": "good at",
+  "feedbackByOptionId": {
+   "b": "① cook は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは cooking。Are you good at cooking?",
+   "c": "① to cook は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは cooking。Are you good at cooking?",
+   "d": "① cooked は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは cooking。Are you good at cooking?"
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-059",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) with you is always fun.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Talking"
+   },
+   {
+    "id": "b",
+    "text": "Talk"
+   },
+   {
+    "id": "c",
+    "text": "Talks"
+   },
+   {
+    "id": "d",
+    "text": "Talked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Talking with you is always fun.",
+  "explanationJa": "主語「～すること」は -ing。",
+  "translationJa": "あなたと話すのはいつも楽しいです。",
+  "clueJa": "is always fun（主語の部分）",
+  "feedbackByOptionId": {
+   "b": "① Talk は原形です。主語にするには Talking。 ② is always fun（主語の部分）を見ましょう。③ 正しくは Talking。Talking with you is always fun.",
+   "c": "① Talks は三人称単数の形です。 ② is always fun（主語の部分）を見ましょう。③ 正しくは Talking。Talking with you is always fun.",
+   "d": "① Talked だと文の主語がなくなります。 ② is always fun（主語の部分）を見ましょう。③ 正しくは Talking。Talking with you is always fun."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-060",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "前置詞＋-ing",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Stop (　) your phone while you walk.",
+  "options": [
+   {
+    "id": "a",
+    "text": "using"
+   },
+   {
+    "id": "b",
+    "text": "use"
+   },
+   {
+    "id": "c",
+    "text": "used"
+   },
+   {
+    "id": "d",
+    "text": "uses"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Stop using your phone while you walk.",
+  "explanationJa": "stop＋-ing。",
+  "translationJa": "歩きながらスマホを使うのはやめなさい。",
+  "clueJa": "Stop",
+  "feedbackByOptionId": {
+   "b": "① use は原形です。stop のあとに -ing で「～するのをやめる」。 ② Stopを見ましょう。③ 正しくは using。Stop using your phone while you walk.",
+   "c": "① used は過去形です。stop のあとは -ing。 ② Stopを見ましょう。③ 正しくは using。Stop using your phone while you walk.",
+   "d": "① 三人称単数の形です。stop のあとは -ing。 ② Stopを見ましょう。③ 正しくは using。Stop using your phone while you walk."
+  },
+  "retryHintJa": "at・in・of・for・before・after・without などのあとに動詞を置くときは -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-061",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What do you enjoy doing on weekends?\nB: I enjoy (　) my dog.",
+  "options": [
+   {
+    "id": "a",
+    "text": "walking"
+   },
+   {
+    "id": "b",
+    "text": "walk"
+   },
+   {
+    "id": "c",
+    "text": "to walk"
+   },
+   {
+    "id": "d",
+    "text": "walked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I enjoy walking my dog.",
+  "explanationJa": "enjoy のあとは -ing（動名詞）です。",
+  "translationJa": "A：週末は何をして楽しむの？ B：犬の散歩を楽しんでいるよ。",
+  "clueJa": "enjoy",
+  "feedbackByOptionId": {
+   "b": "① walk は原形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは walking。I enjoy walking my dog.",
+   "c": "① to walk は不定詞です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは walking。I enjoy walking my dog.",
+   "d": "① walked は過去形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは walking。I enjoy walking my dog."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-062",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Are you good at (　)?\nB: Yes. I'm on the track team.",
+  "options": [
+   {
+    "id": "a",
+    "text": "running"
+   },
+   {
+    "id": "b",
+    "text": "run"
+   },
+   {
+    "id": "c",
+    "text": "to run"
+   },
+   {
+    "id": "d",
+    "text": "ran"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Are you good at running?",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "A：走るのは得意？ B：うん。陸上部だよ。",
+  "clueJa": "good at",
+  "feedbackByOptionId": {
+   "b": "① run は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは running。Are you good at running?",
+   "c": "① to run は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは running。Are you good at running?",
+   "d": "① ran は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは running。Are you good at running?"
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-063",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Thank you for (　) me.\nB: You're welcome.",
+  "options": [
+   {
+    "id": "a",
+    "text": "calling"
+   },
+   {
+    "id": "b",
+    "text": "call"
+   },
+   {
+    "id": "c",
+    "text": "to call"
+   },
+   {
+    "id": "d",
+    "text": "called"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Thank you for calling me.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "A：電話してくれてありがとう。B：どういたしまして。",
+  "clueJa": "Thank you for",
+  "feedbackByOptionId": {
+   "b": "① call は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは calling。Thank you for calling me.",
+   "c": "① to call は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは calling。Thank you for calling me.",
+   "d": "① called は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは calling。Thank you for calling me."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-064",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How about (　) lunch together?\nB: Sounds good.",
+  "options": [
+   {
+    "id": "a",
+    "text": "eating"
+   },
+   {
+    "id": "b",
+    "text": "eat"
+   },
+   {
+    "id": "c",
+    "text": "to eat"
+   },
+   {
+    "id": "d",
+    "text": "ate"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "How about eating lunch together?",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "A：いっしょにお昼を食べるのはどう？ B：いいね。",
+  "clueJa": "How about",
+  "feedbackByOptionId": {
+   "b": "① eat は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② How aboutを見ましょう。③ 正しくは eating。How about eating lunch together?",
+   "c": "① to eat は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② How aboutを見ましょう。③ 正しくは eating。How about eating lunch together?",
+   "d": "① ate は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② How aboutを見ましょう。③ 正しくは eating。How about eating lunch together?"
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-065",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Have you finished (　) your homework?\nB: Not yet.",
+  "options": [
+   {
+    "id": "a",
+    "text": "doing"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "to do"
+   },
+   {
+    "id": "d",
+    "text": "did"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Have you finished doing your homework?",
+  "explanationJa": "finish のあとは -ing です。",
+  "translationJa": "A：宿題は終わった？ B：まだだよ。",
+  "clueJa": "finished",
+  "feedbackByOptionId": {
+   "b": "① do は原形です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは doing。Have you finished doing your homework?",
+   "c": "① to do は不定詞です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは doing。Have you finished doing your homework?",
+   "d": "① did は過去形です。finish のあとは -ing です。 ② finishedを見ましょう。③ 正しくは doing。Have you finished doing your homework?"
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-066",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What's your hobby?\nB: My hobby is (　) comics.",
+  "options": [
+   {
+    "id": "a",
+    "text": "reading"
+   },
+   {
+    "id": "b",
+    "text": "read"
+   },
+   {
+    "id": "c",
+    "text": "reads"
+   },
+   {
+    "id": "d",
+    "text": "to reading"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My hobby is reading comics.",
+  "explanationJa": "is のあとに「～すること」は -ing。",
+  "translationJa": "A：趣味は何？ B：マンガを読むことだよ。",
+  "clueJa": "My hobby is",
+  "feedbackByOptionId": {
+   "b": "① read は原形です。is のあとには reading。 ② My hobby isを見ましょう。③ 正しくは reading。My hobby is reading comics.",
+   "c": "① reads は三人称単数の形です。 ② My hobby isを見ましょう。③ 正しくは reading。My hobby is reading comics.",
+   "d": "① to のあとに -ing は続けません。 ② My hobby isを見ましょう。③ 正しくは reading。My hobby is reading comics."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-067",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: It's raining.\nB: Let's wait. It will stop (　) soon.",
+  "options": [
+   {
+    "id": "a",
+    "text": "raining"
+   },
+   {
+    "id": "b",
+    "text": "rain"
+   },
+   {
+    "id": "c",
+    "text": "rained"
+   },
+   {
+    "id": "d",
+    "text": "rains"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Let's wait. It will stop raining soon.",
+  "explanationJa": "stop＋-ing。",
+  "translationJa": "A：雨が降ってるね。B：待とう。すぐにやむよ。",
+  "clueJa": "stop",
+  "feedbackByOptionId": {
+   "b": "① rain は原形です。stop のあとに -ing で「～するのをやめる」。 ② stopを見ましょう。③ 正しくは raining。Let's wait. It will stop raining soon.",
+   "c": "① rained は過去形です。stop のあとは -ing。 ② stopを見ましょう。③ 正しくは raining。Let's wait. It will stop raining soon.",
+   "d": "① 三人称単数の形です。stop のあとは -ing。 ② stopを見ましょう。③ 正しくは raining。Let's wait. It will stop raining soon."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-068",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I'm interested in (　) abroad.\nB: Where do you want to go?",
+  "options": [
+   {
+    "id": "a",
+    "text": "studying"
+   },
+   {
+    "id": "b",
+    "text": "study"
+   },
+   {
+    "id": "c",
+    "text": "to study"
+   },
+   {
+    "id": "d",
+    "text": "studied"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm interested in studying abroad.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "A：留学することに興味があるんだ。B：どこに行きたいの？",
+  "clueJa": "interested in",
+  "feedbackByOptionId": {
+   "b": "① study は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② interested inを見ましょう。③ 正しくは studying。I'm interested in studying abroad.",
+   "c": "① to study は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② interested inを見ましょう。③ 正しくは studying。I'm interested in studying abroad.",
+   "d": "① studied は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② interested inを見ましょう。③ 正しくは studying。I'm interested in studying abroad."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-069",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do you want to play tennis?\nB: Sorry. I want (　) home.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to go"
+   },
+   {
+    "id": "b",
+    "text": "going"
+   },
+   {
+    "id": "c",
+    "text": "go"
+   },
+   {
+    "id": "d",
+    "text": "went"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sorry. I want to go home.",
+  "explanationJa": "want のあとは to＋原形。",
+  "translationJa": "A：テニスしない？ B：ごめん。家に帰りたいんだ。",
+  "clueJa": "want",
+  "feedbackByOptionId": {
+   "b": "① want のあとに -ing は使いません。 ② wantを見ましょう。③ 正しくは to go。Sorry. I want to go home.",
+   "c": "① go は原形だけで to がありません。 ② wantを見ましょう。③ 正しくは to go。Sorry. I want to go home.",
+   "d": "① went は過去形です。 ② wantを見ましょう。③ 正しくは to go。Sorry. I want to go home."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-070",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Would you mind (　) a picture of us?\nB: Not at all.",
+  "options": [
+   {
+    "id": "a",
+    "text": "taking"
+   },
+   {
+    "id": "b",
+    "text": "to take"
+   },
+   {
+    "id": "c",
+    "text": "take"
+   },
+   {
+    "id": "d",
+    "text": "took"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Would you mind taking a picture of us?",
+  "explanationJa": "mind のあとは -ing。",
+  "translationJa": "A：私たちの写真をとっていただけませんか。B：いいですよ。",
+  "clueJa": "Would you mind",
+  "feedbackByOptionId": {
+   "b": "① mind のあとに to＋原形は使いません。 ② Would you mindを見ましょう。③ 正しくは taking。Would you mind taking a picture of us?",
+   "c": "① take は原形です。mind のあとは -ing。 ② Would you mindを見ましょう。③ 正しくは taking。Would you mind taking a picture of us?",
+   "d": "① took は過去形です。 ② Would you mindを見ましょう。③ 正しくは taking。Would you mind taking a picture of us?"
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-071",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Did you enjoy (　) the festival?\nB: Yes, we had a great time.",
+  "options": [
+   {
+    "id": "a",
+    "text": "watching"
+   },
+   {
+    "id": "b",
+    "text": "watch"
+   },
+   {
+    "id": "c",
+    "text": "to watch"
+   },
+   {
+    "id": "d",
+    "text": "watched"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Did you enjoy watching the festival?",
+  "explanationJa": "enjoy のあとは -ing（動名詞）です。",
+  "translationJa": "A：お祭りを見て楽しめた？ B：うん、とても楽しかったよ。",
+  "clueJa": "enjoy",
+  "feedbackByOptionId": {
+   "b": "① watch は原形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは watching。Did you enjoy watching the festival?",
+   "c": "① to watch は不定詞です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは watching。Did you enjoy watching the festival?",
+   "d": "① watched は過去形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは watching。Did you enjoy watching the festival?"
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-072",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: (　) English is hard for me.\nB: Don't worry. Practice makes perfect.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Speaking"
+   },
+   {
+    "id": "b",
+    "text": "Speak"
+   },
+   {
+    "id": "c",
+    "text": "Speaks"
+   },
+   {
+    "id": "d",
+    "text": "Spoke"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Speaking English is hard for me.",
+  "explanationJa": "主語「～すること」は -ing。",
+  "translationJa": "A：英語を話すのは私には難しい。B：心配しないで。習うより慣れろだよ。",
+  "clueJa": "is hard（主語の部分）",
+  "feedbackByOptionId": {
+   "b": "① Speak は原形です。主語にするには Speaking。 ② is hard（主語の部分）を見ましょう。③ 正しくは Speaking。Speaking English is hard for me.",
+   "c": "① Speaks は三人称単数の形です。 ② is hard（主語の部分）を見ましょう。③ 正しくは Speaking。Speaking English is hard for me.",
+   "d": "① Spoke は過去形です。 ② is hard（主語の部分）を見ましょう。③ 正しくは Speaking。Speaking English is hard for me."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-073",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I'm looking forward to (　) the new movie.\nB: Me, too!",
+  "options": [
+   {
+    "id": "a",
+    "text": "seeing"
+   },
+   {
+    "id": "b",
+    "text": "see"
+   },
+   {
+    "id": "c",
+    "text": "to see"
+   },
+   {
+    "id": "d",
+    "text": "saw"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm looking forward to seeing the new movie.",
+  "explanationJa": "look forward to の to は前置詞。あとは -ing。",
+  "translationJa": "A：新しい映画を見るのが楽しみ。B：私も！",
+  "clueJa": "look forward to（この to は前置詞）",
+  "feedbackByOptionId": {
+   "b": "① see は原形です。look forward to の to は前置詞なので -ing。 ② look forward to（この to は前置詞）を見ましょう。③ 正しくは seeing。I'm looking forward to seeing the new movie.",
+   "c": "① to see は不定詞です。look forward to の to は前置詞なので -ing。 ② look forward to（この to は前置詞）を見ましょう。③ 正しくは seeing。I'm looking forward to seeing the new movie.",
+   "d": "① saw は過去形です。look forward to の to は前置詞なので -ing。 ② look forward to（この to は前置詞）を見ましょう。③ 正しくは seeing。I'm looking forward to seeing the new movie."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-074",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What did you do after (　) school?\nB: I went to the library.",
+  "options": [
+   {
+    "id": "a",
+    "text": "leaving"
+   },
+   {
+    "id": "b",
+    "text": "leave"
+   },
+   {
+    "id": "c",
+    "text": "to leave"
+   },
+   {
+    "id": "d",
+    "text": "left"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What did you do after leaving school?",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "A：学校を出たあと何をしたの？ B：図書館へ行ったよ。",
+  "clueJa": "after（前置詞）",
+  "feedbackByOptionId": {
+   "b": "① leave は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② after（前置詞）を見ましょう。③ 正しくは leaving。What did you do after leaving school?",
+   "c": "① to leave は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② after（前置詞）を見ましょう。③ 正しくは leaving。What did you do after leaving school?",
+   "d": "① left は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② after（前置詞）を見ましょう。③ 正しくは leaving。What did you do after leaving school?"
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-075",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Ken (　) playing the guitar every evening.\nB: He's really into music.",
+  "options": [
+   {
+    "id": "a",
+    "text": "enjoys"
+   },
+   {
+    "id": "b",
+    "text": "wants"
+   },
+   {
+    "id": "c",
+    "text": "hopes"
+   },
+   {
+    "id": "d",
+    "text": "decides"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ken enjoys playing the guitar every evening.",
+  "explanationJa": "-ing をとる動詞は enjoy。",
+  "translationJa": "A：ケンは毎晩ギターをひいて楽しんでいるよ。B：本当に音楽にはまっているね。",
+  "clueJa": "playing（-ing）",
+  "feedbackByOptionId": {
+   "b": "① want のあとは to＋原形です。-ing は続けません。 ② playing（-ing）を見ましょう。③ 正しくは enjoys。Ken enjoys playing the guitar every evening.",
+   "c": "① hope のあとは to＋原形です。 ② playing（-ing）を見ましょう。③ 正しくは enjoys。Ken enjoys playing the guitar every evening.",
+   "d": "① decide のあとは to＋原形です。 ② playing（-ing）を見ましょう。③ 正しくは enjoys。Ken enjoys playing the guitar every evening."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-076",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Why did you stop (　) the piano?\nB: I got too busy with club activities.",
+  "options": [
+   {
+    "id": "a",
+    "text": "playing"
+   },
+   {
+    "id": "b",
+    "text": "play"
+   },
+   {
+    "id": "c",
+    "text": "played"
+   },
+   {
+    "id": "d",
+    "text": "plays"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Why did you stop playing the piano?",
+  "explanationJa": "stop＋-ing で「～するのをやめる」。",
+  "translationJa": "A：なぜピアノをやめたの？ B：部活が忙しくなりすぎたんだ。",
+  "clueJa": "stop と the piano",
+  "feedbackByOptionId": {
+   "b": "① play は原形です。stop のあとは -ing。 ② stop と the pianoを見ましょう。③ 正しくは playing。Why did you stop playing the piano?",
+   "c": "① played は過去形です。 ② stop と the pianoを見ましょう。③ 正しくは playing。Why did you stop playing the piano?",
+   "d": "① plays は三人称単数の形です。 ② stop と the pianoを見ましょう。③ 正しくは playing。Why did you stop playing the piano?"
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-077",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: How did you learn English so well?\nB: By (　) English songs every day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "singing"
+   },
+   {
+    "id": "b",
+    "text": "sing"
+   },
+   {
+    "id": "c",
+    "text": "to sing"
+   },
+   {
+    "id": "d",
+    "text": "sang"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "By singing English songs every day.",
+  "explanationJa": "by＋-ing で「～することによって」。",
+  "translationJa": "A：どうやってそんなに英語が上手になったの？ B：毎日英語の歌を歌うことでだよ。",
+  "clueJa": "By（前置詞）",
+  "feedbackByOptionId": {
+   "b": "① sing は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② By（前置詞）を見ましょう。③ 正しくは singing。By singing English songs every day.",
+   "c": "① to sing は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② By（前置詞）を見ましょう。③ 正しくは singing。By singing English songs every day.",
+   "d": "① sang は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② By（前置詞）を見ましょう。③ 正しくは singing。By singing English songs every day."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-078",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I'm sorry for (　) late.\nB: That's OK. The movie hasn't started yet.",
+  "options": [
+   {
+    "id": "a",
+    "text": "being"
+   },
+   {
+    "id": "b",
+    "text": "be"
+   },
+   {
+    "id": "c",
+    "text": "to be"
+   },
+   {
+    "id": "d",
+    "text": "was"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm sorry for being late.",
+  "explanationJa": "前置詞 for のあとは -ing。be → being。",
+  "translationJa": "A：遅れてごめんなさい。B：いいよ。映画はまだ始まっていないよ。",
+  "clueJa": "sorry for",
+  "feedbackByOptionId": {
+   "b": "① be は原形です。前置詞のあとは being。 ② sorry forを見ましょう。③ 正しくは being。I'm sorry for being late.",
+   "c": "① to be は不定詞です。前置詞のあとは -ing。 ② sorry forを見ましょう。③ 正しくは being。I'm sorry for being late.",
+   "d": "① was は過去形です。前置詞のあとは -ing。 ② sorry forを見ましょう。③ 正しくは being。I'm sorry for being late."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-079",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: He went home without (　) anything.\nB: Maybe he was tired.",
+  "options": [
+   {
+    "id": "a",
+    "text": "saying"
+   },
+   {
+    "id": "b",
+    "text": "say"
+   },
+   {
+    "id": "c",
+    "text": "to say"
+   },
+   {
+    "id": "d",
+    "text": "said"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He went home without saying anything.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "A：彼は何も言わずに帰ったよ。B：たぶん疲れていたんだね。",
+  "clueJa": "without",
+  "feedbackByOptionId": {
+   "b": "① say は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② withoutを見ましょう。③ 正しくは saying。He went home without saying anything.",
+   "c": "① to say は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② withoutを見ましょう。③ 正しくは saying。He went home without saying anything.",
+   "d": "① said は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② withoutを見ましょう。③ 正しくは saying。He went home without saying anything."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-080",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "会話の中の動名詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Running every morning (　) hard.\nB: But it makes you strong.",
+  "options": [
+   {
+    "id": "a",
+    "text": "is"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "were"
+   },
+   {
+    "id": "d",
+    "text": "be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Running every morning is hard.",
+  "explanationJa": "動名詞の主語は単数あつかい。",
+  "translationJa": "A：毎朝走るのは大変だよ。B：でも体が強くなるよ。",
+  "clueJa": "Running every morning（主語）",
+  "feedbackByOptionId": {
+   "b": "① are は複数の主語のときです。 ② Running every morning（主語）を見ましょう。③ 正しくは is。Running every morning is hard.",
+   "c": "① were は複数の主語の過去形です。 ② Running every morning（主語）を見ましょう。③ 正しくは is。Running every morning is hard.",
+   "d": "① be は原形です。 ② Running every morning（主語）を見ましょう。③ 正しくは is。Running every morning is hard."
+  },
+  "retryHintJa": "enjoy・finish のあと、前置詞のあと、主語の「～すること」は -ing。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-081",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "I like music. I enjoy (　) the guitar.",
+  "context": "I like music. I enjoy (　) the guitar.",
+  "options": [
+   {
+    "id": "a",
+    "text": "playing"
+   },
+   {
+    "id": "b",
+    "text": "play"
+   },
+   {
+    "id": "c",
+    "text": "to play"
+   },
+   {
+    "id": "d",
+    "text": "played"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I like music. I enjoy playing the guitar.",
+  "explanationJa": "enjoy のあとは -ing（動名詞）です。",
+  "translationJa": "私は音楽が好きです。ギターをひくのを楽しんでいます。",
+  "clueJa": "enjoy",
+  "feedbackByOptionId": {
+   "b": "① play は原形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは playing。I like music. I enjoy playing the guitar.",
+   "c": "① to play は不定詞です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは playing。I like music. I enjoy playing the guitar.",
+   "d": "① played は過去形です。enjoy のあとは -ing（動名詞）です。 ② enjoyを見ましょう。③ 正しくは playing。I like music. I enjoy playing the guitar."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-082",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "He is good at (　) cakes.",
+  "context": "My brother works at a bakery. He is good at (　) cakes.",
+  "options": [
+   {
+    "id": "a",
+    "text": "making"
+   },
+   {
+    "id": "b",
+    "text": "make"
+   },
+   {
+    "id": "c",
+    "text": "to make"
+   },
+   {
+    "id": "d",
+    "text": "made"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He is good at making cakes.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "兄はパン屋で働いています。ケーキを作るのが得意です。",
+  "clueJa": "good at",
+  "feedbackByOptionId": {
+   "b": "① make は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは making。He is good at making cakes.",
+   "c": "① to make は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは making。He is good at making cakes.",
+   "d": "① made は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② good atを見ましょう。③ 正しくは making。He is good at making cakes."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-083",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) with friends is fun.",
+  "context": "I went camping in summer. (　) with friends is fun.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Camping"
+   },
+   {
+    "id": "b",
+    "text": "Camp"
+   },
+   {
+    "id": "c",
+    "text": "Camps"
+   },
+   {
+    "id": "d",
+    "text": "Camped"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Camping with friends is fun.",
+  "explanationJa": "主語「～すること」は -ing。",
+  "translationJa": "夏休みにキャンプに行きました。友だちとキャンプするのは楽しいです。",
+  "clueJa": "is fun（主語の部分）",
+  "feedbackByOptionId": {
+   "b": "① Camp は原形です。主語にするには Camping。 ② is fun（主語の部分）を見ましょう。③ 正しくは Camping。Camping with friends is fun.",
+   "c": "① Camps は三人称単数の形です。 ② is fun（主語の部分）を見ましょう。③ 正しくは Camping。Camping with friends is fun.",
+   "d": "① Camped は過去形です。 ② is fun（主語の部分）を見ましょう。③ 正しくは Camping。Camping with friends is fun."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-084",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "After (　) the dishes, I went to bed.",
+  "context": "I helped my mother after dinner. After (　) the dishes, I went to bed.",
+  "options": [
+   {
+    "id": "a",
+    "text": "washing"
+   },
+   {
+    "id": "b",
+    "text": "wash"
+   },
+   {
+    "id": "c",
+    "text": "to wash"
+   },
+   {
+    "id": "d",
+    "text": "washed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "After washing the dishes, I went to bed.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "夕食のあと、母を手伝いました。皿を洗ったあと寝ました。",
+  "clueJa": "After（前置詞）",
+  "feedbackByOptionId": {
+   "b": "① wash は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② After（前置詞）を見ましょう。③ 正しくは washing。After washing the dishes, I went to bed.",
+   "c": "① to wash は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② After（前置詞）を見ましょう。③ 正しくは washing。After washing the dishes, I went to bed.",
+   "d": "① washed は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② After（前置詞）を見ましょう。③ 正しくは washing。After washing the dishes, I went to bed."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-085",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "She finished (　) it in one day.",
+  "context": "Emi found an interesting book. She finished (　) it in one day.",
+  "options": [
+   {
+    "id": "a",
+    "text": "reading"
+   },
+   {
+    "id": "b",
+    "text": "read"
+   },
+   {
+    "id": "c",
+    "text": "to read"
+   },
+   {
+    "id": "d",
+    "text": "reads"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She finished reading it in one day.",
+  "explanationJa": "finish のあとは -ing です。",
+  "translationJa": "エミはおもしろい本を見つけました。1日で読み終えました。",
+  "clueJa": "finished",
+  "feedbackByOptionId": {
+   "b": "① read は原形です。finish のあとは -ing。 ② finishedを見ましょう。③ 正しくは reading。She finished reading it in one day.",
+   "c": "① to read は不定詞です。finish のあとは -ing。 ② finishedを見ましょう。③ 正しくは reading。She finished reading it in one day.",
+   "d": "① reads は現在形です。finish のあとは -ing。 ② finishedを見ましょう。③ 正しくは reading。She finished reading it in one day."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-086",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Thank you for (　) me last week.",
+  "context": "Dear Ms. Jones, Thank you for (　) me last week. I was very happy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "visiting"
+   },
+   {
+    "id": "b",
+    "text": "visit"
+   },
+   {
+    "id": "c",
+    "text": "to visit"
+   },
+   {
+    "id": "d",
+    "text": "visited"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Thank you for visiting me last week.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "ジョーンズ先生へ。先週は訪ねてきてくださりありがとうございました。",
+  "clueJa": "Thank you for",
+  "feedbackByOptionId": {
+   "b": "① visit は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは visiting。Thank you for visiting me last week.",
+   "c": "① to visit は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは visiting。Thank you for visiting me last week.",
+   "d": "① visited は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② Thank you forを見ましょう。③ 正しくは visiting。Thank you for visiting me last week."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-087",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) plastic bags is one way to protect the sea.",
+  "context": "There is a lot of trash in the sea. (　) plastic bags is one way to protect the sea.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Reducing"
+   },
+   {
+    "id": "b",
+    "text": "Reduce"
+   },
+   {
+    "id": "c",
+    "text": "Reduces"
+   },
+   {
+    "id": "d",
+    "text": "Reduced"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Reducing plastic bags is one way to protect the sea.",
+  "explanationJa": "主語「～すること」は -ing。",
+  "translationJa": "海にはたくさんのごみがあります。レジ袋を減らすことは海を守る方法の1つです。",
+  "clueJa": "is one way（主語の部分）",
+  "feedbackByOptionId": {
+   "b": "① Reduce は原形です。主語にするには Reducing。 ② is one way（主語の部分）を見ましょう。③ 正しくは Reducing。Reducing plastic bags is one way to protect the sea.",
+   "c": "① Reduces は三人称単数の形です。 ② is one way（主語の部分）を見ましょう。③ 正しくは Reducing。Reducing plastic bags is one way to protect the sea.",
+   "d": "① Reduced は過去形です。 ② is one way（主語の部分）を見ましょう。③ 正しくは Reducing。Reducing plastic bags is one way to protect the sea."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。",
+  "glossary": {
+   "reduce": "減らす"
+  }
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-088",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Last year, he stopped (　) for his health.",
+  "context": "My grandfather drank every day before. Last year, he stopped (　) for his health.",
+  "options": [
+   {
+    "id": "a",
+    "text": "drinking"
+   },
+   {
+    "id": "b",
+    "text": "drink"
+   },
+   {
+    "id": "c",
+    "text": "drank"
+   },
+   {
+    "id": "d",
+    "text": "drinks"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Last year, he stopped drinking for his health.",
+  "explanationJa": "stop＋-ing。",
+  "translationJa": "祖父は昔、毎日お酒を飲んでいました。去年、健康のために飲むのをやめました。",
+  "clueJa": "stopped",
+  "feedbackByOptionId": {
+   "b": "① drink は原形です。stop のあとに -ing で「～するのをやめる」。 ② stoppedを見ましょう。③ 正しくは drinking。Last year, he stopped drinking for his health.",
+   "c": "① drank は過去形です。stop のあとは -ing。 ② stoppedを見ましょう。③ 正しくは drinking。Last year, he stopped drinking for his health.",
+   "d": "① 三人称単数の形です。stop のあとは -ing。 ② stoppedを見ましょう。③ 正しくは drinking。Last year, he stopped drinking for his health."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-089",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Instead of (　) by car, more people are riding bikes.",
+  "context": "Our town has new bike lanes. Instead of (　) by car, more people are riding bikes.",
+  "options": [
+   {
+    "id": "a",
+    "text": "traveling"
+   },
+   {
+    "id": "b",
+    "text": "travel"
+   },
+   {
+    "id": "c",
+    "text": "to travel"
+   },
+   {
+    "id": "d",
+    "text": "traveled"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Instead of traveling by car, more people are riding bikes.",
+  "explanationJa": "前置詞のあとに動詞を置くときは -ing にします。",
+  "translationJa": "町には新しい自転車道ができました。車で移動するかわりに、自転車に乗る人が増えています。",
+  "clueJa": "Instead of",
+  "feedbackByOptionId": {
+   "b": "① travel は原形です。前置詞のあとに動詞を置くときは -ing にします。 ② Instead ofを見ましょう。③ 正しくは traveling。Instead of traveling by car, more people are riding bikes.",
+   "c": "① to travel は不定詞です。前置詞のあとに動詞を置くときは -ing にします。 ② Instead ofを見ましょう。③ 正しくは traveling。Instead of traveling by car, more people are riding bikes.",
+   "d": "① traveled は過去形です。前置詞のあとに動詞を置くときは -ing にします。 ② Instead ofを見ましょう。③ 正しくは traveling。Instead of traveling by car, more people are riding bikes."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-090",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "文脈の中の動名詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "He kept (　) and finally became a pro.",
+  "context": "Taro practiced soccer every day as a child. He kept (　) and finally became a pro.",
+  "options": [
+   {
+    "id": "a",
+    "text": "practicing"
+   },
+   {
+    "id": "b",
+    "text": "practice"
+   },
+   {
+    "id": "c",
+    "text": "to practice"
+   },
+   {
+    "id": "d",
+    "text": "practiced"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He kept practicing and finally became a pro.",
+  "explanationJa": "keep＋-ing で「～し続ける」。",
+  "translationJa": "タロウは小さいころから毎日サッカーを練習しました。練習を続けて、ついにプロになりました。",
+  "clueJa": "kept",
+  "feedbackByOptionId": {
+   "b": "① practice は原形です。keep のあとは -ing です。 ② keptを見ましょう。③ 正しくは practicing。He kept practicing and finally became a pro.",
+   "c": "① to practice は不定詞です。keep のあとは -ing です。 ② keptを見ましょう。③ 正しくは practicing。He kept practicing and finally became a pro.",
+   "d": "① practiced は過去形です。keep のあとは -ing です。 ② keptを見ましょう。③ 正しくは practicing。He kept practicing and finally became a pro."
+  },
+  "retryHintJa": "前後の文から「～すること」「～するのをやめる」を読み取る。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-091",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は本を読むのを楽しみます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "enjoy"
+   },
+   {
+    "id": "t3",
+    "text": "reading"
+   },
+   {
+    "id": "t4",
+    "text": "books."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I enjoy reading books.",
+  "explanationJa": "enjoy → reading → books。",
+  "translationJa": "私は本を読むのを楽しみます。",
+  "clueJa": "enjoy＋-ing",
+  "orderFeedbackJa": "まちがえやすい例：I reading enjoy books.（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-092",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼女は泳ぐのが得意です。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "She"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "good at"
+   },
+   {
+    "id": "t4",
+    "text": "swimming."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "She is good at swimming.",
+  "explanationJa": "is → good at → swimming。",
+  "translationJa": "彼女は泳ぐのが得意です。",
+  "clueJa": "good at＋-ing",
+  "orderFeedbackJa": "まちがえやすい例：She is swimming good at.（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-093",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "電話してくれてありがとう。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Thank you"
+   },
+   {
+    "id": "t2",
+    "text": "for"
+   },
+   {
+    "id": "t3",
+    "text": "calling"
+   },
+   {
+    "id": "t4",
+    "text": "me."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Thank you for calling me.",
+  "explanationJa": "Thank you → for → calling → me。",
+  "translationJa": "電話してくれてありがとう。",
+  "clueJa": "for＋-ing",
+  "orderFeedbackJa": "まちがえやすい例：Thank you helping for me.（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-094",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "友だちと英語を話すことは楽しいです。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Speaking English"
+   },
+   {
+    "id": "t2",
+    "text": "with friends"
+   },
+   {
+    "id": "t3",
+    "text": "is"
+   },
+   {
+    "id": "t4",
+    "text": "fun."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Speaking English with friends is fun.",
+  "explanationJa": "Speaking English with friends（主語）→ is → fun。",
+  "translationJa": "友だちと英語を話すことは楽しいです。",
+  "clueJa": "-ing が主語",
+  "orderFeedbackJa": "まちがえやすい例：Speaking English is with friends fun.（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-095",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私の趣味は写真をとることです。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "My hobby"
+   },
+   {
+    "id": "t2",
+    "text": "is"
+   },
+   {
+    "id": "t3",
+    "text": "taking"
+   },
+   {
+    "id": "t4",
+    "text": "pictures."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "My hobby is taking pictures.",
+  "explanationJa": "My hobby → is → taking → pictures。",
+  "translationJa": "私の趣味は写真をとることです。",
+  "clueJa": "is＋-ing",
+  "orderFeedbackJa": "まちがえやすい例：My hobby taking is pictures.（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-096",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼はさよならを言わずに出ていきました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "He"
+   },
+   {
+    "id": "t2",
+    "text": "went out"
+   },
+   {
+    "id": "t3",
+    "text": "without"
+   },
+   {
+    "id": "t4",
+    "text": "saying goodbye."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "He went out without saying goodbye.",
+  "explanationJa": "went out → without → saying goodbye。",
+  "translationJa": "彼はさよならを言わずに出ていきました。",
+  "clueJa": "without＋-ing",
+  "orderFeedbackJa": "まちがえやすい例：He without went out saying goodbye.（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-097",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "雨がやみました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "It"
+   },
+   {
+    "id": "t2",
+    "text": "has"
+   },
+   {
+    "id": "t3",
+    "text": "stopped"
+   },
+   {
+    "id": "t4",
+    "text": "raining."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "It has stopped raining.",
+  "explanationJa": "has → stopped → raining。",
+  "translationJa": "雨がやみました。",
+  "clueJa": "stop＋-ing",
+  "orderFeedbackJa": "まちがえやすい例：It has raining stopped.（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-098",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼は昼食を食べ終えるとすぐ外に出ました。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "He"
+   },
+   {
+    "id": "t2",
+    "text": "went outside"
+   },
+   {
+    "id": "t3",
+    "text": "after"
+   },
+   {
+    "id": "t4",
+    "text": "finishing"
+   },
+   {
+    "id": "t5",
+    "text": "his lunch."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "He went outside after finishing his lunch.",
+  "explanationJa": "after → finishing → his lunch。",
+  "translationJa": "彼は昼食を食べ終えるとすぐ外に出ました。",
+  "clueJa": "after＋-ing",
+  "orderFeedbackJa": "まちがえやすい例：He went outside finishing after his lunch.（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-099",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "あなたに会えるのを楽しみにしています。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I'm"
+   },
+   {
+    "id": "t2",
+    "text": "looking forward"
+   },
+   {
+    "id": "t3",
+    "text": "to"
+   },
+   {
+    "id": "t4",
+    "text": "seeing"
+   },
+   {
+    "id": "t5",
+    "text": "you."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "I'm looking forward to seeing you.",
+  "explanationJa": "looking forward → to → seeing → you。",
+  "translationJa": "あなたに会えるのを楽しみにしています。",
+  "clueJa": "look forward to＋-ing",
+  "orderFeedbackJa": "まちがえやすい例：I'm looking forward seeing to you.（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M18-100",
+  "level": "junior",
+  "unitId": "M18",
+  "subtopic": "動名詞の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "ゲームをしすぎるのは体によくありません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Playing games"
+   },
+   {
+    "id": "t2",
+    "text": "too much"
+   },
+   {
+    "id": "t3",
+    "text": "is not"
+   },
+   {
+    "id": "t4",
+    "text": "good for your health."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Playing games too much is not good for your health.",
+  "explanationJa": "Playing games → too much（主語）→ is not ～。",
+  "translationJa": "ゲームをしすぎるのは体によくありません。",
+  "clueJa": "-ing が主語",
+  "orderFeedbackJa": "まちがえやすい例：Playing games is not too much good ～（×）",
+  "retryHintJa": "動詞＋-ing、前置詞＋-ing、-ing ～ が主語。"
+ }
+]

@@ -1,0 +1,4042 @@
+[
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-001",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I can (　) the piano.",
+  "options": [
+   {
+    "id": "a",
+    "text": "play"
+   },
+   {
+    "id": "b",
+    "text": "plays"
+   },
+   {
+    "id": "c",
+    "text": "playing"
+   },
+   {
+    "id": "d",
+    "text": "to play"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I can play the piano.",
+  "explanationJa": "can のあとは原形 play。",
+  "translationJa": "私はピアノをひけます。",
+  "clueJa": "can のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② can のあとを見ましょう。③ 正しくは play。I can play the piano.",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② can のあとを見ましょう。③ 正しくは play。I can play the piano.",
+   "d": "① can のあとに to は付けません。 ② can のあとを見ましょう。③ 正しくは play。I can play the piano."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-002",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My sister can (　) very fast.",
+  "options": [
+   {
+    "id": "a",
+    "text": "swim"
+   },
+   {
+    "id": "b",
+    "text": "swims"
+   },
+   {
+    "id": "c",
+    "text": "swimming"
+   },
+   {
+    "id": "d",
+    "text": "to swim"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My sister can swim very fast.",
+  "explanationJa": "主語が she でも can のあとは原形。",
+  "translationJa": "姉はとても速く泳げます。",
+  "clueJa": "can のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② can のあとを見ましょう。③ 正しくは swim。My sister can swim very fast.",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② can のあとを見ましょう。③ 正しくは swim。My sister can swim very fast.",
+   "d": "① can のあとに to は付けません。 ② can のあとを見ましょう。③ 正しくは swim。My sister can swim very fast."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-003",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He (　) speak three languages.",
+  "options": [
+   {
+    "id": "a",
+    "text": "can"
+   },
+   {
+    "id": "b",
+    "text": "cans"
+   },
+   {
+    "id": "c",
+    "text": "is"
+   },
+   {
+    "id": "d",
+    "text": "does can"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He can speak three languages.",
+  "explanationJa": "can＋原形。主語が he でも can。",
+  "translationJa": "彼は3つの言語を話せます。",
+  "clueJa": "speak（原形）と「できる」",
+  "feedbackByOptionId": {
+   "b": "① cans という形はありません。can は主語が he／she でも can。 ② speak（原形）と「できる」を見ましょう。③ 正しくは can。He can speak three languages.",
+   "c": "① is のあとに原形 speak は続けられません。 ② speak（原形）と「できる」を見ましょう。③ 正しくは can。He can speak three languages.",
+   "d": "① does can という形はありません。 ② speak（原形）と「できる」を見ましょう。③ 正しくは can。He can speak three languages."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-004",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) ride a unicycle.",
+  "options": [
+   {
+    "id": "a",
+    "text": "can't"
+   },
+   {
+    "id": "b",
+    "text": "don't can"
+   },
+   {
+    "id": "c",
+    "text": "can not to"
+   },
+   {
+    "id": "d",
+    "text": "not can"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I can't ride a unicycle.",
+  "explanationJa": "can の否定は can't（cannot）。",
+  "translationJa": "私は一輪車に乗れません。",
+  "clueJa": "ride（原形）と「できない」",
+  "feedbackByOptionId": {
+   "b": "① don't can という形はありません。 ② ride（原形）と「できない」を見ましょう。③ 正しくは can't。I can't ride a unicycle.",
+   "c": "① can not to のように to は付けません。 ② ride（原形）と「できない」を見ましょう。③ 正しくは can't。I can't ride a unicycle.",
+   "d": "① not can の順はまちがいです。 ② ride（原形）と「できない」を見ましょう。③ 正しくは can't。I can't ride a unicycle."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-005",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "(　) you cook curry?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Can"
+   },
+   {
+    "id": "b",
+    "text": "Do can"
+   },
+   {
+    "id": "c",
+    "text": "Are"
+   },
+   {
+    "id": "d",
+    "text": "Does"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you cook curry?",
+  "explanationJa": "can の疑問は Can＋主語＋原形 ～?",
+  "translationJa": "カレーを作れますか。",
+  "clueJa": "cook（原形）と「できますか」",
+  "feedbackByOptionId": {
+   "b": "① Do can という形はありません。 ② cook（原形）と「できますか」を見ましょう。③ 正しくは Can。Can you cook curry?",
+   "c": "① Are のあとに原形 cook は続けられません。 ② cook（原形）と「できますか」を見ましょう。③ 正しくは Can。Can you cook curry?",
+   "d": "① Does は he／she／it のときで、意味も「できる」になりません。 ② cook（原形）と「できますか」を見ましょう。③ 正しくは Can。Can you cook curry?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-006",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can your brother drive? — Yes, he (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "can"
+   },
+   {
+    "id": "b",
+    "text": "does"
+   },
+   {
+    "id": "c",
+    "text": "is"
+   },
+   {
+    "id": "d",
+    "text": "drives"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can your brother drive? — Yes, he can.",
+  "explanationJa": "Can ～? には can で答える。",
+  "translationJa": "お兄さんは運転できますか。— はい、できます。",
+  "clueJa": "質問の Can",
+  "feedbackByOptionId": {
+   "b": "① does は Does ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can。Can your brother drive? — Yes, he can.",
+   "c": "① is は Is ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can。Can your brother drive? — Yes, he can.",
+   "d": "① Yes, he drives. とは答えません。 ② 質問の Canを見ましょう。③ 正しくは can。Can your brother drive? — Yes, he can."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-007",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can you (　) me the salt?",
+  "options": [
+   {
+    "id": "a",
+    "text": "pass"
+   },
+   {
+    "id": "b",
+    "text": "passes"
+   },
+   {
+    "id": "c",
+    "text": "passing"
+   },
+   {
+    "id": "d",
+    "text": "passed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you pass me the salt?",
+  "explanationJa": "Can you＋原形 ～?（～してくれますか）。",
+  "translationJa": "塩を取ってくれますか。",
+  "clueJa": "Can you のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② Can you のあとを見ましょう。③ 正しくは pass。Can you pass me the salt?",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② Can you のあとを見ましょう。③ 正しくは pass。Can you pass me the salt?",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② Can you のあとを見ましょう。③ 正しくは pass。Can you pass me the salt?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-008",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You can (　) my bike.",
+  "options": [
+   {
+    "id": "a",
+    "text": "use"
+   },
+   {
+    "id": "b",
+    "text": "uses"
+   },
+   {
+    "id": "c",
+    "text": "using"
+   },
+   {
+    "id": "d",
+    "text": "used"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You can use my bike.",
+  "explanationJa": "can（～してよい）のあとは原形。",
+  "translationJa": "私の自転車を使っていいですよ。",
+  "clueJa": "can のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② can のあとを見ましょう。③ 正しくは use。You can use my bike.",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② can のあとを見ましょう。③ 正しくは use。You can use my bike.",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② can のあとを見ましょう。③ 正しくは use。You can use my bike."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-009",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can I (　) the window?",
+  "options": [
+   {
+    "id": "a",
+    "text": "open"
+   },
+   {
+    "id": "b",
+    "text": "opens"
+   },
+   {
+    "id": "c",
+    "text": "opening"
+   },
+   {
+    "id": "d",
+    "text": "to open"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can I open the window?",
+  "explanationJa": "Can I＋原形 ～?（～してもいいですか）。",
+  "translationJa": "窓を開けてもいいですか。",
+  "clueJa": "Can I のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② Can I のあとを見ましょう。③ 正しくは open。Can I open the window?",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② Can I のあとを見ましょう。③ 正しくは open。Can I open the window?",
+   "d": "① can のあとに to は付けません。 ② Can I のあとを見ましょう。③ 正しくは open。Can I open the window?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-010",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Cats can (　) in the dark.",
+  "options": [
+   {
+    "id": "a",
+    "text": "see"
+   },
+   {
+    "id": "b",
+    "text": "sees"
+   },
+   {
+    "id": "c",
+    "text": "seeing"
+   },
+   {
+    "id": "d",
+    "text": "saw"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Cats can see in the dark.",
+  "explanationJa": "can のあとは原形 see。",
+  "translationJa": "ネコは暗い所で見えます。",
+  "clueJa": "can のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② can のあとを見ましょう。③ 正しくは see。Cats can see in the dark.",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② can のあとを見ましょう。③ 正しくは see。Cats can see in the dark.",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② can のあとを見ましょう。③ 正しくは see。Cats can see in the dark."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-011",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I could (　) well last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "not sleep"
+   },
+   {
+    "id": "b",
+    "text": "not slept"
+   },
+   {
+    "id": "c",
+    "text": "sleep not"
+   },
+   {
+    "id": "d",
+    "text": "not to sleep"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I could not sleep well last night.",
+  "explanationJa": "could not＋原形。",
+  "translationJa": "昨夜はよく眠れませんでした。",
+  "clueJa": "could と last night",
+  "feedbackByOptionId": {
+   "b": "① could のあとは原形です。slept は過去形です。 ② could と last nightを見ましょう。③ 正しくは not sleep。I could not sleep well last night.",
+   "c": "① not は could のすぐあとに置きます。 ② could と last nightを見ましょう。③ 正しくは not sleep。I could not sleep well last night.",
+   "d": "① could のあとに to は付けません。 ② could と last nightを見ましょう。③ 正しくは not sleep。I could not sleep well last night."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-012",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "When I was five, I (　) swim.",
+  "options": [
+   {
+    "id": "a",
+    "text": "could"
+   },
+   {
+    "id": "b",
+    "text": "can"
+   },
+   {
+    "id": "c",
+    "text": "cans"
+   },
+   {
+    "id": "d",
+    "text": "could to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "When I was five, I could swim.",
+  "explanationJa": "can の過去形は could。",
+  "translationJa": "5歳のとき、私は泳げました。",
+  "clueJa": "When I was five（過去）",
+  "feedbackByOptionId": {
+   "b": "① can は現在です。When I was five と合いません。 ② When I was five（過去）を見ましょう。③ 正しくは could。When I was five, I could swim.",
+   "c": "① cans という形はありません。can は主語が he／she でも can。 ② When I was five（過去）を見ましょう。③ 正しくは could。When I was five, I could swim.",
+   "d": "① could のあとに to は付けません。 ② When I was five（過去）を見ましょう。③ 正しくは could。When I was five, I could swim."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-013",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My grandmother can't (　) small letters without glasses.",
+  "options": [
+   {
+    "id": "a",
+    "text": "read"
+   },
+   {
+    "id": "b",
+    "text": "reads"
+   },
+   {
+    "id": "c",
+    "text": "reading"
+   },
+   {
+    "id": "d",
+    "text": "to read"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My grandmother can't read small letters without glasses.",
+  "explanationJa": "can't のあとは原形 read。",
+  "translationJa": "祖母はめがねなしでは小さい字が読めません。",
+  "clueJa": "can't のあと",
+  "feedbackByOptionId": {
+   "b": "① can't のあとは動詞の原形です。-s は付けません。 ② can't のあとを見ましょう。③ 正しくは read。My grandmother can't read small letters without glasses.",
+   "c": "① can't のあとは動詞の原形です。-ing にはしません。 ② can't のあとを見ましょう。③ 正しくは read。My grandmother can't read small letters without glasses.",
+   "d": "① can't のあとに to は付けません。 ② can't のあとを見ましょう。③ 正しくは read。My grandmother can't read small letters without glasses."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-014",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You must (　) your homework.",
+  "options": [
+   {
+    "id": "a",
+    "text": "do"
+   },
+   {
+    "id": "b",
+    "text": "does"
+   },
+   {
+    "id": "c",
+    "text": "doing"
+   },
+   {
+    "id": "d",
+    "text": "to do"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You must do your homework.",
+  "explanationJa": "must のあとは原形 do。",
+  "translationJa": "あなたは宿題をしなければなりません。",
+  "clueJa": "must のあと",
+  "feedbackByOptionId": {
+   "b": "① must のあとは動詞の原形です。-s は付けません。 ② must のあとを見ましょう。③ 正しくは do。You must do your homework.",
+   "c": "① must のあとは動詞の原形です。-ing にはしません。 ② must のあとを見ましょう。③ 正しくは do。You must do your homework.",
+   "d": "① must のあとに to は付けません。 ② must のあとを見ましょう。③ 正しくは do。You must do your homework."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-015",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have (　) get up early tomorrow.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "at"
+   },
+   {
+    "id": "d",
+    "text": "must"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have to get up early tomorrow.",
+  "explanationJa": "have to＋原形で「～しなければならない」。",
+  "translationJa": "明日は早く起きなければなりません。",
+  "clueJa": "have と get（原形）",
+  "feedbackByOptionId": {
+   "b": "① for のあとに原形 get は続けられません。 ② have と get（原形）を見ましょう。③ 正しくは to。I have to get up early tomorrow.",
+   "c": "① at のあとに原形 get は続けられません。 ② have と get（原形）を見ましょう。③ 正しくは to。I have to get up early tomorrow.",
+   "d": "① have must とは言いません。 ② have と get（原形）を見ましょう。③ 正しくは to。I have to get up early tomorrow."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-016",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She (　) to clean her room.",
+  "options": [
+   {
+    "id": "a",
+    "text": "has"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "does"
+   },
+   {
+    "id": "d",
+    "text": "must"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She has to clean her room.",
+  "explanationJa": "she なので has to。",
+  "translationJa": "彼女は部屋をそうじしなければなりません。",
+  "clueJa": "主語 She と to clean",
+  "feedbackByOptionId": {
+   "b": "① have は I・you・複数のときです。she には has。 ② 主語 She と to cleanを見ましょう。③ 正しくは has。She has to clean her room.",
+   "c": "① does to とは言いません。 ② 主語 She と to cleanを見ましょう。③ 正しくは has。She has to clean her room.",
+   "d": "① must のあとに to は付けません。 ② 主語 She と to cleanを見ましょう。③ 正しくは has。She has to clean her room."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-017",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Students must (　) quiet in the library.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "being"
+   },
+   {
+    "id": "d",
+    "text": "to be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Students must be quiet in the library.",
+  "explanationJa": "must be ～。",
+  "translationJa": "生徒は図書館では静かにしなければなりません。",
+  "clueJa": "must と quiet（形容詞）",
+  "feedbackByOptionId": {
+   "b": "① are は must のあとに置けません。原形 be。 ② must と quiet（形容詞）を見ましょう。③ 正しくは be。Students must be quiet in the library.",
+   "c": "① being は -ing 形です。 ② must と quiet（形容詞）を見ましょう。③ 正しくは be。Students must be quiet in the library.",
+   "d": "① must のあとに to は付けません。 ② must と quiet（形容詞）を見ましょう。③ 正しくは be。Students must be quiet in the library."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-018",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We have to (　) the bus at 7:30.",
+  "options": [
+   {
+    "id": "a",
+    "text": "catch"
+   },
+   {
+    "id": "b",
+    "text": "catches"
+   },
+   {
+    "id": "c",
+    "text": "catching"
+   },
+   {
+    "id": "d",
+    "text": "caught"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We have to catch the bus at 7:30.",
+  "explanationJa": "have to のあとは原形 catch。",
+  "translationJa": "7時30分のバスに乗らなければなりません。",
+  "clueJa": "have to のあと",
+  "feedbackByOptionId": {
+   "b": "① catches は -es の付いた形です。have to のあとは原形。 ② have to のあとを見ましょう。③ 正しくは catch。We have to catch the bus at 7:30.",
+   "c": "① catching は -ing 形です。 ② have to のあとを見ましょう。③ 正しくは catch。We have to catch the bus at 7:30.",
+   "d": "① caught は過去形です。 ② have to のあとを見ましょう。③ 正しくは catch。We have to catch the bus at 7:30."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-019",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He has to (　) glasses.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wear"
+   },
+   {
+    "id": "b",
+    "text": "wears"
+   },
+   {
+    "id": "c",
+    "text": "wearing"
+   },
+   {
+    "id": "d",
+    "text": "wore"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He has to wear glasses.",
+  "explanationJa": "has to のあとは原形。has に -s があるので wear には付けない。",
+  "translationJa": "彼はめがねをかけなければなりません。",
+  "clueJa": "has to のあと",
+  "feedbackByOptionId": {
+   "b": "① wears は -s の付いた形です。has to のあとは原形。 ② has to のあとを見ましょう。③ 正しくは wear。He has to wear glasses.",
+   "c": "① wearing は -ing 形です。 ② has to のあとを見ましょう。③ 正しくは wear。He has to wear glasses.",
+   "d": "① wore は過去形です。 ② has to のあとを見ましょう。③ 正しくは wear。He has to wear glasses."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-020",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You must not (　) here.",
+  "options": [
+   {
+    "id": "a",
+    "text": "swim"
+   },
+   {
+    "id": "b",
+    "text": "swims"
+   },
+   {
+    "id": "c",
+    "text": "swimming"
+   },
+   {
+    "id": "d",
+    "text": "to swim"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You must not swim here.",
+  "explanationJa": "must not＋原形で「～してはいけない」。",
+  "translationJa": "ここで泳いではいけません。",
+  "clueJa": "must not のあと",
+  "feedbackByOptionId": {
+   "b": "① must not のあとは動詞の原形です。-s は付けません。 ② must not のあとを見ましょう。③ 正しくは swim。You must not swim here.",
+   "c": "① must not のあとは動詞の原形です。-ing にはしません。 ② must not のあとを見ましょう。③ 正しくは swim。You must not swim here.",
+   "d": "① must not のあとに to は付けません。 ② must not のあとを見ましょう。③ 正しくは swim。You must not swim here."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-021",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I (　) to go to the dentist yesterday.",
+  "options": [
+   {
+    "id": "a",
+    "text": "had"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "has"
+   },
+   {
+    "id": "d",
+    "text": "must"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I had to go to the dentist yesterday.",
+  "explanationJa": "過去の「～しなければならなかった」は had to。",
+  "translationJa": "昨日は歯医者に行かなければなりませんでした。",
+  "clueJa": "yesterday と to go",
+  "feedbackByOptionId": {
+   "b": "① have は現在です。yesterday と合いません。 ② yesterday と to goを見ましょう。③ 正しくは had。I had to go to the dentist yesterday.",
+   "c": "① has は現在で、I にも合いません。 ② yesterday と to goを見ましょう。③ 正しくは had。I had to go to the dentist yesterday.",
+   "d": "① must のあとに to は付けません。 ② yesterday と to goを見ましょう。③ 正しくは had。I had to go to the dentist yesterday."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-022",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Does she have (　) work on Saturdays?",
+  "options": [
+   {
+    "id": "a",
+    "text": "to"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "must"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Does she have to work on Saturdays?",
+  "explanationJa": "have to の疑問は Does＋主語＋have to ～?",
+  "translationJa": "彼女は土曜日に働かなければなりませんか。",
+  "clueJa": "Does she have と work（原形）",
+  "feedbackByOptionId": {
+   "b": "① for のあとに原形 work は続けられません。 ② Does she have と work（原形）を見ましょう。③ 正しくは to。Does she have to work on Saturdays?",
+   "c": "① have must とは言いません。 ② Does she have と work（原形）を見ましょう。③ 正しくは to。Does she have to work on Saturdays?",
+   "d": "① has は Does のあとに置けません（Does のあとは原形 have）。 ② Does she have と work（原形）を見ましょう。③ 正しくは to。Does she have to work on Saturdays?"
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-023",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You don't (　) to bring lunch tomorrow.",
+  "options": [
+   {
+    "id": "a",
+    "text": "have"
+   },
+   {
+    "id": "b",
+    "text": "has"
+   },
+   {
+    "id": "c",
+    "text": "must"
+   },
+   {
+    "id": "d",
+    "text": "having"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You don't have to bring lunch tomorrow.",
+  "explanationJa": "don't have to＋原形で「～する必要はない」。",
+  "translationJa": "明日はお弁当を持ってくる必要はありません。",
+  "clueJa": "don't と to bring",
+  "feedbackByOptionId": {
+   "b": "① has は don't のあとに置けません。 ② don't と to bringを見ましょう。③ 正しくは have。You don't have to bring lunch tomorrow.",
+   "c": "① must のあとに to は付けません。 ② don't と to bringを見ましょう。③ 正しくは have。You don't have to bring lunch tomorrow.",
+   "d": "① having は -ing 形です。 ② don't と to bringを見ましょう。③ 正しくは have。You don't have to bring lunch tomorrow."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-024",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "must／have to（～しなければならない）",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My father will (　) to work late tonight.",
+  "options": [
+   {
+    "id": "a",
+    "text": "have"
+   },
+   {
+    "id": "b",
+    "text": "has"
+   },
+   {
+    "id": "c",
+    "text": "must"
+   },
+   {
+    "id": "d",
+    "text": "had"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My father will have to work late tonight.",
+  "explanationJa": "will のあとは原形 have（to）。must は will と並べられない。",
+  "translationJa": "父は今夜遅くまで働かなければならないでしょう。",
+  "clueJa": "will と to work",
+  "feedbackByOptionId": {
+   "b": "① has は will のあとに置けません。 ② will と to workを見ましょう。③ 正しくは have。My father will have to work late tonight.",
+   "c": "① will must とは言いません（must は will と並べられません）。 ② will と to workを見ましょう。③ 正しくは have。My father will have to work late tonight.",
+   "d": "① had は will のあとに置けません。 ② will と to workを見ましょう。③ 正しくは have。My father will have to work late tonight."
+  },
+  "retryHintJa": "must＋原形、have to＋原形（主語が he／she なら has to）。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-025",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "should／may／would like など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You should (　) more vegetables.",
+  "options": [
+   {
+    "id": "a",
+    "text": "eat"
+   },
+   {
+    "id": "b",
+    "text": "eats"
+   },
+   {
+    "id": "c",
+    "text": "eating"
+   },
+   {
+    "id": "d",
+    "text": "to eat"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You should eat more vegetables.",
+  "explanationJa": "should のあとは原形 eat。",
+  "translationJa": "もっと野菜を食べるべきです。",
+  "clueJa": "should のあと",
+  "feedbackByOptionId": {
+   "b": "① should のあとは動詞の原形です。-s は付けません。 ② should のあとを見ましょう。③ 正しくは eat。You should eat more vegetables.",
+   "c": "① should のあとは動詞の原形です。-ing にはしません。 ② should のあとを見ましょう。③ 正しくは eat。You should eat more vegetables.",
+   "d": "① should のあとに to は付けません。 ② should のあとを見ましょう。③ 正しくは eat。You should eat more vegetables."
+  },
+  "retryHintJa": "should（～すべき）、may（～してもよい・～かもしれない）のあとも原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-026",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "should／may／would like など",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "May I (　) in?",
+  "options": [
+   {
+    "id": "a",
+    "text": "come"
+   },
+   {
+    "id": "b",
+    "text": "comes"
+   },
+   {
+    "id": "c",
+    "text": "coming"
+   },
+   {
+    "id": "d",
+    "text": "to come"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "May I come in?",
+  "explanationJa": "May I＋原形 ～?（～してもいいですか）。",
+  "translationJa": "入ってもいいですか。",
+  "clueJa": "May I のあと",
+  "feedbackByOptionId": {
+   "b": "① may のあとは動詞の原形です。-s は付けません。 ② May I のあとを見ましょう。③ 正しくは come。May I come in?",
+   "c": "① may のあとは動詞の原形です。-ing にはしません。 ② May I のあとを見ましょう。③ 正しくは come。May I come in?",
+   "d": "① may のあとに to は付けません。 ② May I のあとを見ましょう。③ 正しくは come。May I come in?"
+  },
+  "retryHintJa": "should（～すべき）、may（～してもよい・～かもしれない）のあとも原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-027",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "should／may／would like など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "It may (　) tomorrow.",
+  "options": [
+   {
+    "id": "a",
+    "text": "rain"
+   },
+   {
+    "id": "b",
+    "text": "rains"
+   },
+   {
+    "id": "c",
+    "text": "raining"
+   },
+   {
+    "id": "d",
+    "text": "rained"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "It may rain tomorrow.",
+  "explanationJa": "may（～かもしれない）のあとは原形。",
+  "translationJa": "明日は雨が降るかもしれません。",
+  "clueJa": "may のあと",
+  "feedbackByOptionId": {
+   "b": "① may のあとは動詞の原形です。-s は付けません。 ② may のあとを見ましょう。③ 正しくは rain。It may rain tomorrow.",
+   "c": "① may のあとは動詞の原形です。-ing にはしません。 ② may のあとを見ましょう。③ 正しくは rain。It may rain tomorrow.",
+   "d": "① may のあとは動詞の原形です。過去形にはしません。 ② may のあとを見ましょう。③ 正しくは rain。It may rain tomorrow."
+  },
+  "retryHintJa": "should（～すべき）、may（～してもよい・～かもしれない）のあとも原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-028",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "should／may／would like など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You shouldn't (　) up so late.",
+  "options": [
+   {
+    "id": "a",
+    "text": "stay"
+   },
+   {
+    "id": "b",
+    "text": "stays"
+   },
+   {
+    "id": "c",
+    "text": "staying"
+   },
+   {
+    "id": "d",
+    "text": "stayed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You shouldn't stay up so late.",
+  "explanationJa": "shouldn't のあとは原形 stay。",
+  "translationJa": "そんなに遅くまで起きているべきではありません。",
+  "clueJa": "shouldn't のあと",
+  "feedbackByOptionId": {
+   "b": "① shouldn't のあとは動詞の原形です。-s は付けません。 ② shouldn't のあとを見ましょう。③ 正しくは stay。You shouldn't stay up so late.",
+   "c": "① shouldn't のあとは動詞の原形です。-ing にはしません。 ② shouldn't のあとを見ましょう。③ 正しくは stay。You shouldn't stay up so late.",
+   "d": "① shouldn't のあとは動詞の原形です。過去形にはしません。 ② shouldn't のあとを見ましょう。③ 正しくは stay。You shouldn't stay up so late."
+  },
+  "retryHintJa": "should（～すべき）、may（～してもよい・～かもしれない）のあとも原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-029",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "should／may／would like など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "What should I (　) for the party?",
+  "options": [
+   {
+    "id": "a",
+    "text": "bring"
+   },
+   {
+    "id": "b",
+    "text": "brings"
+   },
+   {
+    "id": "c",
+    "text": "brought"
+   },
+   {
+    "id": "d",
+    "text": "bringing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "What should I bring for the party?",
+  "explanationJa": "should のあとは原形。",
+  "translationJa": "パーティーに何を持っていけばいいですか。",
+  "clueJa": "should I のあと",
+  "feedbackByOptionId": {
+   "b": "① should のあとは動詞の原形です。-s は付けません。 ② should I のあとを見ましょう。③ 正しくは bring。What should I bring for the party?",
+   "c": "① should のあとは動詞の原形です。過去形にはしません。 ② should I のあとを見ましょう。③ 正しくは bring。What should I bring for the party?",
+   "d": "① should のあとは動詞の原形です。-ing にはしません。 ② should I のあとを見ましょう。③ 正しくは bring。What should I bring for the party?"
+  },
+  "retryHintJa": "should（～すべき）、may（～してもよい・～かもしれない）のあとも原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-030",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "should／may／would like など",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I would like (　) some water.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to drink"
+   },
+   {
+    "id": "b",
+    "text": "drink"
+   },
+   {
+    "id": "c",
+    "text": "drinking"
+   },
+   {
+    "id": "d",
+    "text": "drinks"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I would like to drink some water.",
+  "explanationJa": "would like to＋原形で「～したい」。",
+  "translationJa": "水を飲みたいです。",
+  "clueJa": "would like のあと",
+  "feedbackByOptionId": {
+   "b": "① would like のあとに原形を直接置けません。to が必要です。 ② would like のあとを見ましょう。③ 正しくは to drink。I would like to drink some water.",
+   "c": "① would like のあとに -ing は置けません。 ② would like のあとを見ましょう。③ 正しくは to drink。I would like to drink some water.",
+   "d": "① would like のあとに drinks は置けません。 ② would like のあとを見ましょう。③ 正しくは to drink。I would like to drink some water."
+  },
+  "retryHintJa": "should（～すべき）、may（～してもよい・～かもしれない）のあとも原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-031",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "should／may／would like など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Would you (　) me with this bag?",
+  "options": [
+   {
+    "id": "a",
+    "text": "help"
+   },
+   {
+    "id": "b",
+    "text": "helps"
+   },
+   {
+    "id": "c",
+    "text": "helping"
+   },
+   {
+    "id": "d",
+    "text": "to help"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Would you help me with this bag?",
+  "explanationJa": "Would you＋原形 ～?（ていねいなお願い）。",
+  "translationJa": "このかばんを持つのを手伝っていただけますか。",
+  "clueJa": "Would you のあと",
+  "feedbackByOptionId": {
+   "b": "① would のあとは動詞の原形です。-s は付けません。 ② Would you のあとを見ましょう。③ 正しくは help。Would you help me with this bag?",
+   "c": "① would のあとは動詞の原形です。-ing にはしません。 ② Would you のあとを見ましょう。③ 正しくは help。Would you help me with this bag?",
+   "d": "① would のあとに to は付けません。 ② Would you のあとを見ましょう。③ 正しくは help。Would you help me with this bag?"
+  },
+  "retryHintJa": "should（～すべき）、may（～してもよい・～かもしれない）のあとも原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-032",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "should／may／would like など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Shall I (　) the door for you?",
+  "options": [
+   {
+    "id": "a",
+    "text": "open"
+   },
+   {
+    "id": "b",
+    "text": "opens"
+   },
+   {
+    "id": "c",
+    "text": "opening"
+   },
+   {
+    "id": "d",
+    "text": "to open"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Shall I open the door for you?",
+  "explanationJa": "Shall I＋原形 ～?（～しましょうか）。",
+  "translationJa": "ドアを開けましょうか。",
+  "clueJa": "Shall I のあと",
+  "feedbackByOptionId": {
+   "b": "① shall のあとは動詞の原形です。-s は付けません。 ② Shall I のあとを見ましょう。③ 正しくは open。Shall I open the door for you?",
+   "c": "① shall のあとは動詞の原形です。-ing にはしません。 ② Shall I のあとを見ましょう。③ 正しくは open。Shall I open the door for you?",
+   "d": "① shall のあとに to は付けません。 ② Shall I のあとを見ましょう。③ 正しくは open。Shall I open the door for you?"
+  },
+  "retryHintJa": "should（～すべき）、may（～してもよい・～かもしれない）のあとも原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-033",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "should／may／would like など",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Ken may not (　) the answer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "know"
+   },
+   {
+    "id": "b",
+    "text": "knows"
+   },
+   {
+    "id": "c",
+    "text": "knowing"
+   },
+   {
+    "id": "d",
+    "text": "knew"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Ken may not know the answer.",
+  "explanationJa": "may not＋原形。",
+  "translationJa": "ケンは答えを知らないかもしれません。",
+  "clueJa": "may not のあと",
+  "feedbackByOptionId": {
+   "b": "① may not のあとは動詞の原形です。-s は付けません。 ② may not のあとを見ましょう。③ 正しくは know。Ken may not know the answer.",
+   "c": "① may not のあとは動詞の原形です。-ing にはしません。 ② may not のあとを見ましょう。③ 正しくは know。Ken may not know the answer.",
+   "d": "① may not のあとは動詞の原形です。過去形にはしません。 ② may not のあとを見ましょう。③ 正しくは know。Ken may not know the answer."
+  },
+  "retryHintJa": "should（～すべき）、may（～してもよい・～かもしれない）のあとも原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-034",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "be able to",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She is able (　) run 10 km.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She is able to run 10 km.",
+  "explanationJa": "be able to＋原形。",
+  "translationJa": "彼女は10キロ走ることができます。",
+  "clueJa": "is able と run（原形）",
+  "feedbackByOptionId": {
+   "b": "① for のあとに原形 run は続けられません。 ② is able と run（原形）を見ましょう。③ 正しくは to。She is able to run 10 km.",
+   "c": "① able can とは言いません。 ② is able と run（原形）を見ましょう。③ 正しくは to。She is able to run 10 km.",
+   "d": "① at のあとに原形 run は続けられません。 ② is able と run（原形）を見ましょう。③ 正しくは to。She is able to run 10 km."
+  },
+  "retryHintJa": "be able to＋原形で「～できる」。be は主語・時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-035",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "be able to",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I wasn't able to (　) the question.",
+  "options": [
+   {
+    "id": "a",
+    "text": "answer"
+   },
+   {
+    "id": "b",
+    "text": "answers"
+   },
+   {
+    "id": "c",
+    "text": "answered"
+   },
+   {
+    "id": "d",
+    "text": "answering"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I wasn't able to answer the question.",
+  "explanationJa": "to のあとは原形 answer。",
+  "translationJa": "私はその質問に答えられませんでした。",
+  "clueJa": "able to のあと",
+  "feedbackByOptionId": {
+   "b": "① answers は -s の付いた形です。 ② able to のあとを見ましょう。③ 正しくは answer。I wasn't able to answer the question.",
+   "c": "① answered は過去形です。 ② able to のあとを見ましょう。③ 正しくは answer。I wasn't able to answer the question.",
+   "d": "① answering は -ing 形です。 ② able to のあとを見ましょう。③ 正しくは answer。I wasn't able to answer the question."
+  },
+  "retryHintJa": "be able to＋原形で「～できる」。be は主語・時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-036",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "be able to",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You will (　) able to speak English well.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "can"
+   },
+   {
+    "id": "d",
+    "text": "is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You will be able to speak English well.",
+  "explanationJa": "will be able to ～。will can とは言わない。",
+  "translationJa": "あなたは英語を上手に話せるようになるでしょう。",
+  "clueJa": "will と able",
+  "feedbackByOptionId": {
+   "b": "① are は will のあとに置けません。 ② will と ableを見ましょう。③ 正しくは be。You will be able to speak English well.",
+   "c": "① will can とは言いません。 ② will と ableを見ましょう。③ 正しくは be。You will be able to speak English well.",
+   "d": "① is は will のあとに置けません。 ② will と ableを見ましょう。③ 正しくは be。You will be able to speak English well."
+  },
+  "retryHintJa": "be able to＋原形で「～できる」。be は主語・時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-037",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "be able to",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We (　) able to see the stars last night.",
+  "options": [
+   {
+    "id": "a",
+    "text": "were"
+   },
+   {
+    "id": "b",
+    "text": "are"
+   },
+   {
+    "id": "c",
+    "text": "was"
+   },
+   {
+    "id": "d",
+    "text": "could"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We were able to see the stars last night.",
+  "explanationJa": "we の過去は were able to。",
+  "translationJa": "昨夜は星を見ることができました。",
+  "clueJa": "last night と We",
+  "feedbackByOptionId": {
+   "b": "① are は現在です。 ② last night と Weを見ましょう。③ 正しくは were。We were able to see the stars last night.",
+   "c": "① was は I や he／she／it のときです。 ② last night と Weを見ましょう。③ 正しくは were。We were able to see the stars last night.",
+   "d": "① could able to とは言いません。 ② last night と Weを見ましょう。③ 正しくは were。We were able to see the stars last night."
+  },
+  "retryHintJa": "be able to＋原形で「～できる」。be は主語・時制に合わせる。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-038",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "We can (　) Mt. Fuji from here.",
+  "options": [
+   {
+    "id": "a",
+    "text": "see"
+   },
+   {
+    "id": "b",
+    "text": "sees"
+   },
+   {
+    "id": "c",
+    "text": "seeing"
+   },
+   {
+    "id": "d",
+    "text": "saw"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We can see Mt. Fuji from here.",
+  "explanationJa": "can のあとは原形 see。",
+  "translationJa": "ここから富士山が見えます。",
+  "clueJa": "can のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② can のあとを見ましょう。③ 正しくは see。We can see Mt. Fuji from here.",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② can のあとを見ましょう。③ 正しくは see。We can see Mt. Fuji from here.",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② can のあとを見ましょう。③ 正しくは see。We can see Mt. Fuji from here."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-039",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can she (　) the guitar?",
+  "options": [
+   {
+    "id": "a",
+    "text": "play"
+   },
+   {
+    "id": "b",
+    "text": "plays"
+   },
+   {
+    "id": "c",
+    "text": "playing"
+   },
+   {
+    "id": "d",
+    "text": "played"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can she play the guitar?",
+  "explanationJa": "Can＋主語＋原形 ～?",
+  "translationJa": "彼女はギターをひけますか。",
+  "clueJa": "Can she のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② Can she のあとを見ましょう。③ 正しくは play。Can she play the guitar?",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② Can she のあとを見ましょう。③ 正しくは play。Can she play the guitar?",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② Can she のあとを見ましょう。③ 正しくは play。Can she play the guitar?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-040",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My dog can't (　) over the fence.",
+  "options": [
+   {
+    "id": "a",
+    "text": "jump"
+   },
+   {
+    "id": "b",
+    "text": "jumps"
+   },
+   {
+    "id": "c",
+    "text": "jumping"
+   },
+   {
+    "id": "d",
+    "text": "jumped"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My dog can't jump over the fence.",
+  "explanationJa": "can't のあとは原形。",
+  "translationJa": "うちの犬はフェンスをとびこえられません。",
+  "clueJa": "can't のあと",
+  "feedbackByOptionId": {
+   "b": "① can't のあとは動詞の原形です。-s は付けません。 ② can't のあとを見ましょう。③ 正しくは jump。My dog can't jump over the fence.",
+   "c": "① can't のあとは動詞の原形です。-ing にはしません。 ② can't のあとを見ましょう。③ 正しくは jump。My dog can't jump over the fence.",
+   "d": "① can't のあとは動詞の原形です。過去形にはしません。 ② can't のあとを見ましょう。③ 正しくは jump。My dog can't jump over the fence."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-041",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Can I (　) your eraser?",
+  "options": [
+   {
+    "id": "a",
+    "text": "borrow"
+   },
+   {
+    "id": "b",
+    "text": "borrows"
+   },
+   {
+    "id": "c",
+    "text": "borrowing"
+   },
+   {
+    "id": "d",
+    "text": "borrowed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can I borrow your eraser?",
+  "explanationJa": "Can I＋原形 ～?",
+  "translationJa": "消しゴムを借りてもいい？",
+  "clueJa": "Can I のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② Can I のあとを見ましょう。③ 正しくは borrow。Can I borrow your eraser?",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② Can I のあとを見ましょう。③ 正しくは borrow。Can I borrow your eraser?",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② Can I のあとを見ましょう。③ 正しくは borrow。Can I borrow your eraser?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-042",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Who can (　) this question?",
+  "options": [
+   {
+    "id": "a",
+    "text": "answer"
+   },
+   {
+    "id": "b",
+    "text": "answers"
+   },
+   {
+    "id": "c",
+    "text": "answering"
+   },
+   {
+    "id": "d",
+    "text": "answered"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Who can answer this question?",
+  "explanationJa": "can のあとは原形。",
+  "translationJa": "だれがこの質問に答えられますか。",
+  "clueJa": "can のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② can のあとを見ましょう。③ 正しくは answer。Who can answer this question?",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② can のあとを見ましょう。③ 正しくは answer。Who can answer this question?",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② can のあとを見ましょう。③ 正しくは answer。Who can answer this question?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-043",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You must (　) your hands.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wash"
+   },
+   {
+    "id": "b",
+    "text": "washes"
+   },
+   {
+    "id": "c",
+    "text": "washing"
+   },
+   {
+    "id": "d",
+    "text": "to wash"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You must wash your hands.",
+  "explanationJa": "must のあとは原形。",
+  "translationJa": "手を洗わなければなりません。",
+  "clueJa": "must のあと",
+  "feedbackByOptionId": {
+   "b": "① must のあとは動詞の原形です。-s は付けません。 ② must のあとを見ましょう。③ 正しくは wash。You must wash your hands.",
+   "c": "① must のあとは動詞の原形です。-ing にはしません。 ② must のあとを見ましょう。③ 正しくは wash。You must wash your hands.",
+   "d": "① must のあとに to は付けません。 ② must のあとを見ましょう。③ 正しくは wash。You must wash your hands."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-044",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I have to (　) my grandmother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "help"
+   },
+   {
+    "id": "b",
+    "text": "helps"
+   },
+   {
+    "id": "c",
+    "text": "helping"
+   },
+   {
+    "id": "d",
+    "text": "helped"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I have to help my grandmother.",
+  "explanationJa": "have to のあとは原形。",
+  "translationJa": "私は祖母を手伝わなければなりません。",
+  "clueJa": "have to のあと",
+  "feedbackByOptionId": {
+   "b": "① helps は -s の付いた形です。 ② have to のあとを見ましょう。③ 正しくは help。I have to help my grandmother.",
+   "c": "① helping は -ing 形です。 ② have to のあとを見ましょう。③ 正しくは help。I have to help my grandmother.",
+   "d": "① helped は過去形です。 ② have to のあとを見ましょう。③ 正しくは help。I have to help my grandmother."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-045",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Do I have (　) wear a uniform?",
+  "options": [
+   {
+    "id": "a",
+    "text": "to"
+   },
+   {
+    "id": "b",
+    "text": "for"
+   },
+   {
+    "id": "c",
+    "text": "must"
+   },
+   {
+    "id": "d",
+    "text": "at"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Do I have to wear a uniform?",
+  "explanationJa": "have to の疑問 Do I have to ～?",
+  "translationJa": "制服を着なければなりませんか。",
+  "clueJa": "Do I have と wear（原形）",
+  "feedbackByOptionId": {
+   "b": "① for のあとに原形 wear は続けられません。 ② Do I have と wear（原形）を見ましょう。③ 正しくは to。Do I have to wear a uniform?",
+   "c": "① have must とは言いません。 ② Do I have と wear（原形）を見ましょう。③ 正しくは to。Do I have to wear a uniform?",
+   "d": "① at のあとに原形 wear は続けられません。 ② Do I have と wear（原形）を見ましょう。③ 正しくは to。Do I have to wear a uniform?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-046",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Everyone must (　) a seat belt in the car.",
+  "options": [
+   {
+    "id": "a",
+    "text": "wear"
+   },
+   {
+    "id": "b",
+    "text": "wears"
+   },
+   {
+    "id": "c",
+    "text": "wearing"
+   },
+   {
+    "id": "d",
+    "text": "to wear"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Everyone must wear a seat belt in the car.",
+  "explanationJa": "must のあとは原形。",
+  "translationJa": "車では全員シートベルトをしめなければなりません。",
+  "clueJa": "must のあと",
+  "feedbackByOptionId": {
+   "b": "① must のあとは動詞の原形です。-s は付けません。 ② must のあとを見ましょう。③ 正しくは wear。Everyone must wear a seat belt in the car.",
+   "c": "① must のあとは動詞の原形です。-ing にはしません。 ② must のあとを見ましょう。③ 正しくは wear。Everyone must wear a seat belt in the car.",
+   "d": "① must のあとに to は付けません。 ② must のあとを見ましょう。③ 正しくは wear。Everyone must wear a seat belt in the car."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-047",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She doesn't have to (　) today.",
+  "options": [
+   {
+    "id": "a",
+    "text": "work"
+   },
+   {
+    "id": "b",
+    "text": "works"
+   },
+   {
+    "id": "c",
+    "text": "working"
+   },
+   {
+    "id": "d",
+    "text": "worked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She doesn't have to work today.",
+  "explanationJa": "to のあとは原形。",
+  "translationJa": "彼女は今日は働く必要がありません。",
+  "clueJa": "have to のあと",
+  "feedbackByOptionId": {
+   "b": "① works は -s の付いた形です。 ② have to のあとを見ましょう。③ 正しくは work。She doesn't have to work today.",
+   "c": "① working は -ing 形です。 ② have to のあとを見ましょう。③ 正しくは work。She doesn't have to work today.",
+   "d": "① worked は過去形です。 ② have to のあとを見ましょう。③ 正しくは work。She doesn't have to work today."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-048",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "They had to (　) the game because of the rain.",
+  "options": [
+   {
+    "id": "a",
+    "text": "stop"
+   },
+   {
+    "id": "b",
+    "text": "stops"
+   },
+   {
+    "id": "c",
+    "text": "stopped"
+   },
+   {
+    "id": "d",
+    "text": "stopping"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "They had to stop the game because of the rain.",
+  "explanationJa": "had to のあとは原形。",
+  "translationJa": "雨のため、彼らは試合を中止しなければなりませんでした。",
+  "clueJa": "had to のあと",
+  "feedbackByOptionId": {
+   "b": "① stops は -s の付いた形です。 ② had to のあとを見ましょう。③ 正しくは stop。They had to stop the game because of the rain.",
+   "c": "① stopped は過去形です。had で過去は表されています。 ② had to のあとを見ましょう。③ 正しくは stop。They had to stop the game because of the rain.",
+   "d": "① stopping は -ing 形です。 ② had to のあとを見ましょう。③ 正しくは stop。They had to stop the game because of the rain."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-049",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You should (　) to bed early.",
+  "options": [
+   {
+    "id": "a",
+    "text": "go"
+   },
+   {
+    "id": "b",
+    "text": "goes"
+   },
+   {
+    "id": "c",
+    "text": "going"
+   },
+   {
+    "id": "d",
+    "text": "to go"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You should go to bed early.",
+  "explanationJa": "should のあとは原形。",
+  "translationJa": "早く寝るべきです。",
+  "clueJa": "should のあと",
+  "feedbackByOptionId": {
+   "b": "① should のあとは動詞の原形です。-s は付けません。 ② should のあとを見ましょう。③ 正しくは go。You should go to bed early.",
+   "c": "① should のあとは動詞の原形です。-ing にはしません。 ② should のあとを見ましょう。③ 正しくは go。You should go to bed early.",
+   "d": "① should のあとに to は付けません。 ② should のあとを見ましょう。③ 正しくは go。You should go to bed early."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-050",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "basic",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "May I (　) your name?",
+  "options": [
+   {
+    "id": "a",
+    "text": "have"
+   },
+   {
+    "id": "b",
+    "text": "has"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "to have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "May I have your name?",
+  "explanationJa": "May I＋原形 ～?",
+  "translationJa": "お名前をうかがってもいいですか。",
+  "clueJa": "May I のあと",
+  "feedbackByOptionId": {
+   "b": "① may のあとは動詞の原形です。-s は付けません。 ② May I のあとを見ましょう。③ 正しくは have。May I have your name?",
+   "c": "① may のあとは動詞の原形です。-ing にはしません。 ② May I のあとを見ましょう。③ 正しくは have。May I have your name?",
+   "d": "① may のあとに to は付けません。 ② May I のあとを見ましょう。③ 正しくは have。May I have your name?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-051",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "She may (　) late today.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "being"
+   },
+   {
+    "id": "d",
+    "text": "to be"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She may be late today.",
+  "explanationJa": "may be ～。",
+  "translationJa": "彼女は今日遅れるかもしれません。",
+  "clueJa": "may と late（形容詞）",
+  "feedbackByOptionId": {
+   "b": "① is は may のあとに置けません。 ② may と late（形容詞）を見ましょう。③ 正しくは be。She may be late today.",
+   "c": "① being は -ing 形です。 ② may と late（形容詞）を見ましょう。③ 正しくは be。She may be late today.",
+   "d": "① may のあとに to は付けません。 ② may と late（形容詞）を見ましょう。③ 正しくは be。She may be late today."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-052",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'd like (　) a table for two.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to reserve"
+   },
+   {
+    "id": "b",
+    "text": "reserve"
+   },
+   {
+    "id": "c",
+    "text": "reserving"
+   },
+   {
+    "id": "d",
+    "text": "reserves"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'd like to reserve a table for two.",
+  "explanationJa": "would like to＋原形。",
+  "translationJa": "2人用のテーブルを予約したいです。",
+  "clueJa": "I'd like のあと",
+  "feedbackByOptionId": {
+   "b": "① would like のあとに原形を直接置けません。 ② I'd like のあとを見ましょう。③ 正しくは to reserve。I'd like to reserve a table for two.",
+   "c": "① would like のあとに -ing は置けません。 ② I'd like のあとを見ましょう。③ 正しくは to reserve。I'd like to reserve a table for two.",
+   "d": "① would like のあとに reserves は置けません。 ② I'd like のあとを見ましょう。③ 正しくは to reserve。I'd like to reserve a table for two."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-053",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Shall we (　) a break?",
+  "options": [
+   {
+    "id": "a",
+    "text": "take"
+   },
+   {
+    "id": "b",
+    "text": "takes"
+   },
+   {
+    "id": "c",
+    "text": "taking"
+   },
+   {
+    "id": "d",
+    "text": "to take"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Shall we take a break?",
+  "explanationJa": "Shall we＋原形 ～?（～しましょうか）。",
+  "translationJa": "休けいしましょうか。",
+  "clueJa": "Shall we のあと",
+  "feedbackByOptionId": {
+   "b": "① shall のあとは動詞の原形です。-s は付けません。 ② Shall we のあとを見ましょう。③ 正しくは take。Shall we take a break?",
+   "c": "① shall のあとは動詞の原形です。-ing にはしません。 ② Shall we のあとを見ましょう。③ 正しくは take。Shall we take a break?",
+   "d": "① shall のあとに to は付けません。 ② Shall we のあとを見ましょう。③ 正しくは take。Shall we take a break?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-054",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "You should not (　) your phone while walking.",
+  "options": [
+   {
+    "id": "a",
+    "text": "use"
+   },
+   {
+    "id": "b",
+    "text": "uses"
+   },
+   {
+    "id": "c",
+    "text": "using"
+   },
+   {
+    "id": "d",
+    "text": "used"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You should not use your phone while walking.",
+  "explanationJa": "should not＋原形。",
+  "translationJa": "歩きながらスマホを使うべきではありません。",
+  "clueJa": "should not のあと",
+  "feedbackByOptionId": {
+   "b": "① should not のあとは動詞の原形です。-s は付けません。 ② should not のあとを見ましょう。③ 正しくは use。You should not use your phone while walking.",
+   "c": "① should not のあとは動詞の原形です。-ing にはしません。 ② should not のあとを見ましょう。③ 正しくは use。You should not use your phone while walking.",
+   "d": "① should not のあとは動詞の原形です。過去形にはしません。 ② should not のあとを見ましょう。③ 正しくは use。You should not use your phone while walking."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-055",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Could you (　) more slowly, please?",
+  "options": [
+   {
+    "id": "a",
+    "text": "speak"
+   },
+   {
+    "id": "b",
+    "text": "speaks"
+   },
+   {
+    "id": "c",
+    "text": "speaking"
+   },
+   {
+    "id": "d",
+    "text": "spoke"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Could you speak more slowly, please?",
+  "explanationJa": "Could you＋原形 ～?（ていねいなお願い）。",
+  "translationJa": "もう少しゆっくり話していただけますか。",
+  "clueJa": "Could you のあと",
+  "feedbackByOptionId": {
+   "b": "① could のあとは動詞の原形です。-s は付けません。 ② Could you のあとを見ましょう。③ 正しくは speak。Could you speak more slowly, please?",
+   "c": "① could のあとは動詞の原形です。-ing にはしません。 ② Could you のあとを見ましょう。③ 正しくは speak。Could you speak more slowly, please?",
+   "d": "① could のあとは動詞の原形です。過去形にはしません。 ② Could you のあとを見ましょう。③ 正しくは speak。Could you speak more slowly, please?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-056",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He will be able to (　) soon.",
+  "options": [
+   {
+    "id": "a",
+    "text": "walk"
+   },
+   {
+    "id": "b",
+    "text": "walks"
+   },
+   {
+    "id": "c",
+    "text": "walking"
+   },
+   {
+    "id": "d",
+    "text": "walked"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He will be able to walk soon.",
+  "explanationJa": "to のあとは原形。",
+  "translationJa": "彼はもうすぐ歩けるようになるでしょう。",
+  "clueJa": "able to のあと",
+  "feedbackByOptionId": {
+   "b": "① walks は -s の付いた形です。 ② able to のあとを見ましょう。③ 正しくは walk。He will be able to walk soon.",
+   "c": "① walking は -ing 形です。 ② able to のあとを見ましょう。③ 正しくは walk。He will be able to walk soon.",
+   "d": "① walked は過去形です。 ② able to のあとを見ましょう。③ 正しくは walk。He will be able to walk soon."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-057",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "I'm sorry I (　) come to your party.",
+  "options": [
+   {
+    "id": "a",
+    "text": "couldn't"
+   },
+   {
+    "id": "b",
+    "text": "can't to"
+   },
+   {
+    "id": "c",
+    "text": "didn't could"
+   },
+   {
+    "id": "d",
+    "text": "wasn't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'm sorry I couldn't come to your party.",
+  "explanationJa": "過去の「できなかった」は couldn't＋原形。",
+  "translationJa": "パーティーに行けなくてごめんなさい。",
+  "clueJa": "I'm sorry（もう終わったパーティー）と come（原形）",
+  "feedbackByOptionId": {
+   "b": "① can't to のように to は付けません。 ② I'm sorry（もう終わったパーティー）と come（原形）を見ましょう。③ 正しくは couldn't。I'm sorry I couldn't come to your party.",
+   "c": "① didn't could という形はありません。 ② I'm sorry（もう終わったパーティー）と come（原形）を見ましょう。③ 正しくは couldn't。I'm sorry I couldn't come to your party.",
+   "d": "① wasn't のあとに原形 come は続けられません。 ② I'm sorry（もう終わったパーティー）と come（原形）を見ましょう。③ 正しくは couldn't。I'm sorry I couldn't come to your party."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-058",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "Must I (　) this form today?",
+  "options": [
+   {
+    "id": "a",
+    "text": "fill out"
+   },
+   {
+    "id": "b",
+    "text": "fills out"
+   },
+   {
+    "id": "c",
+    "text": "filling out"
+   },
+   {
+    "id": "d",
+    "text": "to fill out"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Must I fill out this form today?",
+  "explanationJa": "Must＋主語＋原形 ～?",
+  "translationJa": "今日この用紙に記入しなければなりませんか。",
+  "clueJa": "Must I のあと",
+  "feedbackByOptionId": {
+   "b": "① must のあとは動詞の原形です。-s は付けません。 ② Must I のあとを見ましょう。③ 正しくは fill out。Must I fill out this form today?",
+   "c": "① must のあとは動詞の原形です。-ing にはしません。 ② Must I のあとを見ましょう。③ 正しくは fill out。Must I fill out this form today?",
+   "d": "① must のあとに to は付けません。 ② Must I のあとを見ましょう。③ 正しくは fill out。Must I fill out this form today?"
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-059",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "advanced",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "My sister is able to (　) a horse.",
+  "options": [
+   {
+    "id": "a",
+    "text": "ride"
+   },
+   {
+    "id": "b",
+    "text": "rides"
+   },
+   {
+    "id": "c",
+    "text": "riding"
+   },
+   {
+    "id": "d",
+    "text": "rode"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "My sister is able to ride a horse.",
+  "explanationJa": "to のあとは原形。",
+  "translationJa": "姉は馬に乗ることができます。",
+  "clueJa": "able to のあと",
+  "feedbackByOptionId": {
+   "b": "① rides は -s の付いた形です。 ② able to のあとを見ましょう。③ 正しくは ride。My sister is able to ride a horse.",
+   "c": "① riding は -ing 形です。 ② able to のあとを見ましょう。③ 正しくは ride。My sister is able to ride a horse.",
+   "d": "① rode は過去形です。 ② able to のあとを見ましょう。③ 正しくは ride。My sister is able to ride a horse."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-060",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "can＋動詞の原形",
+  "difficulty": "standard",
+  "type": "mc-sentence",
+  "instructionJa": "（　）に入るものを1つ選びましょう。",
+  "prompt": "He must (　) tired after the long trip.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "being"
+   },
+   {
+    "id": "d",
+    "text": "been"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He must be tired after the long trip.",
+  "explanationJa": "must be ～で「～にちがいない」。",
+  "translationJa": "長旅のあとだから、彼は疲れているにちがいありません。",
+  "clueJa": "must と tired（形容詞）",
+  "feedbackByOptionId": {
+   "b": "① is は must のあとに置けません。 ② must と tired（形容詞）を見ましょう。③ 正しくは be。He must be tired after the long trip.",
+   "c": "① being は -ing 形です。 ② must と tired（形容詞）を見ましょう。③ 正しくは be。He must be tired after the long trip.",
+   "d": "① been は must のあとに置けません（must have been なら別の形）。 ② must と tired（形容詞）を見ましょう。③ 正しくは be。He must be tired after the long trip."
+  },
+  "retryHintJa": "can（～できる）のあとは主語に関係なく原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-061",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you swim?\nB: Yes, I (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "can"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "am"
+   },
+   {
+    "id": "d",
+    "text": "swim"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, I can.",
+  "explanationJa": "Can ～? には can で答える。",
+  "translationJa": "A：泳げる？ B：うん、泳げるよ。",
+  "clueJa": "質問の Can",
+  "feedbackByOptionId": {
+   "b": "① do は Do ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can。Yes, I can.",
+   "c": "① am は Are ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can。Yes, I can.",
+   "d": "① Yes, I swim. とは答えません。 ② 質問の Canを見ましょう。③ 正しくは can。Yes, I can."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-062",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can I use your pen?\nB: Sure. You can (　) it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "use"
+   },
+   {
+    "id": "b",
+    "text": "uses"
+   },
+   {
+    "id": "c",
+    "text": "using"
+   },
+   {
+    "id": "d",
+    "text": "used"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sure. You can use it.",
+  "explanationJa": "can のあとは原形。",
+  "translationJa": "A：ペン使っていい？ B：いいよ。使って。",
+  "clueJa": "can のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② can のあとを見ましょう。③ 正しくは use。Sure. You can use it.",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② can のあとを見ましょう。③ 正しくは use。Sure. You can use it.",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② can のあとを見ましょう。③ 正しくは use。Sure. You can use it."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-063",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: May I come in?\nB: Yes, you (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "may"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "come"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, you may.",
+  "explanationJa": "May I ～? に「はい」は Yes, you may.（または Sure.）",
+  "translationJa": "A：入ってもいいですか。B：はい、どうぞ。",
+  "clueJa": "質問の May",
+  "feedbackByOptionId": {
+   "b": "① do は Do ～? への答え方です。 ② 質問の Mayを見ましょう。③ 正しくは may。Yes, you may.",
+   "c": "① are は Are ～? への答え方です。 ② 質問の Mayを見ましょう。③ 正しくは may。Yes, you may.",
+   "d": "① Yes, you come. とは答えません。 ② 質問の Mayを見ましょう。③ 正しくは may。Yes, you may."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-064",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can your sister speak English?\nB: No, she (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "can't"
+   },
+   {
+    "id": "b",
+    "text": "doesn't"
+   },
+   {
+    "id": "c",
+    "text": "isn't"
+   },
+   {
+    "id": "d",
+    "text": "don't"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, she can't.",
+  "explanationJa": "Can ～? への No の答えは can't。",
+  "translationJa": "A：お姉さんは英語を話せる？ B：ううん、話せないよ。",
+  "clueJa": "質問の Can",
+  "feedbackByOptionId": {
+   "b": "① doesn't は Does ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can't。No, she can't.",
+   "c": "① isn't は Is ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can't。No, she can't.",
+   "d": "① don't は Do ～? への答え方です。 ② 質問の Canを見ましょう。③ 正しくは can't。No, she can't."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-065",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: I have a headache.\nB: You should (　) a rest.",
+  "options": [
+   {
+    "id": "a",
+    "text": "take"
+   },
+   {
+    "id": "b",
+    "text": "takes"
+   },
+   {
+    "id": "c",
+    "text": "taking"
+   },
+   {
+    "id": "d",
+    "text": "to take"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You should take a rest.",
+  "explanationJa": "should のあとは原形。",
+  "translationJa": "A：頭が痛いんだ。B：休んだほうがいいよ。",
+  "clueJa": "should のあと",
+  "feedbackByOptionId": {
+   "b": "① should のあとは動詞の原形です。-s は付けません。 ② should のあとを見ましょう。③ 正しくは take。You should take a rest.",
+   "c": "① should のあとは動詞の原形です。-ing にはしません。 ② should のあとを見ましょう。③ 正しくは take。You should take a rest.",
+   "d": "① should のあとに to は付けません。 ② should のあとを見ましょう。③ 正しくは take。You should take a rest."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-066",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Do I have to come tomorrow?\nB: No, you don't (　) to.",
+  "options": [
+   {
+    "id": "a",
+    "text": "have"
+   },
+   {
+    "id": "b",
+    "text": "has"
+   },
+   {
+    "id": "c",
+    "text": "must"
+   },
+   {
+    "id": "d",
+    "text": "having"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, you don't have to.",
+  "explanationJa": "Do I have to ～? への No は you don't have to.",
+  "translationJa": "A：明日来なければいけませんか。B：いいえ、その必要はありません。",
+  "clueJa": "質問の形（Do I ～ to?）",
+  "feedbackByOptionId": {
+   "b": "① has は don't のあとに置けません。 ② 質問の形（Do I ～ to?）を見ましょう。③ 正しくは have。No, you don't have to.",
+   "c": "① must のあとに to は付けません。 ② 質問の形（Do I ～ to?）を見ましょう。③ 正しくは have。No, you don't have to.",
+   "d": "① having は -ing 形です。 ② 質問の形（Do I ～ to?）を見ましょう。③ 正しくは have。No, you don't have to."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-067",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Could you (　) the door?\nB: Sure.",
+  "options": [
+   {
+    "id": "a",
+    "text": "close"
+   },
+   {
+    "id": "b",
+    "text": "closes"
+   },
+   {
+    "id": "c",
+    "text": "closing"
+   },
+   {
+    "id": "d",
+    "text": "closed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Could you close the door?",
+  "explanationJa": "Could you＋原形 ～?",
+  "translationJa": "A：ドアを閉めていただけますか。B：いいですよ。",
+  "clueJa": "Could you のあと",
+  "feedbackByOptionId": {
+   "b": "① could のあとは動詞の原形です。-s は付けません。 ② Could you のあとを見ましょう。③ 正しくは close。Could you close the door?",
+   "c": "① could のあとは動詞の原形です。-ing にはしません。 ② Could you のあとを見ましょう。③ 正しくは close。Could you close the door?",
+   "d": "① could のあとは動詞の原形です。過去形にはしません。 ② Could you のあとを見ましょう。③ 正しくは close。Could you close the door?"
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-068",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Must I finish this today?\nB: No, you (　). You can finish it tomorrow.",
+  "options": [
+   {
+    "id": "a",
+    "text": "don't have to"
+   },
+   {
+    "id": "b",
+    "text": "must"
+   },
+   {
+    "id": "c",
+    "text": "mustn't to"
+   },
+   {
+    "id": "d",
+    "text": "doesn't have to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "No, you don't have to. You can finish it tomorrow.",
+  "explanationJa": "Must ～? に「その必要はない」と答えるときは don't have to。",
+  "translationJa": "A：今日これを終えなければなりませんか。B：いいえ、その必要はありません。明日でいいですよ。",
+  "clueJa": "Must I ～? への No と You can ～ tomorrow",
+  "feedbackByOptionId": {
+   "b": "① must だと「しなければならない」で、No と合いません。 ② Must I ～? への No と You can ～ tomorrowを見ましょう。③ 正しくは don't have to。No, you don't have to. You can finish it tomorrow.",
+   "c": "① mustn't のあとに to は付けません。 ② Must I ～? への No と You can ～ tomorrowを見ましょう。③ 正しくは don't have to。No, you don't have to. You can finish it tomorrow.",
+   "d": "① doesn't は he／she／it のときです。答えの主語は you です。 ② Must I ～? への No と You can ～ tomorrowを見ましょう。③ 正しくは don't have to。No, you don't have to. You can finish it tomorrow."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-069",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What would you like?\nB: I'd like (　) the spaghetti, please.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to have"
+   },
+   {
+    "id": "b",
+    "text": "have"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "has"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I'd like to have the spaghetti, please.",
+  "explanationJa": "would like to＋原形。",
+  "translationJa": "A：何になさいますか。B：スパゲッティをお願いします。",
+  "clueJa": "I'd like のあと",
+  "feedbackByOptionId": {
+   "b": "① would like のあとに原形を直接置けません（ここでは to have）。 ② I'd like のあとを見ましょう。③ 正しくは to have。I'd like to have the spaghetti, please.",
+   "c": "① would like のあとに -ing は置けません。 ② I'd like のあとを見ましょう。③ 正しくは to have。I'd like to have the spaghetti, please.",
+   "d": "① would like のあとに has は置けません。 ② I'd like のあとを見ましょう。③ 正しくは to have。I'd like to have the spaghetti, please."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-070",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Shall we go to the movies?\nB: Yes, (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "let's"
+   },
+   {
+    "id": "b",
+    "text": "we shall go"
+   },
+   {
+    "id": "c",
+    "text": "we do"
+   },
+   {
+    "id": "d",
+    "text": "we are"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, let's.",
+  "explanationJa": "Shall we ～? には Yes, let's. で答える。",
+  "translationJa": "A：映画に行きましょうか。B：はい、そうしましょう。",
+  "clueJa": "Shall we ～? への答え",
+  "feedbackByOptionId": {
+   "b": "① we shall go はふつう答えに使いません。 ② Shall we ～? への答えを見ましょう。③ 正しくは let's。Yes, let's.",
+   "c": "① we do は Do ～? への答え方です。 ② Shall we ～? への答えを見ましょう。③ 正しくは let's。Yes, let's.",
+   "d": "① we are は Are ～? への答え方です。 ② Shall we ～? への答えを見ましょう。③ 正しくは let's。Yes, let's."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-071",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Is Ken coming?\nB: I don't know. He may (　) busy.",
+  "options": [
+   {
+    "id": "a",
+    "text": "be"
+   },
+   {
+    "id": "b",
+    "text": "is"
+   },
+   {
+    "id": "c",
+    "text": "being"
+   },
+   {
+    "id": "d",
+    "text": "been"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "I don't know. He may be busy.",
+  "explanationJa": "may be ～。",
+  "translationJa": "A：ケンは来る？ B：分からない。忙しいかもしれない。",
+  "clueJa": "may と busy（形容詞）",
+  "feedbackByOptionId": {
+   "b": "① is は may のあとに置けません。 ② may と busy（形容詞）を見ましょう。③ 正しくは be。I don't know. He may be busy.",
+   "c": "① being は -ing 形です。 ② may と busy（形容詞）を見ましょう。③ 正しくは be。I don't know. He may be busy.",
+   "d": "① been は may のあとに置けません。 ② may と busy（形容詞）を見ましょう。③ 正しくは be。I don't know. He may be busy."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-072",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Were you able to finish the work?\nB: Yes, I (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "was"
+   },
+   {
+    "id": "b",
+    "text": "did"
+   },
+   {
+    "id": "c",
+    "text": "could"
+   },
+   {
+    "id": "d",
+    "text": "were"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, I was.",
+  "explanationJa": "Were you ～? には I was で答える。",
+  "translationJa": "A：仕事を終えることができた？ B：うん、できたよ。",
+  "clueJa": "質問の Were you able to",
+  "feedbackByOptionId": {
+   "b": "① did は Did ～? への答え方です。 ② 質問の Were you able toを見ましょう。③ 正しくは was。Yes, I was.",
+   "c": "① could は Could you ～? への答え方です。 ② 質問の Were you able toを見ましょう。③ 正しくは was。Yes, I was.",
+   "d": "① were は you や複数のときです。答えの主語は I です。 ② 質問の Were you able toを見ましょう。③ 正しくは was。Yes, I was."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-073",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: You (　) run in the hallway.\nB: Sorry. I won't do it again.",
+  "options": [
+   {
+    "id": "a",
+    "text": "must not"
+   },
+   {
+    "id": "b",
+    "text": "don't must"
+   },
+   {
+    "id": "c",
+    "text": "must to not"
+   },
+   {
+    "id": "d",
+    "text": "not must"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You must not run in the hallway.",
+  "explanationJa": "禁止は must not＋原形。",
+  "translationJa": "A：ろうかを走ってはいけません。B：ごめんなさい。もうしません。",
+  "clueJa": "Sorry（注意された）と run（原形）",
+  "feedbackByOptionId": {
+   "b": "① don't must という形はありません。 ② Sorry（注意された）と run（原形）を見ましょう。③ 正しくは must not。You must not run in the hallway.",
+   "c": "① must のあとに to は付けません。 ② Sorry（注意された）と run（原形）を見ましょう。③ 正しくは must not。You must not run in the hallway.",
+   "d": "① not must の順はまちがいです。 ② Sorry（注意された）と run（原形）を見ましょう。③ 正しくは must not。You must not run in the hallway."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-074",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "basic",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can I sit here?\nB: Sorry, you (　). This seat is taken.",
+  "options": [
+   {
+    "id": "a",
+    "text": "can't"
+   },
+   {
+    "id": "b",
+    "text": "don't"
+   },
+   {
+    "id": "c",
+    "text": "aren't"
+   },
+   {
+    "id": "d",
+    "text": "mustn't to"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sorry, you can't. This seat is taken.",
+  "explanationJa": "Can I ～? への No は you can't。",
+  "translationJa": "A：ここに座っていい？ B：ごめん、だめなんだ。この席はふさがってるよ。",
+  "clueJa": "質問の Can I と Sorry",
+  "feedbackByOptionId": {
+   "b": "① don't は Do ～? への答え方です。 ② 質問の Can I と Sorryを見ましょう。③ 正しくは can't。Sorry, you can't. This seat is taken.",
+   "c": "① aren't は Are ～? への答え方です。 ② 質問の Can I と Sorryを見ましょう。③ 正しくは can't。Sorry, you can't. This seat is taken.",
+   "d": "① mustn't のあとに to は付けません。 ② 質問の Can I と Sorryを見ましょう。③ 正しくは can't。Sorry, you can't. This seat is taken."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-075",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Does Mika have to work on Sunday?\nB: Yes, she (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "does"
+   },
+   {
+    "id": "b",
+    "text": "has"
+   },
+   {
+    "id": "c",
+    "text": "must"
+   },
+   {
+    "id": "d",
+    "text": "is"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, she does.",
+  "explanationJa": "Does ～ have to ～? には does で答える。",
+  "translationJa": "A：ミカは日曜日に働かなければならないの？ B：うん、そうなんだ。",
+  "clueJa": "質問の Does",
+  "feedbackByOptionId": {
+   "b": "① Yes, she has. とは答えません。 ② 質問の Doesを見ましょう。③ 正しくは does。Yes, she does.",
+   "c": "① must は Must ～? への答え方です。 ② 質問の Doesを見ましょう。③ 正しくは does。Yes, she does.",
+   "d": "① is は Is ～? への答え方です。 ② 質問の Doesを見ましょう。③ 正しくは does。Yes, she does."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-076",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Should I call him now?\nB: Yes, you (　).",
+  "options": [
+   {
+    "id": "a",
+    "text": "should"
+   },
+   {
+    "id": "b",
+    "text": "do"
+   },
+   {
+    "id": "c",
+    "text": "are"
+   },
+   {
+    "id": "d",
+    "text": "call"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, you should.",
+  "explanationJa": "Should ～? には should で答える。",
+  "translationJa": "A：今彼に電話したほうがいい？ B：うん、そうしたほうがいいよ。",
+  "clueJa": "質問の Should",
+  "feedbackByOptionId": {
+   "b": "① do は Do ～? への答え方です。 ② 質問の Shouldを見ましょう。③ 正しくは should。Yes, you should.",
+   "c": "① are は Are ～? への答え方です。 ② 質問の Shouldを見ましょう。③ 正しくは should。Yes, you should.",
+   "d": "① Yes, you call. とは答えません。 ② 質問の Shouldを見ましょう。③ 正しくは should。Yes, you should."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-077",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Can you come to the meeting?\nB: Sorry, I can't. I (　) take care of my little brother.",
+  "options": [
+   {
+    "id": "a",
+    "text": "have to"
+   },
+   {
+    "id": "b",
+    "text": "has to"
+   },
+   {
+    "id": "c",
+    "text": "must to"
+   },
+   {
+    "id": "d",
+    "text": "have"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Sorry, I can't. I have to take care of my little brother.",
+  "explanationJa": "I なので have to。",
+  "translationJa": "A：会議に来られる？ B：ごめん、無理なんだ。弟の世話をしなければならないの。",
+  "clueJa": "I と take（原形）",
+  "feedbackByOptionId": {
+   "b": "① has to は he／she／it のときです。 ② I と take（原形）を見ましょう。③ 正しくは have to。Sorry, I can't. I have to take care of my little brother.",
+   "c": "① must のあとに to は付けません。 ② I と take（原形）を見ましょう。③ 正しくは have to。Sorry, I can't. I have to take care of my little brother.",
+   "d": "① have だけでは「～しなければならない」になりません。to が必要です。 ② I と take（原形）を見ましょう。③ 正しくは have to。Sorry, I can't. I have to take care of my little brother."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-078",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "advanced",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: May I use the restroom?\nB: Of course. It's down the hall. You can't (　) it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "miss"
+   },
+   {
+    "id": "b",
+    "text": "misses"
+   },
+   {
+    "id": "c",
+    "text": "missing"
+   },
+   {
+    "id": "d",
+    "text": "missed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Of course. It's down the hall. You can't miss it.",
+  "explanationJa": "can't のあとは原形。can't miss it で「見落とすはずがない」。",
+  "translationJa": "A：お手洗いを使ってもいいですか。B：もちろん。ろうかの先です。すぐ分かりますよ。",
+  "clueJa": "can't のあと",
+  "feedbackByOptionId": {
+   "b": "① can't のあとは動詞の原形です。-s は付けません。 ② can't のあとを見ましょう。③ 正しくは miss。Of course. It's down the hall. You can't miss it.",
+   "c": "① can't のあとは動詞の原形です。-ing にはしません。 ② can't のあとを見ましょう。③ 正しくは miss。Of course. It's down the hall. You can't miss it.",
+   "d": "① can't のあとは動詞の原形です。過去形にはしません。 ② can't のあとを見ましょう。③ 正しくは miss。Of course. It's down the hall. You can't miss it."
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-079",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: What can I do for you?\nB: Can you (　) me the way to the station?",
+  "options": [
+   {
+    "id": "a",
+    "text": "tell"
+   },
+   {
+    "id": "b",
+    "text": "tells"
+   },
+   {
+    "id": "c",
+    "text": "telling"
+   },
+   {
+    "id": "d",
+    "text": "told"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Can you tell me the way to the station?",
+  "explanationJa": "Can you＋原形 ～?",
+  "translationJa": "A：何かお困りですか。B：駅への道を教えてくれますか。",
+  "clueJa": "Can you のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② Can you のあとを見ましょう。③ 正しくは tell。Can you tell me the way to the station?",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② Can you のあとを見ましょう。③ 正しくは tell。Can you tell me the way to the station?",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② Can you のあとを見ましょう。③ 正しくは tell。Can you tell me the way to the station?"
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-080",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "会話の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-dialogue",
+  "instructionJa": "会話の（　）に入るものを1つ選びましょう。",
+  "prompt": "A: Shall I help you?\nB: Yes, please. Can you (　) this box?",
+  "options": [
+   {
+    "id": "a",
+    "text": "carry"
+   },
+   {
+    "id": "b",
+    "text": "carries"
+   },
+   {
+    "id": "c",
+    "text": "carrying"
+   },
+   {
+    "id": "d",
+    "text": "carried"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Yes, please. Can you carry this box?",
+  "explanationJa": "Can you＋原形 ～?",
+  "translationJa": "A：手伝いましょうか。B：はい、お願いします。この箱を運んでくれますか。",
+  "clueJa": "Can you のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② Can you のあとを見ましょう。③ 正しくは carry。Yes, please. Can you carry this box?",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② Can you のあとを見ましょう。③ 正しくは carry。Yes, please. Can you carry this box?",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② Can you のあとを見ましょう。③ 正しくは carry。Yes, please. Can you carry this box?"
+  },
+  "retryHintJa": "お願い・許可・提案の言い方と答え方。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-081",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "You must (　) your name on the paper.",
+  "context": "TEST RULES: 1. You must (　) your name on the paper. 2. You must not use a dictionary.",
+  "options": [
+   {
+    "id": "a",
+    "text": "write"
+   },
+   {
+    "id": "b",
+    "text": "writes"
+   },
+   {
+    "id": "c",
+    "text": "writing"
+   },
+   {
+    "id": "d",
+    "text": "wrote"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You must write your name on the paper.",
+  "explanationJa": "must のあとは原形。",
+  "translationJa": "テストのきまり：1．紙に名前を書かなければなりません。2．辞書を使ってはいけません。",
+  "clueJa": "must のあと",
+  "feedbackByOptionId": {
+   "b": "① must のあとは動詞の原形です。-s は付けません。 ② must のあとを見ましょう。③ 正しくは write。You must write your name on the paper.",
+   "c": "① must のあとは動詞の原形です。-ing にはしません。 ② must のあとを見ましょう。③ 正しくは write。You must write your name on the paper.",
+   "d": "① must のあとは動詞の原形です。過去形にはしません。 ② must のあとを見ましょう。③ 正しくは write。You must write your name on the paper."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-082",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "She can (　) many kinds of birds.",
+  "context": "My sister is good at art. She can (　) many kinds of birds.",
+  "options": [
+   {
+    "id": "a",
+    "text": "draw"
+   },
+   {
+    "id": "b",
+    "text": "draws"
+   },
+   {
+    "id": "c",
+    "text": "drawing"
+   },
+   {
+    "id": "d",
+    "text": "drew"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "She can draw many kinds of birds.",
+  "explanationJa": "can のあとは原形。",
+  "translationJa": "私の姉は絵が上手です。いろいろな種類の鳥をかけます。",
+  "clueJa": "can のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② can のあとを見ましょう。③ 正しくは draw。She can draw many kinds of birds.",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② can のあとを見ましょう。③ 正しくは draw。She can draw many kinds of birds.",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② can のあとを見ましょう。③ 正しくは draw。She can draw many kinds of birds."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-083",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "You should (　) them every day.",
+  "context": "Growing tomatoes is easy. You should (　) them every day. They also need a lot of sunlight.",
+  "options": [
+   {
+    "id": "a",
+    "text": "water"
+   },
+   {
+    "id": "b",
+    "text": "waters"
+   },
+   {
+    "id": "c",
+    "text": "watering"
+   },
+   {
+    "id": "d",
+    "text": "watered"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You should water them every day.",
+  "explanationJa": "should のあとは原形。",
+  "translationJa": "トマトを育てるのは簡単です。毎日水をあげるべきです。日光もたくさん必要です。",
+  "clueJa": "should のあと",
+  "feedbackByOptionId": {
+   "b": "① should のあとは動詞の原形です。-s は付けません。 ② should のあとを見ましょう。③ 正しくは water。You should water them every day.",
+   "c": "① should のあとは動詞の原形です。-ing にはしません。 ② should のあとを見ましょう。③ 正しくは water。You should water them every day.",
+   "d": "① should のあとは動詞の原形です。過去形にはしません。 ② should のあとを見ましょう。③ 正しくは water。You should water them every day."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-084",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "He has to (　) a wheelchair now.",
+  "context": "My grandfather hurt his leg last month. He has to (　) a wheelchair now.",
+  "options": [
+   {
+    "id": "a",
+    "text": "use"
+   },
+   {
+    "id": "b",
+    "text": "uses"
+   },
+   {
+    "id": "c",
+    "text": "using"
+   },
+   {
+    "id": "d",
+    "text": "used"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "He has to use a wheelchair now.",
+  "explanationJa": "has to のあとは原形。",
+  "translationJa": "祖父は先月足をけがしました。今は車いすを使わなければなりません。",
+  "clueJa": "has to のあと",
+  "feedbackByOptionId": {
+   "b": "① uses は -s の付いた形です。 ② has to のあとを見ましょう。③ 正しくは use。He has to use a wheelchair now.",
+   "c": "① using は -ing 形です。 ② has to のあとを見ましょう。③ 正しくは use。He has to use a wheelchair now.",
+   "d": "① used は過去形です。 ② has to のあとを見ましょう。③ 正しくは use。He has to use a wheelchair now."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-085",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "You can (　) books for two weeks.",
+  "context": "CITY LIBRARY: You can (　) books for two weeks. Don't forget to return them.",
+  "options": [
+   {
+    "id": "a",
+    "text": "borrow"
+   },
+   {
+    "id": "b",
+    "text": "borrows"
+   },
+   {
+    "id": "c",
+    "text": "borrowing"
+   },
+   {
+    "id": "d",
+    "text": "borrowed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "You can borrow books for two weeks.",
+  "explanationJa": "can のあとは原形。",
+  "translationJa": "市立図書館の利用案内：本は2週間借りられます。返すのを忘れないでください。",
+  "clueJa": "can のあと",
+  "feedbackByOptionId": {
+   "b": "① can のあとは動詞の原形です。-s は付けません。 ② can のあとを見ましょう。③ 正しくは borrow。You can borrow books for two weeks.",
+   "c": "① can のあとは動詞の原形です。-ing にはしません。 ② can のあとを見ましょう。③ 正しくは borrow。You can borrow books for two weeks.",
+   "d": "① can のあとは動詞の原形です。過去形にはしません。 ② can のあとを見ましょう。③ 正しくは borrow。You can borrow books for two weeks."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-086",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "standard",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "So I wasn't able to (　) to school.",
+  "context": "I had a fever yesterday. So I wasn't able to (　) to school.",
+  "options": [
+   {
+    "id": "a",
+    "text": "go"
+   },
+   {
+    "id": "b",
+    "text": "goes"
+   },
+   {
+    "id": "c",
+    "text": "went"
+   },
+   {
+    "id": "d",
+    "text": "going"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "So I wasn't able to go to school.",
+  "explanationJa": "to のあとは原形。",
+  "translationJa": "昨日は熱がありました。それで学校に行けませんでした。",
+  "clueJa": "able to のあと",
+  "feedbackByOptionId": {
+   "b": "① goes は -s の付いた形です。 ② able to のあとを見ましょう。③ 正しくは go。So I wasn't able to go to school.",
+   "c": "① went は過去形です。 ② able to のあとを見ましょう。③ 正しくは go。So I wasn't able to go to school.",
+   "d": "① going は -ing 形です。 ② able to のあとを見ましょう。③ 正しくは go。So I wasn't able to go to school."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-087",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "We may (　) a big earthquake in the future.",
+  "context": "Earthquakes often happen in Japan. We may (　) a big earthquake in the future. We should be ready.",
+  "options": [
+   {
+    "id": "a",
+    "text": "have"
+   },
+   {
+    "id": "b",
+    "text": "has"
+   },
+   {
+    "id": "c",
+    "text": "having"
+   },
+   {
+    "id": "d",
+    "text": "had"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "We may have a big earthquake in the future.",
+  "explanationJa": "may のあとは原形。",
+  "translationJa": "日本では地震がよく起きます。将来大きな地震があるかもしれません。準備しておくべきです。",
+  "clueJa": "may のあと",
+  "feedbackByOptionId": {
+   "b": "① may のあとは動詞の原形です。-s は付けません。 ② may のあとを見ましょう。③ 正しくは have。We may have a big earthquake in the future.",
+   "c": "① may のあとは動詞の原形です。-ing にはしません。 ② may のあとを見ましょう。③ 正しくは have。We may have a big earthquake in the future.",
+   "d": "① may のあとは動詞の原形です。過去形にはしません。 ② may のあとを見ましょう。③ 正しくは have。We may have a big earthquake in the future."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-088",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Visitors must not (　) the animals.",
+  "context": "ZOO RULES: Visitors must not (　) the animals. Thank you for your help.",
+  "options": [
+   {
+    "id": "a",
+    "text": "feed"
+   },
+   {
+    "id": "b",
+    "text": "feeds"
+   },
+   {
+    "id": "c",
+    "text": "feeding"
+   },
+   {
+    "id": "d",
+    "text": "fed"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Visitors must not feed the animals.",
+  "explanationJa": "must not のあとは原形。",
+  "translationJa": "動物園のきまり：来園者は動物にえさをあげてはいけません。",
+  "clueJa": "must not のあと",
+  "feedbackByOptionId": {
+   "b": "① must not のあとは動詞の原形です。-s は付けません。 ② must not のあとを見ましょう。③ 正しくは feed。Visitors must not feed the animals.",
+   "c": "① must not のあとは動詞の原形です。-ing にはしません。 ② must not のあとを見ましょう。③ 正しくは feed。Visitors must not feed the animals.",
+   "d": "① must not のあとは動詞の原形です。過去形にはしません。 ② must not のあとを見ましょう。③ 正しくは feed。Visitors must not feed the animals."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-089",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "basic",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "At that time, he couldn't (　) a word of Japanese.",
+  "context": "John came to Japan three years ago. At that time, he couldn't (　) a word of Japanese. Now he speaks it very well.",
+  "options": [
+   {
+    "id": "a",
+    "text": "speak"
+   },
+   {
+    "id": "b",
+    "text": "speaks"
+   },
+   {
+    "id": "c",
+    "text": "speaking"
+   },
+   {
+    "id": "d",
+    "text": "spoke"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "At that time, he couldn't speak a word of Japanese.",
+  "explanationJa": "couldn't のあとは原形。",
+  "translationJa": "ジョンは3年前に日本に来ました。そのとき日本語をひとことも話せませんでした。今はとても上手です。",
+  "clueJa": "couldn't のあと",
+  "feedbackByOptionId": {
+   "b": "① couldn't のあとは動詞の原形です。-s は付けません。 ② couldn't のあとを見ましょう。③ 正しくは speak。At that time, he couldn't speak a word of Japanese.",
+   "c": "① couldn't のあとは動詞の原形です。-ing にはしません。 ② couldn't のあとを見ましょう。③ 正しくは speak。At that time, he couldn't speak a word of Japanese.",
+   "d": "① couldn't のあとは動詞の原形です。過去形にはしません。 ② couldn't のあとを見ましょう。③ 正しくは speak。At that time, he couldn't speak a word of Japanese."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-090",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "文脈の中の助動詞",
+  "difficulty": "advanced",
+  "type": "mc-reading",
+  "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+  "prompt": "Students don't have to (　) their own computers.",
+  "context": "At this school, every student has a tablet. Students don't have to (　) their own computers.",
+  "options": [
+   {
+    "id": "a",
+    "text": "bring"
+   },
+   {
+    "id": "b",
+    "text": "brings"
+   },
+   {
+    "id": "c",
+    "text": "brought"
+   },
+   {
+    "id": "d",
+    "text": "bringing"
+   }
+  ],
+  "answerOptionId": "a",
+  "completedSentence": "Students don't have to bring their own computers.",
+  "explanationJa": "to のあとは原形。",
+  "translationJa": "この学校では各生徒にタブレットがあります。生徒は自分のパソコンを持ってくる必要はありません。",
+  "clueJa": "have to のあと",
+  "feedbackByOptionId": {
+   "b": "① brings は -s の付いた形です。 ② have to のあとを見ましょう。③ 正しくは bring。Students don't have to bring their own computers.",
+   "c": "① brought は過去形です。 ② have to のあとを見ましょう。③ 正しくは bring。Students don't have to bring their own computers.",
+   "d": "① bringing は -ing 形です。 ② have to のあとを見ましょう。③ 正しくは bring。Students don't have to bring their own computers."
+  },
+  "retryHintJa": "きまり・アドバイス・できること を表す文で助動詞のあとは原形。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-091",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "私は速く走ることができます。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "I"
+   },
+   {
+    "id": "t2",
+    "text": "can"
+   },
+   {
+    "id": "t3",
+    "text": "run"
+   },
+   {
+    "id": "t4",
+    "text": "fast."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "I can run fast.",
+  "explanationJa": "I → can → run → fast。",
+  "translationJa": "私は速く走ることができます。",
+  "clueJa": "can＋原形",
+  "orderFeedbackJa": "まちがえやすい例：I run can fast.（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-092",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "あなたは宿題をしなければなりません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "You"
+   },
+   {
+    "id": "t2",
+    "text": "must"
+   },
+   {
+    "id": "t3",
+    "text": "do"
+   },
+   {
+    "id": "t4",
+    "text": "your homework."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "You must do your homework.",
+  "explanationJa": "You → must → do → your homework。",
+  "translationJa": "あなたは宿題をしなければなりません。",
+  "clueJa": "must＋原形",
+  "orderFeedbackJa": "まちがえやすい例：You must to do ～（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-093",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "窓を開けてもいいですか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Can"
+   },
+   {
+    "id": "t2",
+    "text": "I"
+   },
+   {
+    "id": "t3",
+    "text": "open"
+   },
+   {
+    "id": "t4",
+    "text": "the window?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Can I open the window?",
+  "explanationJa": "Can → I → open → the window。",
+  "translationJa": "窓を開けてもいいですか。",
+  "clueJa": "Can I＋原形",
+  "orderFeedbackJa": "まちがえやすい例：I can open the window?（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-094",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼は明日早く起きなければなりません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "He"
+   },
+   {
+    "id": "t2",
+    "text": "has to"
+   },
+   {
+    "id": "t3",
+    "text": "get up"
+   },
+   {
+    "id": "t4",
+    "text": "early"
+   },
+   {
+    "id": "t5",
+    "text": "tomorrow."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "He has to get up early tomorrow.",
+  "explanationJa": "He → has to → get up → early → tomorrow。",
+  "translationJa": "彼は明日早く起きなければなりません。",
+  "clueJa": "has to＋原形",
+  "orderFeedbackJa": "まちがえやすい例：He has to gets up ～（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-095",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "この部屋で食べ物を食べてはいけません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "You"
+   },
+   {
+    "id": "t2",
+    "text": "must not"
+   },
+   {
+    "id": "t3",
+    "text": "eat"
+   },
+   {
+    "id": "t4",
+    "text": "food"
+   },
+   {
+    "id": "t5",
+    "text": "in this room."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "You must not eat food in this room.",
+  "explanationJa": "You → must not → eat → food → in this room。",
+  "translationJa": "この部屋で食べ物を食べてはいけません。",
+  "clueJa": "must not＋原形",
+  "orderFeedbackJa": "まちがえやすい例：You don't must eat ～（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-096",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "あなたはもっと水を飲むべきです。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "You"
+   },
+   {
+    "id": "t2",
+    "text": "should"
+   },
+   {
+    "id": "t3",
+    "text": "drink"
+   },
+   {
+    "id": "t4",
+    "text": "more water."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "You should drink more water.",
+  "explanationJa": "You → should → drink → more water。",
+  "translationJa": "あなたはもっと水を飲むべきです。",
+  "clueJa": "should＋原形",
+  "orderFeedbackJa": "まちがえやすい例：You should drinks ～（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-097",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "standard",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "ドアを閉めましょうか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Shall"
+   },
+   {
+    "id": "t2",
+    "text": "I"
+   },
+   {
+    "id": "t3",
+    "text": "close"
+   },
+   {
+    "id": "t4",
+    "text": "the door?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Shall I close the door?",
+  "explanationJa": "Shall → I → close → the door。",
+  "translationJa": "ドアを閉めましょうか。",
+  "clueJa": "Shall I＋原形",
+  "orderFeedbackJa": "まちがえやすい例：I shall close the door?（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-098",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "明日は学校に来る必要はありません。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "You"
+   },
+   {
+    "id": "t2",
+    "text": "don't have to"
+   },
+   {
+    "id": "t3",
+    "text": "come"
+   },
+   {
+    "id": "t4",
+    "text": "to school"
+   },
+   {
+    "id": "t5",
+    "text": "tomorrow."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "You don't have to come to school tomorrow.",
+  "explanationJa": "You → don't have to → come → to school → tomorrow。",
+  "translationJa": "明日は学校に来る必要はありません。",
+  "clueJa": "don't have to＋原形",
+  "orderFeedbackJa": "まちがえやすい例：You have to don't come ～（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-099",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "advanced",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "彼女はまもなく泳げるようになるでしょう。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "She"
+   },
+   {
+    "id": "t2",
+    "text": "will"
+   },
+   {
+    "id": "t3",
+    "text": "be able to"
+   },
+   {
+    "id": "t4",
+    "text": "swim"
+   },
+   {
+    "id": "t5",
+    "text": "soon."
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5"
+  ],
+  "completedSentence": "She will be able to swim soon.",
+  "explanationJa": "She → will → be able to → swim → soon。",
+  "translationJa": "彼女はまもなく泳げるようになるでしょう。",
+  "clueJa": "will be able to",
+  "orderFeedbackJa": "will のあとに can は置けない。まちがえやすい例：She will can swim soon.（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ },
+ {
+  "schemaVersion": "1.0",
+  "id": "grammar-M12-100",
+  "level": "junior",
+  "unitId": "M12",
+  "subtopic": "助動詞の文の語順",
+  "difficulty": "basic",
+  "type": "reorder",
+  "instructionJa": "日本語に合うように、語句を並べかえましょう。",
+  "prompt": "塩を取っていただけますか。",
+  "tokens": [
+   {
+    "id": "t1",
+    "text": "Could"
+   },
+   {
+    "id": "t2",
+    "text": "you"
+   },
+   {
+    "id": "t3",
+    "text": "pass"
+   },
+   {
+    "id": "t4",
+    "text": "the salt?"
+   }
+  ],
+  "answerTokenIds": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "completedSentence": "Could you pass the salt?",
+  "explanationJa": "Could → you → pass → the salt。",
+  "translationJa": "塩を取っていただけますか。",
+  "clueJa": "Could you＋原形",
+  "orderFeedbackJa": "まちがえやすい例：You could pass the salt?（×）",
+  "retryHintJa": "助動詞＋動詞の原形。疑問は助動詞を主語の前に。"
+ }
+]
