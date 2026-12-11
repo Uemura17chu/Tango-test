@@ -60,6 +60,9 @@ async function loadData() {
 }
 
 /* ---------- 音 ---------- */
+// 平日 8:30〜15:40（祝日・長期休みをのぞく）は BGM を流さない（js/spendlock.js の TTLock）
+function bgmQuiet() { try { return !!(window.TTLock && TTLock.quiet()); } catch (e) { return false; } }
+setTimeout(() => { try { if (window.TTLock) { TTLock.bgm(SND.title); TTLock.bgm(SND.album); } } catch (e) {} }, 0);
 const SND = {
   title: new Audio("audio/bgm_title.mp3?v=2.4"), album: new Audio("audio/bgm_album.mp3"), ctx: null, cur: null,
   on() { const s = TT.get(); return !!(s && s.sound) || !!SND.tmp; },
@@ -67,13 +70,14 @@ const SND = {
   play(name) {
     if (SND.cur && SND.cur !== SND[name]) SND.cur.pause();
     SND.cur = SND[name]; SND.cur.loop = true;
-    if (SND.on()) { SND.cur.play().catch(() => {}); }
+    if (SND.on() && !bgmQuiet()) { SND.cur.play().catch(() => {}); }
   },
   stop() { if (SND.cur) SND.cur.pause(); },
   toggle() {
     const s = TT.get();
     if (s) { s.sound = !s.sound; TT.save(); } else SND.tmp = !SND.tmp;
-    if (SND.on()) { SND.beep(880, .08); if (SND.cur) SND.cur.play().catch(() => {}); } else SND.stop();
+    if (SND.on()) { SND.beep(880, .08); if (SND.cur && !bgmQuiet()) SND.cur.play().catch(() => {}); } else SND.stop();
+    if (SND.on() && bgmQuiet()) { try { TTLock.show(TTLock.bgmMessage); } catch (e) {} }   // 平日の昼間はお知らせ
     document.querySelectorAll(".sndbtn").forEach(b => b.textContent = SND.on() ? "🔊" : "🔇");
   },
   beep(f, d, type, when) {
@@ -627,7 +631,7 @@ function showHome(first) {
   $("rec").onclick = () => Practice.testFocus() ? Practice.startTest() : Practice.startRecommend();
   $("prac").onclick = () => Practice.menu();
   coinTipBind();
-  $("coin").onclick = () => Play.menu();
+  $("coin").onclick = () => { Play.menu(); try { if (window.TTLock && TTLock.quiet()) TTLock.show(); } catch (e) {} };   // 平日の昼間はお知らせを出す
   // 3年生の最後（1月25日から）：自分で記録を消して卒業できる。2回たしかめる
   if ($("gradErase")) $("gradErase").onclick = () => {
     const o = overlay(`<div class="h1" style="font-size:24px">記録を消して卒業する？</div>
@@ -759,7 +763,7 @@ function showAlbum() {
   let paused = false, t0 = performance.now(), offset = 0, idx = -1, done = false, raf = 0;
   const now = () => SND.on() && !au.paused ? au.currentTime + offset : (paused ? pauseAt : (performance.now() - t0) / 1000);
   let pauseAt = 0;
-  if (SND.on()) au.play().catch(() => {});
+  if (SND.on() && !bgmQuiet()) au.play().catch(() => {});
   function tick() {
     if (done) return;
     let t = now();
@@ -782,11 +786,11 @@ function showAlbum() {
     el.appendChild(e);
   }
   el.querySelector(".close").onclick = e => { e.stopPropagation(); done = true; cancelAnimationFrame(raf); au.pause(); el.remove(); showHome(); };
-  el.querySelector(".snd").onclick = e => { e.stopPropagation(); const t = now(); SND.toggle(); if (SND.on()) { offset = 0; au.currentTime = t % au.duration; offset = t - au.currentTime; au.play().catch(() => {}); } else { t0 = performance.now() - t * 1000; } };
+  el.querySelector(".snd").onclick = e => { e.stopPropagation(); const t = now(); SND.toggle(); if (SND.on() && !bgmQuiet()) { offset = 0; au.currentTime = t % au.duration; offset = t - au.currentTime; au.play().catch(() => {}); } else { t0 = performance.now() - t * 1000; } };
   el.onclick = () => {
     if (done) return;
     if (!paused) { pauseAt = now(); paused = true; au.pause(); const p = document.createElement("div"); p.className = "paused"; p.textContent = "⏸"; el.appendChild(p); }
-    else { paused = false; el.querySelector(".paused").remove(); if (SND.on()) au.play().catch(() => {}); else t0 = performance.now() - pauseAt * 1000; }
+    else { paused = false; el.querySelector(".paused").remove(); if (SND.on() && !bgmQuiet()) au.play().catch(() => {}); else t0 = performance.now() - pauseAt * 1000; }
   };
   tick();
 }

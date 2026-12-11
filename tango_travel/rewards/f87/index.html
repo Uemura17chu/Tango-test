@@ -23,7 +23,8 @@
 <div class="stage"><div class="frame" id="fr"></div></div>
 <div class="cap" id="cap"></div>
 <div class="center" id="pre"></div>
-<script src="../../js/config.js?v=2.21"></script><script src="../../js/core.js?v=2.21"></script><script src="../rw.js?v=2.47-koukan"></script>
+<script src="../../js/config.js?v=2.21"></script><script src="../../js/core.js?v=2.21"></script>
+<script src="../../js/spendlock.js?v=20261212e"></script><script src="../rw.js?v=2.47-koukan"></script>
 <script>
 if (!RW.registered()) { document.body.insertAdjacentHTML("beforeend", `<div class="center" style="display:flex;z-index:99"><div class="panel"><h2>まだ登録されていません</h2><p>先に単語トラベルで、出席番号を登録してね。</p><a class="btn" href="../../index.html" style="display:inline-block;text-decoration:none">単語トラベルへ</a></div></div>`); throw new Error("not registered"); }
 const $ = id => document.getElementById(id);
@@ -41,6 +42,7 @@ function noise(kind) {
   const s = AC.createBufferSource(); s.buffer = b; s.loop = true; return s;
 }
 function soundOn() {
+  try { if (window.TTLock && TTLock.quiet()) { TTLock.show(TTLock.bgmMessage); return; } } catch (e) {}   // 平日 8:30〜15:40 は流さない（お知らせを出す）
   try {
     AC = new (window.AudioContext || window.webkitAudioContext)(); master = AC.createGain(); master.gain.value = .9; master.connect(AC.destination);
     // 飛行機のごう音
@@ -59,8 +61,10 @@ function mix(hum, wind, pad) {
   if (!AC) return; const t = AC.currentTime;
   [["hum", hum * .22], ["wind", wind * .05], ["pad", pad * .022]].forEach(([k, v]) => { nodes[k].gain.cancelScheduledValues(t); nodes[k].gain.setValueAtTime(nodes[k].gain.value, t); nodes[k].gain.linearRampToValueAtTime(v, t + 2.5); });
 }
+// 平日 8:30〜15:40 に入ったら、流れている環境音を止める（1分ごとの見回り）
+try { if (window.TTLock) TTLock.onQuiet(() => { if (master && master.gain.value > 0) { master.gain.value = 0; sndBtn(); } }); } catch (e) {}
 function sndBtn() { const b = $("snd"); b.style.display = AC ? "" : "none"; b.textContent = master && master.gain.value > 0 ? "🔈 音を消す" : "🔇 音を出す"; }
-$("snd").onclick = () => { if (!master) return; master.gain.value = master.gain.value > 0 ? 0 : .9; sndBtn(); };
+$("snd").onclick = () => { if (!master) return; if (master.gain.value === 0) { try { if (window.TTLock && TTLock.quiet()) { TTLock.show(TTLock.bgmMessage); return; } } catch (e) {} } master.gain.value = master.gain.value > 0 ? 0 : .9; sndBtn(); };
 
 /* ---------- 場面 ---------- */
 function setImg(name) {
