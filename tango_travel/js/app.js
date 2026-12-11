@@ -410,7 +410,8 @@ function showTitle(msg) {
     <div class="logo"><div class="en">TANGO <span>TRAVEL</span></div><div class="ja">単語トラベル</div>
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
-    <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button><button class="btn" id="gram" style="margin-top:10px">📘 文法トラベル<small style="display:block;font-size:13px;font-weight:600;opacity:.85">英語の文法を一気に総復習</small></button>`}
+    ${gate ? "" : `<button id="gram" class="gramsky" aria-label="文法トラベル（英語の文法を一気に総復習）">📘 文法トラベル</button>`}
+    <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
   </div>`);
