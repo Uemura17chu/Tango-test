@@ -105,7 +105,11 @@
     return n;
   }
   // 先生の確認用の番号（config.js の TEST_NUM）で登録した端末は、コインを減らさずに使える
-  function isTester() { return !!(C.TEST_NUM && curNum() === String(C.TEST_NUM)); }
+  // TEST_NUM（1つ）に加えて TEST_NUMS（いくつでも）の番号も先生の確認用にする
+  function isTester() {
+    const list = [].concat(C.TEST_NUM || [], C.TEST_NUMS || []).map(String).filter(Boolean);
+    const n = curNum(); return !!n && list.indexOf(n) >= 0;
+  }
   function spend(n, why) {
     if (isTester()) return true;
     const s = get(); if (s.points < n) return false;

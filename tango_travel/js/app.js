@@ -434,6 +434,10 @@ function numberForm(title, sub, onok, needGrade, askName) {
   $("ok").onclick = () => {
     const r = TT.checkNumber($("num").value, needGrade);
     if (!r.ok) { $("err").textContent = r.msg; $("err").classList.remove("hide"); return; }
+    // 卒業の記録を消す日から新学年の始まりまでは、3年生の番号では登録できない（登録してもすぐ卒業画面になるため）
+    { const t = TT.today(), y = t.slice(0, 4), W = (TT.C.WIPE_DATES || {})[y], w = (W && W.slice(0, 4) === y) ? W : y + "-02-28";
+      if (r.g === 3 && t >= w && t < y + "-" + (TT.C.GRADE_START || "04-08")) {
+        $("err").innerHTML = "3年生の旅は終わりました。卒業おめでとう！<br>3年生の番号は、" + (TT.C.GRADE_START || "04-08").split("-").map(Number).join("月") + "日から新しく使えます。"; $("err").classList.remove("hide"); return; } }
     const nm = askName ? $("nm").value.trim() : "";
     if (askName && !nm) { $("err").textContent = "名前を入れてください"; $("err").classList.remove("hide"); return; }
     show(`<div class="card center"><div class="h1">${r.label}${nm ? "　" + esc(nm) : ""}</div>
@@ -517,7 +521,7 @@ function showHome(first) {
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
     ${Date.now() >= Date.UTC(2026, 11, 13, 21, 0, 0) ? (needIcon() ? iconNoteHTML(false) : phoneHint()) : ""}
-    ${lc === "final" ? `<div class="msg warn">🎓 3年間の旅もあと少し。「先生に報告」から最後の報告をしよう。</div>` : ""}
+    ${lc === "final" ? `<div class="msg warn">🎓 3年間の旅もあと少し。「先生に報告」から最後の報告をしよう。<br>報告がすんだら、自分で記録を消して卒業できます（3月1日からは、開いたときに自動で消えます）。<button class="btn gray" id="gradErase" style="margin-top:8px;width:auto;padding:8px 18px;font-size:16px">記録を消して卒業する</button></div>` : ""}
     <div class="homegrid"><div class="homeL">
     ${sceneHTML(s.city, first ? "jump" : "wave")}
     <div class="card" style="margin:10px 0"><div class="row" style="justify-content:space-between"><b>${nx ? `次は ${esc(nx.city)}（${esc(nx.tr)}）まで` : "ゴール！ おかえりなさい"}</b><span class="hint">あと ${nx ? per - s.step : 0} 問</span></div>
@@ -551,6 +555,14 @@ function showHome(first) {
   $("prac").onclick = () => Practice.menu();
   coinTipBind();
   $("coin").onclick = () => Play.menu();
+  // 3年生の最後（1月25日から）：自分で記録を消して卒業できる。2回たしかめる
+  if ($("gradErase")) $("gradErase").onclick = () => {
+    const o = overlay(`<div class="h1" style="font-size:24px">記録を消して卒業する？</div>
+      <div class="hint" style="text-align:left;line-height:1.8">この端末の単語トラベルの記録（都市・コイン・学習の記録）が、すべて消えます。もとにはもどせません。<br>先生への最後の報告（報告QR）は、すませましたか？</div>
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap"><button class="btn" id="geNo">やめる</button><button class="btn gold" id="geYes">報告はすんだ。消して卒業する</button></div>`);
+    o.querySelector("#geNo").onclick = () => o.remove();
+    o.querySelector("#geYes").onclick = () => { o.remove(); showFarewell(); };
+  };
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
   $("book").onclick = showBook; $("rep").onclick = showReport;
   $("kotoba").onclick = () => { location.href = "kotoba.html"; };
@@ -795,8 +807,10 @@ function showFixConfirm(fx) {
 /* ---------- 卒業：お別れ ---------- */
 function showFarewell() {
   const s = TT.get();
-  show(`<div class="title"><div class="bgimg" style="background-image:url(img/cities/city001.webp)"></div>
-    <div class="card center" style="max-width:640px">${sceneHTML(1, "jump")}
+  // 最後はゴールの大阪国際空港（217都市目の絵）。ラベルは「ゴール」にする
+  const goal = sceneHTML(217, "jump").replace(/<small>[^<]*<\/small>/, "<small>ゴール　日本</small>");
+  show(`<div class="title"><div class="bgimg" style="background-image:url(img/cities/city217.webp)"></div>
+    <div class="card center" style="max-width:640px">${goal}
     <div class="h1" style="margin-top:14px">3年間の旅、おつかれさまでした</div>
     <div class="hint">大阪国際空港に帰ってきました。${s.stamps.length + 1}都市を旅しました。<br>この端末の記録は、ここで消えます。</div>
     <button class="btn gold" id="bye">ありがとう</button></div></div>`);
