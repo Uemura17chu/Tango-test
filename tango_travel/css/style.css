@@ -279,3 +279,6 @@ input{font:inherit}
 .phonics .ph-w{font-size:18px;letter-spacing:.04em}
 .phonics .ph-hi{background:#ffe48a;border-radius:4px;padding:0 3px;font-weight:900;text-decoration:underline}
 .phonics .ph-btn{font:inherit;font-size:14px;font-weight:800;border:0;border-radius:999px;padding:8px 16px;min-height:40px;background:#fff;box-shadow:var(--sh);cursor:pointer}
+
+.gramsky,.title>.gramsky{position:fixed;left:14px;top:max(14px,env(safe-area-inset-top));z-index:50;padding:7px 12px;border:2px solid rgba(255,255,255,.85);border-radius:999px;background:rgba(41,128,214,.88);color:#fff;font-weight:800;font-size:14px;line-height:1.2;box-shadow:0 3px 10px rgba(0,0,0,.18);cursor:pointer}
+.gramsky:active{transform:scale(.96)}
