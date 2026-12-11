@@ -259,6 +259,7 @@ async function boot() {
   try { localStorage.setItem("tt_check", "1"); canSave = localStorage.getItem("tt_check") === "1"; localStorage.removeItem("tt_check"); } catch (e) {}
   if (!canSave) return showNoStorage();
   if (/[#&]fix=/.test(location.hash)) { const fx = TT.parseFix(location.hash); history.replaceState(null, "", location.href.split("#")[0]); return showFixConfirm(fx); }
+  try { gramDropIfNoRecord(); applyGrammarPoints(); } catch (e) {}
   const lc = TT.lifecycle();
   if (lc === "fresh") { TT.clearAll(); return showTitle("新しい旅を始めます"); }
   if (lc === "farewell") return showFarewell();
@@ -266,7 +267,12 @@ async function boot() {
   let bk = ""; try { bk = sessionStorage.getItem("tt_back") || ""; sessionStorage.removeItem("tt_back"); } catch (e) {}
   const s0 = TT.get();
   if (bk && s0 && s0.entryYear && !TT.needNumber() && s0.name && s0.avatar) {
+    // 文法トラベルから「ことばの部屋」「全都市アルバム」などへ行き、そこから帰ってきたときは文法トラベルへ
+    if (bk === "gram") { location.replace("grammar/index.html#/levels"); return; }
+    if (bk === "kotoba") { location.replace("kotoba.html"); return; }
     if (bk.indexOf("play:") === 0) return Play.menu(bk.slice(5) || undefined);
+    // 文法トラベルの下のタイル（会員カード・旅の地図・旅のアルバム・ポイント通帳・先生に報告）から来たとき
+    if (bk.indexOf("go:") === 0) { const f = {card: showCard, map: showMap, alb: showAlbum, book: showBook, rep: showReport}[bk.slice(3)]; showHome(); if (f) { backToGram = true; f(); } return; }
     return showHome();
   }
   showTitle();
@@ -321,7 +327,9 @@ function iconNoteHTML(big) {
     <div style="font-size:${big ? 24 : 20}px;font-weight:900;color:${on ? "#b42323" : "#7a5200"}">${on ? "⚠️ まだホーム画面にアイコンを作っていない人へ" : `📢 ${ICON_GATE_LABEL}から、Teamsより練習することができなくなります`}</div>
     <div style="font-size:${big ? 20 : 16}px;font-weight:900;margin:6px 0">${on ? "この作業をしないと、ここから先へは進めません。" : "今のうちに、ホーム画面のアイコンに引っ越してください。"}</div>
     <div class="hint" style="font-size:15px;line-height:1.7">TeamsやSafariから開くと、記録が消えてしまうことがあります。ホーム画面のアイコンから開けば安心です。${reg ? "今までの記録も、そのまま引っ越せます。" : ""}${bonus ? `<br><b style="color:#1d6b40">🎁 アイコンから開くと、さかのぼりボーナス ${bonus} コインがもらえます！</b>` : ""}</div>
-    <button class="btn gold" id="icg">📱 やり方を見る（${reg ? 4 : 1}つの手順）</button>
+    <div style="font-size:${big ? 19 : 16}px;font-weight:900;margin:10px 0 4px">あてはまる方を押してね</div>
+    <button class="btn gold" id="icgOld">📚 もう単語トラベルで勉強したことがある人<small style="display:block;font-size:13px;font-weight:600">今までのポイントや記録を、QRでアイコンに引っ越す（4つの手順）</small></button>
+    <button class="btn" id="icgNew" style="margin-top:8px">🌱 まだ一度も勉強したことがない人<small style="display:block;font-size:13px;font-weight:600">ホーム画面に追加するだけ（1つの手順）</small></button>
     <div style="margin-top:10px;padding:8px 12px;border-radius:10px;background:#eef6ff;font-size:17px;font-weight:800;line-height:1.7">🙋 よくわからない人は、知っている友だちに聞いてください。<br>それでもよくわからない人は、<b>12月14日（月）のお昼休み</b>に<b>4階学習室</b>に来てください。</div>
     ${reg ? `<div style="margin-top:10px;font-size:17px;font-weight:800;line-height:1.7">古い単語トラベルの引っ越しQRを保存したら、ホーム画面のアイコンから開いて、記録があるか確認してね。</div>
     <button class="btn gray" id="mvagain" style="font-size:15px">📦 古い単語トラベルの引っ越しQRを出す（もう一度出すときも、ここ）</button>` : ""}</div>`;
@@ -370,11 +378,13 @@ const ICON_ART = {
     <text x="177" y="152" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">単語トラベル</text><text x="186" y="176" font-size="34">👆</text></svg>`
 };
 const ICON_RECV_NOTE = `<div class="hint" style="max-width:560px;margin:8px auto 0;text-align:left;font-size:15px;line-height:1.7;background:#fff;border-radius:12px;padding:8px 12px">前のポイントや都市が見えない人は、Teamsのリンクから単語トラベルを開いて引っ越しQRを保存し、アイコンに戻って「この端末で受けとる」から取り込んでね。<br>記録が見えている人は何もしなくて大丈夫です。</div>`;
-function showIconGuide(back) {
+function showIconGuide(back, mode) {
   const reg = !!(TT.get() && TT.get().entryYear);
+  const old = mode ? mode === "old" : reg;   // 押したボタン（「勉強したことがある」＝old）で手順を決める
   const share = `<span style="display:inline-block;border:2px solid #2f7fd8;border-radius:6px;padding:0 5px;background:#fff">${SHARE_ICON}</span>`;
-  const steps = reg ? [
-    {a: "send", t: "古い単語トラベルの記録を送るQRを出す", d: `このまま「📦 古い単語トラベルの引っ越しQRを出す」を押してください。<br>（ホームの「📦 引っ越し」→「この端末から送る」と同じです）`, b: "mvsend"},
+  const steps = old ? [
+    reg ? {a: "send", t: "古い単語トラベルの記録を送るQRを出す", d: `このまま「📦 古い単語トラベルの引っ越しQRを出す」を押してください。<br>（ホームの「📦 引っ越し」→「この端末から送る」と同じです）`, b: "mvsend"}
+        : {a: "send", t: "いつもの開き方で開いて、引っ越しQRを出す", d: `<b style="color:#b42323">今開いている単語トラベルには、あなたの記録が見つかりません。</b><br>いつも勉強していた開き方（Teamsのリンクなど）で単語トラベルを開いてください。そこで、この画面の「📚 もう単語トラベルで勉強したことがある人」→「📦 古い単語トラベルの引っ越しQRを出す」を押します。`},
     {a: "shot", t: "QRをスクリーンショットで撮る", d: `QRが出たら、2つのボタンを<b>同時に</b>押して写真に撮ります。<br>iPadを横にして持つと、<b>左上の角の近く</b>にボタンが2つあります。<br>（<b>左のふちの上の方に1つ</b>、<b>上のふちの左の方に1つ</b>）この2つを同時に押します。<br>QRが何枚か出たときは、「次のQRへ」を押して<b>全部</b>撮ってください。<br>全部撮ったら「おわる」を押して、3へ進んでね。`},
     {a: "add", t: "ホーム画面に追加する", d: `<span style="font-size:22px;font-weight:900">この画面の右上にある共有ボタン ${share} を押し、「ホーム画面に追加」→「追加」を押します。</span><br>ホーム画面に「単語トラベル」のアイコンができます。<div style="margin-top:8px;padding:8px 12px;border-radius:10px;background:#fff0f0;color:#b42323;font-weight:900;font-size:27px;line-height:1.5">❌「ブックマークを追加」「お気に入りに追加」「リーディングリストに追加」はダメ！<br>⭕ 押すのは「ホーム画面に追加」だけです。</div>`},
     {a: "open", t: "アイコンから開いて、記録を受けとる", d: `ホーム画面の「単語トラベル」のアイコンから開きます。<br>「📦 別の端末から引っ越してきた人」→「この端末で受けとる」→「QRを写す・選ぶ」で、さっき撮ったスクリーンショットを選び、「取りこむ」を押します。<br><b>これで完了。このあとは、必ずアイコンから開いてください。</b>`}
@@ -400,14 +410,17 @@ function showTitle(msg) {
     <div class="logo"><div class="en">TANGO <span>TRAVEL</span></div><div class="ja">単語トラベル</div>
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
-    <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
+    <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button><button class="btn" id="gram" style="margin-top:10px">📘 文法トラベル<small style="display:block;font-size:13px;font-weight:600;opacity:.85">英語の文法を一気に総復習</small></button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
   </div>`);
   if ($("icg")) $("icg").onclick = () => showIconGuide(showTitle);
+  if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(showTitle, "old");
+  if ($("icgNew")) $("icgNew").onclick = () => showIconGuide(showTitle, "new");
   if ($("mvagain")) $("mvagain").onclick = () => Move.send();
   SND.play("title");
   if ($("mvin")) $("mvin").onclick = () => Move.menu();
+  if ($("gram")) $("gram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "grammar/index.html"; };
   if ($("go")) $("go").onclick = () => {
     const s = TT.get();
     if (!s || !s.entryYear) return showRegister();
@@ -495,7 +508,69 @@ function teacherMsg() {
   if (m.until && TT.today() > m.until) return "";
   return `<div class="tmsg"><b>📣 ${esc(m.from || "先生より")}</b><span>${esc(m.text)}</span></div>`;
 }
+// ===== 文法トラベルのポイントの受けとり（12/11）=====
+// 単語トラベルの記録（tangoTravel_v1）に書きこむのは、単語トラベルの画面だけ。
+// 文法トラベルは正解を「tt_gram_log」に書くだけ。ここで受けとってポイントにする。
+// 受けとった所（done）と端数（carry）は、記録そのもの（s.gram）に入れて、ポイントといっしょに1回で保存する
+// → 保存に失敗しても「ポイントだけ増えた／印だけついた」にならない（二重にも、消えもしない）。
+// s.gram は成績QR・引っ越しQRには入らない（reportText・Move は決まった項目だけを使う）。
+// だれの記録かは、記録ごとに1つだけの番号（s.gram.id）で見分ける。登録し直す・消して登録するたびに新しい番号になる
+function gramWho(s) { return s && s.entryYear && s.gram && s.gram.id ? s.gram.id : ""; }
+function gramLog() { try { const x = JSON.parse(localStorage.getItem("tt_gram_log")); return Array.isArray(x) ? x : []; } catch (e) { return []; } }
+// 記録が消されていたら、文法トラベルの受けとり待ちも捨てる（あとで古い分が届いても、何も起きない）
+function gramDropIfNoRecord() { try { if (localStorage.getItem("tangoTravel_v1") == null) localStorage.removeItem("tt_gram_log"); } catch (e) {} }
+function applyGrammarPoints() {
+  if (!ttResync()) return 0;                        // 記録が消えている・読みなおし中 → 何も書かない（古い記録を復活させない）
+  const s = TT.get(); if (!s || !s.entryYear) return 0;
+  if (!gramWho(s)) {   // この記録に初めて番号をつける（文法トラベルはこの番号がないと記録しない）
+    s.gram = {id: Date.now().toString(36) + Math.random().toString(36).slice(2, 10), done: 0, carry: 0};
+    if (!TT.save()) { delete s.gram; return 0; }
+  }
+  const who = gramWho(s);
+  const g0 = s.gram, g = {done: +g0.done || 0, carry: +g0.carry || 0};
+  let sum = 0, top = g.done;
+  gramLog().forEach(e => { if (e && e.w === who && +e.q > g.done) { sum += +e.b || 0; if (+e.q > top) top = +e.q; } });
+  if (top === g.done) return 0;
+  const total = g.carry + sum, n = Math.floor(total + 1e-9);
+  const keep = {points: s.points, book: s.book ? s.book.slice() : s.book, b0: s.book && s.book[0] ? Object.assign({}, s.book[0]) : null, gram: s.gram};
+  s.gram = {id: who, done: top, carry: Math.max(0, total - n)};
+  if (n > 0) {
+    const t = "文法トラベルで正解", d = TT.jstToday(); s.points += n;
+    const b = s.book && s.book[0];
+    if (b && b.d === d && b.t === t) { b.n += n; b.b = s.points; } else { (s.book = s.book || []).unshift({d, t, n, b: s.points}); if (s.book.length > 300) s.book.length = 300; }
+  }
+  if (!TT.save()) {   // 保存に失敗 → 画面の記録も元にもどす（次に開いたとき、もう一度受けとる）
+    s.points = keep.points; s.book = keep.book; if (keep.b0 && s.book && s.book[0]) Object.assign(s.book[0], keep.b0); s.gram = keep.gram; return 0;
+  }
+  return n;
+}
+// 記録を消すとき（卒業・新学期の消去・引っ越しの消去）は、文法トラベルの受けとり待ちもいっしょに捨てる
+(function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} return r; }; })();
+// 2つの画面を同時に開いていても記録が消えないように（core.js は変えない）。そろえられたら true
+function ttResync() {
+  try {
+    const raw = localStorage.getItem("tangoTravel_v1");
+    if (raw == null) { gramDropIfNoRecord(); if (TT.get()) location.reload(); return false; }   // ほかの画面で記録が消された
+    const s = TT.get(); const x = JSON.parse(raw);
+    if (!x || x.v !== 1) { location.reload(); return false; }
+    if (!s) return true;
+    Object.keys(s).forEach(k => { delete s[k]; }); Object.assign(s, x);
+    return true;
+  } catch (e) { return false; }
+}
+// ほかの画面が保存したら：最新にそろえてから、受けとりも見なおす。
+// （開いたままの古い画面が古い記録を保存して、受けとった分が消えても、文法の記録は残してあるので、ここですぐ受けとりなおす）
+window.addEventListener("storage", e => {
+  if (e.key === "tangoTravel_v1" || e.key === null || e.key === "tt_gram_log") { try { applyGrammarPoints(); } catch (x) {} }
+});
+// この画面にもどってきたとき（ほかのタブ・アプリから）も、まず最新にそろえる
+window.addEventListener("pageshow", () => { try { applyGrammarPoints(); } catch (e) {} });
+window.addEventListener("focus", () => { try { applyGrammarPoints(); } catch (e) {} });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) try { applyGrammarPoints(); } catch (e) {} });
+// 文法トラベルのタイルから開いた画面は、「もどる」で文法トラベルへ帰す（1回だけ）
+let backToGram = false;
 function showHome(first) {
+  if (backToGram) { backToGram = false; location.href = "grammar/index.html#/levels"; return; }
   if (iconGate()) return showTitle();
   SND.play("title");
   const s = TT.get(); const c = DB.route[s.city - 1]; const nx = DB.route[s.city];
@@ -513,6 +588,7 @@ function showHome(first) {
   const basicTop = g === 1 && TT.today() <= (s.entryYear + "-" + (TT.C.BASIC_TOP_UNTIL || "05-31"));
   const rec = Practice.recommend();
   show(`<div class="bar"><div class="t">単語トラベル</div>
+      <button class="chip" id="toGram" style="background:#2f7fd8;color:#fff;font-weight:800;border:none;cursor:pointer">📘 文法トラベルへ</button>
       <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
@@ -561,8 +637,11 @@ function showHome(first) {
   };
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
   $("book").onclick = showBook; $("rep").onclick = showReport;
-  $("kotoba").onclick = () => { location.href = "kotoba.html"; };
+  $("kotoba").onclick = () => { try { sessionStorage.setItem("tt_kfrom", "home"); } catch (e) {} location.href = "kotoba.html"; };
+  if ($("toGram")) $("toGram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "grammar/index.html"; };
   if ($("icg")) $("icg").onclick = () => showIconGuide();
+  if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(null, "old");
+  if ($("icgNew")) $("icgNew").onclick = () => showIconGuide(null, "new");
   if ($("mvagain")) $("mvagain").onclick = () => Move.send();
   if (basicTop) $("basic").onclick = () => Practice.basicMenu(true);
   document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { try { sessionStorage.setItem("tt_back", "home"); } catch (e) {} location.href = ms[+b.dataset.m].url; });

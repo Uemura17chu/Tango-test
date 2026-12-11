@@ -1,0 +1,272 @@
+/* 英語の文法　一気に総復習 — 画面の枠
+   色は :root の変数で差し替えできます。 */
+:root{
+  --bg:#e9f7fd; --bg2:#d3eefa; --card:#ffffff; --ink:#0f3550; --ink2:#3d5f75;
+  --sky:#7fd0f2; --sky-d:#1f6f99; --line:#b7dff0;
+  --ok:#1d7a3a; --ok-bg:#e3f6e7; --ng:#a8322b; --ng-bg:#fdeceb;
+  --pass-bg:#d9f3cf; --pass-line:#7cc46a; --pass-ink:#245c17;      /* 8割合格（薄緑） */
+  --gold-bg:#f7d873; --gold-line:#c9971a; --gold-ink:#5a3d00;      /* 完全制覇（金） */
+  --radius:18px; --tap:52px;
+  --font:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:var(--font);color:var(--ink);background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);min-height:100vh;
+  font-size:18px;line-height:1.6;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #0b63c4;outline-offset:3px;border-radius:10px}
+
+/* 上の帯 */
+.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 16px;background:rgba(233,247,253,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-height:var(--tap)}
+.brand img{border-radius:10px}
+.brand-title{font-weight:800;font-size:clamp(16px,3.6vw,22px);letter-spacing:.02em;line-height:1.25}
+.brand-title span{display:inline-block}
+.fb-steps{margin:6px 0;padding:0;list-style:none}
+.fb-steps li{margin:4px 0}
+.points{display:flex;align-items:baseline;gap:4px;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 14px;white-space:nowrap}
+.points{align-items:center;gap:8px;padding:4px 12px 4px 6px}
+.coin-name{font-size:13px;color:var(--ink2)}
+/* 金色のコイン（歩みポイントはいつもこの絵で表示） */
+.coin-badge{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:20px;color:#5a3d00;vertical-align:middle}
+.coin-badge .coin{display:inline-block;width:30px;height:30px;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))}
+.coin-badge .coin svg{width:100%;height:100%}
+.coin-badge .coin-unit{font-size:.7em;margin-left:-3px}
+.coin-badge.big{font-size:30px}
+.coin-badge.big .coin{width:48px;height:48px}
+
+/* タイトル画面 */
+body.on-title .topbar,body.on-title .foot{display:none}
+.title-screen{position:relative;min-height:calc(100vh - 36px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;text-align:center;padding:24px 0}
+.title-bg{position:fixed;inset:0;z-index:0}
+.title-bg svg{width:100%;height:100%}
+.title-screen>*:not(.title-bg):not(.title-sound){position:relative;z-index:1}
+.title-card{background:rgba(255,255,255,.94);border-radius:28px;padding:26px 30px 22px;box-shadow:0 10px 30px rgba(31,111,153,.18);border:2px solid var(--line);width:min(520px,92vw)}
+.title-icon{width:96px;height:96px;border-radius:22px;box-shadow:0 4px 10px rgba(31,111,153,.2)}
+.title-en{margin:14px 0 4px;font-weight:900;letter-spacing:.12em;color:var(--sky-d);font-size:clamp(15px,3.6vw,19px)}
+.title-en span{color:#e0a000}
+.title-ja{margin:0;font-size:clamp(30px,8vw,46px);font-weight:900;line-height:1.2;color:var(--ink)}
+.title-ja span{display:inline-block;margin:0 .15em}
+.title-sub{margin:10px 0 0;color:var(--ink2)}
+.title-coins{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:6px 18px 6px 8px;border-radius:999px;background:#fff7dd;border:2px solid #e8c35a;font-weight:700;color:#5a3d00}
+.btn.start{min-height:64px;padding:12px 40px;font-size:22px;border-radius:18px;background:#e0a000;border-color:#b98400;color:#fff;box-shadow:0 6px 0 #b98400;text-decoration:none}
+.btn.start:active{transform:translateY(3px);box-shadow:0 3px 0 #b98400}
+
+main:focus,main:focus-visible{outline:none}
+main{max-width:960px;margin:0 auto;padding:18px 16px 32px;outline:none}
+.foot{max-width:960px;margin:0 auto;padding:0 16px 32px;font-size:14px;color:var(--ink2)}
+.foot p{margin:4px 0}
+.demo{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.demo button{min-height:40px;padding:4px 12px;border-radius:10px;border:1px dashed var(--sky-d);background:#fff;cursor:pointer}
+
+h1,h2,h3{line-height:1.35}
+.lead{margin:0 0 14px;color:var(--ink2)}
+
+/* ホーム：レベル */
+.level{background:var(--card);border-radius:var(--radius);border:2px solid var(--line);padding:16px;margin:0 0 16px;box-shadow:0 2px 0 var(--line)}
+.level-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.level-icon{flex:0 0 44px;width:44px;height:44px;border-radius:12px;background:var(--bg);display:grid;place-items:center}
+.level-icon svg{width:30px;height:30px}
+.level-title{margin:0;font-size:20px}
+.level-guide{display:inline-block;margin-top:2px;font-size:14px;color:var(--ink2);background:var(--bg);border-radius:999px;padding:1px 10px}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+
+.unit-btn{position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:72px;padding:10px 12px;
+  text-align:left;border-radius:14px;border:2px solid var(--line);background:#f7fcff;cursor:pointer;transition:transform .08s}
+.unit-btn:hover{border-color:var(--sky)}
+.unit-btn:active{transform:scale(.98)}
+.unit-name{font-weight:700}
+.unit-state{font-size:13px;color:var(--ink2)}
+.unit-btn.is-pass{background:var(--pass-bg);border-color:var(--pass-line)}
+.unit-btn.is-pass .unit-state{color:var(--pass-ink);font-weight:700}
+.unit-btn.is-perfect{background:linear-gradient(135deg,#fbe9a6,var(--gold-bg));border-color:var(--gold-line)}
+.unit-btn.is-perfect .unit-state{color:var(--gold-ink);font-weight:700}
+.unit-btn .mark{position:absolute;top:8px;right:8px;width:22px;height:22px}
+.unit-btn.is-empty{opacity:.75}
+
+/* 共通のボタン */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:var(--tap);padding:8px 20px;border-radius:14px;
+  border:2px solid var(--sky-d);background:var(--sky-d);color:#fff;font-weight:700;cursor:pointer}
+.btn.sub{background:#fff;color:var(--sky-d)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+
+/* 単元の画面 */
+.panel{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:18px}
+.crumb{font-size:14px;color:var(--ink2);margin:0 0 6px}
+.badge{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 12px;font-weight:700;font-size:15px}
+.badge.pass{background:var(--pass-bg);color:var(--pass-ink);border:2px solid var(--pass-line)}
+.badge.perfect{background:var(--gold-bg);color:var(--gold-ink);border:2px solid var(--gold-line)}
+.badge.none{background:var(--bg);color:var(--ink2)}
+
+/* 問題の画面 */
+.q-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.progress{flex:1;height:10px;background:var(--bg2);border-radius:999px;overflow:hidden}
+.progress > span{display:block;height:100%;background:var(--sky-d)}
+.count{font-weight:700;white-space:nowrap}
+.instruction{margin:0 0 10px;color:var(--ink2);font-size:16px}
+.sentence-list{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.say{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;padding:12px 14px;border-radius:14px;border:2px solid var(--line);
+  background:#f7fcff;cursor:pointer;font-size:20px;line-height:1.55}
+.say .spk{flex:0 0 28px;height:28px;margin-top:2px}
+.say.speaking,.choice-main.speaking,.token.speaking{background:#d6eefa}
+.say.speaking{border-color:var(--sky-d)}
+.blank{display:inline-block;min-width:4.5em;border-bottom:3px solid var(--sky-d);text-align:center;color:var(--sky-d)}
+.jp{font-size:18px}
+.hint{font-size:14px;color:#5b7d92}
+
+.choices{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:640px){.choices{grid-template-columns:1fr 1fr}}
+.choice{display:flex;align-items:stretch;border-radius:14px;border:2px solid var(--line);background:#fff;overflow:hidden}
+.choice-main{flex:1;min-height:var(--tap);padding:10px 14px;text-align:left;border:0;background:transparent;cursor:pointer;font-size:19px;display:flex;align-items:center;gap:10px}
+.choice-key{flex:0 0 28px;height:28px;border-radius:8px;background:var(--bg);display:grid;place-items:center;font-size:14px;font-weight:700}
+.choice-say{flex:0 0 var(--tap);border:0;border-left:2px solid var(--line);background:#f7fcff;cursor:pointer;display:grid;place-items:center}
+.choice-say svg{width:24px;height:24px}
+.choice.selected{border-color:var(--sky-d);box-shadow:0 0 0 3px #bfe3f5 inset}
+.choice.selected .choice-key{background:var(--sky-d);color:#fff}
+.choice.correct{border-color:var(--ok);background:var(--ok-bg)}
+.choice.wrong{border-color:var(--ng);background:var(--ng-bg)}
+
+/* 並べかえ */
+.answer-line{min-height:64px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px;border-radius:14px;border:2px dashed var(--sky-d);background:#fff;margin-bottom:10px}
+.answer-line:empty::before{content:"ここに語句がならびます";color:var(--ink2);font-size:15px}
+.token-bank{display:flex;flex-wrap:wrap;gap:8px}
+.token{min-height:var(--tap);padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;cursor:pointer;font-size:19px}
+.token.placed{background:#e3f3fb;border-color:var(--sky-d)}
+
+/* 答え合わせ */
+.feedback{margin-top:14px;border-radius:var(--radius);padding:14px 16px;border:2px solid}
+.feedback.ok{background:var(--ok-bg);border-color:var(--ok)}
+.feedback.ng{background:var(--ng-bg);border-color:var(--ng)}
+.feedback h3{margin:0 0 6px;font-size:20px}
+.feedback p{margin:6px 0}
+.feedback .label{font-size:14px;color:var(--ink2);margin:10px 0 2px}
+
+/* 結果 */
+.result{text-align:center}
+.score{font-size:46px;font-weight:800;margin:6px 0}
+.rate{font-size:20px;color:var(--ink2)}
+.award{display:inline-flex;flex-direction:column;align-items:center;gap:8px;margin:14px auto;padding:16px 22px;border-radius:var(--radius);border:3px solid}
+.award svg{width:72px;height:72px}
+.award.pass{background:var(--pass-bg);border-color:var(--pass-line);color:var(--pass-ink)}
+.award.perfect{background:var(--gold-bg);border-color:var(--gold-line);color:var(--gold-ink)}
+.award.none{background:var(--bg);border-color:var(--line);color:var(--ink2)}
+.award strong{font-size:22px}
+.earned{margin:8px 0;color:var(--ink2)}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== iPad 横向きを基本にした配置 ===== */
+.q-layout{display:flex;flex-direction:column}
+.q-layout .q-box{order:1}.q-layout .q-area{order:2}.q-layout .q-fb{order:3}.q-layout .q-actions{order:4}
+.q-fb:empty{display:none}
+@media (min-width:900px) and (orientation:landscape){
+  main{max-width:1240px;padding:16px 24px 24px}
+  .foot{max-width:1240px;padding:0 24px 24px}
+  /* 単元一覧：レベルを2列に並べ、1画面で多く見えるように */
+  .levels{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  .levels .level{margin:0}
+  .units{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+  /* 問題：右利き・左利きのどちらでも押しやすいように、選択肢は画面いっぱいの2×2。
+     左手側に2つ、右手側に2つ。答え合わせ・次へのボタンは中央。 */
+  .q-layout{display:flex;flex-direction:column}
+  .choices{grid-template-columns:1fr 1fr;gap:12px 16px}
+  .choice-main{font-size:21px;min-height:64px}
+  .q-actions{justify-content:center}
+  .q-actions .btn{min-width:200px;min-height:60px;font-size:20px}
+  .token-bank,.answer-line{justify-content:center}
+  .say{font-size:22px}
+  /* タイトル：カードとボタンを横にならべる */
+  .title-screen{flex-direction:row;gap:40px}
+  .title-screen .btn.start{align-self:center}
+  /* 結果：横に広げすぎない */
+  .result{max-width:760px;margin:0 auto}
+}
+
+/* 音楽ボタン */
+.top-right{display:flex;align-items:center;gap:10px}
+.bgm-btn{min-height:44px;padding:4px 14px;border-radius:999px;border:2px solid var(--line);background:#fff;font-weight:700;font-size:15px;color:var(--sky-d);cursor:pointer;white-space:nowrap}
+.bgm-btn[aria-pressed="false"]{color:#7a8d99;background:#f1f5f7}
+.title-sound{position:fixed;top:14px;right:16px;z-index:2}
+@media (max-width:480px){.bgm-btn{font-size:13px;padding:4px 10px}.points .coin-name{display:none}}
+
+/* 問題文の部分を縦に広く */
+.q-box .say{min-height:120px;align-items:center;padding:20px 22px;font-size:24px;line-height:1.7}
+.q-box .say.jp{min-height:90px}
+@media (min-width:900px) and (orientation:landscape){
+  .q-box .say{min-height:150px;font-size:26px}
+}
+
+/* まちがえて解説を出すときは、問題文の欄を低くする */
+.is-wrong .q-box .say{min-height:0;padding:12px 18px;font-size:22px}
+
+/* 単語トラベルのポイント（読むだけ） */
+.tt-badge{display:inline-flex;align-items:center;gap:6px;margin-left:8px;padding-left:10px;border-left:2px solid var(--line);font-weight:800;font-size:18px;color:#1f5f85}
+.tt-badge .coin{display:inline-block;width:26px;height:26px}
+.tt-badge .coin svg{width:100%;height:100%}
+.title-coins.tt{background:#e8f6fd;border-color:#9fd8f3;color:#1f5f85;margin-left:6px}
+.gate-note{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 20px;font-weight:700;color:var(--ink)}
+@media (max-width:600px){.tt-badge .coin-name{display:none}}
+.title-coins.tt .coin-badge{color:#1f5f85}
+
+/* 単語トラベルへもどる */
+.tt-back-top{display:inline-flex;align-items:center;justify-content:center;min-width:var(--tap);min-height:var(--tap);font-size:24px;font-weight:800;text-decoration:none;color:var(--ink);margin-right:4px}
+.title-screen .tt-back{margin-top:12px;position:relative}
+.title-sub2{font-size:18px;font-weight:700;margin:4px 0 0;opacity:.85}
+.city-badge{display:inline-flex;align-items:center;margin-right:10px;padding:4px 10px;border-radius:999px;background:#e8f6fd;color:#1f5f85;font-weight:800;font-size:15px;white-space:nowrap}
+.title-city{margin:8px 0 0;font-weight:800;color:#1f5f85;font-size:17px}
+@media (max-width:600px){.city-badge{display:none}}
+/* 単語トラベルで今いる都市とアバター（表示だけ） */
+.gscene{position:relative;width:min(460px,92vw);aspect-ratio:3/2;border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(0,60,100,.18);background:linear-gradient(#8ec9ff,#d9f0ff 60%,#bfe3a6 60%,#9cd27e)}
+.gscene .city-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gscene .glabel{position:absolute;left:10px;top:10px;background:rgba(255,255,255,.92);border-radius:12px;padding:6px 12px;font-weight:800;text-align:left}
+.gscene .glabel small{display:block;font-size:12px;color:#5a6b7a;font-weight:700}
+.gscene .glabel b{font-size:18px}
+.gscene .gwho{position:absolute;left:0;right:0;bottom:4%;height:62%}
+.gscene .gwho img{position:absolute;bottom:0;transform:translateX(-50%);filter:drop-shadow(0 6px 4px rgba(0,0,0,.18))}
+.title-right{display:flex;flex-direction:column;align-items:center;gap:16px}
+.title-right .btn{white-space:nowrap}
+.title-ja span{white-space:nowrap}
+.to-tango{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;margin-right:8px;border-radius:999px;background:#f0a919;color:#3a2600;font-weight:800;text-decoration:none;white-space:nowrap}
+body.on-title .to-tango{display:none}
+@media (max-width:600px){.to-tango{padding:0 10px;font-size:14px}}
+
+/* ===== 単語トラベルとそろえた見た目（12/11 上村先生の希望）=====
+   形・ボタン・カードは単語トラベルと同じ作り。背景だけ水色にして「文法トラベル」だと分かるようにする。 */
+:root{--sh:0 6px 18px rgba(20,40,80,.12)}
+body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Meiryo",system-ui,sans-serif;
+  background:linear-gradient(180deg,#d6f0fc 0%,#bfe6f8 100%)}
+.topbar{background:rgba(214,240,252,.92);border-bottom:none;backdrop-filter:blur(6px)}
+.brand-title{font-weight:900;font-size:20px}
+.points,.city-badge,.bgm-btn{background:#fff;border:none;border-radius:999px;box-shadow:var(--sh)}
+.city-badge{background:#fff;color:#24303f}
+/* ボタン：単語トラベルと同じ立体ボタン */
+.btn{border:none;border-radius:16px;font-weight:800;background:linear-gradient(#3b8ee6,#2368c4);color:#fff;box-shadow:0 4px 0 #174d93;text-decoration:none}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #174d93}
+.btn.start{background:linear-gradient(#ffd25e,#f0a919);color:#4a2f00;box-shadow:0 5px 0 #b97900;border:none}
+.btn.start:active{box-shadow:0 2px 0 #b97900}
+.btn.sub{background:#fff;color:#24303f;box-shadow:0 4px 0 #c8d1dc}
+.btn.sub:active{box-shadow:0 1px 0 #c8d1dc}
+.to-tango{background:linear-gradient(#ffd25e,#f0a919);color:#4a2f00;box-shadow:0 3px 0 #b97900}
+/* カード：白・角丸・影（単語トラベルの .card と同じ） */
+.title-card,.level,.panel,.gscene{border:none;border-radius:18px;box-shadow:var(--sh)}
+.level{padding:18px}
+.level-title{font-weight:900}
+.level-icon{background:#e8f3ff}
+/* 単元：単語トラベルのタイルのような白いボタン。色つきの帯で目立たせる */
+.unit-btn{border:none;border-radius:16px;background:#fff;box-shadow:0 4px 0 #c8d6e6,0 6px 14px rgba(20,40,80,.08);border-left:8px solid #3b8ee6;font-size:17px}
+.unit-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #c8d6e6}
+.unit-name{font-weight:800}
+.unit-btn.is-pass{background:#eafaf0;border-left-color:#2fae66}
+.unit-btn.is-perfect{background:linear-gradient(135deg,#fff3c4,#ffe28a);border-left-color:#f0a919}
+/* 選択肢：白い立体ボタン */
+.choice{border:none;border-radius:16px;box-shadow:0 4px 0 #c8d6e6,0 6px 14px rgba(20,40,80,.08)}
+.choice.correct{box-shadow:0 4px 0 #17703f}
+.choice.wrong{box-shadow:0 4px 0 #a33}
+.kotoba-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:220px;min-height:110px;margin:6px auto 20px;padding:14px;background:#fff;border-radius:18px;box-shadow:0 4px 0 #c8d6e6,0 6px 14px rgba(20,40,80,.08);text-decoration:none;color:#24303f;font-size:18px}
+.kotoba-tile .ic{font-size:34px;line-height:1}
+.kotoba-tile small{font-size:12px;color:#6b7a8c;font-weight:600}
+.kotoba-tile:active{transform:translateY(3px)}
+.tt-tiles{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin:8px 0 24px}
+.tt-tiles .kotoba-tile{width:auto;margin:0;min-height:104px;font-size:17px}
