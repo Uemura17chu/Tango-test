@@ -1,0 +1,166 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "id": "grammar-M03-006",
+    "level": "junior",
+    "unitId": "M03",
+    "subtopic": "Each of ～ は単数あつかい",
+    "difficulty": "advanced",
+    "type": "mc-sentence",
+    "instructionJa": "（　）に入るものを1つ選びましょう。",
+    "prompt": "On school days, each of the students (　) a tablet in class.",
+    "options": [
+      {
+        "id": "a",
+        "text": "use"
+      },
+      {
+        "id": "b",
+        "text": "uses"
+      },
+      {
+        "id": "c",
+        "text": "using"
+      },
+      {
+        "id": "d",
+        "text": "are use"
+      }
+    ],
+    "answerOptionId": "b",
+    "completedSentence": "On school days, each of the students uses a tablet in class.",
+    "explanationJa": "each が主語の中心なので単数扱いです。現在の習慣を表す肯定文なので uses になります。",
+    "translationJa": "授業のある日には、生徒は一人ひとり、授業でタブレットを使います。",
+    "clueJa": "each of ... は「…の一人ひとり」。後ろの students ではなく each に注目。",
+    "feedbackByOptionId": {
+      "a": "use は主語が I・you・複数のときの現在形です。ここでは each が単数なので uses にします。",
+      "c": "using だけでは文の動詞になりません。ここでは日ごろの習慣を表す現在形 uses が必要です。",
+      "d": "are use のように be動詞と一般動詞の原形を並べることはできません。ここでは each に合わせて uses とします。"
+    },
+    "retryHintJa": "each of ... は「…の一人ひとり」。後ろの students ではなく each に注目。"
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "grammar-M03-009",
+    "level": "junior",
+    "unitId": "M03",
+    "subtopic": "文脈で現在の習慣を読み取る（否定）",
+    "difficulty": "advanced",
+    "type": "mc-reading",
+    "instructionJa": "短い文章を読んで、（　）に入るものを1つ選びましょう。",
+    "prompt": "These days, his grandmother walks along the beach every morning, but Haruto (　) not join her.",
+    "context": "Haruto and his grandmother live near the sea. Every morning, his grandmother walks along the beach, but Haruto (　) not join her. He usually sleeps until seven.",
+    "options": [
+      {
+        "id": "a",
+        "text": "does"
+      },
+      {
+        "id": "b",
+        "text": "do"
+      },
+      {
+        "id": "c",
+        "text": "is"
+      },
+      {
+        "id": "d",
+        "text": "doing"
+      }
+    ],
+    "answerOptionId": "a",
+    "completedSentence": "These days, his grandmother walks along the beach every morning, but Haruto does not join her.",
+    "explanationJa": "今の習慣を表す三単現の否定文なので、does not ＋ 動詞の原形 join を使います。",
+    "translationJa": "最近、祖母は毎朝海岸を散歩しますが、ハルトは一緒に行きません。",
+    "clueJa": "Haruto は he に置き換えられ、these days は「最近は」です。",
+    "feedbackByOptionId": {
+      "b": "do not は I・you・複数などに使います。Haruto は he なので does not です。",
+      "c": "is not のすぐ後ろに join の原形は置けません。一般動詞の現在形を否定するので does not join です。",
+      "d": "doing not は現在形の否定をつくる形ではありません。Haruto には does not を使います。"
+    },
+    "retryHintJa": "Haruto は he に置き換えられ、these days は「最近は」です。",
+    "glossary": {
+      "join": "いっしょに加わる"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "grammar-M08-018",
+    "level": "junior",
+    "unitId": "M08",
+    "subtopic": "場所を表す前置詞 in／on／at／under など",
+    "difficulty": "basic",
+    "type": "mc-sentence",
+    "instructionJa": "「うちの猫は箱の中にいます。」の意味になるように、（　）に入る語を選びましょう。",
+    "prompt": "My cat is (　) the box.",
+    "options": [
+      {
+        "id": "a",
+        "text": "in"
+      },
+      {
+        "id": "b",
+        "text": "on"
+      },
+      {
+        "id": "c",
+        "text": "at"
+      },
+      {
+        "id": "d",
+        "text": "to"
+      }
+    ],
+    "answerOptionId": "a",
+    "completedSentence": "My cat is in the box.",
+    "explanationJa": "箱の内側にいるので in the box です。",
+    "translationJa": "うちの猫は箱の中にいます。",
+    "clueJa": "「箱の中に」という、中に入っている位置を表します。",
+    "feedbackByOptionId": {
+      "b": "on は箱の上に乗っている位置を表します。「箱の中に」は in です。",
+      "c": "at は場所を目印として表しますが、箱の内側までは表しません。",
+      "d": "to は「～へ」という方向を表します。ここではどこにいるかを言うので in です。"
+    },
+    "retryHintJa": "「箱の中に」という、中に入っている位置を表します。"
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "grammar-M08-020",
+    "level": "junior",
+    "unitId": "M08",
+    "subtopic": "場所を表す前置詞 in／on／at／under など",
+    "difficulty": "basic",
+    "type": "mc-sentence",
+    "instructionJa": "「あなたのかばんは机の下にあります。」の意味になるように、（　）に入る語を選びましょう。",
+    "prompt": "Your bag is (　) the desk.",
+    "options": [
+      {
+        "id": "a",
+        "text": "under"
+      },
+      {
+        "id": "b",
+        "text": "in"
+      },
+      {
+        "id": "c",
+        "text": "at"
+      },
+      {
+        "id": "d",
+        "text": "to"
+      }
+    ],
+    "answerOptionId": "a",
+    "completedSentence": "Your bag is under the desk.",
+    "explanationJa": "机の下にあるので under the desk です。",
+    "translationJa": "あなたのかばんは机の下にあります。",
+    "clueJa": "机の引き出しの中ではなく、机よりも下にある位置です。",
+    "feedbackByOptionId": {
+      "b": "in は中に入っていることを表します。「机の下」は under です。",
+      "c": "at は場所の目印を表しますが、机の下かどうかはわかりません。",
+      "d": "to は「～へ」という方向を表します。ここは位置を表す under です。"
+    },
+    "retryHintJa": "机の引き出しの中ではなく、机よりも下にある位置です。"
+  }
+]
