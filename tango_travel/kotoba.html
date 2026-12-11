@@ -40,5 +40,17 @@ main{max-width:980px;margin:0 auto;padding:14px 14px 40px}
     <div class="txt"><div class="kind">ロシア語</div><div class="ttl">🪆 はじめてのロシア語</div><div class="desc">マトリョーシカといっしょに、かずとあいさつ</div><span class="coin">🪙 1セット 15コイン</span></div></a>
 </div>
 </main>
+<script>
+// もどり先：練習（級別英語・中検・ロシア語）から単語トラベルへもどると、このことばの部屋へ帰る。
+// ことばの部屋の「←」は、入ってきた方（文法トラベル／単語トラベルのホーム）へ帰る。記録には何もさわらない。
+(function () {
+  function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k) || ""; sessionStorage.setItem(k, v); } catch (e) { return ""; } }
+  var from = ss("tt_kfrom") === "gram" ? "gram" : "home";
+  var back = document.querySelector("header a");
+  if (from === "gram" && back) back.textContent = "← 文法トラベル";
+  if (back) back.addEventListener("click", function () { ss("tt_back", from); });
+  document.querySelectorAll("a.card").forEach(function (a) { a.addEventListener("click", function () { ss("tt_back", "kotoba"); }); });
+})();
+</script>
 </body>
 </html>
