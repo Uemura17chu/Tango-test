@@ -30,9 +30,10 @@ const music = new Audio();
 music.preload = 'none';
 music.loop = true;
 music.volume = .28;
+if (window.TTLock) TTLock.bgm(music);
 let musicIndex = -1;
 function syncMusic(){
- if (!sound || document.hidden){music.pause();return;}
+ if (!sound || document.hidden || (window.TTLock && TTLock.quiet())){music.pause();return;}   // 平日 8:30〜15:40 は流さない
  const index=mode==='flight'?(current<3?0:current<6?1:2):mode==='arrival'?2:0;
  if(musicIndex!==index){musicIndex=index;music.src='audio/'+tracks[index];}
  if(music.paused) music.play().catch(()=>{});

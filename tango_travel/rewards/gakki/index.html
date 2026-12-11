@@ -69,7 +69,8 @@ button[aria-pressed=true]{background:var(--wood2);color:#fff}
  <p class="hint">パソコンのキーボードでは A S D F G H J K でも鳴らせます。いくつか同時に押すと和音になります。</p>
 </section>
 
-<script src="../../js/config.js?v=2.25"></script><script src="../../js/core.js?v=2.25"></script><script src="../rw.js?v=2.47-koukan"></script>
+<script src="../../js/config.js?v=2.25"></script><script src="../../js/core.js?v=2.25"></script>
+<script src="../../js/spendlock.js?v=20261212e"></script><script src="../rw.js?v=2.47-koukan"></script>
 <script>
 {
 const lockMsg=!RW.registered()?"先に単語トラベルで、出席番号を登録してね。":!RW.owns("gakki")?"この楽器は、まだ開いていません。<br>単語トラベルの「コインで使えるもの」から、コインで開いてね。":"";

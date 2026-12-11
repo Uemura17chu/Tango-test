@@ -226,7 +226,7 @@
      切れ目なくくり返すため、Web Audio でループさせます。
      読み上げ中は GR_BGM.duck() で小さくし、終わったら GR_BGM.unduck() でもどしてください。 */
   var BGM = window.GR_BGM = (function () {
-    // 曲ができたら FILE に "assets/audio/bgm.mp3" のように指定（今は空＝ボタンだけ）
+    // 曲ができたら FILE に "assets/audio/bgm.mp3" のように指定（今は空＝ボタンだけ）。12/12 決定：歌詞のない静かなピアノ曲
     var FILE = "", VOL = 0.22, DUCK = 0.06, KEY = "grammarReview_bgm";
     var ctx = null, gain = null, src = null, buffer = null, loading = null, on = true;
     try { on = localStorage.getItem(KEY) !== "off"; } catch (e) {}
@@ -241,6 +241,7 @@
     }
     function play() {
       if (!on || !FILE) return;
+      try { if (window.TTLock && TTLock.quiet()) return; } catch (e) {}   // 平日 8:30〜15:40 は流さない
       var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
       if (!ctx) { ctx = new AC(); gain = ctx.createGain(); gain.gain.value = VOL; gain.connect(ctx.destination); }
       if (ctx.state === "suspended") ctx.resume();
@@ -251,6 +252,7 @@
       });
     }
     function stop() { if (src) { try { src.stop(); } catch (e) {} src = null; } }
+    try { if (window.TTLock) TTLock.onQuiet(stop); } catch (e) {}
     function set(v) {
       on = v; try { localStorage.setItem(KEY, v ? "on" : "off"); } catch (e) {}
       if (v) play(); else stop();
@@ -266,7 +268,7 @@
       play: play, set: set, isOn: function () { return on; },
       duck: function () { ramp(DUCK); }, unduck: function () { ramp(VOL); },
       button: function () {
-        var b = h("button", { type: "button", class: "bgm-btn", "data-bgm": "1", onclick: function () { set(!on); } });
+        var b = h("button", { type: "button", class: "bgm-btn", "data-bgm": "1", onclick: function () { if (!on) { try { if (window.TTLock && TTLock.quiet()) TTLock.show(TTLock.bgmMessage); } catch (e) {} } set(!on); } });
         paint(b); return b;
       }
     };
