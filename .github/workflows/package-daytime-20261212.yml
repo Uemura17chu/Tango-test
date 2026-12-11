@@ -1,0 +1,42 @@
+name: Prepare reviewed Tango Travel daytime release
+on:
+  push:
+    branches: [dot-daytime-package-20261212]
+    paths: [.github/workflows/package-daytime-20261212.yml]
+permissions:
+  contents: write
+jobs:
+  package:
+    if: github.repository == 'Uemura17chu/Tango-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Stage only reviewed files
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=248af774aa24fa840a788f68e036d81f39df6d1a
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$base"
+          git show HEAD:dot-reviewed-daytime-20261212.zip > /tmp/daytime-source.zip
+          echo 'b484826e544aa5e61984bf3796813d638dc2f839b55e20b2792cb428547dd845  /tmp/daytime-source.zip' | sha256sum -c -
+          git switch --detach "$base"
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import subprocess,zipfile
+          expected=set('''tango_travel/grammar/assets/app.js tango_travel/grammar/index.html tango_travel/rewards/dino/index.html tango_travel/rewards/gakki/index.html tango_travel/rewards/yorimichi/index.html tango_travel/rewards/town/index.html tango_travel/rewards/music/index.html tango_travel/rewards/museum/index.html tango_travel/rewards/theater/index.html tango_travel/rewards/russian/index.html tango_travel/rewards/f87/index.html tango_travel/index.html tango_travel/games/solar/index.html tango_travel/games/solar/game.js tango_travel/games/yoake/index.html tango_travel/js/play.js tango_travel/js/app.js tango_travel/js/spendlock.js'''.split())
+          with zipfile.ZipFile('/tmp/daytime-source.zip') as z:
+              assert set(z.namelist())==expected and len(z.namelist())==18 and z.testzip() is None
+              for name in sorted(expected):
+                  Path(name).write_bytes(z.read(name))
+          subprocess.run(['git','add','--',*sorted(expected)],check=True)
+          files=subprocess.check_output(['git','diff','--cached','--name-only','-z']).decode().strip(chr(0)).split(chr(0))
+          assert set(files)==expected
+          PYTHON
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Stage reviewed school-hours controls'
+          git push origin HEAD:refs/heads/dot-daytime-release-20261212
