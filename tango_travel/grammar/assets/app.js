@@ -226,8 +226,8 @@
      切れ目なくくり返すため、Web Audio でループさせます。
      読み上げ中は GR_BGM.duck() で小さくし、終わったら GR_BGM.unduck() でもどしてください。 */
   var BGM = window.GR_BGM = (function () {
-    // 曲ができたら FILE に "assets/audio/bgm.mp3" のように指定（今は空＝ボタンだけ）。12/12 決定：歌詞のない静かなピアノ曲
-    var FILE = "", VOL = 0.22, DUCK = 0.06, KEY = "grammarReview_bgm";
+    // 静かなピアノ曲「しずかなページ」
+    var FILE = "assets/audio/shizukana-page.mp3", VOL = 0.22, DUCK = 0.06, KEY = "grammarReview_bgm";
     var ctx = null, gain = null, src = null, buffer = null, loading = null, on = true;
     try { on = localStorage.getItem(KEY) !== "off"; } catch (e) {}
     function load() {
@@ -247,7 +247,8 @@
       if (ctx.state === "suspended") ctx.resume();
       if (src) return;
       load().then(function (b) {
-        if (!b || src || !on) return;
+        if (!b || src || !on || document.hidden) return;
+        try { if (window.TTLock && TTLock.quiet()) return; } catch (e) {}
         src = ctx.createBufferSource(); src.buffer = b; src.loop = true; src.connect(gain); src.start();
       });
     }
