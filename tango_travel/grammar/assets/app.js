@@ -282,10 +282,12 @@
     return h("section", { class: "title-screen", "aria-label": "タイトル" }, [
       h("div", { class: "title-bg", "aria-hidden": "true", html: TITLE_BG }),
       h("div", { class: "title-sound" }, [BGM.button()]),
+      // 単語トラベルへもどるボタン：単語トラベル最初の画面の「📘 文法トラベル」と同じく、左上に小さく（黄色）。2026-12-13 上村先生
+      h("a", { class: "tt-back tt-pill", href: "../index.html", "aria-label": "単語トラベルに行く" }, ["単語トラベルに行く"]),
       h("div", { class: "title-card" }, [
-        h("img", { class: "title-icon", src: "assets/icons/icon.svg", alt: "", width: 96, height: 96 }),
         h("p", { class: "title-en" }, ["GRAMMAR ", h("span", null, ["TRAVEL"])]),
-        h("h1", { class: "title-ja" }, [h("span", null, ["文法トラベル"])]),
+        // 本と星のアイコンは、題名「文法トラベル」の右に小さく（2026-12-13 上村先生：単語トラベルのようにシンプルに）
+        h("h1", { class: "title-ja" }, [h("span", null, ["文法トラベル"]), h("img", { class: "title-icon", src: "assets/icons/icon.svg", alt: "", width: 44, height: 44 })]),
         h("p", { class: "title-sub2" }, ["英語の文法を一気に総復習"]),
         h("p", { class: "title-sub" }, ["中学1年から準1級レベルまで"]),
         tt ? h("div", { class: "title-coins" }, [coinBadge(pts, true), h("span", null, [CONFIG.POINT_NAME])]) : null
@@ -294,12 +296,12 @@
       h("div", { class: "title-right" }, [
         tt ? sceneEl() : null,
         blocked ? h("p", { class: "gate-note", role: "alert" }, [tt ? "単語トラベルの「📘 文法トラベル」ボタンから開いてね。" : "単語トラベルで「旅に出る」から登録すると使えるよ。"])
-                : h("a", { class: "btn start", href: "#/levels", onclick: function () { BGM.play(); } }, ["▶ 総復習をはじめる"]),
-        h("a", { class: "btn sub tt-back", href: "../index.html" }, ["← 単語トラベルへもどる"])
+                : h("a", { class: "btn start", href: "#/levels", onclick: function () { BGM.play(); } }, ["▶ 総復習をはじめる"])
       ])
     ]);
   }
-  var TITLE_BG = '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe9fb"/><stop offset="1" stop-color="#e9f7fd"/></linearGradient></defs><rect width="400" height="300" fill="url(#sky)"/><g fill="#ffffff" opacity=".85"><ellipse cx="70" cy="60" rx="46" ry="14"/><ellipse cx="96" cy="52" rx="26" ry="14"/><ellipse cx="320" cy="90" rx="52" ry="15"/><ellipse cx="346" cy="80" rx="28" ry="15"/><ellipse cx="230" cy="250" rx="70" ry="16"/></g><g font-family="Georgia,serif" font-weight="700" fill="#7fc3e3" opacity=".55"><text x="34" y="150" font-size="34">A</text><text x="350" y="200" font-size="30">b</text><text x="300" y="40" font-size="22">is</text><text x="60" y="250" font-size="24">have</text><text x="150" y="40" font-size="20">the</text><text x="330" y="270" font-size="22">to</text></g><g fill="#f2b92c"><path d="M120 110l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/><path d="M290 150l2 5 5 .6-4 3.4 1 5-4-2.4-4 2.4 1-5-4-3.4 5-.6z"/><path d="M250 60l2 4 4 .5-3 3 .7 4-3.7-2-3.7 2 .7-4-3-3 4-.5z"/></g></svg>';
+  // 背景は空と雲だけ（2026-12-13：題名カードを小さくしたら、うしろの英語の文字（the など）と星が見えてじゃまになったので消した）
+  var TITLE_BG = '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe9fb"/><stop offset="1" stop-color="#e9f7fd"/></linearGradient></defs><rect width="400" height="300" fill="url(#sky)"/><g fill="#ffffff" opacity=".85"><ellipse cx="70" cy="60" rx="46" ry="14"/><ellipse cx="96" cy="52" rx="26" ry="14"/><ellipse cx="320" cy="90" rx="52" ry="15"/><ellipse cx="346" cy="80" rx="28" ry="15"/><ellipse cx="230" cy="250" rx="70" ry="16"/></g></svg>';
 
   /* ---------- 画面：ホーム ---------- */
   function viewHome() {

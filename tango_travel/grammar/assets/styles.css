@@ -270,3 +270,25 @@ body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Me
 .kotoba-tile:active{transform:translateY(3px)}
 .tt-tiles{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin:8px 0 24px}
 .tt-tiles .kotoba-tile{width:auto;margin:0;min-height:104px;font-size:17px}
+
+/* 最初の画面の「単語トラベルへ」：左上に小さい黄色のボタン（単語トラベルの「📘 文法トラベル」に似せる）。2026-12-13 */
+.title-screen>a.tt-back.tt-pill{position:fixed;left:14px;top:max(14px,env(safe-area-inset-top));z-index:3;margin:0;display:inline-flex;align-items:center;min-height:40px;max-width:calc(100vw - 150px);padding:6px 12px;border:2px solid rgba(255,255,255,.9);border-radius:999px;background:linear-gradient(#ffd25e,#f0a919);color:#4a2f00;font-weight:800;font-size:14px;line-height:1.2;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.18);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.title-screen>a.tt-back.tt-pill:active{transform:scale(.96)}
+@media (max-width:340px){.title-screen>a.tt-back.tt-pill{max-width:calc(100vw - 112px);padding:6px 9px;font-size:13px}}
+/* 左上のボタンと上の雲・題名が重ならないよう、小さい画面では最初の画面の上をあける */
+@media (max-width:600px){.title-screen{padding-top:64px}}
+
+/* 最初の画面の題名カードを、単語トラベルのようにシンプルに小さく。アイコンは題名の右（2026-12-13） */
+.title-card{width:auto;max-width:min(440px,92vw);padding:16px 24px 14px}
+.title-ja{display:flex;align-items:center;justify-content:center;gap:8px;font-size:clamp(28px,7.5vw,40px)}
+.title-ja span{margin:0}
+.title-ja .title-icon{width:44px;height:44px;border-radius:11px;box-shadow:0 2px 6px rgba(31,111,153,.2);flex:none}
+.title-en{margin:0 0 2px}
+.title-sub2{font-size:16px;margin-top:2px}
+.title-sub{margin-top:4px;font-size:14px}
+.title-card .title-coins{margin-top:10px}
+.title-sub2{font-size:clamp(13px,4vw,16px);white-space:nowrap}
+.title-card .title-coins{padding:3px 14px 3px 5px;gap:6px}
+.title-card .title-coins .coin-badge{font-size:22px}
+.title-card .title-coins .coin-badge .coin{width:32px;height:32px}
+.title-card .title-coins>span:last-child{font-size:13px;white-space:nowrap}
