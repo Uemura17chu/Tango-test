@@ -27,9 +27,13 @@ const Practice = (() => {
 
   /* ---------- 道しるべ ---------- */
   function defaultSet() {
-    const s = TT.get(); if (s.lastSet) return s.lastSet;
+    const s = TT.get();
     const g = TT.grade() || 1; const DS = [].concat(TT.C.DEFAULT_PROGRAM || []);
-    const D = DS.find(x => x.grade === g && (!x.until || TT.today() <= x.until));
+    // 1年のProgram 8への切替は日本時間。以前選んだ練習の記録は残す。
+    const japanDay = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    const D = DS.find(x => x.grade === g && (!x.until || (g === 1 ? japanDay : TT.today()) <= x.until));
+    if (g === 1 && D && D.program === 8) return {t: "prog", g, p: D.program};
+    if (s.lastSet) return s.lastSet;
     if (D) return {t: "prog", g, p: D.program};
     return {t: "prog", g, p: progs(g)[0] || 1};
   }
@@ -42,14 +46,19 @@ const Practice = (() => {
     text += left === 0 ? "全部覚えた！ ほかのProgramやカテゴリにも挑戦しよう。" : due ? `あと1回正解すると覚えられる単語が ${due} 語あります。` : `あと ${left} 語。どの練習でも、5回正解で覚えたになるよ。`;
     return {set, text, short: setName(set)};
   }
-  /* ---------- 特別練習（期間限定。決まった学年だけ。おすすめ練習のボタンと入れかわる） ----------
-     2年 Our Project 5 の New Words 13語（冬休みの宿題）。
-     2027年1月8日（金）の終わり（1月9日 0:00 日本時間）までホームに出す。そのあとは自動でいつものおすすめ練習にもどる。
-     predict: 0 なので「予想得点」（16点満点）は出さない。完走の＋5ポイントはつく。
+  /* ---------- 特別練習（期間限定。学年ごとに1つ。おすすめ練習のボタンと入れかわる） ----------
+     どちらも冬休みの宿題用。2027年1月8日（金）の終わり（1月9日 0:00 日本時間）までホームに出す。
+     そのあとは自動でいつものおすすめ練習にもどる。predict: 0 なので「予想得点」（16点満点）は出さない。完走の＋5ポイントはつく。
+     ・1年：Our Project 2 の New Words 10語（id 244〜253。データ上は Program 7 のまとまり）
+     ・2年：Our Project 5 の New Words 13語（id 743〜755。データ上は Program 6 のまとまり）
      （前回：1年 Program 7 単語テスト、2026年12月11日 14:00 まで、予想得点あり） */
-  const TEST = {grade: 2, prog: 6, until: Date.UTC(2027, 0, 8, 15, 0, 0), label: "Our Project 5 特別練習", sub: "冬休みの宿題（1月8日まで）", predict: 0,
-    ids: [743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755]};
-  function testFocus() { return (TT.grade() || 1) === TEST.grade && Date.now() < TEST.until ? TEST : null; }
+  const TESTS = [
+    {grade: 1, prog: 7, until: Date.UTC(2027, 0, 8, 15, 0, 0), label: "Our Project 2 特別練習", sub: "冬休みの宿題（1月8日まで）", predict: 0,
+      ids: [244, 245, 246, 247, 248, 249, 250, 251, 252, 253]},
+    {grade: 2, prog: 6, until: Date.UTC(2027, 0, 8, 15, 0, 0), label: "Our Project 5 特別練習", sub: "冬休みの宿題（1月8日まで）", predict: 0,
+      ids: [743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755]}
+  ];
+  function testFocus() { const g = TT.grade() || 1; return TESTS.find(t => t.grade === g && Date.now() < t.until) || null; }
   /* 単語テスト練習の最後に出す「予想得点」（この練習のときだけ出す）。本番は16問・13問正解が合格ライン。
      1回目で正解した割合 × 16（切り捨て）。やり直しの問題は数えない。 */
   function predictImg(fok, n) { const sc = Math.floor(fok / n * 16 + 1e-9); return sc >= 12 ? "test_" + sc : "test_low"; }
@@ -67,8 +76,9 @@ const Practice = (() => {
       <div style="font-size:19px;font-weight:800">${m[0]} ${m[1]}</div></div>`;
   }
   function startTest() {
-    const ws = DB.words.filter(w => TEST.ids.indexOf(w.id) >= 0);
-    run({t: "prog", g: TEST.grade, p: TEST.prog}, shuffle(ws).map(w => ({w, m: w.spell ? "tiles" : "listen"})), TEST.label, {retry: 1, predict: TEST.predict ? 1 : 0, sandbox: 1, again: startTest});
+    const T = testFocus(); if (!T) return startRecommend();
+    const ws = DB.words.filter(w => T.ids.indexOf(w.id) >= 0);
+    run({t: "prog", g: T.grade, p: T.prog}, shuffle(ws).map(w => ({w, m: w.spell ? "tiles" : "listen"})), T.label, {retry: 1, predict: T.predict ? 1 : 0, sandbox: 1, again: startTest});
   }
   function startRecommend() {
     const set = defaultSet(); const ws = setWords(set); const today = TT.today(); const S = TT.get();
@@ -245,7 +255,7 @@ const Practice = (() => {
       // 特別練習を最後まで解いたら、得点に関係なく1回の完走につき5ポイント（コインだけ。学習記録・旅は変えない）。
       // この練習（me）につき1回だけ。中断（quit）ではつかない。「もう一度」は新しい練習なので、また完走すればもう1回。
       let fin = 0;
-      if (me.sb && !quit && !me.paid) { me.paid = true; fin = TT.addPoints(5, TEST.label + "を完走"); }
+      if (me.sb && !quit && !me.paid) { me.paid = true; fin = TT.addPoints(5, title + "を完走"); }
       show(`<div class="card center">${pimg ? `<img src="img/ui/${pimg}.webp" style="width:200px">` : `<img src="img/ui/ui_${okn >= items.length * .8 ? "trophy" : "star"}.webp" style="width:120px">`}
         <div class="h1">${quit ? "おつかれさま" : "練習おわり！"}</div><div class="big">${okn} / ${items.length}</div>
         ${opt.predict && !quit ? predictBox(fok, n0) : ""}${fin ? `<div style="font-size:21px;font-weight:900;color:#c48a00;margin:6px 0">最後までがんばったね！ ＋5ポイント</div>` : ""}<div class="hint">${me.sb ? "1回目で正解した数だけ旅が進みます（解き直しは数えません）。" : "正解した数だけ旅が進みます。"}</div>

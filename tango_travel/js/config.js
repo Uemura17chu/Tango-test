@@ -57,7 +57,8 @@ window.TT_CONFIG = {
   // 今の1年生（2026年入学）は Program 7 から始めるので {grade:1, program:7, until:"2027-04-07"}
   // 学年ごとに書ける。例：今の2年生が Program 5 なら {grade: 2, program: 5, until: "2027-04-07"} を足す
   DEFAULT_PROGRAM: [
-    {grade: 1, program: 7, until: "2027-04-07"}
+    {grade: 1, program: 7, until: "2027-01-08"},   // 1月8日まではProgram 7（この間はホームのボタンが Our Project 2 特別練習）
+    {grade: 1, program: 8, until: "2027-04-07"}    // 1月9日からProgram 8（上村先生 2026-12-13）
   ],
 
   // 「先生に報告」の画面に出す「自分でFormsで送る」ボタンの行き先（Microsoft Forms のURL）。
