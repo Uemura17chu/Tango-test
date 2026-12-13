@@ -316,3 +316,6 @@ body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Me
   .topbar .points .coin-badge{font-size:16px}
   .topbar .points .coin-badge .coin{width:24px;height:24px}
 }
+
+/* 確認用ボタン（demoBar）は hidden のときは出さない（.demo の display:flex が hidden を上書きしていた）。2026-12-13 上村先生「いらないものは隠して」 */
+.demo[hidden]{display:none!important}
