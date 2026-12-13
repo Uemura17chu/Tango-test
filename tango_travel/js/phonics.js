@@ -64,7 +64,7 @@ window.Phonics = (function () {
       ".ph-part{font:inherit;font-weight:900;color:#c25400;background:#fff3d6;border:2px solid #f1b54a;border-radius:9px;padding:0 7px;min-height:44px;cursor:pointer}" +
       ".ph-part[aria-expanded=true]{background:#ffe1a0}.ph-say{margin-left:auto;min-height:44px;padding:4px 12px;border-radius:10px;border:2px solid #b9cfe2;background:#fff;font-size:15px;font-weight:800;color:#20507a}" +
       ".ph-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.ph-tag{min-height:40px;padding:4px 10px;border-radius:999px;border:1.5px solid #8fb3d3;background:#fff;color:#20507a;font-size:14px;font-weight:800}" +
-      ".ph-tag[aria-expanded=true]{background:#e3f0fb}.ph-pop{margin-top:8px;padding:10px 12px;background:#fff;border-radius:10px;border:1.5px solid #e2ebf3;font-size:16px}" +
+      ".ph-tag[aria-expanded=true]{background:#e3f0fb}.ph-pop{margin-top:8px;padding:10px 12px;background:#ffeef3;border-radius:10px;border:1.5px solid #e2ebf3;font-size:16px}" +
       ".ph-ex{margin-top:4px;color:#4b6275;font-size:15px}.ph-about{margin-top:8px;font-size:14px;color:#4b6275}.ph-about summary{cursor:pointer;font-weight:800;min-height:36px;display:flex;align-items:center}" +
       ".ph-about a{color:#1d5fa0}.ph-next{display:block;margin:12px auto 0;min-height:48px;padding:10px 34px;border:0;border-radius:12px;background:#1f78c8;color:#fff;font-size:18px;font-weight:900}";
     document.head.appendChild(st);
