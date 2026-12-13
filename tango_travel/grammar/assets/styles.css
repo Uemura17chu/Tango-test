@@ -319,3 +319,10 @@ body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Me
 
 /* 確認用ボタン（demoBar）は hidden のときは出さない（.demo の display:flex が hidden を上書きしていた）。2026-12-13 上村先生「いらないものは隠して」 */
 .demo[hidden]{display:none!important}
+
+/* 文法ミニ授業（動画）2026-12-13 */
+.mini-lesson{margin:12px 0 4px;padding:10px 12px;border-radius:12px;background:#fff;border:2px solid #9cc7ea}
+.feedback.ng .mini-lesson{border-color:var(--ng)}
+.mini-lesson .mini-lead{margin:0 0 4px;font-weight:800;color:#1b4f7a}
+.mini-lesson .mini-title{margin:0 0 6px;font-size:14px;color:var(--ink2)}
+.mini-video{display:block;width:100%;max-width:640px;aspect-ratio:16/9;background:#000;border-radius:8px}

@@ -455,7 +455,15 @@
     }
 
     var actions = h("div", { class: "row q-actions" }, [checkBtn, h("a", { class: "btn sub", href: "#/unit/" + run.unit.id }, ["単元へもどる"])]);
-    layout.appendChild(fbSlot); layout.appendChild(actions);
+    var vSlot = h("div", { class: "video-slot" }), vInfo = videoFor(q), vOpen = null;
+    if (vInfo) {
+      actions.appendChild(h("button", { type: "button", class: "btn sub video-btn", onclick: function () {
+        if (vOpen) { vOpen.remove(); vOpen = null; return; }
+        vOpen = videoPanel(vInfo, "この文法のミニ授業です。"); vSlot.appendChild(vOpen);
+        vOpen.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      } }, ["📺 ミニ授業を見る"]));
+    }
+    layout.appendChild(vSlot); layout.appendChild(fbSlot); layout.appendChild(actions);
 
     checkBtn.addEventListener("click", function () {
       if (run.answered[q.id]) return;   // 同じ問題で2回ポイントがつかないように
@@ -478,6 +486,11 @@
         h("p", null, [q.translationJa])
       ]);
       if (!ok) root.classList.add("is-wrong");   // まちがえたときは問題文の欄を低くして、解説を見やすく
+      if (!ok && vInfo) {   // まちがえたときは、対応するミニ授業を解説の下に出して、見るようにすすめる
+        if (vOpen) { vOpen.remove(); vOpen = null; }
+        var vb = actions.querySelector(".video-btn"); if (vb) vb.remove();   // 下の解説に出したので、ボタンは消す
+        fb.appendChild(videoPanel(vInfo, "まちがえたときは、このミニ授業（約" + vInfo.sec + "秒）で確かめてから、次へ進もう。"));
+      }
       fbSlot.appendChild(fb);
       fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
       var last = run.i >= run.qs.length - 1;
@@ -488,6 +501,23 @@
       checkBtn.remove(); next.focus();
     });
     return root;
+  }
+
+  /* ---------- 文法ミニ授業（動画）：その問題に対応する動画があるときだけ出す（2026-12-13 上村先生） ---------- */
+  function videoFor(q) {
+    var V = window.GR_VIDEOS; if (!V || !q) return null;
+    var k = V.byQuestion[q.id]; return k == null ? null : V.videos[k];
+  }
+  function videoPanel(v, lead) {
+    var vid = h("video", { class: "mini-video", src: (window.GR_VIDEOS.base || "") + v.src, controls: "", playsinline: "", "webkit-playsinline": "", preload: "metadata" });
+    vid.addEventListener("play", function () { if (HOOKS.stopAudio) HOOKS.stopAudio(); BGM.duck(); });
+    vid.addEventListener("pause", function () { BGM.unduck(); });
+    vid.addEventListener("ended", function () { BGM.unduck(); });
+    return h("div", { class: "mini-lesson" }, [
+      h("p", { class: "mini-lead" }, [lead]),
+      h("p", { class: "mini-title" }, ["📺 ミニ授業 " + v.n + "「" + v.title + "」（約" + v.sec + "秒）"]),
+      vid
+    ]);
   }
 
   /* ---------- 画面：結果 ---------- */
