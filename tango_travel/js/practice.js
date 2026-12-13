@@ -234,6 +234,7 @@ const Practice = (() => {
     return shuffle(pool).slice(0, n);
   }
   let curPool = [];
+  let phHold = null;   // 「聞いて書く」で音とつづりのヒントを出すときだけ入る（次の問題へ進むのを「次へ」まで待つ）
   function run(set, items, title, opt) {
     opt = opt || {}; items = items.slice();
     const me = {sb: !!opt.sandbox, ended: false}; live = me; let timer = 0;   // この練習だけの印（特別練習かどうかもここで固定）
@@ -245,7 +246,9 @@ const Practice = (() => {
       const head = `<div class="bar"><button class="back" id="quit">× やめる</button><div class="t">${esc(title)}</div><span class="chip">${i + 1} / ${items.length}</span></div>
         <div class="prog" style="margin-bottom:12px"><i style="width:${i / items.length * 100}%"></i></div>`;
       coinMode = it.m;
-      Q[it.m](it.w, head, ok => { if (me.ended || live !== me) return; if (ok !== null) { if (ok) { okn++; if (!it.re) fok++; } else if (opt.retry && !it.re) items.push({w: it.w, m: it.m, re: 1}); } i++; timer = setTimeout(() => { if (!me.ended && live === me) next(); }, ok === null ? 0 : (ok ? 650 : 1500)); });
+      Q[it.m](it.w, head, ok => { if (me.ended || live !== me) return; if (ok !== null) { if (ok) { okn++; if (!it.re) fok++; } else if (opt.retry && !it.re) items.push({w: it.w, m: it.m, re: 1}); } i++; const go = () => { if (!me.ended && live === me) next(); }, h = phHold; phHold = null;
+        if (h && ok !== null && h(go)) return;   // 音とつづりのヒントが出た問題だけ「次へ」で進む
+        timer = setTimeout(go, ok === null ? 0 : (ok ? 650 : 1500)); });
       $("quit").onclick = () => result(true);
     };
     const result = quit => {
@@ -302,7 +305,10 @@ const Practice = (() => {
     let hints = 0, lock = false;
     $("in").focus();
     $("hint").onclick = () => { hints = Math.min(w.en.length, hints + 1); $("fb").className = "feedback"; $("fb").textContent = w.en.slice(0, hints) + "…"; };
-    const go = () => { if (lock || !$("in").value.trim()) return; lock = true; const ok = isRight(w, $("in").value); if (!ok || listen) say(w.en); judge(w, ok, listen ? "LW" : "W", done, $("fb")); if (listen && window.Phonics) Phonics.after(w, $("fb"));
+    phHold = null;
+    const go = () => { if (lock || !$("in").value.trim()) return; lock = true; const ok = isRight(w, $("in").value); if (!ok || listen) say(w.en);
+      if (listen && window.Phonics && Phonics.has(w)) { const fb = $("fb"); phHold = next => Phonics.after(w, fb, {say: () => say(w.en), onNext: next}); }
+      judge(w, ok, listen ? "LW" : "W", done, $("fb"));
       const bn = isSandbox() ? 0 : TT.typeResult(w, ok); if (bn) note("前にまちがえた単語、今日は書けたね！ ＋" + bn + "ポイント"); };
     $("ok").onclick = go; $("in").onkeydown = e => { if (e.key === "Enter") go(); };
   }
