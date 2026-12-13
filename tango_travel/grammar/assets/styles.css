@@ -271,6 +271,12 @@ body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Me
 .tt-tiles{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin:8px 0 24px}
 .tt-tiles .kotoba-tile{width:auto;margin:0;min-height:104px;font-size:17px}
 
+/* さわると鳴る単語（2026-12-12）：文全体は読み上げず、単語だけ */
+.say.words{display:block;text-align:left;cursor:default;background:none;border:none;padding:0;font:inherit;color:inherit;line-height:1.9}
+.say.words .w{cursor:pointer;border-bottom:2px dotted rgba(63,157,251,.55);border-radius:4px;padding:0 1px;-webkit-tap-highlight-color:rgba(63,157,251,.25)}
+.say.words .w:hover,.say.words .w:focus{background:rgba(63,157,251,.14);outline:none}
+.say.words .w.speaking{background:rgba(63,157,251,.3)}
+
 /* 最初の画面の「単語トラベルへ」：左上に小さい黄色のボタン（単語トラベルの「📘 文法トラベル」に似せる）。2026-12-13 */
 .title-screen>a.tt-back.tt-pill{position:fixed;left:14px;top:max(14px,env(safe-area-inset-top));z-index:3;margin:0;display:inline-flex;align-items:center;min-height:40px;max-width:calc(100vw - 150px);padding:6px 12px;border:2px solid rgba(255,255,255,.9);border-radius:999px;background:linear-gradient(#ffd25e,#f0a919);color:#4a2f00;font-weight:800;font-size:14px;line-height:1.2;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.18);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .title-screen>a.tt-back.tt-pill:active{transform:scale(.96)}
