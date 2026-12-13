@@ -28,6 +28,7 @@ input{font-size:24px;padding:12px;width:100%;border:2px solid #c9d5ea;border-rad
 .hint{font-size:16px;color:#555;line-height:1.6;margin:6px 0}
 .small{font-size:13px;color:#777}
 .tag{display:inline-block;background:var(--main);color:#fff;border-radius:999px;padding:3px 12px;font-size:14px}
+.helplink{display:block;text-align:center;font-size:16px;font-weight:bold;color:var(--main);margin:6px 0;padding:8px;text-decoration:underline}
 .heard{background:#f1f3f7;border-radius:10px;padding:10px 14px;font-size:18px;margin:8px 0;min-height:44px}
 .bar{height:10px;background:#dde5f3;border-radius:5px;overflow:hidden;margin:8px 0 12px}.bar>div{height:100%;background:var(--main)}
 .daygrid{display:grid;grid-template-columns:62px minmax(0,1fr) 4px minmax(0,1.1fr);align-items:center;column-gap:8px;row-gap:6px}
@@ -12632,13 +12633,39 @@ function loadWhisper() {
     .catch(e => { asrLoading = null; statusEl.textContent = "音声認識の準備に失敗しました"; throw e; });
   return asrLoading;
 }
-function listenWeb() {
+/* iPad の音声認識は、話の切れ目や「確定」の前に止まることがあり、そのとき何も返さない。
+   そこで、とちゅうの結果（interim）も集めておき、最後の声から1.5秒だまったら止める。
+   何も聞こえないまま止まったとき（onend だけ／no-speech エラーのあと）は、2回まで聞き直す。
+   とちゅうで聞こえた英語は、あとで空の結果が来ても消さない。 */
+function listenWeb(onHeard) {
   return new Promise((res, rej) => {
-    const r = new SR(); r.lang = "en-US"; r.interimResults = false; r.maxAlternatives = 3; r.continuous = false;
-    let got = [], done = false; const tm = setTimeout(() => { try { r.stop(); } catch (e) {} }, 8000);
-    r.onresult = e => { for (const x of e.results) for (const a of x) got.push(a.transcript); };
-    r.onerror = e => { done = true; clearTimeout(tm); rej(e.error || "error"); };
-    r.onend = () => { clearTimeout(tm); if (!done) res(got); };
+    const r = new SR(); r.lang = "en-US"; r.interimResults = true; r.maxAlternatives = 3; r.continuous = true;
+    let texts = [], done = false, quiet = null, restarts = 0, stopping = false, errWait = null;
+    const stopNow = () => { stopping = true; try { r.stop(); } catch (e) {} };
+    const hard = setTimeout(stopNow, 25000);
+    const end = v => { if (done) return; done = true; clearTimeout(hard); clearTimeout(quiet); clearTimeout(errWait); res(v); };
+    const after = () => {           // 1回の聞きとりが終わったとき
+      clearTimeout(errWait); if (done) return;
+      if (!texts.length && !stopping && restarts < 2) { restarts++; try { r.start(); return; } catch (e) {} }
+      end(texts);
+    };
+    r.onresult = e => {
+      const n = Math.max(1, ...Array.from(e.results, x => x.length)), out = [];
+      for (let j = 0; j < Math.min(n, 3); j++) {
+        out.push(Array.from(e.results, x => (x[j] || x[0]).transcript.trim()).filter(Boolean).join(" "));
+      }
+      const got = [...new Set(out.filter(Boolean))];
+      if (!got.length) return;      // 空の結果では、前に聞こえた英語を消さない
+      texts = got; if (onHeard) onHeard(texts[0]);
+      clearTimeout(quiet); quiet = setTimeout(stopNow, 1500);
+    };
+    r.onerror = e => {
+      const er = e.error || "error";
+      if (er === "no-speech" || er === "aborted") { clearTimeout(errWait); errWait = setTimeout(after, 700); return; }  // ふつうはこのあと onend が来る
+      if (texts.length) return end(texts);
+      done = true; clearTimeout(hard); clearTimeout(quiet); clearTimeout(errWait); rej(er);
+    };
+    r.onend = after;
     r.start();
   });
 }
@@ -13016,14 +13043,29 @@ function runDay(d) {
   }
 }
 
+/* 「声が入らないときは」：説明ページを、いまの問題の画面の上に重ねて開く（閉じると同じ問題にもどる） */
+function openMicHelp() {
+  try { stopSpeak(); } catch (e) {}
+  closeMicHelp();
+  const o = document.createElement("div"); o.id = "michelp";
+  o.style.cssText = "position:fixed;inset:0;z-index:50;background:#f4f7fc;display:flex;flex-direction:column";
+  o.innerHTML = '<button class="btn" id="michelpclose" style="margin:0;border-radius:0;flex:none">✕ 閉じて、問題にもどる</button>' +
+    '<iframe src="mic_help.html?in=1" title="声が入らないときは" style="flex:1;border:0;width:100%"></iframe>';
+  document.body.appendChild(o); $("michelpclose").onclick = closeMicHelp;
+  return false;
+}
+function closeMicHelp() { const o = $("michelp"); if (o) o.remove(); }
+window.addEventListener("message", e => { if (e.origin === location.origin && e.data === "closeMicHelp") closeMicHelp(); });
+
 /* ---------- スピーキング ---------- */
 function speakOne(item, label, onPass, onSkip, skipText) {
   show(`<div class="card">
     <span class="tag">${label}</span>
-    <div class="hint" style="background:#fff8e1;border-radius:10px;padding:8px 12px;margin-top:10px">🤫 静かなところで、iPad（スマホ）を口の近くにして話そう</div>
+    <div class="hint" style="background:#fff8e1;border-radius:10px;padding:8px 12px;margin-top:10px">🤫 静かなところで、iPadを口の近くにして話そう</div>
     <button class="sub" id="play">▶ 質問を聞く</button>
     <div class="q" style="font-size:18px">${esc(item.h)}</div>
     <button class="mic" id="mic">🎤 タップして話す</button>
+    <a href="mic_help.html" class="helplink" onclick="return openMicHelp()">🔧 声が入らないときは（設定のしかた）</a>
     <div class="heard" id="heard">（ここにあなたの英語が出ます）</div>
     <div class="msg" id="msg"></div>
     <div id="mhelp"></div>
@@ -13034,13 +13076,15 @@ function speakOne(item, label, onPass, onSkip, skipText) {
   const mic = $("mic"), heard = $("heard"), msg = $("msg");
   $("play").onclick = () => speak([item.q]);
   $("skip").onclick = () => { stopSpeak(); onSkip(); };
-  let recording = false, tries = 0;
+  let recording = false, tries = 0, empties = 0;
   function check(texts) {
     tries++;
     heard.textContent = texts[0] ? "🗣 " + texts[0] : "（聞きとれませんでした）";
     if (judge(texts, item.k)) { msg.className = "msg ok"; msg.textContent = "Great! 伝わったよ！"; mic.disabled = true; setTimeout(onPass, 1200); return; }
     msg.className = "msg ng";
+    if (!texts[0]) empties++;
     msg.textContent = yesOnly(texts) ? "Yes / No のあとも最後まで言ってみよう（例：Yes, I do.）" : texts[0] ? "おしい！ 指示の形で、もう一回言ってみよう" : "もう一回、はっきり言ってみよう";
+    if (!texts[0] && empties >= 2) $("mhelp").innerHTML = `<div class="notice" style="border-color:var(--main);background:#eef4ff"><b>声が入らないみたい。</b>iPadを口に近づけて、🎤が赤くなってから、ひと息で言ってみよう。それでもだめなら、設定を確かめよう。<a href="mic_help.html" class="helplink" onclick="return openMicHelp()">🔧 声が入らないときは（設定のしかた）</a></div>`;
     mic.disabled = false; mic.textContent = "🎤 タップして話す";
   }
   function micDenied() {
@@ -13049,7 +13093,7 @@ function speakOne(item, label, onPass, onSkip, skipText) {
       <b>マイクを使えるようにする方法</b><br>
       ① 下の「読み込み直す」を押して、「マイクの使用を許可しますか？」が出たら <b>「許可」</b> を押す<br>
       ② それでも出ないとき：画面上のアドレスバーの左にある <b>「ぁあ」</b>（または「⋯」）→「Webサイトの設定」→「マイク」を <b>「許可」</b> にする<br>
-      ③ それでもだめなら、iPadの「設定」→「Safari」→「マイク」を「確認」か「許可」にする</div>
+      ③ それでもだめなら、iPadの「設定」→「Safari」→「マイク」を「確認」か「許可」にする<a href="mic_help.html" class="helplink" onclick="return openMicHelp()">🔧 声が入らないときは（設定のしかた）</a></div>
       <button class="btn" id="reload">読み込み直す</button>`;
     $("reload").onclick = () => location.reload();
     mic.disabled = false; mic.classList.remove("rec"); mic.textContent = "🎤 タップして話す";
@@ -13058,12 +13102,12 @@ function speakOne(item, label, onPass, onSkip, skipText) {
     stopSpeak(); msg.textContent = "";
     if (engine === "web") {
       mic.disabled = true; mic.classList.add("rec"); mic.textContent = "● 聞いています…話してね";
-      try { const t = await listenWeb(); mic.classList.remove("rec"); check(t); }
+      try { const t = await listenWeb(x => { heard.textContent = "🗣 " + x; }); mic.classList.remove("rec"); check(t); }
       catch (err) {
         mic.classList.remove("rec");
         if (err === "not-allowed" || err === "audio-capture") return micDenied();
         if (err === "no-speech" || err === "aborted") { check([]); return; }
-        engine = "whisper"; msg.textContent = "認識方法を切りかえます。準備ができたら、もう一度タップしてね。"; mic.textContent = "準備中…";
+        engine = "whisper"; msg.textContent = "認識方法を切りかえます。準備ができたら、もう一度タップしてね。"; $("mhelp").innerHTML = `<div class="notice" style="border-color:var(--main);background:#eef4ff">iPadの「音声入力」がオフかもしれません。<a href="mic_help.html" class="helplink" onclick="return openMicHelp()">🔧 声が入らないときは（設定のしかた）</a></div>`; mic.textContent = "準備中…";
         try { await loadWhisper(); mic.disabled = false; mic.textContent = "🎤 タップして話す"; msg.textContent = ""; }
         catch (e) { msg.className = "msg ng"; msg.textContent = "音声認識が使えません。飛ばして、あとで先生とやろう。"; }
       }
