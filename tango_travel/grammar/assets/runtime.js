@@ -37,11 +37,22 @@
     if(picked){u.voice=picked;u.lang=picked.lang;}
     window.speechSynthesis.speak(u);
   }
+  // 単語をさわったとき：その単語だけを鳴らす（文全体は読まない）。音読さんの単語音声 ../audio/w/ を使い、ないときは端末の声
+  function speakWord(word){
+    stopAudio();
+    const w=String(word||"").replace(/’/g,"'").replace(/^[^A-Za-z]+|[^A-Za-z]+$/g,"");
+    if(!w)return;
+    const hash=(window.GR_WORDS||{})[w.toLowerCase()];
+    if(!hash){speakNative(w);return;}
+    const a=new Audio("../audio/w/w_"+hash+".mp3");active=a;
+    a.onerror=()=>{if(active===a){active=null;speakNative(w)}};
+    a.play().catch(()=>{if(active===a){active=null;speakNative(w)}});
+  }
   function mix(a){const x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
   window.GR_HOOKS={
     questionCount:u=>COUNTS[u.bank]||0,
     loadQuestions:(u,n)=>loadBank(u.bank).then(a=>mix(a).slice(0,n)),
-    speak:voice,stopAudio,
+    speak:voice,speakWord,stopAudio,
     check:(q,a)=>q.type==="reorder"?Array.isArray(a)&&a.length===q.answerTokenIds.length&&a.every((x,i)=>x===q.answerTokenIds[i]):a===q.answerOptionId,
     getProgress:id=>Object.hasOwn(memory.progress,id)?memory.progress[id]:null,
     onSetFinished:r=>{

@@ -203,6 +203,24 @@
     });
     return b;
   }
+  // 英文の各単語をさわると、その単語だけが鳴る（文法の問題では文全体は読み上げない）。空欄（　）はそのまま
+  function wordLine(line, cls) {
+    var box = h("div", { class: "say words " + (cls || "") });
+    String(line).split(/(\(　\))/).forEach(function (part) {
+      if (part === "(　)") { box.appendChild(h("span", { class: "blank", "aria-label": "空欄" }, ["　"])); return; }
+      part.split(/([A-Za-z][A-Za-z'’\-]*[A-Za-z]|[A-Za-z])/).forEach(function (bit, i) {
+        if (!bit) return;
+        if (i % 2 === 1) {
+          var w = h("span", { class: "w", role: "button", tabindex: "0", "aria-label": "発音：" + bit }, [bit]);
+          var go = function (e) { w.classList.add("speaking"); setTimeout(function () { w.classList.remove("speaking"); }, 600); HOOKS.speakWord ? HOOKS.speakWord(bit) : HOOKS.speak(bit, { kind: "word" }); };
+          w.addEventListener("click", go);
+          w.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+          box.appendChild(w);
+        } else box.appendChild(document.createTextNode(bit));
+      });
+    });
+    return box;
+  }
   // 空欄つきの文を表示用ノードに
   function withBlank(line) {
     var parts = line.split("(　)"); var span = h("span");
@@ -386,13 +404,13 @@
     var qbox = h("div", { class: "q-box" });
     var fbSlot = h("div", { class: "q-fb" });
     root.appendChild(layout);
-    qbox.appendChild(h("p", { class: "instruction" }, [q.instructionJa, q.type === "reorder" ? null : h("span", { class: "hint" }, ["　英文をさわると読み上げます"])]));
+    qbox.appendChild(h("p", { class: "instruction" }, [q.instructionJa, q.type === "reorder" ? null : h("span", { class: "hint" }, ["　単語をさわると、その単語の発音が聞けます"])]));
 
     // 本文・会話・問題文（タップで読み上げ。空欄は読まない）
     var sent = h("div", { class: "sentence-list" });
-    if (q.context && q.type === "mc-reading") sent.appendChild(sayButton(withBlank(q.context), speakableBeforeCheck(q.context), "sentence"));
+    if (q.context && q.type === "mc-reading") sent.appendChild(wordLine(q.context, "sentence"));
     else if (q.type === "reorder") sent.appendChild(h("div", { class: "say jp" }, [q.prompt]));
-    else q.prompt.split("\n").forEach(function (line) { sent.appendChild(sayButton(withBlank(line), speakableBeforeCheck(line), "sentence")); });
+    else q.prompt.split("\n").forEach(function (line) { sent.appendChild(wordLine(line, "sentence")); });
     qbox.appendChild(sent);
     layout.appendChild(qbox);
 
@@ -414,7 +432,7 @@
         });
         shown.forEach(function (t) {
           if (placed.indexOf(t) >= 0) return;
-          bank.appendChild(h("button", { type: "button", class: "token", onclick: function () { HOOKS.speak(t.text, { kind: "token" }); placed.push(t); redraw(); } }, [t.text]));
+          bank.appendChild(h("button", { type: "button", class: "token", onclick: function () { placed.push(t); redraw(); } }, [t.text]));   // 答えのカードは押しても読み上げない（2026-12-13）
         });
         answer = placed.map(function (t) { return t.id; });
         checkBtn.disabled = placed.length !== q.tokens.length;
@@ -425,10 +443,9 @@
       var shownOpts = q.options.slice().sort(function () { return Math.random() - .5; }); // 並び順と正答は切りはなす
       shownOpts.forEach(function (o, k) {
         var card = h("div", { class: "choice", "data-id": o.id });
-        // 英語の部分をさわると、読み上げて、その選択肢を選ぶ（答え合わせまでは何度でも選び直せる）
+        // 選択肢をさわると、その選択肢を選ぶだけ（読み上げない）。答え合わせまでは何度でも選び直せる
         var main = h("button", { type: "button", class: "choice-main", role: "radio", "aria-checked": "false",
           onclick: function () {
-            HOOKS.speak(o.text, { kind: "choice" });
             answer = o.id; checkBtn.disabled = false;
             list.querySelectorAll(".choice").forEach(function (c) { c.classList.toggle("selected", c === card); c.querySelector(".choice-main").setAttribute("aria-checked", c === card ? "true" : "false"); });
           } }, [h("span", { class: "choice-key" }, [String(k + 1)]), o.text]);
@@ -455,8 +472,8 @@
       var fb = h("div", { class: "feedback " + (ok ? "ok" : "ng"), role: "status" }, [
         h("h3", null, [ok ? "正解！" : "おしい！"]),
         ok ? h("p", null, [q.explanationJa]) : steps(q.type === "reorder" ? (q.orderFeedbackJa || q.explanationJa) : (q.feedbackByOptionId[answer] || q.explanationJa)),
-        h("p", { class: "label" }, ["完成した英文（さわると読み上げ）"]),
-        sayButton(h("span", null, [q.completedSentence]), q.completedSentence, "completed"),
+        h("p", { class: "label" }, ["完成した英文（単語をさわると発音）"]),
+        wordLine(q.completedSentence, "completed"),
         h("p", { class: "label" }, ["日本語の意味"]),
         h("p", null, [q.translationJa])
       ]);
