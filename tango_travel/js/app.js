@@ -508,10 +508,15 @@ function showLead(gid) {
 
 /* ---------- トップ ---------- */
 /* 先生からのメッセージ（js/message.js を書きかえると変わる） */
+// parts を使うと、段落ごとに消える日（until）を決められる。until が "" の段落は消えない
 function teacherMsg() {
-  const m = window.TT_MESSAGE; if (!m || !String(m.text || "").trim()) return "";
-  if (m.until && TT.today() > m.until) return "";
-  return `<div class="tmsg"><b>📣 ${esc(m.from || "先生より")}</b><span>${esc(m.text)}</span></div>`;
+  const m = window.TT_MESSAGE; if (!m) return "";
+  const today = TT.today();
+  const parts = Array.isArray(m.parts) ? m.parts : [{text: m.text, until: m.until}];
+  const text = parts.filter(p => p && String(p.text || "").trim() && !(p.until && today > p.until))
+    .map(p => String(p.text).trim()).join("\n\n");
+  if (!text) return "";
+  return `<div class="tmsg"><b>📣 ${esc(m.from || "先生より")}</b><span>${esc(text)}</span></div>`;
 }
 // ===== 文法トラベルのポイントの受けとり（12/11）=====
 // 単語トラベルの記録（tangoTravel_v1）に書きこむのは、単語トラベルの画面だけ。
