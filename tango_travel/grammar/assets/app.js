@@ -284,7 +284,7 @@
       if (document.hidden) ctx.suspend(); else if (on) ctx.resume();
     });
     return {
-      play: play, set: set, isOn: function () { return on; },
+      play: play, stop: stop, set: set, isOn: function () { return on; },
       duck: function () { ramp(DUCK); }, unduck: function () { ramp(VOL); },
       button: function () {
         var b = h("button", { type: "button", class: "bgm-btn", "data-bgm": "1", onclick: function () { if (!on) { try { if (window.TTLock && TTLock.quiet()) TTLock.show(TTLock.bgmMessage); } catch (e) {} } set(!on); } });
@@ -551,7 +551,30 @@
   }
 
   /* ---------- 画面の切りかえ ---------- */
+  /* 12月15日（火）3時（日本時間）から、iPadのSafariで直接開いたときは使えない（単語トラベルと同じ決まり）。
+     ホーム画面の単語トラベルのアイコンから入ったときと、先生の確認用番号の端末は、今までどおり使える */
+  var GATE_AT = Date.UTC(2026, 11, 14, 18, 0, 0);
+  function iconGate() {
+    var ua = navigator.userAgent;
+    var ipad = /iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var icon = !!(window.navigator.standalone || (window.matchMedia && matchMedia("(display-mode: standalone)").matches));
+    var tester = false; try { tester = !!(window.TT && TT.isTester && TT.isTester()); } catch (e) {}
+    return ipad && !icon && Date.now() >= GATE_AT && !tester;
+  }
+  function viewGate() {
+    var d = document.createElement("section"); d.className = "card";
+    d.style.cssText = "max-width:600px;margin:24px auto;text-align:center;line-height:1.8";
+    d.innerHTML = '<div style="font-size:22px;font-weight:900;color:#b42323">⚠️ ここからは開けません</div>' +
+      '<p style="font-size:17px;margin:10px 0">12月15日（火）から、文法トラベルは、<b>ホーム画面の「単語トラベル」のアイコン</b>から開いてください。<br>アイコンから単語トラベルを開き、最初の画面の「📘 文法トラベル」を押すと使えます。</p>' +
+      '<a class="btn start" href="../index.html" style="display:inline-block;margin-top:6px">アイコンの作り方を見る（単語トラベルへ）</a>';
+    return d;
+  }
   function render() {
+    if (iconGate()) {
+      if (HOOKS.stopAudio) HOOKS.stopAudio();
+      BGM.stop(); var bs = document.getElementById("bgmSlot"); if (bs) bs.innerHTML = "";   // 音楽ボタンも出さない
+      document.body.classList.remove("on-title"); app.innerHTML = ""; app.appendChild(viewGate()); return;
+    }
     var hash = location.hash || "#/", view;
     if (CONFIG.TT_ONLY && !ttRead() && !CONFIG.DEMO && hash !== "#/") { location.replace("#/"); hash = "#/"; }
     var m = hash.match(/^#\/unit\/([\w-]+)/);
@@ -580,9 +603,9 @@
   }
 
   document.getElementById("pointNote").textContent = "正解すると、単語トラベルのポイントが増えます。";
-  var slot = document.getElementById("bgmSlot"); if (slot) slot.appendChild(BGM.button());
+  var slot = document.getElementById("bgmSlot"); if (slot && !iconGate()) slot.appendChild(BGM.button());
   // どこかを最初にさわったときにも鳴らしはじめる（iPad の決まりに合わせる）
-  document.addEventListener("pointerdown", function once() { BGM.play(); document.removeEventListener("pointerdown", once); });
+  document.addEventListener("pointerdown", function once() { if (iconGate()) return; BGM.play(); document.removeEventListener("pointerdown", once); });
   // 単語トラベルへもどるときは、最初の画面ではなく単語トラベルのホームへ（単語トラベルの tt_back のしくみ）
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a.to-tango, a.tt-back, a.kotoba-tile");
