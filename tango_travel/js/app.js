@@ -589,7 +589,7 @@ function showHome(first) {
   let bd = ""; try { const q = new URLSearchParams(location.search).get("bonusdate"); if (q && TT.isTester() && /^\d{4}-\d{2}-\d{2}$/.test(q)) bd = q; } catch (e) {}
   TT.dayBonus(bd);
   const lc = TT.lifecycle(); const g = TT.grade();
-  const ms = (window.TT_MISSIONS || []).filter(m => { const t = TT.today(); return (!m.from || t >= m.from) && (!m.to || t <= m.to) && (!m.grades || m.grades.indexOf(g) >= 0 || (m.id === "fuyu2026" && TT.isTester())) && m.ready !== false; });
+  const ms = (window.TT_MISSIONS || []).filter(m => { const t = TT.today(); return (!m.from || t >= m.from) && (!m.to || t <= m.to) && (!m.grades || m.grades.indexOf(TT.grade()) >= 0) && m.ready !== false; });
   const basicTop = g === 1 && TT.today() <= (s.entryYear + "-" + (TT.C.BASIC_TOP_UNTIL || "05-31"));
   const rec = Practice.recommend();
   show(`<div class="bar"><div class="t">単語トラベル</div>
