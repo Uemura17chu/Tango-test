@@ -1,5 +1,14 @@
 window.SONGS = [
   {
+    "id": "song22",
+    "title": "空の色、覚えてる？",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "sora-no-iro.mp3",
+    "img": "sora-no-iro.webp",
+    "added": "2026-12-15"
+  },
+  {
     "id": "song21",
     "title": "ONE TEAM! コートのビート",
     "artist": "単語トラベル",
