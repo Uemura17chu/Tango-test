@@ -9,9 +9,10 @@ const Games = (() => {
   const stopAll = () => { timers.forEach(t => { clearTimeout(t); clearInterval(t); }); timers = []; cancelAnimationFrame(rafId); };
   let rafId = 0;
 
-  function frame(title, inner, bg) {
+  function frame(title, inner, bg, outsidePrompt) {
+    const stage = `<div class="stage" id="stage" style="background-image:url(${G}${bg}.webp)">${inner}</div>`;
     show(`<div class="bar"><button class="back" id="gq">× やめる</button><div class="t">${esc(title)}</div><span class="chip" id="hudr"></span></div>
-      <div class="stage" id="stage" style="background-image:url(${G}${bg}.webp)">${inner}</div>`);
+      ${outsidePrompt ? `<div class="mole-board">${outsidePrompt}${stage}</div>` : stage}`);
   }
   function end(title, score, back, note) {
     stopAll();
@@ -183,7 +184,8 @@ const Games = (() => {
   function mole(words, back) {
     const HOLES = [[23.8, 56.6], [50.8, 56.6], [77.7, 56.6], [21.5, 80.3], [51.1, 80.4], [81.4, 80.3]];
     frame("もぐらたたき", `<div class="hud"><span id="sc">0 / 10</span><span id="rd">1 回目</span></div>
-      <div class="gq" style="top:56px;bottom:auto"><div class="jp" id="mjp"></div></div><div id="ml"></div>`, "game_mole_bg");
+      <div id="ml"></div>`, "game_mole_bg",
+      `<div class="gq mole-prompt"><div class="jp" id="mjp"></div></div>`);
     quit(back);
     let round = 0, score = 0, lock = false; const pool = shuffle(words);
     const next = () => {

@@ -73,7 +73,7 @@ const Play = (() => {
     const hint = {all: "新しいものほど左上に並びます。", game: "ゲームは1回ごとにコインを使います。", music: "音楽は1回交換すれば、何回でも聞けます。", book: "本・漫画・絵本は1回交換すれば、何回でも読めます。"}[tab];
     show(`${TT.isTester() ? `<div class="msg" style="background:#e6f7ee;color:#1d6b40;font-weight:800;margin-bottom:6px">先生の確認用の番号（${esc(String(TT.curNum()))}）です。コインを使わずに、全部ためせます。</div>` : ""}<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">コインで使えるもの</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span>${sndBtn()}</div>
       <div class="tabs">${TABS.map(([id, name]) => `<button class="tab${tab === id ? " on" : ""}" data-tab="${id}" aria-pressed="${tab === id}">${name}</button>`).join("")}</div>
-      <div class="msg" style="background:#fff4d6;color:#5a3d00;border:2px solid #f0a919;font-weight:800;margin:8px 0 4px;line-height:1.6">⏰ 平日の昼間（8時30分〜15時40分）は、コインの交換とゲームはできません。本や音楽など交換ずみのものは、いつでも使えます。${(window.TTLock && TTLock.quiet()) ? "<br>（今は使えない時間です）" : ""}</div>
+      <div id="ttHoursNote" class="msg" style="background:#fff4d6;color:#5a3d00;border:2px solid #f0a919;font-weight:800;margin:8px 0 4px;line-height:1.6"${hoursOn() ? "" : " hidden"}>⏰ 平日の昼間（8時30分〜15時40分）は、コインの交換とゲームはできません。本や音楽など交換ずみのものは、いつでも使えます。<br>（今は使えない時間です）</div>
       <div class="hint">${hint}</div>
       ${tab === "music" && items().some(x => x.type === "music" && x.src && owns(s, x)) ? `<button class="btn green" id="player" style="margin:8px 0 0">🎧 コインで交換した音楽を聴く</button>` : ""}
       <div class="playgrid">${list.map(card).join("")}</div>
@@ -82,6 +82,12 @@ const Play = (() => {
     if ($("player")) $("player").onclick = () => player();
     document.querySelectorAll("[data-c]").forEach(b => b.onclick = () => use(items().find(x => x.k === +b.dataset.c)));
   }
+  // 2026-12-14 授業時間の黄色い案内：平日8:30〜15:40（TTLock.quiet と同じ判定）だけ表示。開いたままでも1分ごとに切り替える。表示だけで、交換・ゲームの判定は変えない
+  function hoursOn() { try { return !!(window.TTLock && TTLock.quiet()); } catch (e) { return false; } }
+  function hoursSync() { const el = document.getElementById("ttHoursNote"); if (el) el.hidden = !hoursOn(); }
+  setInterval(hoursSync, 30 * 1000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) hoursSync(); });
+  window.addEventListener("pageshow", hoursSync);
   function ask(text, ok) {
     const o = overlay(`<div class="h1" style="font-size:20px">${text}</div>
       <button class="btn gold" id="yes">はい</button><button class="btn gray" id="no">やめる</button>`);

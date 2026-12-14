@@ -121,6 +121,12 @@ input{font:inherit}
 .mole{background:none;padding:0;position:absolute;width:20%;aspect-ratio:1;transform:translate(-50%,-100%);transition:transform .18s}
 .mole img{width:100%;pointer-events:none}
 .mole b{position:absolute;left:14%;right:14%;top:10%;height:22%;display:flex;align-items:center;justify-content:center;font-size:clamp(12px,2.1vw,20px);font-weight:900;color:#3a2a10;pointer-events:none;text-align:center;line-height:1}
+.mole-board{position:relative}
+.mole-board .mole-prompt{top:56px;bottom:auto}
+@media (max-width:600px) {
+  .mole-board .mole-prompt{position:static;transform:none;width:100%;margin:0 0 8px;overflow-wrap:anywhere}
+  .mole-board .mole b{left:4%;right:4%;height:auto;top:9%;display:block;font-size:clamp(10px,2.7vw,13px);overflow-wrap:anywhere}
+}
 .hole-mask{position:absolute;overflow:hidden}
 .mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:56px 14px 14px;position:absolute;inset:0}
 .mem .c{border-radius:12px;background:center/cover no-repeat;position:relative;box-shadow:0 4px 8px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:clamp(14px,2.4vw,22px);text-align:center;padding:4px;transition:transform .25s}
