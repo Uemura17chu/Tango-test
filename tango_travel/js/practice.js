@@ -47,15 +47,15 @@ const Practice = (() => {
     return {set, text, short: setName(set)};
   }
   /* ---------- 特別練習（期間限定。学年ごとに1つ。おすすめ練習のボタンと入れかわる） ----------
-     どちらも冬休みの宿題用。2027年1月8日（金）の終わり（1月9日 0:00 日本時間）までホームに出す。
+     どちらも冬休みの間の特別練習（宿題ではない）。2027年1月8日（金）の終わり（1月9日 0:00 日本時間）までホームに出す。
      そのあとは自動でいつものおすすめ練習にもどる。predict: 0 なので「予想得点」（16点満点）は出さない。完走の＋5ポイントはつく。
      ・1年：Our Project 2 の New Words 10語（id 244〜253。データ上は Program 7 のまとまり）
      ・2年：Our Project 5 の New Words 13語（id 743〜755。データ上は Program 6 のまとまり）
      （前回：1年 Program 7 単語テスト、2026年12月11日 14:00 まで、予想得点あり） */
   const TESTS = [
-    {grade: 1, prog: 7, until: Date.UTC(2027, 0, 8, 15, 0, 0), label: "Our Project 2 特別練習", sub: "冬休みの宿題（1月8日まで）", predict: 0,
+    {grade: 1, prog: 7, until: Date.UTC(2027, 0, 8, 15, 0, 0), label: "Our Project 2 特別練習", sub: "1月8日まで", predict: 0,
       ids: [244, 245, 246, 247, 248, 249, 250, 251, 252, 253]},
-    {grade: 2, prog: 6, until: Date.UTC(2027, 0, 8, 15, 0, 0), label: "Our Project 5 特別練習", sub: "冬休みの宿題（1月8日まで）", predict: 0,
+    {grade: 2, prog: 6, until: Date.UTC(2027, 0, 8, 15, 0, 0), label: "Our Project 5 特別練習", sub: "1月8日まで", predict: 0,
       ids: [743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755]}
   ];
   function testFocus() { const g = TT.grade() || 1; return TESTS.find(t => t.grade === g && Date.now() < t.until) || null; }
