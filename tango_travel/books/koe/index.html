@@ -14,7 +14,9 @@ body{transition:background 1.6s ease,color 1.6s ease}
 body.dark{background:#161B26;color:#E8EAF0}
 .app{min-height:100%;display:flex;flex-direction:column;max-width:860px;margin:0 auto;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
 .top{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px}
-.top .bk{font-size:13px;color:var(--sub);letter-spacing:.08em}
+.top{position:sticky;top:0;z-index:20;background:var(--paper);padding-top:env(safe-area-inset-top);transition:background 1.6s ease}body.dark .top{background:#161B26}
+.ttback{font-size:14px;font-weight:700;color:#3B5B7A;text-decoration:none;border-radius:999px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}body.dark .ttback{color:#BFD3EA}
+.top .bk{font-size:13px;color:var(--sub);letter-spacing:.08em;flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 body.dark .top .bk{color:#8E96A8}
 .btn{font:inherit;font-size:15px;border:0;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;background:#EFE8DA;color:var(--ink)}
 .btn:disabled{opacity:.35;cursor:default}
@@ -65,7 +67,7 @@ body.dark .bar{background:#2A3142}
 </head>
 <body>
 <div class="app">
-  <div class="top"><span class="bk">声が見えるまち</span><button class="btn" id="home">最初から</button></div>
+  <div class="top"><a class="ttback" href="../../index.html">← 単語トラベルにもどる</a><span class="bk">声が見えるまち</span><button class="btn" id="home">最初から</button></div>
   <main class="stage" id="stage" aria-live="polite"></main>
   <div class="nav">
     <button class="btn" id="prev" aria-label="前のページへ">← 前へ</button>
