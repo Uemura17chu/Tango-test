@@ -95,7 +95,7 @@ const Play = (() => {
     o.querySelector("#yes").onclick = () => { if (done) return; done = true; o.remove(); ok(); };
     o.querySelector("#no").onclick = () => o.remove();
   }
-  const short = () => pop("コインが足りません", "#e04f4f");
+  const short = () => { if ((function(){try{return !!(window.TTLock&&TTLock.justBlocked&&TTLock.justBlocked());}catch(e){return false;}})()) return; pop("コインが足りません", "#e04f4f"); };   // 昼間に止めたときは「足りません」を出さない
   function use(x) {
     if (!x || x.soon) return;
     if (x.song) return leave("rewards/music/index.html?deck=morning-20261208-all&song=" + encodeURIComponent(x.id));
@@ -145,7 +145,7 @@ const Play = (() => {
     ask(text, () => {
       if (rwBusy) return; rwBusy = true;
       const r = RW.buy(x.rw); rwBusy = false;
-      if (!r.ok) { pop(/足りません/.test(r.msg || "") ? "コインが足りません" : r.msg, "#e04f4f"); return menu(); }
+      if (!r.ok) { if (!r.locked) pop(/足りません/.test(r.msg || "") ? "コインが足りません" : r.msg, "#e04f4f"); return menu(); }
       go();
     });
   }
@@ -179,7 +179,7 @@ const Play = (() => {
     const o = overlay(`<img src="img/ui/ui_${best ? "trophy" : "star"}.webp" style="width:110px"><div class="h1">${best ? "ハイスコア更新！" : "おしまい！"}</div>
       <div class="big">${score}${unit || ""}</div><div class="hint">ハイスコア ${hi(g.id)}${unit || ""}</div>
       <button class="btn gold" id="pa">もう一度（${TT.C.GAME_COST || 120}コイン）</button><button class="btn gray" id="pm">もどる</button>`);
-    o.querySelector("#pa").onclick = () => { o.remove(); if (!TT.spend(TT.C.GAME_COST || 120, "ゲーム：" + g.name)) { pop("ポイントが足りません", "#e04f4f"); return menu(); } start(g); };
+    o.querySelector("#pa").onclick = () => { o.remove(); if (!TT.spend(TT.C.GAME_COST || 120, "ゲーム：" + g.name)) { if (!(function(){try{return !!(window.TTLock&&TTLock.justBlocked&&TTLock.justBlocked());}catch(e){return false;}})()) pop("ポイントが足りません", "#e04f4f"); return menu(); } start(g); };
     o.querySelector("#pm").onclick = () => { o.remove(); menu(); };
   }
   const hud = (l, r) => `<div class="hud"><span id="hl">${l}</span><span id="hr">${r}</span></div>`;

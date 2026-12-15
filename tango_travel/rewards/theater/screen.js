@@ -25,7 +25,7 @@ async function buy(){
  if(!window.RW?.ITEMS?.[FILMS[i].id])return notice('作品のポイントに接続されていません。');
  if(owns(i))return detail(i);
  lock=true;const b=$('[data-buy]');if(b)b.disabled=true;
- try{const result=await RW.buy(FILMS[i].id);if(result?.ok&&owns(i)){wallet();if(current===i)detail(i)}else notice(result?.msg||'コインが足りません。')}
+ try{const result=await RW.buy(FILMS[i].id);if(result?.ok&&owns(i)){wallet();if(current===i)detail(i)}else if(!result?.locked)notice(result?.msg||'コインが足りません。')}
  catch{notice('取得できませんでした。')}finally{lock=false;if(b)b.disabled=false}
 }
 function start(muted){

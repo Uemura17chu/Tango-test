@@ -44,7 +44,7 @@ function home(){
  const btn=!reg?"<p>学校用の本体から入ってください。</p>":have?buyButton(RW.activeRun(ID)&&get(SLOT,null)?"つづきから":"町のくじを引く","draw","primary"):RW.PROTO?buyButton(RW.ITEMS[ID].cost+"コインで５回分を交換する","buy","primary"):"<p>単語トラベルの一覧で、コインと５回分を交換してね。</p>";
  app.innerHTML=hero("より道の旅","英語の看板をたよりに、知らない小さな町へ。<br>１回３分、６つの町と18枚のおみやげ。",btn+buyButton("おみやげ棚 "+num()+"/18","shelf"))+'<section class="shell"><h2>きょうは、どの町へ？</h2><p>くじで町を選ぶと１回使います。途中で間違えても、答えを見て先へ進めます。</p><div class="tiles">'+towns.map(([n],i)=>'<article class="tile"><img src="'+mapImg(i)+'" alt=""><p>'+n+'</p></article>').join("")+'</div><p class="hint">'+(RW.PROTO?"試作用ポイントで遊べます。本物の残高や学校の報告には反映しません。":"成績・報告QRへの反映はありません。")+'</p><p class="notice" id="note" role="status">'+esc(message)+'</p></section>';
 }
-function price(){const r=RW.buy(ID);message=r.ok?"５回分を取得しました。町のくじを引こう。":r.msg;home();}
+function price(){const r=RW.buy(ID);message=r.ok?"５回分を取得しました。町のくじを引こう。":(r.locked?"":r.msg);home();}
 function draw(){
  if(run)return;const g=RW.start(ID);if(!g.ok){message="のこりの回数がありません。";home();return;}
  const old=get(SLOT,null);if(g.resumed&&old&&old.town>=0&&old.town<towns.length) run=old;

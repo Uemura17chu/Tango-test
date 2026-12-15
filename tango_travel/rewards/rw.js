@@ -63,7 +63,7 @@
       var x = load();
       if (it.kind === "own" && (x.own[id] || tester())) return {ok: true, already: true};
       if (it.kind === "plays" && (x.plays[id] || 0) > 0) return {ok: false, msg: "まだ " + x.plays[id] + " 回のこっています。使い切ってから、もう一度コインで交換してね。"};
-      if (!pay(it.cost, (it.kind === "plays" ? "ゲーム：" : /^song/.test(id) ? "音楽：" : "本：") + it.title)) return {ok: false, msg: "ポイントが足りません（" + it.cost + "ポイント必要）"};
+      if (!pay(it.cost, (it.kind === "plays" ? "ゲーム：" : /^song/.test(id) ? "音楽：" : "本：") + it.title)) return (function(){try{return !!(window.TTLock&&TTLock.justBlocked&&TTLock.justBlocked());}catch(e){return false;}})() ? {ok: false, locked: true, msg: ""} : {ok: false, msg: "ポイントが足りません（" + it.cost + "ポイント必要）"};   // 昼間に止めたときは「足りません」を返さない
       x = load();   // pay で書きかわった試作ポイントを読み直す
       if (it.kind === "own") x.own[id] = Date.now(); else x.plays[id] = it.n;
       keep(x); return {ok: true};

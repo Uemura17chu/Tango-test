@@ -105,7 +105,7 @@ const Manga = (() => {
         <a class="pcard" href="books/koe/index.html" style="background-image:url(books/koe/images/cover.webp);text-decoration:none;color:inherit"><span class="cost" style="color:#1d6b40">無料</span><span class="pt"><b>絵本「声が見えるまち」</b><small>きみの声は、ここにある。</small></span></a></div>`);
     document.querySelectorAll("[data-e]").forEach(b => b.onclick = () => {
       const e = EPISODES.find(x => x.id === b.dataset.e);
-      if (!owned(e.id)) { if (!TT.spend(cost, "漫画：第" + e.no + "話")) { pop("ポイントが足りません", "#e04f4f"); return; } const st = TT.get(); st.manga = st.manga || {}; st.manga[e.id] = TT.today(); TT.save(); }
+      if (!owned(e.id)) { if (!TT.spend(cost, "漫画：第" + e.no + "話")) { if (!(function(){try{return !!(window.TTLock&&TTLock.justBlocked&&TTLock.justBlocked());}catch(e){return false;}})()) pop("ポイントが足りません", "#e04f4f"); return; } const st = TT.get(); st.manga = st.manga || {}; st.manga[e.id] = TT.today(); TT.save(); }
       read(e);
     });
   }

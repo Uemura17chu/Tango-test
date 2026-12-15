@@ -13,7 +13,7 @@ const TTHost={
  async purchase(){
   if(!TTReg())return {owned:false,reason:"unregistered"};
   const s=TT.get();if(TT.isTester()||(s.books||{})[id])return {owned:true};
-  if(!TT.spend(cost,"漫画：500円の、その先。"))return {owned:false,reason:"insufficient"};
+  if(!TT.spend(cost,"漫画：500円の、その先。"))return {owned:false,reason:(function(){try{return !!(window.TTLock&&TTLock.justBlocked&&TTLock.justBlocked());}catch(e){return false;}})()?"locked":"insufficient"};
   const t=TT.get();t.books=t.books||{};t.books[id]=TT.today();TT.save();return {owned:true};
  }
 };
@@ -43,6 +43,7 @@ async function unlock(){
  try{
    if(embedded){const h=host();if(!h)throw new Error("現在は単語トラベルのポイントに接続されていません。");
      const r=await h.purchase({id,cost});
+     if(r?.reason==="locked")return;   // 昼間に止めたときは、お知らせの窓だけ（「足りません」は出さない）
      if(!r?.owned)throw new Error(r?.reason==="insufficient"?"コインが足りません（"+cost+"コイン必要）":r?.reason==="unregistered"?"先に単語トラベルで、出席番号を登録してね。":"取得できませんでした。");
    }else{try{localStorage.setItem(key,"1");}catch{}}
    opened=true;const go=selected;selected=null;go===null?home():read(go);

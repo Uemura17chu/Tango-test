@@ -24,7 +24,7 @@
           var s = load(m);
           if (a.type === "redeem" && !s.unlocked) {
             if (!window.TT || !TT.get || !TT.get()) throw new Error("先に単語トラベルで出席番号を登録してね。");
-            if (!TT.spend(cost(), "ゲーム：夜明けまで、あと5枚")) throw new Error("コインが足りません（" + cost() + "コイン必要）。練習でコインをためよう。");
+            if (!TT.spend(cost(), "ゲーム：夜明けまで、あと5枚")) throw new Error((function(){try{return !!(window.TTLock&&TTLock.justBlocked&&TTLock.justBlocked());}catch(e){return false;}})() ? "平日の昼間（8時30分〜15時40分）は、コインの交換はできません。" : "コインが足りません（" + cost() + "コイン必要）。練習でコインをためよう。");
           }
           var n = m.apply(s, a);
           keep(n);

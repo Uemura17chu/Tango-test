@@ -71,10 +71,14 @@
     } catch (e) {}
   }
 
+  // 直近の交換操作が時間制限で止まったかを返す。前の操作の判定は引き継がない。
+  var lastSpendBlocked = false;
+  function justBlocked() { return lastSpendBlocked; }
   if (window.TT && TT.spend) {
     var spend = TT.spend;
     TT.spend = function () {
-      if (locked()) { show(); return false; }   // 交換しない（コインは減らない）
+      lastSpendBlocked = locked();
+      if (lastSpendBlocked) { show(); return false; }   // 交換しない（コインは減らない）
       return spend.apply(this, arguments);
     };
   }
@@ -104,5 +108,5 @@
     onQuiet(block);
     document.addEventListener("visibilitychange", function () { if (!document.hidden) chk(); });
   }
-  window.TTLock = { guardMessage: GUARD_MSG, block: block, bgmMessage: MSG_BGM, musicMessage: MSG_MUSIC, locked: locked, quiet: locked, message: MSG, show: show, onQuiet: onQuiet, bgm: bgm };
+  window.TTLock = { justBlocked: justBlocked, guardMessage: GUARD_MSG, block: block, bgmMessage: MSG_BGM, musicMessage: MSG_MUSIC, locked: locked, quiet: locked, message: MSG, show: show, onQuiet: onQuiet, bgm: bgm };
 })();
