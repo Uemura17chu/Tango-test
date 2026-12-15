@@ -292,7 +292,10 @@ const Practice = (() => {
       b.classList.add(ok ? "ok" : "ng");
       document.querySelectorAll(".choice").forEach(x => { if (opts[+x.dataset.k].id === w.id) x.classList.add("ok"); });
       if (showEn || !ok) say(w.en);
-      judge(w, ok, kind, done, $("fb"));
+      const fb = $("fb");
+      judge(w, ok, kind, done, fb);
+      // 聞いてえらぶ：答え合わせのあとだけ、正解の英単語のスペルを見せる（正解したときも）。答える前は出さない。
+      if (!showEn && ok && fb && fb.isConnected) fb.innerHTML = `せいかい！ <b>${esc(w.en)}</b>（${esc(w.ja)}）`;
     });
   }
   function typeQ(w, head, done, listen) {
