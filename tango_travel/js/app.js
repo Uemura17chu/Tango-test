@@ -272,7 +272,7 @@ async function boot() {
   const s0 = TT.get();
   if (bk && s0 && s0.entryYear && !TT.needNumber() && s0.name && s0.avatar) {
     // 英文法トラベルから「ことばの部屋」「全都市アルバム」などへ行き、そこから帰ってきたときは英文法トラベルへ
-    if (bk === "gram") { location.replace("grammar/index.html#/levels"); return; }
+    if (bk === "gram") { location.replace("eibunpo/index.html#/levels"); return; }
     if (bk === "kotoba") { location.replace("kotoba.html"); return; }
     if (bk.indexOf("play:") === 0) return Play.menu(bk.slice(5) || undefined);
     // 英文法トラベルの下のタイル（会員カード・旅の地図・旅のアルバム・ポイント通帳・先生に報告）から来たとき
@@ -426,7 +426,7 @@ function showTitle(msg) {
   if ($("mvagain")) $("mvagain").onclick = () => Move.send();
   SND.play("title");
   if ($("mvin")) $("mvin").onclick = () => Move.menu();
-  if ($("gram")) $("gram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "grammar/index.html"; };
+  if ($("gram")) $("gram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "eibunpo/index.html"; };
   if ($("kanji")) $("kanji").onclick = () => { location.href = "/kanji-travel/"; };   // 漢字トラベル（同じ uemura17chu.github.io の中。iPad だけで使う）
   if ($("go")) $("go").onclick = () => {
     const s = TT.get();
@@ -531,7 +531,27 @@ function gramWho(s) { return s && s.entryYear && s.gram && s.gram.id ? s.gram.id
 function gramLog() { try { const x = JSON.parse(localStorage.getItem("tt_gram_log")); return Array.isArray(x) ? x : []; } catch (e) { return []; } }
 // 記録が消されていたら、英文法トラベルの受けとり待ちも捨てる（あとで古い分が届いても、何も起きない）
 function gramDropIfNoRecord() { try { if (localStorage.getItem("tangoTravel_v1") == null) localStorage.removeItem("tt_gram_log"); } catch (e) {} }
+// ポイント通帳の記録名：これからは「英文法トラベルで正解」。今までの「文法トラベルで正解」は、
+// 2026-12-17 3:00（日本時間）より後に初めて開いたとき、1回だけ書きかえる（t だけ。n・b・d・points は変えない）。
+// 済みの印は s.bookRen（成績QR・引っ越しQRには入らない）。保存の直前に記録を読み直し、ほかの画面が書きかえていたら保存しない（次に開いたとき、もう一度ためす）。
+const GRAM_OLD = "文法トラベルで正解", GRAM_NEW = "英文法トラベルで正解", GRAM_RENAME_AT = Date.parse("2026-12-16T18:00:00Z");
+function renameGramBook() {
+  try {
+    if (Date.now() < GRAM_RENAME_AT) return false;
+    if (!ttResync()) return false;
+    const s = TT.get(); if (!s || !s.entryYear || s.bookRen === 1) return false;
+    const raw = localStorage.getItem("tangoTravel_v1");
+    const hit = (s.book || []).filter(b => b && b.t === GRAM_OLD);
+    hit.forEach(b => { b.t = GRAM_NEW; });
+    s.bookRen = 1;
+    if (localStorage.getItem("tangoTravel_v1") !== raw || !TT.save()) {   // 食いちがい・保存失敗 → 元にもどす
+      hit.forEach(b => { b.t = GRAM_OLD; }); delete s.bookRen; return false;
+    }
+    return true;
+  } catch (e) { return false; }
+}
 function applyGrammarPoints() {
+  renameGramBook();
   if (!ttResync()) return 0;                        // 記録が消えている・読みなおし中 → 何も書かない（古い記録を復活させない）
   const s = TT.get(); if (!s || !s.entryYear) return 0;
   if (!gramWho(s)) {   // この記録に初めて番号をつける（英文法トラベルはこの番号がないと記録しない）
@@ -547,9 +567,9 @@ function applyGrammarPoints() {
   const keep = {points: s.points, book: s.book ? s.book.slice() : s.book, b0: s.book && s.book[0] ? Object.assign({}, s.book[0]) : null, gram: s.gram};
   s.gram = {id: who, done: top, carry: Math.max(0, total - n)};
   if (n > 0) {
-    const t = "文法トラベルで正解", d = TT.jstToday(); s.points += n;
+    const t = GRAM_NEW, d = TT.jstToday(); s.points += n;   // 新しい記録名（12/16 上村先生：英文法トラベルに統一）
     const b = s.book && s.book[0];
-    if (b && b.d === d && b.t === t) { b.n += n; b.b = s.points; } else { (s.book = s.book || []).unshift({d, t, n, b: s.points}); if (s.book.length > 300) s.book.length = 300; }
+    if (b && b.d === d && (b.t === t || b.t === GRAM_OLD)) { b.t = t; b.n += n; b.b = s.points; } /* 同じ日の古い名前の行は、まとめて新しい名前に */ else { (s.book = s.book || []).unshift({d, t, n, b: s.points}); if (s.book.length > 300) s.book.length = 300; }
   }
   if (!TT.save()) {   // 保存に失敗 → 画面の記録も元にもどす（次に開いたとき、もう一度受けとる）
     s.points = keep.points; s.book = keep.book; if (keep.b0 && s.book && s.book[0]) Object.assign(s.book[0], keep.b0); s.gram = keep.gram; return 0;
@@ -582,7 +602,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) try 
 // 英文法トラベルのタイルから開いた画面は、「もどる」で英文法トラベルへ帰す（1回だけ）
 let backToGram = false;
 function showHome(first) {
-  if (backToGram) { backToGram = false; location.href = "grammar/index.html#/levels"; return; }
+  if (backToGram) { backToGram = false; location.href = "eibunpo/index.html#/levels"; return; }
   if (iconGate()) return showTitle();
   SND.play("title");
   const s = TT.get(); const c = DB.route[s.city - 1]; const nx = DB.route[s.city];
@@ -652,7 +672,7 @@ function showHome(first) {
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
   $("book").onclick = showBook; $("rep").onclick = showReport;
   $("kotoba").onclick = () => { try { sessionStorage.setItem("tt_kfrom", "home"); } catch (e) {} location.href = "kotoba.html"; };
-  if ($("toGram")) $("toGram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "grammar/index.html"; };
+  if ($("toGram")) $("toGram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "eibunpo/index.html"; };
   // 漢字トラベルへ（上の帯の紫のボタンと、下のパネル）
   ["toKanji", "kanjiTile"].forEach(id => { if ($(id)) $(id).onclick = () => { location.href = "/kanji-travel/"; }; });
   if ($("icg")) $("icg").onclick = () => showIconGuide();
