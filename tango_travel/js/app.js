@@ -415,6 +415,7 @@ function showTitle(msg) {
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
     ${gate ? "" : `<button id="gram" class="gramsky" aria-label="英文法トラベル（英文法を一気に総復習）">📘 英文法トラベル</button>`}
+    ${gate ? "" : `<button id="kanji" class="gramsky kanjisky" aria-label="漢字トラベル（指で漢字を書く）">✍️ 漢字トラベル</button>`}
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
@@ -426,6 +427,7 @@ function showTitle(msg) {
   SND.play("title");
   if ($("mvin")) $("mvin").onclick = () => Move.menu();
   if ($("gram")) $("gram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "grammar/index.html"; };
+  if ($("kanji")) $("kanji").onclick = () => { location.href = "/kanji-travel/"; };   // 漢字トラベル（同じ uemura17chu.github.io の中。iPad だけで使う）
   if ($("go")) $("go").onclick = () => {
     const s = TT.get();
     if (!s || !s.entryYear) return showRegister();
@@ -599,6 +601,7 @@ function showHome(first) {
   const rec = Practice.recommend();
   show(`<div class="bar"><div class="t">単語トラベル</div>
       <button class="chip" id="toGram" style="background:#2f7fd8;color:#fff;font-weight:800;border:none;cursor:pointer">📘 英文法トラベルへ</button>
+      <button class="chip" id="toKanji" style="background:#7b4fc9;color:#fff;font-weight:800;border:none;cursor:pointer">✍️ 漢字トラベルへ</button>
       <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
@@ -623,6 +626,7 @@ function showHome(first) {
       <button class="tile" id="alb"><span class="ic">📸</span>旅のアルバム</button>
       ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>公開プレビュー</small></a>` : ""}
       <button class="tile" id="kotoba"><span class="ic">🌏</span>ことばの部屋<small>英語の級・中国語・ロシア語</small></button>
+      <button class="tile" id="kanjiTile" style="background:#f3edfc;border:2px solid #7b4fc9"><span class="ic">✍️</span><span style="color:#5b33a6">漢字トラベル</span><small>指で漢字を書く（iPad）</small></button>
       <button class="tile" id="book"><span class="ic">📒</span>ポイント通帳</button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
@@ -649,6 +653,8 @@ function showHome(first) {
   $("book").onclick = showBook; $("rep").onclick = showReport;
   $("kotoba").onclick = () => { try { sessionStorage.setItem("tt_kfrom", "home"); } catch (e) {} location.href = "kotoba.html"; };
   if ($("toGram")) $("toGram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "grammar/index.html"; };
+  // 漢字トラベルへ（上の帯の紫のボタンと、下のパネル）
+  ["toKanji", "kanjiTile"].forEach(id => { if ($(id)) $(id).onclick = () => { location.href = "/kanji-travel/"; }; });
   if ($("icg")) $("icg").onclick = () => showIconGuide();
   if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(null, "old");
   if ($("icgNew")) $("icgNew").onclick = () => showIconGuide(null, "new");
