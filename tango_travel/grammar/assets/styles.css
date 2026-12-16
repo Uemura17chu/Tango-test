@@ -1,4 +1,4 @@
-/* 英語の文法　一気に総復習 — 画面の枠
+/* 英文法　一気に総復習 — 画面の枠
    色は :root の変数で差し替えできます。 */
 :root{
   --bg:#e9f7fd; --bg2:#d3eefa; --card:#ffffff; --ink:#0f3550; --ink2:#3d5f75;
@@ -233,7 +233,7 @@ body.on-title .to-tango{display:none}
 @media (max-width:600px){.to-tango{padding:0 10px;font-size:14px}}
 
 /* ===== 単語トラベルとそろえた見た目（12/11 上村先生の希望）=====
-   形・ボタン・カードは単語トラベルと同じ作り。背景だけ水色にして「文法トラベル」だと分かるようにする。 */
+   形・ボタン・カードは単語トラベルと同じ作り。背景だけ水色にして「英文法トラベル」だと分かるようにする。 */
 :root{--sh:0 6px 18px rgba(20,40,80,.12)}
 body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Meiryo",system-ui,sans-serif;
   background:linear-gradient(180deg,#d6f0fc 0%,#bfe6f8 100%)}
@@ -277,7 +277,7 @@ body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Me
 .say.words .w:hover,.say.words .w:focus{background:rgba(63,157,251,.14);outline:none}
 .say.words .w.speaking{background:rgba(63,157,251,.3)}
 
-/* 最初の画面の「単語トラベルへ」：左上に小さい黄色のボタン（単語トラベルの「📘 文法トラベル」に似せる）。2026-12-13 */
+/* 最初の画面の「単語トラベルへ」：左上に小さい黄色のボタン（単語トラベルの「📘 英文法トラベル」に似せる）。2026-12-13 */
 .title-screen>a.tt-back.tt-pill{position:fixed;left:14px;top:max(14px,env(safe-area-inset-top));z-index:3;margin:0;display:inline-flex;align-items:center;min-height:40px;max-width:calc(100vw - 150px);padding:6px 12px;border:2px solid rgba(255,255,255,.9);border-radius:999px;background:linear-gradient(#ffd25e,#f0a919);color:#4a2f00;font-weight:800;font-size:14px;line-height:1.2;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.18);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .title-screen>a.tt-back.tt-pill:active{transform:scale(.96)}
 @media (max-width:340px){.title-screen>a.tt-back.tt-pill{max-width:calc(100vw - 112px);padding:6px 9px;font-size:13px}}
@@ -299,7 +299,7 @@ body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Me
 .title-card .title-coins .coin-badge .coin{width:32px;height:32px}
 .title-card .title-coins>span:last-child{font-size:13px;white-space:nowrap}
 
-/* 上の帯（2026-12-13 上村先生）：「文法トラベル」の題名は1行目に横書きで出し、ボタンとコインはその下に並べる。
+/* 上の帯（2026-12-13 上村先生）：「英文法トラベル」の題名は1行目に横書きで出し、ボタンとコインはその下に並べる。
    文字を大きくしている端末でも、入りきらないボタンは次の行に回して、コインまで必ず見えるようにする */
 .brand-title,.brand-title span{white-space:nowrap}
 .top-right{flex-wrap:wrap;justify-content:flex-end;row-gap:6px}

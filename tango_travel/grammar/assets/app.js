@@ -1,4 +1,4 @@
-/* 文法トラベル（英語の文法を一気に総復習） — 画面の枠（ダミーで画面遷移できるところまで）
+/* 英文法トラベル（英文法を一気に総復習） — 画面の枠（ダミーで画面遷移できるところまで）
    読み上げ・採点・ポイント・保存の本実装は ChatGPT が GR_HOOKS を差し替えて行います。 */
 (function () {
   "use strict";
@@ -11,14 +11,14 @@
     POINT_NAME: "ポイント",   // 単語トラベルと同じポイント（ポイントは1つにまとめる：上村先生の決定）
     POINT_UNIT: "",
     POINT_PER_CORRECT: 0.2,   // 1問正解で0.2ポイント（5問で1ポイント）。会員カードの倍率はかけない（12/11 決定）。受けとりは単語トラベル側
-    POINT_WHY: "文法の総復習で正解", // ポイント通帳に出る文字
+    POINT_WHY: "英文法の総復習で正解", // ポイント通帳に出る文字
     TT_KEY: "tangoTravel_v1",
     TT_ONLY: true             // 単語トラベルに登録している端末だけ使える
   };
 
   /* ---------- 単語トラベルのポイント ----------
      このアプリは単語トラベル（tango_travel/grammar/）の中にあり、単語トラベルの最初の画面から開く。
-     保存場所が同じなので、ポイントは単語トラベルのものを使う。文法トラベルは tangoTravel_v1 に書きこまない（受けとりは単語トラベル側）。 */
+     保存場所が同じなので、ポイントは単語トラベルのものを使う。英文法トラベルは tangoTravel_v1 に書きこまない（受けとりは単語トラベル側）。 */
   function ttRead() {
     try {
       if (window.TT && TT.get) { var s = TT.get(); return s && s.entryYear ? { points: Math.max(0, Math.floor(s.points || 0)) } : null; }
@@ -28,10 +28,10 @@
     return null;
   }
 
-  /* ---------- 今いる都市（単語トラベルの旅。表示するだけ。文法トラベルの正解では旅は進まない） ---------- */
+  /* ---------- 今いる都市（単語トラベルの旅。表示するだけ。英文法トラベルの正解では旅は進まない） ---------- */
   var CITY = null;
   // ===== ポイント（12/11）=====
-  // 文法トラベルは単語トラベルの記録（tangoTravel_v1）に一切書きこまない。正解は tt_gram_log に書くだけ。
+  // 英文法トラベルは単語トラベルの記録（tangoTravel_v1）に一切書きこまない。正解は tt_gram_log に書くだけ。
   // 単語トラベルの画面がそれを受けとってポイントにする（js/app.js の applyGrammarPoints）。1問0.2・倍率なし。
   function ttRaw() { try { var x = JSON.parse(localStorage.getItem("tangoTravel_v1")); return x && x.v === 1 && x.entryYear ? x : null; } catch (e) { return null; } }
   function gramWho(s) { return s && s.entryYear && s.gram && s.gram.id ? s.gram.id : ""; }
@@ -300,20 +300,20 @@
     return h("section", { class: "title-screen", "aria-label": "タイトル" }, [
       h("div", { class: "title-bg", "aria-hidden": "true", html: TITLE_BG }),
       h("div", { class: "title-sound" }, [BGM.button()]),
-      // 単語トラベルへもどるボタン：単語トラベル最初の画面の「📘 文法トラベル」と同じく、左上に小さく（黄色）。2026-12-13 上村先生
+      // 単語トラベルへもどるボタン：単語トラベル最初の画面の「📘 英文法トラベル」と同じく、左上に小さく（黄色）。2026-12-13 上村先生
       h("a", { class: "tt-back tt-pill", href: "../index.html", "aria-label": "単語トラベルに行く" }, ["単語トラベルに行く"]),
       h("div", { class: "title-card" }, [
         h("p", { class: "title-en" }, ["GRAMMAR ", h("span", null, ["TRAVEL"])]),
-        // 本と星のアイコンは、題名「文法トラベル」の右に小さく（2026-12-13 上村先生：単語トラベルのようにシンプルに）
-        h("h1", { class: "title-ja" }, [h("span", null, ["文法トラベル"]), h("img", { class: "title-icon", src: "assets/icons/icon.svg", alt: "", width: 44, height: 44 })]),
-        h("p", { class: "title-sub2" }, ["英語の文法を一気に総復習"]),
+        // 本と星のアイコンは、題名「英文法トラベル」の右に小さく（2026-12-13 上村先生：単語トラベルのようにシンプルに）
+        h("h1", { class: "title-ja" }, [h("span", null, ["英文法トラベル"]), h("img", { class: "title-icon", src: "assets/icons/icon.svg", alt: "", width: 44, height: 44 })]),
+        h("p", { class: "title-sub2" }, ["英文法を一気に総復習"]),
         h("p", { class: "title-sub" }, ["中学1年から準1級レベルまで"]),
         tt ? h("div", { class: "title-coins" }, [coinBadge(pts, true), h("span", null, [CONFIG.POINT_NAME])]) : null
 
       ]),
       h("div", { class: "title-right" }, [
         tt ? sceneEl() : null,
-        blocked ? h("p", { class: "gate-note", role: "alert" }, [tt ? "単語トラベルの「📘 文法トラベル」ボタンから開いてね。" : "単語トラベルで「旅に出る」から登録すると使えるよ。"])
+        blocked ? h("p", { class: "gate-note", role: "alert" }, [tt ? "単語トラベルの「📘 英文法トラベル」ボタンから開いてね。" : "単語トラベルで「旅に出る」から登録すると使えるよ。"])
                 : h("a", { class: "btn start", href: "#/levels", onclick: function () { BGM.play(); } }, ["▶ 総復習をはじめる"])
       ])
     ]);
@@ -565,7 +565,7 @@
     var d = document.createElement("section"); d.className = "card";
     d.style.cssText = "max-width:600px;margin:24px auto;text-align:center;line-height:1.8";
     d.innerHTML = '<div style="font-size:22px;font-weight:900;color:#b42323">⚠️ ここからは開けません</div>' +
-      '<p style="font-size:17px;margin:10px 0">12月15日（火）から、文法トラベルは、<b>ホーム画面の「単語トラベル」のアイコン</b>から開いてください。<br>アイコンから単語トラベルを開き、最初の画面の「📘 文法トラベル」を押すと使えます。</p>' +
+      '<p style="font-size:17px;margin:10px 0">12月15日（火）から、英文法トラベルは、<b>ホーム画面の「単語トラベル」のアイコン</b>から開いてください。<br>アイコンから単語トラベルを開き、最初の画面の「📘 英文法トラベル」を押すと使えます。</p>' +
       '<a class="btn start" href="../index.html" style="display:inline-block;margin-top:6px">アイコンの作り方を見る（単語トラベルへ）</a>';
     return d;
   }

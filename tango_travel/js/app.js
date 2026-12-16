@@ -271,11 +271,11 @@ async function boot() {
   let bk = ""; try { bk = sessionStorage.getItem("tt_back") || ""; sessionStorage.removeItem("tt_back"); } catch (e) {}
   const s0 = TT.get();
   if (bk && s0 && s0.entryYear && !TT.needNumber() && s0.name && s0.avatar) {
-    // 文法トラベルから「ことばの部屋」「全都市アルバム」などへ行き、そこから帰ってきたときは文法トラベルへ
+    // 英文法トラベルから「ことばの部屋」「全都市アルバム」などへ行き、そこから帰ってきたときは英文法トラベルへ
     if (bk === "gram") { location.replace("grammar/index.html#/levels"); return; }
     if (bk === "kotoba") { location.replace("kotoba.html"); return; }
     if (bk.indexOf("play:") === 0) return Play.menu(bk.slice(5) || undefined);
-    // 文法トラベルの下のタイル（会員カード・旅の地図・旅のアルバム・ポイント通帳・先生に報告）から来たとき
+    // 英文法トラベルの下のタイル（会員カード・旅の地図・旅のアルバム・ポイント通帳・先生に報告）から来たとき
     if (bk.indexOf("go:") === 0) { const f = {card: showCard, map: showMap, alb: showAlbum, book: showBook, rep: showReport}[bk.slice(3)]; showHome(); if (f) { backToGram = true; f(); } return; }
     return showHome();
   }
@@ -414,7 +414,7 @@ function showTitle(msg) {
     <div class="logo"><div class="en">TANGO <span>TRAVEL</span></div><div class="ja">単語トラベル</div>
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
-    ${gate ? "" : `<button id="gram" class="gramsky" aria-label="文法トラベル（英語の文法を一気に総復習）">📘 文法トラベル</button>`}
+    ${gate ? "" : `<button id="gram" class="gramsky" aria-label="英文法トラベル（英文法を一気に総復習）">📘 英文法トラベル</button>`}
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
@@ -518,21 +518,21 @@ function teacherMsg() {
   if (!text) return "";
   return `<div class="tmsg"><b>📣 ${esc(m.from || "先生より")}</b><span>${esc(text)}</span></div>`;
 }
-// ===== 文法トラベルのポイントの受けとり（12/11）=====
+// ===== 英文法トラベルのポイントの受けとり（12/11）=====
 // 単語トラベルの記録（tangoTravel_v1）に書きこむのは、単語トラベルの画面だけ。
-// 文法トラベルは正解を「tt_gram_log」に書くだけ。ここで受けとってポイントにする。
+// 英文法トラベルは正解を「tt_gram_log」に書くだけ。ここで受けとってポイントにする。
 // 受けとった所（done）と端数（carry）は、記録そのもの（s.gram）に入れて、ポイントといっしょに1回で保存する
 // → 保存に失敗しても「ポイントだけ増えた／印だけついた」にならない（二重にも、消えもしない）。
 // s.gram は成績QR・引っ越しQRには入らない（reportText・Move は決まった項目だけを使う）。
 // だれの記録かは、記録ごとに1つだけの番号（s.gram.id）で見分ける。登録し直す・消して登録するたびに新しい番号になる
 function gramWho(s) { return s && s.entryYear && s.gram && s.gram.id ? s.gram.id : ""; }
 function gramLog() { try { const x = JSON.parse(localStorage.getItem("tt_gram_log")); return Array.isArray(x) ? x : []; } catch (e) { return []; } }
-// 記録が消されていたら、文法トラベルの受けとり待ちも捨てる（あとで古い分が届いても、何も起きない）
+// 記録が消されていたら、英文法トラベルの受けとり待ちも捨てる（あとで古い分が届いても、何も起きない）
 function gramDropIfNoRecord() { try { if (localStorage.getItem("tangoTravel_v1") == null) localStorage.removeItem("tt_gram_log"); } catch (e) {} }
 function applyGrammarPoints() {
   if (!ttResync()) return 0;                        // 記録が消えている・読みなおし中 → 何も書かない（古い記録を復活させない）
   const s = TT.get(); if (!s || !s.entryYear) return 0;
-  if (!gramWho(s)) {   // この記録に初めて番号をつける（文法トラベルはこの番号がないと記録しない）
+  if (!gramWho(s)) {   // この記録に初めて番号をつける（英文法トラベルはこの番号がないと記録しない）
     s.gram = {id: Date.now().toString(36) + Math.random().toString(36).slice(2, 10), done: 0, carry: 0};
     if (!TT.save()) { delete s.gram; return 0; }
   }
@@ -554,7 +554,7 @@ function applyGrammarPoints() {
   }
   return n;
 }
-// 記録を消すとき（卒業・新学期の消去・引っ越しの消去）は、文法トラベルの受けとり待ちもいっしょに捨てる
+// 記録を消すとき（卒業・新学期の消去・引っ越しの消去）は、英文法トラベルの受けとり待ちもいっしょに捨てる
 (function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} return r; }; })();
 // 2つの画面を同時に開いていても記録が消えないように（core.js は変えない）。そろえられたら true
 function ttResync() {
@@ -577,7 +577,7 @@ window.addEventListener("storage", e => {
 window.addEventListener("pageshow", () => { try { applyGrammarPoints(); } catch (e) {} });
 window.addEventListener("focus", () => { try { applyGrammarPoints(); } catch (e) {} });
 document.addEventListener("visibilitychange", () => { if (!document.hidden) try { applyGrammarPoints(); } catch (e) {} });
-// 文法トラベルのタイルから開いた画面は、「もどる」で文法トラベルへ帰す（1回だけ）
+// 英文法トラベルのタイルから開いた画面は、「もどる」で英文法トラベルへ帰す（1回だけ）
 let backToGram = false;
 function showHome(first) {
   if (backToGram) { backToGram = false; location.href = "grammar/index.html#/levels"; return; }
@@ -598,7 +598,7 @@ function showHome(first) {
   const basicTop = g === 1 && TT.today() <= (s.entryYear + "-" + (TT.C.BASIC_TOP_UNTIL || "05-31"));
   const rec = Practice.recommend();
   show(`<div class="bar"><div class="t">単語トラベル</div>
-      <button class="chip" id="toGram" style="background:#2f7fd8;color:#fff;font-weight:800;border:none;cursor:pointer">📘 文法トラベルへ</button>
+      <button class="chip" id="toGram" style="background:#2f7fd8;color:#fff;font-weight:800;border:none;cursor:pointer">📘 英文法トラベルへ</button>
       <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
@@ -737,9 +737,10 @@ function showMap() {
 
 /* ---------- ポイント通帳 ---------- */
 function showBook() {
+  const tLegacyGrammarReason = "文法トラベルで正解";
   const s = TT.get();
   show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">ポイント通帳</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
-    <div class="list">${s.book.length ? s.book.map(b => `<div class="it"><span class="hint" style="width:92px">${esc(b.d.slice(5).replace("-", "/"))}</span><span style="flex:1">${esc(b.t)}</span><b style="color:${b.n < 0 ? "var(--ng)" : "var(--ok)"}">${b.n > 0 ? "+" : ""}${b.n}</b><span class="hint" style="width:60px;text-align:right">${b.b}</span></div>`).join("") : `<div class="it">まだ記録がありません</div>`}</div>`);
+    <div class="list">${s.book.length ? s.book.map(b => `<div class="it"><span class="hint" style="width:92px">${esc(b.d.slice(5).replace("-", "/"))}</span><span style="flex:1">${esc(b.t === tLegacyGrammarReason ? "英文法トラベルで正解" : b.t)}</span><b style="color:${b.n < 0 ? "var(--ng)" : "var(--ok)"}">${b.n > 0 ? "+" : ""}${b.n}</b><span class="hint" style="width:60px;text-align:right">${b.b}</span></div>`).join("") : `<div class="it">まだ記録がありません</div>`}</div>`);
 }
 
 /* ---------- 旅先のお楽しみ ---------- */
