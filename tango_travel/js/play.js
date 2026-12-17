@@ -47,7 +47,7 @@ const Play = (() => {
   }
   const RWok = x => x.rw && window.RW && RW.ITEMS[x.rw];
   const owns = (s, x) => RWok(x) ? (RW.ITEMS[x.rw].kind === "own" && RW.owns(x.rw)) : TT.isTester() ? x.type !== "game" : x.type === "music" ? !!(s.music || {})[x.id] : x.type === "book" ? !!((x.manga ? s.manga : s.books) || {})[x.id] : false;
-  function price(x) { const C = TT.C; if (RWok(x)) return RW.ITEMS[x.rw].cost; if (x.song && !x.legacy) return 100; return x.type === "game" ? (C.GAME_COST || 120) : x.type === "music" ? (C.MUSIC_COST || 50) : (C.BOOK_COST || 30); }
+  function price(x) { const C = TT.C; if (RWok(x)) return RW.ITEMS[x.rw].cost; if (x.cost) return x.cost;   /* 作品ごとの値段（東海道五十七次：第1巻100・第2巻から1000） */ if (x.song && !x.legacy) return 100; return x.type === "game" ? (C.GAME_COST || 120) : x.type === "music" ? (C.MUSIC_COST || 50) : (C.BOOK_COST || 30); }
   function menu(t) {
     stop(); stopMusic(); SND.play("title");
     if (typeof t === "string") tab = t;

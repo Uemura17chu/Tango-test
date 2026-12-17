@@ -405,6 +405,17 @@ function showIconGuide(back, mode) {
   $("igb").onclick = () => back ? back() : (reg && !iconGate() ? showHome() : showTitle());
   if ($("mvsend")) $("mvsend").onclick = () => Move.send();
 }
+/* ---------- 新しい漫画「漢字トラベル 東海道五十七次」の宣伝（タイトル画面とホーム画面） ---------- */
+document.addEventListener("click", e => { if (e.target.closest && e.target.closest(".tkpromo")) location.href = "books/tokaido/index.html"; });
+function tokaidoPromoHTML(small) {
+  return `<div class="card tkpromo" role="link" tabindex="0" style="cursor:pointer;margin:${small ? "16px auto 0" : "10px auto"};padding:10px 12px;border:3px solid #7b4fc9;background:#fbf8ff;width:min(${small ? "420px,90%" : "400px,100%"});box-sizing:border-box;text-align:center">
+    <div style="font-size:${small ? 15 : 16}px;font-weight:900;color:#7b4fc9">📖 新しい漫画が登場！</div>
+    <div style="font-size:${small ? 20 : 22}px;font-weight:900;color:#2a1a4a;line-height:1.3;margin:2px 0 6px">漢字トラベル 東海道五十七次</div>
+    <img src="books/tokaido/art/cover.webp" alt="5人が東海道を旅する漫画" style="width:100%;border-radius:10px;display:block">
+    <div style="font-size:${small ? 14 : 15}px;font-weight:800;line-height:1.6;margin-top:6px">5人が東京から大坂まで、東海道を旅するお話。<br>コイン交換所で交換できます。<b style="color:#c0392b">第1巻は100コイン！</b><br>第1話「地図アプリと江戸の町」公開中。</div>
+    <div style="font-size:${small ? 17 : 18}px;font-weight:900;color:#c0392b;margin-top:2px">続きも乞うご期待！</div>
+  </div>`;
+}
 function showTitle(msg) {
   const gate = iconGate();
   const isIOS = /iPad|iPhone/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
@@ -419,6 +430,7 @@ function showTitle(msg) {
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
+    ${gate ? "" : tokaidoPromoHTML(true)}
   </div>`);
   if ($("icg")) $("icg").onclick = () => showIconGuide(showTitle);
   if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(showTitle, "old");
@@ -638,6 +650,7 @@ function showHome(first) {
     ${basicTop ? `<button class="btn gold" id="basic">🎒 小学校で出会った単語で遊ぼう</button>` : ""}
     ${ms.map((m, i) => `<button class="btn gold" data-m="${i}">${esc(m.icon || "⭐")} ${esc(m.title)}</button>`).join("")}
     ${coinTipHTML(s.points)}
+    ${tokaidoPromoHTML(false)}
     ${teacherMsg()}
     </div></div>
     <div class="grid">

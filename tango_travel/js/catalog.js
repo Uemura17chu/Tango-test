@@ -2,7 +2,7 @@
    コインで使えるもの の一覧（ゲーム・音楽・本）
    ・新しいものを足すときは、この一覧に1行足すだけ。
    ・added（入れた日）が新しいものほど左上に並び、入れてから14日間「NEW」が付く。
-   ・値段は config.js の GAME_COST / BOOK_COST / MUSIC_COST で決まる。
+   ・値段は config.js の GAME_COST / BOOK_COST / MUSIC_COST で決まる。cost: を書いた作品は、その値段（例：東海道五十七次）。
    type:  game＝ゲーム　music＝音楽　book＝本・漫画・絵本
    bg:    カードの絵の位置の調整（なくてもよい。絵の上下に余白がある表紙だけ）
    rw:    ごほうび作品（rewards/rw.js で値段・回数・持っているかを管理。値段は config.js の REWARD_COSTS）
@@ -36,6 +36,7 @@ window.TT_CATALOG = [
   {id: "chinese", type: "book", kind: "本", title: "你好！超かんたん中国語", desc: "ひとことで、世界が広がる小さな旅", img: "books/chinese/images/cover.webp", bg: "background-size:auto 212%;background-position:center 50%", href: "books/chinese/index.html", added: "2026-12-04"},
   {id: "recipe", type: "book", kind: "本", title: "君でも作れる！はじめての料理", desc: "自分で作ると、もっとおいしい！", img: "books/recipe/images/cover.webp", href: "books/recipe/index.html", added: "2026-12-04"},
   {id: "koe", type: "book", kind: "絵本", title: "絵本「声が見えるまち」", desc: "きみの声は、ここにある。", img: "books/koe/images/cover.webp", href: "books/koe/index.html", added: "2026-12-02"},
+  {id: "tokaido-v1", type: "book", kind: "漫画", cost: 100, title: "漫画「漢字トラベル 東海道五十七次」第1巻", desc: "5人の東海道の旅　第1〜10話（第1話から順に公開）", img: "books/tokaido/art/cover.webp", href: "books/tokaido/index.html?v=1", added: "2026-12-17"},
   {id: "500-yen-four-futures", type: "book", kind: "漫画", title: "漫画「500円の、その先。」", desc: "選べる4つの未来（4話セット）", img: "books/500yen/art/kaito-1.webp", href: "books/500yen/index.html", added: "2026-12-05"},
   {id: "ep01", type: "book", kind: "漫画", manga: true, title: "漫画「ケシゴム団をやっつけろ！」", desc: "第1話「消えた Thank you」　京都編", img: "img/cities/city002.webp", added: "2026-11-29"},
 
