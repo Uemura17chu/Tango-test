@@ -650,7 +650,6 @@ function showHome(first) {
     ${basicTop ? `<button class="btn gold" id="basic">🎒 小学校で出会った単語で遊ぼう</button>` : ""}
     ${ms.map((m, i) => `<button class="btn gold" data-m="${i}">${esc(m.icon || "⭐")} ${esc(m.title)}</button>`).join("")}
     ${coinTipHTML(s.points)}
-    ${tokaidoPromoHTML(false)}
     ${teacherMsg()}
     </div></div>
     <div class="grid">
