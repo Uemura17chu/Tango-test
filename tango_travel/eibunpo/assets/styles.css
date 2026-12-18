@@ -332,3 +332,10 @@ body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Me
 .level-icon.sushi img{width:72px;height:72px;display:block}
 .sushi-name{display:block;margin-top:4px;font-size:13px;color:var(--ink2)}
 @media (max-width:520px){.level-icon.sushi{flex:0 0 60px;width:60px;height:60px}.level-icon.sushi img{width:60px;height:60px}}
+
+/* 単元パネルのお寿司（12/18 第2版：文字の右に小さく） */
+.unit-btn{padding-right:24px}
+.unit-name{display:flex;align-items:center;gap:4px}
+.unit-name>span{min-width:0}
+.unit-sushi{width:36px;height:36px;flex:0 0 36px;display:block;margin:-6px 0}
+@media (max-width:520px){.unit-sushi{width:30px;height:30px;flex-basis:30px}}

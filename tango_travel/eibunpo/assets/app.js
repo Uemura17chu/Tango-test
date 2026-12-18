@@ -157,6 +157,35 @@
   var SUSHI = {
     L1: "かっぱ巻き", L2: "玉子", L3: "サーモン", L4: "まぐろ", L5: "うにの軍艦", L6: "大トロ（金ぱくのせ）"
   };
+  /* 単元パネルのお寿司（12/18 上村先生：レベルの見出しではなく、be動詞・三単現などの単元パネルの文字の右に。単元ごとにちがうネタ）
+     やさしい単元ほど身近なネタ、むずかしい単元ほど豪華なネタ。絵は dot（256×256・背景透過 webp）。
+     [ネタの名前, 絵のファイル]。絵がまだないときは、何も出さない（こわれた絵は出さない）。 */
+  var UNIT_SUSHI = {
+    // L1 中学1年
+    be: ["かっぱ巻き", "sushi_L1"], verb: ["納豆巻き", "u/verb"], "3sg": ["かんぴょう巻き", "u/3sg"], wh: ["玉子", "sushi_L2"],
+    commands: ["いなり", "u/commands"], pronoun: ["おしんこ巻き", "u/pronoun"], noun: ["ツナマヨ軍艦", "u/noun"], prep: ["コーン軍艦", "u/prep"],
+    // L2 中学2年
+    past: ["えび", "u/past"], prog: ["いか", "u/prog"], modal: ["たこ", "u/modal"], future: ["サーモン", "sushi_L3"], compare: ["はまち", "u/compare"],
+    inf: ["あじ", "u/inf"], gerund: ["しめさば", "u/gerund"], conj: ["ねぎとろ軍艦", "u/conj"], syntax: ["とびっこ軍艦", "u/syntax"],
+    // L3 中学3年
+    passive: ["まぐろ", "sushi_L4"], perfect: ["炙りサーモン", "u/perfect"], "perfect-progressive": ["ほたて", "u/perfect-progressive"],
+    participle: ["甘えび", "u/participle"], relative: ["えんがわ", "u/relative"], indirect: ["かつお", "u/indirect"], subj1: ["いくら軍艦", "u/subj1"],
+    // L4 高校2年
+    tense2: ["中トロ", "u/tense2"], modal2: ["穴子", "u/modal2"], inf2: ["ぶり", "u/inf2"], passive2: ["真鯛", "u/passive2"],
+    gerund2: ["赤貝", "u/gerund2"], compare2: ["生しらす軍艦", "u/compare2"],
+    // L5 高校3年
+    partcon: ["うにの軍艦", "sushi_L5"], relative2: ["大トロ", "u/relative2"], subj2: ["車えび", "u/subj2"], emphasis: ["ずわいがに", "u/emphasis"],
+    linking2: ["のどぐろ", "u/linking2"], speech: ["金目鯛", "u/speech"], nouns2: ["ぼたんえび", "u/nouns2"], pronoun2: ["あわび", "u/pronoun2"],
+    agreement: ["うなぎ", "u/agreement"], syntax2: ["かずのこ", "u/syntax2"],
+    // L6 準1級
+    inversion: ["大トロ（金ぱくのせ）", "sushi_L6"], linking: ["キャビアのせ", "u/linking"], complex: ["伊勢えび", "u/complex"], usage: ["うに・いくらのこぼれ軍艦", "u/usage"]
+  };
+  function unitSushi(u) {
+    var s = UNIT_SUSHI[u.id]; if (!s) return null;
+    var img = h("img", { class: "unit-sushi", src: "assets/sushi/" + s[1] + ".webp?v=20261218b", alt: s[0], title: s[0], width: 40, height: 40, loading: "lazy", decoding: "async" });
+    img.onerror = function () { img.remove(); };   // 絵がまだないときは出さない
+    return img;
+  }
   function sushiIcon(lv) {
     return h("span", { class: "level-icon sushi" }, [h("img", { src: "assets/sushi/sushi_" + lv.id + ".webp?v=20261218", alt: SUSHI[lv.id], width: 72, height: 72, loading: "lazy", decoding: "async" })]);
   }
@@ -339,15 +368,15 @@
         var st = readyCount(u) ? stateOf(u.id) : { key: "none", label: "準備中" };
         var btn = h("button", { type: "button", class: "unit-btn is-" + st.key + (readyCount(u) ? "" : " is-empty"),
           "aria-label": u.title + "（" + st.label + "）", onclick: function () { location.hash = "#/unit/" + u.id; } },
-          [h("span", { class: "unit-name" }, [u.title]), h("span", { class: "unit-state" }, [st.label])]);
+          [h("span", { class: "unit-name" }, [h("span", null, [u.title]), unitSushi(u)]), h("span", { class: "unit-state" }, [st.label])]);
         if (st.key === "pass") btn.appendChild(h("span", { class: "mark", html: ICONS.check }));
         if (st.key === "perfect") btn.appendChild(h("span", { class: "mark", html: ICONS.star }));
         units.appendChild(btn);
       });
       levels.appendChild(h("section", { class: "level", "aria-labelledby": "lv-" + lv.id }, [
         h("div", { class: "level-head" }, [
-          (SUSHI[lv.id] ? sushiIcon(lv) : h("span", { class: "level-icon", html: ICONS[lv.icon] })),
-          h("div", null, [h("h2", { class: "level-title", id: "lv-" + lv.id }, [lv.title]), h("span", { class: "level-guide" }, ["目安：" + lv.guide])].concat(SUSHI[lv.id] ? [h("span", { class: "sushi-name" }, ["🍣 " + SUSHI[lv.id]])] : []))
+          h("span", { class: "level-icon", html: ICONS[lv.icon] }),   // 12/18 上村先生：お寿司はレベルの見出しではなく単元パネルへ。見出しはもとのアイコン
+          h("div", null, [h("h2", { class: "level-title", id: "lv-" + lv.id }, [lv.title]), h("span", { class: "level-guide" }, ["目安：" + lv.guide])])
         ]), units]));
     });
     // 単語トラベルと同じ「ことばの部屋」（英語の級・中国語・ロシア語）へ
