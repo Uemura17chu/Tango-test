@@ -197,10 +197,39 @@ function showBonus() {
   const q = TT.takeBonusQueue(); if (!q.length) return;
   const one = () => {
     const x = q.shift(); if (!x) return;
+    if (/^Program \d+ コンプリート！$/.test(x.h)) return pcReflect(x, one);
     const o = overlay(`<div class="center"><img src="img/ui/ui_trophy.webp" style="width:110px"><div class="h1" style="font-size:30px">${esc(x.h)}</div><div class="big">＋${x.n}ポイント</div><button class="btn gold" id="bnok">やったね！</button></div>`);
     o.querySelector("#bnok").onclick = () => { o.remove(); one(); };
   };
   one();
+}
+/* ---------- Programコンプリートのふり返りと星（2026-12-18 上村先生） ----------
+   見せ方だけ。ポイントは TT.programDone() で今までどおり先に足してある（ここでは足さない・記録しない）。
+   書いた文は保存も送信もしない（画面を閉じたら消える）。スキップできる。効果音なし。
+   動きを減らす設定（prefers-reduced-motion）では、星は動かさず最初から止めて出す。 */
+function pcReflect(x, next) {
+  const o = overlay(`<div class="center"><div class="h1" style="font-size:28px">${esc(x.h)}</div>
+    <label for="pcrf" style="display:block;font-weight:700;margin:10px 0 6px">今日、使えるようになった英語を一つ書こう</label>
+    <textarea id="pcrf" rows="2" maxlength="200" style="width:100%;box-sizing:border-box;font-size:18px;padding:8px;border-radius:10px;border:2px solid #f0a919" placeholder="例：I like soccer."></textarea>
+    <div id="pcer" style="color:#b3261e;font-size:14px;min-height:20px;margin-top:4px"></div>
+    <button class="btn gold" id="pcok" style="width:100%">書けた！</button>
+    <button class="btn" id="pcsk" style="width:100%;margin-top:8px">スキップ</button></div>`);
+  const ta = o.querySelector("#pcrf"), er = o.querySelector("#pcer");
+  ta.oninput = () => { er.textContent = ""; };
+  let done = false;
+  const go = () => {
+    if (done) return; done = true; ta.blur();
+    const card = o.querySelector(".card"); card.classList.add("pcsky");
+    const still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    card.innerHTML = `<div class="pcstars" aria-hidden="true"></div><div class="pcstar${still ? " still" : ""}" aria-hidden="true">★</div>
+      <div class="pcmsg${still ? " still" : ""}"><div class="h1" style="color:#fff3c4;font-size:26px">完了ボーナス<br>${x.n}ポイント</div>
+      <button class="btn gold" id="bnok">やったね！</button></div>`;
+    const sk = card.querySelector(".pcstars");
+    for (let i = 0; i < 30; i++) { const t = document.createElement("i"); t.style.left = (i * 37 % 100) + "%"; t.style.top = (i * 53 % 100) + "%"; sk.appendChild(t); }
+    card.querySelector("#bnok").onclick = () => { o.remove(); next(); };
+  };
+  o.querySelector("#pcok").onclick = () => { if (!ta.value.trim()) { er.textContent = "書いてから押そう（書かないときは「スキップ」）"; return; } go(); };
+  o.querySelector("#pcsk").onclick = go;
 }
 function overlay(html) {
   const d = document.createElement("div"); d.className = "overlay"; d.innerHTML = `<div class="card">${html}</div>`;
@@ -416,6 +445,17 @@ function tokaidoPromoHTML(small) {
     <div style="font-size:${small ? 17 : 18}px;font-weight:900;color:#c0392b;margin-top:2px">続きも乞うご期待！</div>
   </div>`;
 }
+/* タイトル画面に、この端末に登録した番号と名前を出す（2026-12-19 上村先生：まちがいに気づけるように）。
+   漢字トラベル・理科トラベルもこの番号に合わせる。登録がない・新しい学年の番号がまだのときは出さない。表示だけで、記録は変えない。 */
+function titleWhoHTML() {
+  try {
+    const s = TT.get(), n = TT.curNum(); if (!s || !s.entryYear || !n) return "";
+    const r = TT.checkNumber(n), lb = r && r.ok ? r.label : n;
+    return `<div class="card" style="margin:14px auto 0;padding:10px 14px;width:min(420px,90%);box-sizing:border-box;text-align:center">
+      <div style="font-size:22px;font-weight:900">${esc(lb)}　${esc(s.name || "")}${s.name ? " さん" : ""}</div>
+      <div style="font-size:14px;font-weight:700;color:#7a4b00;margin-top:2px">番号や名前がちがっていたら、先生に言ってね</div></div>`;
+  } catch (e) { return ""; }
+}
 function showTitle(msg) {
   const gate = iconGate();
   const isIOS = /iPad|iPhone/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
@@ -424,6 +464,7 @@ function showTitle(msg) {
     <div class="sound">${sndBtn()}</div>
     <div class="logo"><div class="en">TANGO <span>TRAVEL</span></div><div class="ja">単語トラベル</div>
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
+    ${titleWhoHTML()}
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
     ${gate ? "" : `<button id="gram" class="gramsky" aria-label="英文法トラベル（英文法を一気に総復習）">📘 英文法トラベル</button>`}
     ${gate ? "" : `<button id="kanji" class="gramsky kanjisky" aria-label="漢字トラベル（指で漢字を書く）">✍️ 漢字トラベル</button>`}
