@@ -2,6 +2,10 @@
    単語トラベル 練習（聞く・話す・書く・読む）
    ========================================================= */
 const Practice = (() => {
+  /* 中国語（簡体字）の切りかえ（js/zh.js、2026-12-19）。有効にしていない生徒は今までどおり日本語だけ。 */
+  const ZX = window.TTZH || {fix: () => "ja", enabled: () => false, on: () => false, M: w => w.ja, sw: () => "", T: (a) => esc(a), L: (a) => a, mn: w => esc(w.ja)};
+  const mn = w => ZX.mn(w), T = (ja, zh) => ZX.T(ja, zh), L = (ja, zh) => ZX.L(ja, zh), M = w => ZX.M(w);
+
   const SESSION = 10;
   const norm = s => String(s).toLowerCase().replace(/[’‘`]/g, "'").replace(/\s+/g, " ").trim();
   const isRight = (w, typed) => [w.en].concat(w.alt || []).some(a => norm(a) === norm(typed));
@@ -115,7 +119,7 @@ const Practice = (() => {
     } else {
       return basicMenu(false, kind);
     }
-    show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">練習する</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
+    show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">練習する</div>${ZX.sw()}<span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
       <div>${T("prog", "📘 Program")}${T("cat", "🗂 カテゴリ")}${T("basic", "🎒 基本の単語チャレンジ")}</div>${body}`);
     bindMenu(kind);
   }
@@ -181,7 +185,7 @@ const Practice = (() => {
   function wordList(set, kind) {
     const ws = setWords(set);
     show(`<div class="bar"><button class="back" id="bk">← もどる</button><div class="t">${esc(setName(set))}</div></div>
-      <div class="list">${ws.map(w => `<div class="it"><button class="iconbtn" style="width:36px;height:36px;font-size:16px" data-say="${esc(w.en)}">🔈</button><b style="flex:1">${esc(w.en)}</b><span style="flex:1.3">${esc(w.ja)}</span>${TT.mastered(w) ? "⭐" : ""}</div>`).join("")}</div>`);
+      <div class="list">${ws.map(w => `<div class="it"><button class="iconbtn" style="width:36px;height:36px;font-size:16px" data-say="${esc(w.en)}">🔈</button><b style="flex:1">${esc(w.en)}</b><span style="flex:1.3">${mn(w)}</span>${TT.mastered(w) ? "⭐" : ""}</div>`).join("")}</div>`);
     $("bk").onclick = () => modes(set, kind);
     document.querySelectorAll("[data-say]").forEach(b => b.onclick = () => say(b.dataset.say));
   }
@@ -226,12 +230,21 @@ const Practice = (() => {
   }
 
   /* ---------- 練習の進行 ---------- */
+  // まちがい選択肢：日本語の意味も中国語の意味も、正解やほかの選択肢と重ならないものだけ（どちらの言語で見ても選択肢が一意になる）
+  const sameMean = (a, b) => a.ja === b.ja || (!!a.zh && !!b.zh && a.zh === b.zh);
+  function pickUnique(w, pool, n) {
+    const out = [];
+    for (const x of shuffle(pool)) { if (out.length >= n) break; if (!sameMean(x, w) && !out.some(y => sameMean(x, y) || x.en === y.en)) out.push(x); }
+    return out;
+  }
   function distractors(w, n, from) {
-    let pool = (from || []).filter(x => x.id !== w.id && x.ja !== w.ja && x.en !== w.en);
-    if (pool.length >= n) return shuffle(pool).slice(0, n);
-    pool = DB.words.filter(x => x.id !== w.id && x.ja !== w.ja && x.cat === w.cat);
-    if (pool.length < n) pool = DB.words.filter(x => x.id !== w.id && x.ja !== w.ja && x.grade === w.grade);
-    return shuffle(pool).slice(0, n);
+    let pool = (from || []).filter(x => x.id !== w.id && !sameMean(x, w) && x.en !== w.en);
+    let out = pickUnique(w, pool, n);
+    if (out.length >= n) return out;
+    pool = DB.words.filter(x => x.id !== w.id && !sameMean(x, w) && x.cat === w.cat);
+    out = pickUnique(w, pool, n);
+    if (out.length < n) { pool = DB.words.filter(x => x.id !== w.id && !sameMean(x, w) && x.grade === w.grade); out = pickUnique(w, pool, n); }
+    return out;
   }
   let curPool = [];
   let phHold = null;   // 「聞いて書く」で音とつづりのヒントを出すときだけ入る（次の問題へ進むのを「次へ」まで待つ）
@@ -243,7 +256,8 @@ const Practice = (() => {
     const next = () => {
       if (i >= items.length) return result();
       const it = items[i]; me.mute = !!it.re;   // 解き直しの問題だけ記録しない
-      const head = `<div class="bar"><button class="back" id="quit">× やめる</button><div class="t">${esc(title)}</div><span class="chip">${i + 1} / ${items.length}</span></div>
+      if (ZX.fix) ZX.fix();   // この問題の言語をここで決める（答え合わせまで変えない）
+      const head = `<div class="bar"><button class="back" id="quit">× ${T("やめる", "结束")}</button><div class="t">${esc(title)}</div>${ZX.sw()}<span class="chip">${i + 1} / ${items.length}</span></div>
         <div class="prog" style="margin-bottom:12px"><i style="width:${i / items.length * 100}%"></i></div>`;
       coinMode = it.m;
       Q[it.m](it.w, head, ok => { if (me.ended || live !== me) return; if (ok !== null) { if (ok) { okn++; if (!it.re) fok++; } else if (opt.retry && !it.re) items.push({w: it.w, m: it.m, re: 1}); } i++; const go = () => { if (!me.ended && live === me) next(); }, h = phHold; phHold = null;
@@ -276,14 +290,14 @@ const Practice = (() => {
   function judge(w, ok, kind, done, fbEl, extra) {
     answer(w, ok, kind);
     if (ok) { SND.ok(); pop("⭕"); } else { SND.ng(); }
-    if (fbEl) { fbEl.className = "feedback " + (ok ? "ok" : "ng"); fbEl.innerHTML = ok ? "せいかい！" : `正解は <b>${esc(w.en)}</b>（${esc(w.ja)}）${extra || ""}`; }
+    if (fbEl) { fbEl.className = "feedback " + (ok ? "ok" : "ng"); fbEl.innerHTML = ok ? T("せいかい！", "答对了！") : `${T("正解は", "正确答案是")} <b>${esc(w.en)}</b>（${mn(w)}）${extra || ""}`; }
     done(ok);
   }
   function choiceQ(w, head, done, kind, showEn) {
     const opts = shuffle([w].concat(distractors(w, 3, curPool)));
     show(head + `<div class="qbox">
-      ${showEn ? `<div class="qword">${esc(w.en)}</div>` : `<button class="speak" id="sp">🔊</button><div class="hint" style="margin-top:6px">聞いて、意味を選ぼう（何回でも聞ける）</div>`}
-      <div class="choices">${opts.map((o, k) => `<button class="choice" data-k="${k}">${esc(o.ja)}</button>`).join("")}</div>
+      ${showEn ? `<div class="qword">${esc(w.en)}</div>` : `<button class="speak" id="sp">🔊</button><div class="hint" style="margin-top:6px">${T("聞いて、意味を選ぼう（何回でも聞ける）", "听一听，选出意思（可以听很多次）")}</div>`}
+      <div class="choices">${opts.map((o, k) => `<button class="choice" data-k="${k}">${mn(o)}</button>`).join("")}</div>
       <div class="feedback" id="fb"></div></div>`);
     if (!showEn) { $("sp").onclick = () => say(w.en); setTimeout(() => say(w.en), 300); }
     let lock = false;
@@ -295,14 +309,14 @@ const Practice = (() => {
       const fb = $("fb");
       judge(w, ok, kind, done, fb);
       // 聞いてえらぶ：答え合わせのあとだけ、正解の英単語のスペルを見せる（正解したときも）。答える前は出さない。
-      if (!showEn && ok && fb && fb.isConnected) fb.innerHTML = `せいかい！ <b>${esc(w.en)}</b>（${esc(w.ja)}）`;
+      if (!showEn && ok && fb && fb.isConnected) fb.innerHTML = `${T("せいかい！", "答对了！")} <b>${esc(w.en)}</b>（${mn(w)}）`;
     });
   }
   function typeQ(w, head, done, listen) {
     show(head + `<div class="qbox">
-      ${listen ? `<button class="speak" id="sp">🔊</button><div class="hint" style="margin-top:6px">聞こえた英語を書こう</div>` : `<div class="qjp">${esc(w.ja)}</div><button class="iconbtn" id="sp">🔈</button>`}
+      ${listen ? `<button class="speak" id="sp">🔊</button><div class="hint" style="margin-top:6px">${T("聞こえた英語を書こう", "写出听到的英语")}</div>` : `<div class="qjp">${mn(w)}</div><button class="iconbtn" id="sp">🔈</button>`}
       <input class="tinput" id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="margin-top:14px">
-      <div class="row" style="justify-content:center;margin-top:10px"><button class="btn small" style="width:auto;padding:11px 26px" id="ok">こたえる</button><button class="btn small gray" style="width:auto;padding:11px 20px" id="hint">ヒント</button></div>
+      <div class="row" style="justify-content:center;margin-top:10px"><button class="btn small" style="width:auto;padding:11px 26px" id="ok">${T("こたえる", "回答")}</button><button class="btn small gray" style="width:auto;padding:11px 20px" id="hint">${T("ヒント", "提示")}</button></div>
       <div class="feedback" id="fb"></div></div>`);
     const sp = () => say(w.en); $("sp").onclick = sp; if (listen) setTimeout(sp, 300);
     let hints = 0, lock = false;
@@ -333,11 +347,11 @@ const Practice = (() => {
     draw();
   }
   function keyBody(w, head, done) {
-    show(head + `<div class="qbox"><div class="qjp">${esc(w.ja)}</div><button class="iconbtn" id="sp">🔈</button>
-      <label for="in" style="display:block;margin-top:12px;font-size:15px;font-weight:800">英語の答え</label>
+    show(head + `<div class="qbox"><div class="qjp">${mn(w)}</div><button class="iconbtn" id="sp">🔈</button>
+      <label for="in" style="display:block;margin-top:12px;font-size:15px;font-weight:800">${T("英語の答え", "英语答案")}</label>
       <input class="tinput" id="in" type="text" inputmode="text" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="margin-top:4px">
-      <div class="hint" style="margin-top:6px">日本語キーボードが出たら、🌐（地球儀マーク）で英語に切りかえてね。</div>
-      <div class="row" style="justify-content:center;margin-top:10px"><button class="btn small" style="width:auto;padding:11px 26px" id="ok">こたえる</button></div>
+      <div class="hint" style="margin-top:6px">${T("日本語キーボードが出たら、🌐（地球儀マーク）で英語に切りかえてね。", "如果出现日文或中文键盘，请按🌐（地球图标）切换成英文。")}</div>
+      <div class="row" style="justify-content:center;margin-top:10px"><button class="btn small" style="width:auto;padding:11px 26px" id="ok">${T("こたえる", "回答")}</button></div>
       <div class="feedback" id="fb"></div></div>`);
     $("sp").onclick = () => say(w.en);
     let lock = false;
@@ -355,9 +369,9 @@ const Practice = (() => {
       $("slots").innerHTML = chars.map(c => fixed(c) ? `<div class="slot" style="border:0">${c === " " ? "&nbsp;" : esc(c)}</div>` : `<div class="slot">${typed[t] != null ? esc(letters[typed[t++]].c) : (t++, "")}</div>`).join("");
       document.querySelectorAll(".ltile").forEach(b => b.classList.toggle("used", typed.includes(+b.dataset.n)));
     };
-    show(head + `<div class="qbox"><div class="qjp">${esc(w.ja)}</div><button class="iconbtn" id="sp">🔈</button>
+    show(head + `<div class="qbox"><div class="qjp">${mn(w)}</div><button class="iconbtn" id="sp">🔈</button>
       <div class="slots" id="slots"></div><div class="tiles">${letters.map((x, n) => `<button class="ltile" data-n="${n}">${esc(x.c)}</button>`).join("")}</div>
-      <div class="row" style="justify-content:center;margin-top:12px"><button class="btn small gray" style="width:auto;padding:10px 20px" id="bk">⌫ 1つもどす</button><button class="btn small gray" style="width:auto;padding:10px 20px" id="clr">やりなおす</button></div>
+      <div class="row" style="justify-content:center;margin-top:12px"><button class="btn small gray" style="width:auto;padding:10px 20px" id="bk">⌫ ${T("1つもどす", "退一格")}</button><button class="btn small gray" style="width:auto;padding:10px 20px" id="clr">${T("やりなおす", "重来")}</button></div>
       <div class="feedback" id="fb"></div></div>`);
     $("sp").onclick = () => say(w.en);
     render(); let lock = false;
@@ -373,11 +387,11 @@ const Practice = (() => {
   }
   function speakQ(w, head, done) {
     const R = window.SpeechRecognition || window.webkitSpeechRecognition;
-    show(head + `<div class="qbox"><div class="qword">${esc(w.en)}</div><div class="hint">${esc(w.ja)}</div>
+    show(head + `<div class="qbox"><div class="qword">${esc(w.en)}</div><div class="hint">${mn(w)}</div>
       <div class="row" style="justify-content:center;margin:14px 0"><button class="iconbtn" id="sp" style="width:64px;height:64px;font-size:28px">🔈</button>
       <button class="speak" id="mic">🎤</button></div>
-      <div class="hint" id="st">${R ? "🔈でお手本を聞いて、🎤をおして言ってみよう" : "この端末では音声認識が使えません。声に出して言ってから「言えた」をおそう。"}</div>
-      <div class="row" style="justify-content:center;margin-top:10px">${R ? "" : `<button class="btn small green" style="width:auto;padding:11px 22px" id="said">言えた</button>`}<button class="btn small gray" style="width:auto;padding:11px 22px" id="skip">スキップ</button></div>
+      <div class="hint" id="st">${R ? T("🔈でお手本を聞いて、🎤をおして言ってみよう", "按🔈听示范，再按🎤说一说") : T("この端末では音声認識が使えません。声に出して言ってから「言えた」をおそう。", "这台设备不能语音识别。请大声说出来，再按「说好了」。")}</div>
+      <div class="row" style="justify-content:center;margin-top:10px">${R ? "" : `<button class="btn small green" style="width:auto;padding:11px 22px" id="said">${T("言えた", "说好了")}</button>`}<button class="btn small gray" style="width:auto;padding:11px 22px" id="skip">${T("スキップ", "跳过")}</button></div>
       <div class="feedback" id="fb"></div></div>`);
     $("sp").onclick = () => say(w.en, .8); setTimeout(() => say(w.en, .8), 300);
     let lock = false;
@@ -387,16 +401,16 @@ const Practice = (() => {
     $("mic").onclick = () => {
       if (lock) return;
       const rec = new R(); rec.lang = "en-US"; rec.maxAlternatives = 5; rec.interimResults = false;
-      $("st").textContent = "聞いています…"; $("mic").style.transform = "scale(1.15)";
+      $("st").textContent = L("聞いています…", "正在听…"); $("mic").style.transform = "scale(1.15)";
       rec.onresult = e => {
         const alts = [...e.results[0]].map(a => norm(a.transcript.replace(/[.,!?]/g, "")));
         const target = norm(w.en.replace(/[.,!?]/g, "").replace(/~|〜|～|\.\.\./g, "")).trim();
         const ok = alts.some(a => a === target || a.includes(target) || (target.length > 3 && target.includes(a) && a.length >= target.length - 2));
-        $("st").textContent = "聞こえた言葉：" + (alts[0] || "");
+        $("st").textContent = L("聞こえた言葉：", "听到的话：") + (alts[0] || "");
         if (ok) { lock = true; judge(w, true, "S", done, $("fb")); }
-        else { $("fb").className = "feedback ng"; $("fb").textContent = "もう一度！（スキップしてもOK）"; }
+        else { $("fb").className = "feedback ng"; $("fb").textContent = L("もう一度！（スキップしてもOK）", "再来一次！（也可以跳过）"); }
       };
-      rec.onerror = () => { $("st").textContent = "うまく聞きとれませんでした。もう一度🎤をおすか、スキップしよう。"; };
+      rec.onerror = () => { $("st").textContent = L("うまく聞きとれませんでした。もう一度🎤をおすか、スキップしよう。", "没听清楚。请再按一次🎤，或者跳过。"); };
       rec.onend = () => { $("mic").style.transform = ""; };
       try { rec.start(); } catch (e) {}
     };

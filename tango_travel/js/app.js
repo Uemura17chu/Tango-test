@@ -57,6 +57,7 @@ async function loadData() {
   }));
   DB.route = parseCSV(r).map(x => ({no: +x.no, area: x.area, city: x.city, en: x.city_en, country: x.country, tr: x.transport, kind: x.kind, memo: x.memo}));
   DB.ready = true;
+  try { if (window.TTZH) TTZH.apply(); } catch (e) {}
 }
 
 /* ---------- 音 ---------- */
@@ -708,7 +709,8 @@ function showHome(first) {
     <div class="center"><button class="back" id="fixq" style="margin-top:8px;font-size:14px">🔧 先生のQRを読む（番号・名前の修正）</button>
       ${(typeof Move !== "undefined") ? `<button class="back" id="mvq" style="margin-top:8px;font-size:14px">📦 引っ越し（ほかの端末へ移す・受けとる）</button>` : ""}${isIcon() ? ICON_RECV_NOTE : ""}</div>
     <div class="center"><a class="back" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=XAOYFsFhPEKzm9cxCnYU2k8mXNtKdMdCvBv4jfAeObRUQVdLTjE3UUU1Uk5RMU85UFBSOU1PWlhQVC4u" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-size:14px;color:inherit;text-decoration:none">✉️ 質問・エラー・感想報告</a></div>
-    <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　著作権と利用について</a></div>`);
+    <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　著作権と利用について</a></div>
+    <div class="center"><button type="button" class="zhon" id="zhOn" aria-label="中国語（簡体字）の切りかえを使う">${window.TTZH && TTZH.enabled() ? "中文 ✓" : "中文"}</button></div>`);
   $("fixq").onclick = showFixRead;
   if ($("mvq")) $("mvq").onclick = () => Move.menu();
   $("rec").onclick = () => Practice.testFocus() ? Practice.startTest() : Practice.startRecommend();
@@ -744,6 +746,12 @@ function showHome(first) {
   if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(null, "old");
   if ($("icgNew")) $("icgNew").onclick = () => showIconGuide(null, "new");
   if ($("mvagain")) $("mvagain").onclick = () => Move.send();
+  // いちばん下の小さな「中文」：押すと、練習の画面で「日本語｜中文」を切りかえられるようになる（もう一度押すとやめる）
+  if ($("zhOn") && window.TTZH) $("zhOn").onclick = () => {
+    if (TTZH.enabled()) { if (confirm("中国語の切りかえをやめますか？\n要关闭中文切换吗？")) { TTZH.enable(false); $("zhOn").textContent = "中文"; } return; }
+    TTZH.enable(true); $("zhOn").textContent = "中文 ✓";
+    note("練習の画面で「日本語｜中文」を切りかえられます／练习时可以切换「日本語｜中文」");
+  };
   if (basicTop) $("basic").onclick = () => Practice.basicMenu(true);
   document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { try { sessionStorage.setItem("tt_back", "home"); } catch (e) {} location.href = ms[+b.dataset.m].url; });
   if (rk.change === "up" && r) setTimeout(() => { if ($("rec")) cardUp(r); else TT.get().rank = ""; }, 400);
