@@ -232,6 +232,35 @@ function pcReflect(x, next) {
   o.querySelector("#pcok").onclick = () => { if (!ta.value.trim()) { er.textContent = "書いてから押そう（書かないときは「スキップ」）"; return; } go(); };
   o.querySelector("#pcsk").onclick = go;
 }
+/* ---------- ほかのトラベル（12/19 上村さん：英文法・漢字・理科をまとめる。増えてもここに足すだけ） ---------- */
+function goGram() { try { applyGrammarPoints(); } catch (e) {} location.href = "eibunpo/index.html"; }
+function goKanji() { location.href = "/kanji-travel/"; }   // 同じ uemura17chu.github.io の中（iPad で使う）
+function popClose(o, back) {   // 窓を閉じる（「もどる」・Esc）。閉じたら押したボタンにもどる
+  const close = () => { document.removeEventListener("keydown", onKey); o.remove(); try { if (back && back.isConnected) back.focus(); } catch (e) {} };
+  const onKey = e => { if (e.key === "Escape") close(); };
+  document.addEventListener("keydown", onKey); return close;
+}
+// 理科トラベル（確認版）：まだ本編がないので、どこにも移らず「準備中」の窓を出すだけ。記録・コインには触らない
+function showRikaSoon(back) {
+  const o = overlay(`<div class="h1" style="font-size:22px">🔬 理科トラベル</div>
+    <p style="font-size:17px;font-weight:800;margin:10px 0 4px">理科トラベル・準備中</p>
+    <p class="hint" style="margin:0 0 12px">もうすぐ始まります。楽しみに待っていてね。</p>
+    <button class="btn gray" id="rikaBack">もどる</button>`);
+  const close = popClose(o, back), b = o.querySelector("#rikaBack"); b.onclick = close; b.focus();
+}
+function showTravels(back) {
+  const o = overlay(`<div class="h1" style="font-size:22px">🧳 ほかのトラベル</div>
+    <button class="btn" id="tvGram" style="background:#2f7fd8">📘 英文法トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">英文法を一気に総復習</small></button>
+    <button class="btn" id="tvKanji" style="background:#7b4fc9">✍️ 漢字トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">指で漢字を書く（iPad）</small></button>
+    <button class="btn" id="tvRika" style="background:#2f9e62">🔬 理科トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">準備中</small></button>
+    <button class="btn gray" id="tvBack">もどる</button>`);
+  const close = popClose(o, back);
+  o.querySelector("#tvGram").onclick = goGram;
+  o.querySelector("#tvKanji").onclick = goKanji;
+  o.querySelector("#tvRika").onclick = () => { close(); showRikaSoon(back); };
+  o.querySelector("#tvBack").onclick = close;
+  o.querySelector("#tvGram").focus();
+}
 function overlay(html) {
   const d = document.createElement("div"); d.className = "overlay"; d.innerHTML = `<div class="card">${html}</div>`;
   document.body.appendChild(d); return d;
@@ -467,8 +496,7 @@ function showTitle(msg) {
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
     ${titleWhoHTML()}
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
-    ${gate ? "" : `<button id="gram" class="gramsky" aria-label="英文法トラベル（英文法を一気に総復習）">📘 英文法トラベル</button>`}
-    ${gate ? "" : `<button id="kanji" class="gramsky kanjisky" aria-label="漢字トラベル（指で漢字を書く）">✍️ 漢字トラベル</button>`}
+    ${gate ? "" : `<button id="travels" class="gramsky" aria-label="ほかのトラベル（英文法・漢字・理科）">🧳 ほかのトラベル</button>`}
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
@@ -480,8 +508,7 @@ function showTitle(msg) {
   if ($("mvagain")) $("mvagain").onclick = () => Move.send();
   SND.play("title");
   if ($("mvin")) $("mvin").onclick = () => Move.menu();
-  if ($("gram")) $("gram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "eibunpo/index.html"; };
-  if ($("kanji")) $("kanji").onclick = () => { location.href = "/kanji-travel/"; };   // 漢字トラベル（同じ uemura17chu.github.io の中。iPad だけで使う）
+  if ($("travels")) $("travels").onclick = () => showTravels($("travels"));   // 12/19 上村さん：英文法・漢字・理科は「ほかのトラベル」1つにまとめる
   if ($("go")) $("go").onclick = () => {
     const s = TT.get();
     if (!s || !s.entryYear) return showRegister();
@@ -674,8 +701,7 @@ function showHome(first) {
   const basicTop = g === 1 && TT.today() <= (s.entryYear + "-" + (TT.C.BASIC_TOP_UNTIL || "05-31"));
   const rec = Practice.recommend();
   show(`<div class="bar"><div class="t">単語トラベル</div>
-      <button class="chip" id="toGram" style="background:#2f7fd8;color:#fff;font-weight:800;border:none;cursor:pointer">📘 英文法トラベルへ</button>
-      <button class="chip" id="toKanji" style="background:#7b4fc9;color:#fff;font-weight:800;border:none;cursor:pointer">✍️ 漢字トラベルへ</button>
+      <button class="chip" id="toTravels" style="background:#2f7fd8;color:#fff;font-weight:800;border:none;cursor:pointer">🧳 ほかのトラベルへ</button>
       <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
       <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
       ${sndBtn()}</div>
@@ -728,20 +754,9 @@ function showHome(first) {
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
   $("book").onclick = showBook; $("rep").onclick = showReport;
   $("kotoba").onclick = () => { try { sessionStorage.setItem("tt_kfrom", "home"); } catch (e) {} location.href = "kotoba.html"; };
-  if ($("toGram")) $("toGram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "eibunpo/index.html"; };
-  // 漢字トラベルへ（上の帯の紫のボタンと、下のパネル）
-  ["toKanji", "kanjiTile"].forEach(id => { if ($(id)) $(id).onclick = () => { location.href = "/kanji-travel/"; }; });
-  // 12/19 上村さん：理科トラベルの入口（確認版）。まだ本編がないので、どこにも移らず「準備中」の窓を出すだけ。記録・コインには触らない
-  if ($("rikaTile")) $("rikaTile").onclick = () => {
-    const o = overlay(`<div class="h1" style="font-size:22px">🔬 理科トラベル</div>
-      <p style="font-size:17px;font-weight:800;margin:10px 0 4px">理科トラベル・準備中</p>
-      <p class="hint" style="margin:0 0 12px">もうすぐ始まります。楽しみに待っていてね。</p>
-      <button class="btn gray" id="rikaBack">もどる</button>`);
-    const back = o.querySelector("#rikaBack");
-    const close = () => { document.removeEventListener("keydown", onKey); o.remove(); try { $("rikaTile").focus(); } catch (e) {} };
-    const onKey = e => { if (e.key === "Escape") close(); };
-    back.onclick = close; document.addEventListener("keydown", onKey); back.focus();
-  };
+  if ($("toTravels")) $("toTravels").onclick = () => showTravels($("toTravels"));   // 上の帯は「ほかのトラベルへ」1つだけ（コインの交換所のじゃまにならないように）
+  if ($("kanjiTile")) $("kanjiTile").onclick = goKanji;   // 下のパネル（今までどおり）
+  if ($("rikaTile")) $("rikaTile").onclick = () => showRikaSoon($("rikaTile"));
   if ($("icg")) $("icg").onclick = () => showIconGuide();
   if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(null, "old");
   if ($("icgNew")) $("icgNew").onclick = () => showIconGuide(null, "new");
