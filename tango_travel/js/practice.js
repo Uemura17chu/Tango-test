@@ -386,7 +386,9 @@ const Practice = (() => {
     $("clr").onclick = () => { if (!lock) { typed = []; render(); } };
   }
   function speakQ(w, head, done) {
-    const R = window.SpeechRecognition || window.webkitSpeechRecognition;
+    // 2026-12-18 ホーム画面のアイコンから開いたときは Safari の音声認識が動かないので、録音して iPad の中で文字にする（js/whisper.js）
+    const W = window.TTWhisper && TTWhisper.standalone && navigator.mediaDevices && window.MediaRecorder ? TTWhisper : null;
+    const R = W ? "whisper" : (window.SpeechRecognition || window.webkitSpeechRecognition);
     show(head + `<div class="qbox"><div class="qword">${esc(w.en)}</div><div class="hint">${mn(w)}</div>
       <div class="row" style="justify-content:center;margin:14px 0"><button class="iconbtn" id="sp" style="width:64px;height:64px;font-size:28px">🔈</button>
       <button class="speak" id="mic">🎤</button></div>
@@ -398,14 +400,57 @@ const Practice = (() => {
     $("skip").onclick = () => { if (!lock) { lock = true; done(null); } };
     if ($("said")) $("said").onclick = () => { if (!lock) { lock = true; answer(w, true, "S"); SND.ok(); done(true); } };
     if (!R) { $("mic").disabled = true; $("mic").style.opacity = .4; return; }
+    // 聞こえた英語が、その単語か
+    const heardOK = list => {
+      const alts = list.map(a => norm(a.replace(/[.,!?]/g, "")));
+      const target = norm(w.en.replace(/[.,!?]/g, "").replace(/~|〜|～|\.\.\./g, "")).trim();
+      return {alts, ok: alts.some(a => a === target || a.includes(target) || (target.length > 3 && target.includes(a) && a.length >= target.length - 2))};
+    };
+    if (W) {
+      let recOn = false, busy = false, starting = false, gone = false, auto = null;
+      const micEl = $("mic");
+      const live = () => !gone && !lock && micEl.isConnected;   // この問題の画面がまだ出ているか
+      const quit = () => { gone = true; clearTimeout(auto); recOn = false; W.cancel(); };
+      const setSt = t => { const el = $("st"); if (el && micEl.isConnected) el.textContent = t; };
+      const prep = () => { if (W.ready()) return Promise.resolve(); setSt(L("音声認識を準備中…（初回だけ時間がかかります）", "正在准备语音识别…（只有第一次需要时间）"));
+        return W.load(p => { if (!recOn) setSt(L("音声認識を準備中… " + p + "%（初回だけ。このまま待ってね）", "正在准备语音识别… " + p + "%（只有第一次。请稍等）")); })
+          .then(() => { if (!recOn && !lock) setSt(L("準備ができました。🎤をおして言ってみよう", "准备好了。按🎤说一说")); }); };
+      const prepFail = () => setSt(L("音声認識の準備ができませんでした。インターネットにつながっているか確かめて、もう一度🎤をおしてね（スキップしてもOK）。", "语音识别没有准备好。请确认网络后，再按一次🎤（也可以跳过）。"));
+      prep().catch(prepFail);
+      micEl.onclick = async () => {
+        if (lock || busy || starting || gone) return;
+        if (!W.ready()) { busy = true; try { await prep(); } catch (e) { prepFail(); } busy = false; return; }
+        if (!recOn) {
+          starting = true;
+          try { await W.start(live); } catch (e) { starting = false; if (!live()) return; setSt(L("マイクが使えません。iPadの「設定」→「Safari」→「マイク」を「許可」にしてね（スキップしてもOK）。", "不能使用麦克风。请在iPad的「设置」→「Safari」→「麦克风」选「允许」（也可以跳过）。")); return; }
+          starting = false;
+          if (!live()) { W.cancel(); return; }   // 許可を待つあいだに、スキップや画面の移動があった
+          recOn = true; micEl.style.transform = "scale(1.15)"; micEl.style.background = "#e04f4f";
+          setSt(L("● 録音中… 言い終わったら、もう一度🎤をおしてね", "● 正在录音… 说完后再按一次🎤"));
+          auto = setTimeout(() => { if (!live()) return quit(); if (recOn) micEl.onclick(); }, 5000);   // 5秒で自動で止める
+          return;
+        }
+        clearTimeout(auto); recOn = false; busy = true; micEl.style.transform = ""; micEl.style.background = "";
+        setSt(L("文字にしています…", "正在转成文字…"));
+        let txt = ""; try { txt = await W.stopAndRead(); } catch (e) { busy = false; setSt(L("うまく聞きとれませんでした。もう一度🎤をおすか、スキップしよう。", "没听清楚。请再按一次🎤，或者跳过。")); return; }
+        busy = false; if (!live()) return;
+        const r = heardOK([txt]);
+        setSt(L("聞こえた言葉：", "听到的话：") + (r.alts[0] || ""));
+        if (r.ok) { lock = true; judge(w, true, "S", done, $("fb")); }
+        else { $("fb").className = "feedback ng"; $("fb").textContent = L("もう一度！（スキップしてもOK）", "再来一次！（也可以跳过）"); }
+      };
+      $("skip").addEventListener("click", quit, true);   // スキップしたら、録音中でも許可待ちでもマイクを止める
+      // 別の画面に移ったら（もどる・中断など）、マイクを止める
+      const watch = new MutationObserver(() => { if (!micEl.isConnected) { watch.disconnect(); if (recOn || starting) quit(); else gone = true; } });
+      watch.observe(document.body, {childList: true, subtree: true});
+      return;
+    }
     $("mic").onclick = () => {
       if (lock) return;
       const rec = new R(); rec.lang = "en-US"; rec.maxAlternatives = 5; rec.interimResults = false;
       $("st").textContent = L("聞いています…", "正在听…"); $("mic").style.transform = "scale(1.15)";
       rec.onresult = e => {
-        const alts = [...e.results[0]].map(a => norm(a.transcript.replace(/[.,!?]/g, "")));
-        const target = norm(w.en.replace(/[.,!?]/g, "").replace(/~|〜|～|\.\.\./g, "")).trim();
-        const ok = alts.some(a => a === target || a.includes(target) || (target.length > 3 && target.includes(a) && a.length >= target.length - 2));
+        const {alts, ok} = heardOK([...e.results[0]].map(a => a.transcript));
         $("st").textContent = L("聞こえた言葉：", "听到的话：") + (alts[0] || "");
         if (ok) { lock = true; judge(w, true, "S", done, $("fb")); }
         else { $("fb").className = "feedback ng"; $("fb").textContent = L("もう一度！（スキップしてもOK）", "再来一次！（也可以跳过）"); }

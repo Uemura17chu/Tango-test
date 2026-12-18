@@ -12621,14 +12621,31 @@ function speak(lines, no) {
 
 /* ---------- 音声認識 ---------- */
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-let engine = SR ? "web" : "whisper", asr = null, asrLoading = null;
+/* 2026-12-18 ホーム画面のアイコンから開いた iPad では、Safari の音声認識（webkitSpeechRecognition）が動かない
+   （Apple の制限。名前はあるのに、始めるとすぐ止まる）。そこで、アイコンから開いたときは最初から
+   「録音 → iPad の中で英語を文字にする（Whisper）」にする。マイクの録音はアイコンでも使える。 */
+const STANDALONE = (() => { try { return navigator.standalone === true || matchMedia("(display-mode: standalone)").matches; } catch (e) { return false; } })();
+let engine = SR && !STANDALONE ? "web" : "whisper", asr = null, asrLoading = null;
+// 文字にする道具とモデルは、まず同じサイトの eigo-media/whisper/ から読む（学校のネットでも止められにくい）。なければ外の CDN から読む。
+const WHISPER_HOME = "/eigo-media/whisper/";
+async function whisperLib() {
+  try {
+    const m = await import(WHISPER_HOME + "transformers.min.js");
+    m.env.allowLocalModels = true; m.env.localModelPath = WHISPER_HOME + "models/"; m.env.allowRemoteModels = true;
+    m.env.backends.onnx.wasm.wasmPaths = WHISPER_HOME;
+    return m;
+  } catch (e) { return import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1"); }
+}
 function loadWhisper() {
   if (asr) return Promise.resolve(asr);
   if (asrLoading) return asrLoading;
   statusEl.textContent = "音声認識を準備中…（初回だけ時間がかかります）";
-  asrLoading = import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3")
+  const seen = {};
+  asrLoading = whisperLib()
     .then(m => m.pipeline("automatic-speech-recognition", "Xenova/whisper-tiny.en", {dtype: "q8", device: "wasm",
-      progress_callback: p => { if (p.status === "progress" && p.progress) statusEl.textContent = "音声認識を準備中… " + Math.round(p.progress) + "%"; }}))
+      progress_callback: p => { if (p.status === "progress" && p.file) { seen[p.file] = [p.loaded || 0, p.total || 0];
+        const v = Object.values(seen), a = v.reduce((x, y) => x + y[0], 0), b = v.reduce((x, y) => x + y[1], 0);
+        if (b) statusEl.textContent = "音声認識を準備中… " + Math.min(99, Math.round(a / b * 100)) + "%（初回だけ。このまま待ってね）"; } }}))
     .then(p => { asr = p; statusEl.textContent = ""; return p; })
     .catch(e => { asrLoading = null; statusEl.textContent = "音声認識の準備に失敗しました"; throw e; });
   return asrLoading;
@@ -12640,13 +12657,15 @@ function loadWhisper() {
 function listenWeb(onHeard) {
   return new Promise((res, rej) => {
     const r = new SR(); r.lang = "en-US"; r.interimResults = true; r.maxAlternatives = 3; r.continuous = true;
-    let texts = [], done = false, quiet = null, restarts = 0, stopping = false, errWait = null;
+    let texts = [], done = false, quiet = null, restarts = 0, stopping = false, errWait = null, fast = 0, t0 = Date.now(), heardAny = false;
     const stopNow = () => { stopping = true; try { r.stop(); } catch (e) {} };
     const hard = setTimeout(stopNow, 25000);
     const end = v => { if (done) return; done = true; clearTimeout(hard); clearTimeout(quiet); clearTimeout(errWait); res(v); };
     const after = () => {           // 1回の聞きとりが終わったとき
       clearTimeout(errWait); if (done) return;
-      if (!texts.length && !stopping && restarts < 2) { restarts++; try { r.start(); return; } catch (e) {} }
+      if (!texts.length && !stopping && !heardAny && Date.now() - t0 < 1500) fast++;   // 始めてすぐ、何も聞かずに止まった
+      if (!texts.length && !stopping && restarts < 2) { restarts++; t0 = Date.now(); try { r.start(); return; } catch (e) {} }
+      if (!texts.length && fast >= 2) { done = true; clearTimeout(hard); clearTimeout(quiet); return rej("fast-stop"); }   // このiPadでは音声認識が動かない
       end(texts);
     };
     r.onresult = e => {
@@ -12666,12 +12685,35 @@ function listenWeb(onHeard) {
       done = true; clearTimeout(hard); clearTimeout(quiet); clearTimeout(errWait); rej(er);
     };
     r.onend = after;
+    r.onaudiostart = r.onspeechstart = () => { heardAny = true; };
     r.start();
   });
 }
 let mr = null, chunks = [], recStream = null;
-async function startRec() { recStream = await navigator.mediaDevices.getUserMedia({audio: true}); chunks = []; mr = new MediaRecorder(recStream); mr.ondataavailable = e => { if (e.data.size) chunks.push(e.data); }; mr.start(); }
-function stopRec() { return new Promise(res => { mr.onstop = () => { recStream.getTracks().forEach(t => t.stop()); res(new Blob(chunks, {type: mr.mimeType})); }; mr.stop(); }); }
+// マイクを全部止める（録音中でも、許可を待っていても）
+function cancelRec() {
+  const m = mr, st = recStream; mr = null; recStream = null; chunks = [];
+  try { if (m && m.state !== "inactive") { m.onstop = null; m.stop(); } } catch (e) {}
+  try { if (st) st.getTracks().forEach(t => t.stop()); } catch (e) {}
+}
+// isLive()：許可を待つあいだに、スキップ・中断などで不要になっていないか。不要なら、許可されても録音しない
+async function startRec(isLive) {
+  cancelRec();
+  const st = await navigator.mediaDevices.getUserMedia({audio: true});
+  if (isLive && !isLive()) { try { st.getTracks().forEach(t => t.stop()); } catch (e) {} throw new Error("gone"); }
+  recStream = st; chunks = [];
+  // 12/19 dot さんの指摘：録音機の用意・開始に失敗したら、その場でマイクを全部止めてから知らせる
+  try { mr = new MediaRecorder(recStream); mr.ondataavailable = e => { if (e.data.size) chunks.push(e.data); }; mr.start(); }
+  catch (e) { cancelRec(); throw e; }
+}
+function stopRec() {
+  return new Promise((res, rej) => {
+    const m = mr, st = recStream; if (!m) { cancelRec(); return rej(new Error("no-rec")); }
+    mr = null; recStream = null;
+    m.onstop = () => { try { st.getTracks().forEach(t => t.stop()); } catch (e) {} res(new Blob(chunks, {type: m.mimeType})); };
+    try { m.stop(); } catch (e) { try { st.getTracks().forEach(t => t.stop()); } catch (e2) {} rej(e); }
+  });
+}
 async function to16k(blob) {
   const buf = await blob.arrayBuffer(); const ctx = new (window.AudioContext || window.webkitAudioContext)();
   const ab = await new Promise((r, j) => ctx.decodeAudioData(buf, r, j)); ctx.close();
@@ -13072,11 +13114,13 @@ function speakOne(item, label, onPass, onSkip, skipText) {
     <button class="ghost" id="skip">${skipText}</button>
     <button class="ghost" id="pause">中断する（続きから再開できます）</button>
   </div>`);
-  $("pause").onclick = () => { stopSpeak(); showHome(); };
   const mic = $("mic"), heard = $("heard"), msg = $("msg");
+  let recording = false, starting = false, gone = false, tries = 0, empties = 0;
+  const live = () => !gone && mic.isConnected;
+  const quit = () => { gone = true; clearTimeout(mic._t); recording = false; cancelRec(); };   // この問題から出るときは、録音も許可待ちも止める
+  $("pause").onclick = () => { quit(); stopSpeak(); showHome(); };
   $("play").onclick = () => speak([item.q]);
-  $("skip").onclick = () => { stopSpeak(); onSkip(); };
-  let recording = false, tries = 0, empties = 0;
+  $("skip").onclick = () => { quit(); stopSpeak(); onSkip(); };
   function check(texts) {
     tries++;
     heard.textContent = texts[0] ? "🗣 " + texts[0] : "（聞きとれませんでした）";
@@ -13107,7 +13151,7 @@ function speakOne(item, label, onPass, onSkip, skipText) {
         mic.classList.remove("rec");
         if (err === "not-allowed" || err === "audio-capture") return micDenied();
         if (err === "no-speech" || err === "aborted") { check([]); return; }
-        engine = "whisper"; msg.textContent = "認識方法を切りかえます。準備ができたら、もう一度タップしてね。"; $("mhelp").innerHTML = `<div class="notice" style="border-color:var(--main);background:#eef4ff">iPadの「音声入力」がオフかもしれません。<a href="mic_help.html" class="helplink" onclick="return openMicHelp()">🔧 声が入らないときは（設定のしかた）</a></div>`; mic.textContent = "準備中…";
+        engine = "whisper"; msg.textContent = "認識方法を切りかえます。準備ができたら、もう一度タップしてね。"; if (err !== "fast-stop") $("mhelp").innerHTML = `<div class="notice" style="border-color:var(--main);background:#eef4ff">iPadの「音声入力」がオフかもしれません。<a href="mic_help.html" class="helplink" onclick="return openMicHelp()">🔧 声が入らないときは（設定のしかた）</a></div>`; mic.textContent = "準備中…";
         try { await loadWhisper(); mic.disabled = false; mic.textContent = "🎤 タップして話す"; msg.textContent = ""; }
         catch (e) { msg.className = "msg ng"; msg.textContent = "音声認識が使えません。飛ばして、あとで先生とやろう。"; }
       }
@@ -13115,16 +13159,20 @@ function speakOne(item, label, onPass, onSkip, skipText) {
     }
     if (!asr) {
       mic.disabled = true; mic.textContent = "準備中…";
-      try { await loadWhisper(); } catch (e) { msg.className = "msg ng"; msg.textContent = "音声認識が使えません。飛ばして、あとで先生とやろう。"; return; }
-      mic.disabled = false; mic.textContent = "🎤 タップして話す"; return;
+      try { await loadWhisper(); } catch (e) { msg.className = "msg ng"; msg.textContent = "音声認識の準備ができませんでした。インターネットにつながっているか確かめて、もう一度タップしてね。"; mic.disabled = false; mic.textContent = "🎤 タップして話す"; return; }
+      mic.disabled = false; mic.textContent = "🎤 タップして話す"; msg.className = "msg ok"; msg.textContent = "準備ができました。🎤をタップして話そう"; return;
     }
+    if (starting || gone) return;   // 許可を待っているあいだの二度押しは受けない
     if (!recording) {
-      try { await startRec(); } catch (e) { return micDenied(); }
-      recording = true; mic.classList.add("rec"); mic.textContent = "● 録音中… 話し終わったらタップ";
-      mic._t = setTimeout(() => { if (recording) mic.click(); }, 7000);
+      starting = true;
+      try { await startRec(live); } catch (e) { starting = false; if (!live()) return; return micDenied(); }
+      starting = false;
+      if (!live()) { cancelRec(); return; }
+      recording = true; mic.classList.add("rec"); mic.textContent = "● 録音中… 話し終わったら、もう一度タップ";
+      mic._t = setTimeout(() => { if (!live()) return quit(); if (recording) mic.click(); }, 10000);   // 10秒で自動で止める
     } else {
       clearTimeout(mic._t); recording = false; mic.classList.remove("rec"); mic.disabled = true; mic.textContent = "文字にしています…";
-      try { const a = await to16k(await stopRec()); const o = await asr(a); check([(o && o.text || "").trim()]); }
+      try { const a = await to16k(await stopRec()); const o = await asr(a); if (!live()) return; check([(o && o.text || "").trim()]); }
       catch (e) { msg.className = "msg ng"; msg.textContent = "うまく録音できませんでした。もう一度どうぞ。"; mic.disabled = false; mic.textContent = "🎤 タップして話す"; }
     }
   };
