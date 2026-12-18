@@ -333,9 +333,21 @@ body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Me
 .sushi-name{display:block;margin-top:4px;font-size:13px;color:var(--ink2)}
 @media (max-width:520px){.level-icon.sushi{flex:0 0 60px;width:60px;height:60px}.level-icon.sushi img{width:60px;height:60px}}
 
-/* 単元パネルのお寿司（12/18 第2版：文字の右に小さく） */
-.unit-btn{padding-right:24px}
-.unit-name{display:flex;align-items:center;gap:4px}
-.unit-name>span{min-width:0}
-.unit-sushi{width:36px;height:36px;flex:0 0 36px;display:block;margin:-6px 0}
-@media (max-width:520px){.unit-sushi{width:30px;height:30px;flex-basis:30px}}
+/* 単元パネルのお寿司（12/18 第3版：単元ボタンとは別のボタン。パネルの右下に。タップで漢字と読み方） */
+.unit-card{position:relative;display:flex}
+.unit-card>.unit-btn{flex:1 1 auto;width:100%}
+.unit-card.has-sushi>.unit-btn{padding-right:34px}
+.unit-sushi-btn{position:absolute;right:2px;bottom:4px;width:36px;height:36px;padding:2px;border:0;background:transparent;border-radius:10px;cursor:pointer;line-height:0}
+.unit-sushi-btn img{width:32px;height:32px;display:block}
+.unit-sushi-btn:focus-visible{outline:3px solid var(--sky,#3b82f6);outline-offset:1px}
+.unit-sushi-btn:active{transform:scale(.94)}
+.sushi-pop{position:fixed;z-index:50;min-width:170px;max-width:260px;padding:10px 14px 8px;background:#fffdf5;border:2px solid #e8b84a;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.18);text-align:center}
+.sushi-pop .sp-name{font-size:13px;color:var(--ink2)}
+.sushi-pop .sp-row{display:flex;flex-direction:column;align-items:center;margin-top:2px}
+.sushi-pop .sp-kanji{font-size:32px;font-weight:800;line-height:1.25;color:#3a2a10}
+.sushi-pop .sp-kanji.small{font-size:22px}
+.sushi-pop .sp-yomi{font-size:15px;font-weight:700;color:#8a5a00}
+.sushi-pop .sp-fish{margin-top:6px;padding-top:6px;border-top:1px dashed #e8d29a}
+.sushi-pop .sp-label{font-size:12px;color:var(--ink2)}
+.sushi-pop .sp-close{margin-top:8px;padding:6px 18px;border:1px solid #d9c38a;border-radius:999px;background:#fff;font-size:13px;cursor:pointer}
+@media (max-width:520px){.unit-sushi-btn{width:38px;height:38px}.unit-sushi-btn img{width:34px;height:34px}.unit-card.has-sushi>.unit-btn{padding-right:46px}}

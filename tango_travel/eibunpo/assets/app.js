@@ -180,11 +180,97 @@
     // L6 準1級
     inversion: ["大トロ（金ぱくのせ）", "sushi_L6"], linking: ["キャビアのせ", "u/linking"], complex: ["伊勢えび", "u/complex"], usage: ["うに・いくらのこぼれ軍艦", "u/usage"]
   };
-  function unitSushi(u) {
+  /* お寿司をタップすると、ネタの漢字と読み方が出る（12/18 上村先生）。
+     n：ネタの名前の漢字と読み方。f：ネタの名前と魚（中身）の名前がちがうときだけ、魚（中身）の漢字と読み方。
+     豆知識は入れない（dot の確認 18:31）。 */
+  var SUSHI_INFO = {
+    "かっぱ巻き": { n: ["河童巻き", "かっぱまき"], f: ["中身", "胡瓜", "きゅうり"] },
+    "納豆巻き": { n: ["納豆巻き", "なっとうまき"] },
+    "かんぴょう巻き": { n: ["干瓢巻き", "かんぴょうまき"] },
+    "玉子": { n: ["玉子", "たまご"] },
+    "いなり": { n: ["稲荷", "いなり"] },
+    "おしんこ巻き": { n: ["御新香巻き", "おしんこまき"] },
+    "ツナマヨ軍艦": { f: ["魚", "鮪", "まぐろ"] },
+    "コーン軍艦": { f: ["中身", "玉蜀黍", "とうもろこし"] },
+    "えび": { n: ["海老", "えび"] },
+    "いか": { n: ["烏賊", "いか"] },
+    "たこ": { n: ["蛸", "たこ"] },
+    "サーモン": { f: ["魚", "鮭", "さけ"] },
+    "はまち": { n: ["魬", "はまち"] },
+    "あじ": { n: ["鯵", "あじ"] },
+    "しめさば": { n: ["〆鯖", "しめさば"], f: ["魚", "鯖", "さば"] },
+    "ねぎとろ軍艦": { f: ["魚", "鮪", "まぐろ"] },
+    "とびっこ軍艦": { f: ["魚", "飛魚の卵", "とびうおのたまご"] },
+    "まぐろ": { n: ["鮪", "まぐろ"] },
+    "炙りサーモン": { f: ["魚", "鮭", "さけ"] },
+    "ほたて": { n: ["帆立", "ほたて"] },
+    "甘えび": { n: ["甘海老", "あまえび"] },
+    "えんがわ": { n: ["縁側", "えんがわ"], f: ["魚", "鮃・鰈", "ひらめ・かれい"] },
+    "かつお": { n: ["鰹", "かつお"] },
+    "いくら軍艦": { f: ["魚", "鮭の卵", "さけのたまご"] },
+    "中トロ": { f: ["魚", "鮪", "まぐろ"] },
+    "穴子": { n: ["穴子", "あなご"] },
+    "ぶり": { n: ["鰤", "ぶり"] },
+    "真鯛": { n: ["真鯛", "まだい"] },
+    "赤貝": { n: ["赤貝", "あかがい"] },
+    "生しらす軍艦": { f: ["魚", "鰯の子ども", "いわしのこども"] },
+    "うにの軍艦": { n: ["雲丹", "うに"] },
+    "大トロ": { f: ["魚", "鮪", "まぐろ"] },
+    "車えび": { n: ["車海老", "くるまえび"] },
+    "ずわいがに": { n: ["楚蟹", "ずわいがに"] },
+    "のどぐろ": { n: ["喉黒", "のどぐろ"], f: ["魚", "赤鯥", "あかむつ"] },
+    "金目鯛": { n: ["金目鯛", "きんめだい"] },
+    "ぼたんえび": { n: ["牡丹海老", "ぼたんえび"] },
+    "あわび": { n: ["鮑", "あわび"] },
+    "うなぎ": { n: ["鰻", "うなぎ"] },
+    "かずのこ": { n: ["数の子", "かずのこ"], f: ["魚", "鰊の卵", "にしんのたまご"] },
+    "大トロ（金ぱくのせ）": { f: ["魚", "鮪", "まぐろ"] },
+    "キャビアのせ": { f: ["魚", "蝶鮫の卵", "ちょうざめのたまご"] },
+    "伊勢えび": { n: ["伊勢海老", "いせえび"] },
+    "うに・いくらのこぼれ軍艦": { f: ["中身", "雲丹・鮭の卵", "うに・さけのたまご"] }
+  };
+  var sushiOpen = null;   // 開いている窓（1つだけ）
+  function sushiClose() {
+    if (!sushiOpen) return;
+    var o = sushiOpen; sushiOpen = null;
+    document.removeEventListener("keydown", o.onKey, true); document.removeEventListener("pointerdown", o.onOut, true);
+    window.removeEventListener("hashchange", sushiClose);
+    o.pop.remove();
+    if (o.from && o.from.isConnected) o.from.focus();   // 開く前のお寿司にもどる
+  }
+  function sushiPop(name, from) {
+    var k = SUSHI_INFO[name]; if (!k) return;
+    sushiClose();
+    var closeBtn = h("button", { type: "button", class: "sp-close" }, ["とじる"]);
+    var pop = h("div", { class: "sushi-pop", role: "dialog", "aria-modal": "false", "aria-label": name + "の漢字と読み方" }, [
+      h("div", { class: "sp-name" }, ["🍣 " + name]),
+      k.n ? h("div", { class: "sp-row" }, [h("span", { class: "sp-kanji" }, [k.n[0]]), h("span", { class: "sp-yomi" }, [k.n[1]])]) : null,
+      k.f ? h("div", { class: "sp-row sp-fish" }, [h("span", { class: "sp-label" }, [k.f[0]]), h("span", { class: "sp-kanji" + (k.n ? " small" : "") }, [k.f[1]]), h("span", { class: "sp-yomi" }, [k.f[2]])]) : null,
+      closeBtn
+    ]);
+    document.body.appendChild(pop);
+    var r = from.getBoundingClientRect(), w = pop.offsetWidth, ht = pop.offsetHeight;
+    var left = Math.max(8, Math.min(window.innerWidth - w - 8, r.left + r.width / 2 - w / 2));
+    var top = r.bottom + 8 + ht > window.innerHeight ? r.top - ht - 8 : r.bottom + 8;
+    pop.style.left = left + "px"; pop.style.top = Math.max(8, top) + "px";
+    var o = { pop: pop, from: from,
+      onKey: function (e) { if (e.key === "Escape") { e.preventDefault(); sushiClose(); } },
+      onOut: function (e) { if (!pop.contains(e.target) && e.target !== from && !from.contains(e.target)) sushiClose(); } };
+    sushiOpen = o;
+    closeBtn.onclick = sushiClose;
+    document.addEventListener("keydown", o.onKey, true); document.addEventListener("pointerdown", o.onOut, true);
+    window.addEventListener("hashchange", sushiClose);
+    closeBtn.focus();
+  }
+  // 単元ボタンとは別のボタン（入れ子にしない）。押しても単元は開かない。Tab で移り、Enter・Space で開く（button なので自然にそうなる）
+  function unitSushiBtn(u) {
     var s = UNIT_SUSHI[u.id]; if (!s) return null;
-    var img = h("img", { class: "unit-sushi", src: "assets/sushi/" + s[1] + ".webp?v=20261218b", alt: s[0], title: s[0], width: 40, height: 40, loading: "lazy", decoding: "async" });
-    img.onerror = function () { img.remove(); };   // 絵がまだないときは出さない
-    return img;
+    var btn = h("button", { type: "button", class: "unit-sushi-btn", "aria-haspopup": "dialog",
+      "aria-label": u.title + "のお寿司「" + s[0] + "」の漢字と読み方を見る" },
+      [h("img", { src: "assets/sushi/" + s[1] + ".webp?v=20261218b", alt: "", width: 40, height: 40, loading: "lazy", decoding: "async" })]);
+    btn.firstChild.onerror = function () { btn.remove(); };   // 絵がまだないときは出さない
+    btn.onclick = function (e) { e.stopPropagation(); if (sushiOpen && sushiOpen.from === btn) return sushiClose(); sushiPop(s[0], btn); };
+    return btn;
   }
   function sushiIcon(lv) {
     return h("span", { class: "level-icon sushi" }, [h("img", { src: "assets/sushi/sushi_" + lv.id + ".webp?v=20261218", alt: SUSHI[lv.id], width: 72, height: 72, loading: "lazy", decoding: "async" })]);
@@ -368,10 +454,11 @@
         var st = readyCount(u) ? stateOf(u.id) : { key: "none", label: "準備中" };
         var btn = h("button", { type: "button", class: "unit-btn is-" + st.key + (readyCount(u) ? "" : " is-empty"),
           "aria-label": u.title + "（" + st.label + "）", onclick: function () { location.hash = "#/unit/" + u.id; } },
-          [h("span", { class: "unit-name" }, [h("span", null, [u.title]), unitSushi(u)]), h("span", { class: "unit-state" }, [st.label])]);
+          [h("span", { class: "unit-name" }, [u.title]), h("span", { class: "unit-state" }, [st.label])]);
         if (st.key === "pass") btn.appendChild(h("span", { class: "mark", html: ICONS.check }));
         if (st.key === "perfect") btn.appendChild(h("span", { class: "mark", html: ICONS.star }));
-        units.appendChild(btn);
+        var sb = unitSushiBtn(u);
+        units.appendChild(h("div", { class: "unit-card" + (sb ? " has-sushi" : "") }, [btn, sb]));   // 単元ボタンとお寿司ボタンをならべる（入れ子にしない）
       });
       levels.appendChild(h("section", { class: "level", "aria-labelledby": "lv-" + lv.id }, [
         h("div", { class: "level-head" }, [
