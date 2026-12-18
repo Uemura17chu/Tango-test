@@ -700,6 +700,7 @@ function showHome(first) {
       ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>公開プレビュー</small></a>` : ""}
       <button class="tile" id="kotoba"><span class="ic">🌏</span>ことばの部屋<small>英語の級・中国語・ロシア語</small></button>
       <button class="tile" id="kanjiTile" style="background:#f3edfc;border:2px solid #7b4fc9"><span class="ic">✍️</span><span style="color:#5b33a6">漢字トラベル</span><small>指で漢字を書く（iPad）</small></button>
+      <button class="tile" id="rikaTile" style="background:#e8f7ef;border:2px solid #2f9e62"><span class="ic">🔬</span><span style="color:#1d6b40">理科トラベル</span><small>準備中</small></button>
       <button class="tile" id="book"><span class="ic">📒</span>ポイント通帳</button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
@@ -728,6 +729,17 @@ function showHome(first) {
   if ($("toGram")) $("toGram").onclick = () => { try { applyGrammarPoints(); } catch (e) {} location.href = "eibunpo/index.html"; };
   // 漢字トラベルへ（上の帯の紫のボタンと、下のパネル）
   ["toKanji", "kanjiTile"].forEach(id => { if ($(id)) $(id).onclick = () => { location.href = "/kanji-travel/"; }; });
+  // 12/19 上村さん：理科トラベルの入口（確認版）。まだ本編がないので、どこにも移らず「準備中」の窓を出すだけ。記録・コインには触らない
+  if ($("rikaTile")) $("rikaTile").onclick = () => {
+    const o = overlay(`<div class="h1" style="font-size:22px">🔬 理科トラベル</div>
+      <p style="font-size:17px;font-weight:800;margin:10px 0 4px">理科トラベル・準備中</p>
+      <p class="hint" style="margin:0 0 12px">もうすぐ始まります。楽しみに待っていてね。</p>
+      <button class="btn gray" id="rikaBack">もどる</button>`);
+    const back = o.querySelector("#rikaBack");
+    const close = () => { document.removeEventListener("keydown", onKey); o.remove(); try { $("rikaTile").focus(); } catch (e) {} };
+    const onKey = e => { if (e.key === "Escape") close(); };
+    back.onclick = close; document.addEventListener("keydown", onKey); back.focus();
+  };
   if ($("icg")) $("icg").onclick = () => showIconGuide();
   if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(null, "old");
   if ($("icgNew")) $("icgNew").onclick = () => showIconGuide(null, "new");
