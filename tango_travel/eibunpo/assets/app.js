@@ -153,6 +153,13 @@
     (kids || []).forEach(function (c) { if (c != null) el.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
     return el;
   }
+  /* ---------- レベルのお寿司（12/18 上村先生：むずかしいレベルほどネタを豪華に。1巻ずつの小さなアイコン。絵はdot） ---------- */
+  var SUSHI = {
+    L1: "かっぱ巻き", L2: "玉子", L3: "サーモン", L4: "まぐろ", L5: "うにの軍艦", L6: "大トロ（金ぱくのせ）"
+  };
+  function sushiIcon(lv) {
+    return h("span", { class: "level-icon sushi" }, [h("img", { src: "assets/sushi/sushi_" + lv.id + ".webp?v=20261218", alt: SUSHI[lv.id], width: 72, height: 72, loading: "lazy", decoding: "async" })]);
+  }
   var ICONS = {
     coin: '<svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4c2"/><stop offset=".45" stop-color="#f5c843"/><stop offset="1" stop-color="#c98a0c"/></linearGradient><linearGradient id="cg2" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffe58a"/><stop offset="1" stop-color="#d99b12"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="url(#cg)" stroke="#9a6a06" stroke-width="2.5"/><circle cx="32" cy="32" r="22" fill="url(#cg2)" stroke="#b07a08" stroke-width="1.5"/><path d="M32 25c-4-3-9-3.6-13-3v16c4-.6 9 0 13 3zM32 25c4-3 9-3.6 13-3v16c-4-.6-9 0-13 3z" fill="#fff8dc" stroke="#9a6a06" stroke-width="1.8" stroke-linejoin="round"/><path d="M32 25v16" stroke="#9a6a06" stroke-width="1.8"/><path d="M15 20a20 20 0 0 1 12-8" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8"/></svg>',
     ttcoin: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#5fb7e5" stroke="#1f6f99" stroke-width="2.5"/><circle cx="32" cy="32" r="22" fill="#9fd8f3" stroke="#2b86b8" stroke-width="1.5"/><path d="M18 36l28-12-6 8 6 8-10-4-4 6-2-7z" fill="#fff" stroke="#1f6f99" stroke-width="1.8" stroke-linejoin="round"/></svg>',
@@ -339,8 +346,8 @@
       });
       levels.appendChild(h("section", { class: "level", "aria-labelledby": "lv-" + lv.id }, [
         h("div", { class: "level-head" }, [
-          h("span", { class: "level-icon", html: ICONS[lv.icon] }),
-          h("div", null, [h("h2", { class: "level-title", id: "lv-" + lv.id }, [lv.title]), h("span", { class: "level-guide" }, ["目安：" + lv.guide])])
+          (SUSHI[lv.id] ? sushiIcon(lv) : h("span", { class: "level-icon", html: ICONS[lv.icon] })),
+          h("div", null, [h("h2", { class: "level-title", id: "lv-" + lv.id }, [lv.title]), h("span", { class: "level-guide" }, ["目安：" + lv.guide])].concat(SUSHI[lv.id] ? [h("span", { class: "sushi-name" }, ["🍣 " + SUSHI[lv.id]])] : []))
         ]), units]));
     });
     // 単語トラベルと同じ「ことばの部屋」（英語の級・中国語・ロシア語）へ
