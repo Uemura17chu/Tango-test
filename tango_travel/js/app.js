@@ -241,8 +241,10 @@ function popClose(o, back) {   // 窓を閉じる（「もどる」・Esc）。�
   document.addEventListener("keydown", onKey); return close;
 }
 // 理科トラベル（確認版）：まだ本編がないので、どこにも移らず「準備中」の窓を出すだけ。記録・コインには触らない
+const RIKA_OPEN = true;   // 12/19：理科トラベルを生徒にも開く（第1話。第2話からは理科トラベルの中で「いま作っています」）。止めるときは false
+function rikaLabel() { return TT.isTester() ? "先生の確認用：中を見る" : RIKA_OPEN ? "第1話がはじまったよ" : "準備中"; }
 function showRikaSoon(back) {
-  if (TT.isTester()) { location.href = "/rika-travel/"; return; }   // 12/19 07:34 上村さん：先生の確認用番号（1899・2899・3899）は、イラストがなくても中を見られる
+  if (RIKA_OPEN || TT.isTester()) { location.href = "/rika-travel/"; return; }   // 12/19：第1話から生徒にも開く（RIKA_OPEN）。先生の確認用番号はいつでも中へ
   const o = overlay(`<div class="h1" style="font-size:22px">🔬 理科トラベル</div>
     <p style="font-size:17px;font-weight:800;margin:10px 0 4px">理科トラベル・準備中</p>
     <p class="hint" style="margin:0 0 12px">もうすぐ始まります。楽しみに待っていてね。</p>
@@ -253,7 +255,7 @@ function showTravels(back) {
   const o = overlay(`<div class="h1" style="font-size:22px">🧳 ほかのトラベル</div>
     <button class="btn" id="tvGram" style="background:#2f7fd8">📘 英文法トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">英文法を一気に総復習</small></button>
     <button class="btn" id="tvKanji" style="background:#7b4fc9">✍️ 漢字トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">指で漢字を書く（iPad）</small></button>
-    <button class="btn" id="tvRika" style="background:#2f9e62">🔬 理科トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${TT.isTester() ? "先生の確認用：中を見る" : "準備中"}</small></button>
+    <button class="btn" id="tvRika" style="background:#2f9e62">🔬 理科トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${rikaLabel()}</small></button>
     <button class="btn gray" id="tvBack">もどる</button>`);
   const close = popClose(o, back);
   o.querySelector("#tvGram").onclick = goGram;
@@ -746,7 +748,7 @@ function showHome(first) {
       ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>公開プレビュー</small></a>` : ""}
       <button class="tile" id="kotoba"><span class="ic">🌏</span>ことばの部屋<small>英語の級・中国語・ロシア語</small></button>
       <button class="tile" id="kanjiTile" style="background:#f3edfc;border:2px solid #7b4fc9"><span class="ic">✍️</span><span style="color:#5b33a6">漢字トラベル</span><small>指で漢字を書く（iPad）</small></button>
-      <button class="tile" id="rikaTile" style="background:#e8f7ef;border:2px solid #2f9e62"><span class="ic">🔬</span><span style="color:#1d6b40">理科トラベル</span><small>${TT.isTester() ? "先生の確認用：中を見る" : "準備中"}</small></button>
+      <button class="tile" id="rikaTile" style="background:#e8f7ef;border:2px solid #2f9e62"><span class="ic">🔬</span><span style="color:#1d6b40">理科トラベル</span><small>${rikaLabel()}</small></button>
       <button class="tile" id="book"><span class="ic">📒</span>ポイント通帳</button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
