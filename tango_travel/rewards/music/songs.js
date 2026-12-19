@@ -1,5 +1,14 @@
 window.SONGS = [
   {
+    "id": "song23",
+    "title": "あの朝の、おはよう",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "ano-asa-no-ohayou.mp3",
+    "img": "ano-asa-no-ohayou.webp",
+    "added": "2026-12-20"
+  },
+  {
     "id": "song22",
     "title": "空の色、覚えてる？",
     "artist": "単語トラベル",
