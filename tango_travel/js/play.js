@@ -33,6 +33,7 @@ const Play = (() => {
     const legacyDates = new Map(catalog.filter(x => x.type === "music" && x.src).map(x => [x.id, x.added]));
     const base = catalog.map((x, i) => {
       if (x.type === "music") return null; // 音楽は曲の一覧だけを使い、入口や旧カードを重ねない。
+      if (x.shelf) return null; // 12/20 東海道五十七次は、カードではなく上の「巻の棚」に出す（棚からは交換しない。巻のページで値段を見て交換）
       if (!x.builtin) return Object.assign({k: i}, x);
       const g = LIST.find(y => y.id === x.id); if (!g) return null;
       return Object.assign({k: i, title: g.ic + " " + g.name, desc: g.desc, img: G + g.bg + ".webp", hiTxt: "ハイスコア " + hi(g.id)}, x);
@@ -76,11 +77,47 @@ const Play = (() => {
       <div id="ttHoursNote" class="msg" style="background:#fff4d6;color:#5a3d00;border:2px solid #f0a919;font-weight:800;margin:8px 0 4px;line-height:1.6"${hoursOn() ? "" : " hidden"}>⏰ 平日の昼間（8時30分〜15時40分）は、コインの交換とゲームはできません。本や音楽など交換ずみのものは、いつでも使えます。<br>（今は使えない時間です）</div>
       <div class="hint">${hint}</div>
       ${tab === "music" && items().some(x => x.type === "music" && x.src && owns(s, x)) ? `<button class="btn green" id="player" style="margin:8px 0 0">🎧 コインで交換した音楽を聴く</button>` : ""}
+      ${tab === "all" || tab === "book" ? `<div id="tkShelf">${tkShelf(s)}</div>` : ""}
       <div class="playgrid">${list.map(card).join("")}</div>
       <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　作品の著作権と利用について</a></div>`);
     document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => menu(b.dataset.tab));
     if ($("player")) $("player").onclick = () => player();
     document.querySelectorAll("[data-c]").forEach(b => b.onclick = () => use(items().find(x => x.k === +b.dataset.c)));
+    tkWire(); tkLoad();
+  }
+  /* ---------- 12/20 上村さん：漫画「漢字トラベル 東海道五十七次」の巻の棚（第1〜6巻） ----------
+     ・公開している話は books/tokaido/eps.js から数える（読みこむまでは下の TK_VOLS の初めの値で出す）。
+     ・ここではコインを使わない。押すと、その巻のページ（books/tokaido/index.html?v=巻）へ。値段の表示と交換の確認は、今までどおり巻のページで。
+     ・読める話がない巻は「制作中です」で押せない。未公開の話を読めるとは書かない。 */
+  const TK_VOLS = [{id: "tokaido-v1", n: 1, cost: 100, from: 1, to: 10, pub: 10}, {id: "tokaido-v2", n: 2, cost: 1000, from: 11, to: 20, pub: 2},
+    {id: "tokaido-v3", n: 3, cost: 1000, from: 21, to: 30, pub: 0}, {id: "tokaido-v4", n: 4, cost: 1000, from: 31, to: 40, pub: 0},
+    {id: "tokaido-v5", n: 5, cost: 1000, from: 41, to: 50, pub: 0}, {id: "tokaido-v6", n: 6, cost: 1000, from: 51, to: 57, pub: 0}];
+  function tkVols() {
+    const D = window.TOKAIDO; if (!D || !Array.isArray(D.vols) || !D.eps) return TK_VOLS.map(v => Object.assign({}, v, {last: v.from + v.pub - 1}));
+    return D.vols.map(v => { let pub = 0, last = 0; for (let n = v.from; n <= v.to; n++) if (D.eps[n]) { pub++; last = n; } return {id: v.id, n: v.n, cost: v.cost, from: v.from, to: v.to, pub, last}; });
+  }
+  function tkShelf(s) {
+    const books = (s && s.books) || {};
+    const vols = tkVols().map(v => {
+      const ready = v.pub > 0, own = TT.isTester() || !!books[v.id], full = v.pub >= v.to - v.from + 1;
+      const eps = !ready ? "" : full ? `第${v.from}〜${v.to}話` : v.pub === 1 ? `第${v.from}話公開中` : `第${v.from}〜${v.last}話公開中`;
+      const more = ready && !full ? `<small style="display:block;color:#7b4fc9">続きは制作中</small>` : "";
+      const tag = !ready ? `<span style="color:#888">制作中です</span>` : own ? `<span style="color:#1d6b40">読める</span>` : `<span style="color:#c0392b">🪙 ${v.cost.toLocaleString()}コイン</span>`;
+      return `<button class="tkvol" data-tkv="${v.n}"${ready ? "" : " disabled"} style="border:2px solid ${ready ? "#7b4fc9" : "#ccc"};background:${ready ? "#fff" : "#f2f2f2"};border-radius:12px;padding:8px 6px;text-align:center;line-height:1.35;font-size:13px;font-weight:800;${ready ? "cursor:pointer" : "opacity:.7"}">
+        <b style="display:block;font-size:17px;color:${ready ? "#2a1a4a" : "#888"}">第${v.n}巻</b>${eps ? `<small style="display:block">${eps}</small>` : ""}${more}${tag}</button>`;
+    }).join("");
+    return `<div class="card" style="margin:10px 0 0;padding:10px 12px;border:3px solid #7b4fc9;background:#fbf8ff;text-align:left">
+      <div style="display:flex;gap:10px;align-items:center;margin-bottom:8px"><img src="books/tokaido/art/cover.webp" alt="" style="width:92px;border-radius:8px;flex:0 0 auto">
+        <div><small style="font-weight:800;color:#7b4fc9">漫画</small><div style="font-size:19px;font-weight:900;color:#2a1a4a;line-height:1.3">漢字トラベル 東海道五十七次</div><small style="font-weight:700">5人の東海道の旅。巻をえらんでね（交換は巻のページで）</small></div></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px">${vols}</div></div>`;
+  }
+  function tkWire() { document.querySelectorAll("[data-tkv]").forEach(b => b.onclick = () => { if (!b.disabled) leave("books/tokaido/index.html?v=" + b.dataset.tkv); }); }
+  let tkTried = false;
+  function tkLoad() {
+    if (window.TOKAIDO || tkTried) return; tkTried = true;
+    const sc = document.createElement("script"); sc.src = "books/tokaido/eps.js?d=" + TT.today();   // 1日1回は新しい公開状況を読む
+    sc.onload = () => { const el = document.getElementById("tkShelf"); if (el) { el.innerHTML = tkShelf(TT.get()); tkWire(); } };
+    document.head.appendChild(sc);
   }
   // 2026-12-14 授業時間の黄色い案内：平日8:30〜15:40（TTLock.quiet と同じ判定）だけ表示。開いたままでも1分ごとに切り替える。表示だけで、交換・ゲームの判定は変えない
   function hoursOn() { try { return !!(window.TTLock && TTLock.quiet()); } catch (e) { return false; } }
