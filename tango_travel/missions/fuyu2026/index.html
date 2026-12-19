@@ -13531,5 +13531,60 @@ start();
 </script>
 <style>body{padding-top:calc(52px + env(safe-area-inset-top))}</style><a href="../../index.html" style="position:fixed;left:10px;top:calc(10px + env(safe-area-inset-top));z-index:900;background:#fff;border-radius:999px;padding:8px 14px;font-weight:bold;color:#1f3a5f;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.2);font-size:14px">← 単語トラベル</a>
 <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=XAOYFsFhPEKzm9cxCnYU2k8mXNtKdMdCvBv4jfAeObRUQVdLTjE3UUU1Uk5RMU85UFBSOU1PWlhQVC4u" target="_blank" rel="noopener" style="position:fixed;right:10px;bottom:10px;z-index:900;background:#fff;border-radius:999px;padding:8px 14px;font-weight:bold;color:#1f3a5f;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.2);font-size:14px">✉️ 質問・エラー報告</a>
+<script>
+/* 中国語（簡体字）の切りかえ（2026-12-19 上村先生）
+   単語トラベルのホームの「中文」で有効にした生徒（localStorage "tt_zh_v1" の en）だけ、右上に「日本語｜中文」を出す。
+   中文のときは、画面の日本語を zh.json の訳に置きかえて表示するだけ（問題・正解・記録・保存・QR・ポイントは変えない）。
+   日本語にもどすと、元の文字にもどる。 */
+(function () {
+  var K = "tt_zh_v1", D = null, loading = null, busy = false, orig = new WeakMap();
+  function st() { try { return JSON.parse(localStorage.getItem(K)) || {}; } catch (e) { return {}; } }
+  if (!st().en) return;
+  function put(o) { try { localStorage.setItem(K, JSON.stringify(o)); } catch (e) {} }
+  function zh() { return st().lang === "zh" && !!D; }
+  function load() {
+    if (D) return Promise.resolve(D); if (loading) return loading;
+    loading = fetch("zh.json?v=20261219").then(function (r) { return r.json(); }).then(function (j) { D = j; return D; }).catch(function () { loading = null; return null; });
+    return loading;
+  }
+  var JP = /[\u3041-\u3096\u30a1-\u30fa\u4e00-\u9fa5]/;
+  function tr(s) {
+    var m = /^(\s*)([\s\S]*?)(\s*)$/.exec(s), t = m[2];
+    if (!t || !JP.test(t)) return s;
+    var lb = /^([アイウ])　([\s\S]+)$/.exec(t);   // 選択肢「ア　〜」：記号は A/B/C、後ろは訳
+    if (lb) return m[1] + ({"ア": "A", "イ": "B", "ウ": "C"})[lb[1]] + "　" + tr(lb[2]) + m[3];
+    var z = D.exact[t];
+    if (z == null) {
+      z = t;
+      for (var i = 0; i < D.sub.length; i++) if (z.indexOf(D.sub[i][0]) >= 0) z = z.split(D.sub[i][0]).join(D.sub[i][1]);
+      z = z.replace(/(\d+)日目/g, "第$1天");
+    }
+    return m[1] + z + m[3];
+  }
+  function walk(root, toZh) {
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n, list = [];
+    while ((n = w.nextNode())) { var p = n.parentNode; if (p && (p.nodeName === "SCRIPT" || p.nodeName === "STYLE" || (p.closest && p.closest("#zhsw")))) continue; list.push(n); }
+    list.forEach(function (n) {
+      if (toZh) { var o = orig.has(n) ? orig.get(n) : n.nodeValue; var z = tr(o); if (z !== o) { orig.set(n, o); if (n.nodeValue !== z) n.nodeValue = z; } }
+      else if (orig.has(n)) { var o2 = orig.get(n); if (n.nodeValue !== o2) n.nodeValue = o2; orig.delete(n); }
+    });
+    if (root.querySelectorAll) root.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(function (e) {
+      if (toZh) { if (!e.dataset.jaPh) e.dataset.jaPh = e.placeholder; e.placeholder = tr(e.dataset.jaPh); } else if (e.dataset.jaPh) e.placeholder = e.dataset.jaPh;
+    });
+  }
+  function apply() { if (busy) return; busy = true; try { walk(document.body, zh()); } finally { busy = false; } paint(); }
+  function paint() { var b = document.querySelectorAll("#zhsw button"); for (var i = 0; i < b.length; i++) b[i].className = (b[i].getAttribute("data-zl") === "zh") === zh() ? "on" : ""; }
+  var sw = document.createElement("div"); sw.id = "zhsw";
+  sw.innerHTML = '<style>#zhsw{position:fixed;left:50%;transform:translateX(-50%);top:calc(12px + env(safe-area-inset-top));z-index:901;display:flex;border:1px solid rgba(0,0,0,.15);border-radius:999px;overflow:hidden;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.15)}#zhsw button{all:unset;cursor:pointer;font-size:13px;font-weight:bold;padding:6px 11px;color:#555;background:#fff}#zhsw button.on{background:#1f4e78;color:#fff}</style><button type="button" data-zl="ja">日本語</button><button type="button" data-zl="zh">中文</button>';
+  document.body.appendChild(sw);
+  sw.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button"); if (!b) return;
+    var s = st(); s.lang = b.getAttribute("data-zl") === "zh" ? "zh" : "ja"; put(s);
+    if (s.lang === "zh") load().then(apply); else apply();
+  });
+  new MutationObserver(function () { if (!busy && zh()) apply(); }).observe(document.body, {childList: true, subtree: true, characterData: true});
+  if (st().lang === "zh") load().then(apply); else paint();
+})();
+</script>
 </body>
 </html>
