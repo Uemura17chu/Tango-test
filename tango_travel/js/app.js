@@ -242,6 +242,7 @@ function popClose(o, back) {   // 窓を閉じる（「もどる」・Esc）。�
 }
 // 理科トラベル（確認版）：まだ本編がないので、どこにも移らず「準備中」の窓を出すだけ。記録・コインには触らない
 function showRikaSoon(back) {
+  if (TT.isTester()) { location.href = "/rika-travel/"; return; }   // 12/19 07:34 上村さん：先生の確認用番号（1899・2899・3899）は、イラストがなくても中を見られる
   const o = overlay(`<div class="h1" style="font-size:22px">🔬 理科トラベル</div>
     <p style="font-size:17px;font-weight:800;margin:10px 0 4px">理科トラベル・準備中</p>
     <p class="hint" style="margin:0 0 12px">もうすぐ始まります。楽しみに待っていてね。</p>
@@ -252,7 +253,7 @@ function showTravels(back) {
   const o = overlay(`<div class="h1" style="font-size:22px">🧳 ほかのトラベル</div>
     <button class="btn" id="tvGram" style="background:#2f7fd8">📘 英文法トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">英文法を一気に総復習</small></button>
     <button class="btn" id="tvKanji" style="background:#7b4fc9">✍️ 漢字トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">指で漢字を書く（iPad）</small></button>
-    <button class="btn" id="tvRika" style="background:#2f9e62">🔬 理科トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">準備中</small></button>
+    <button class="btn" id="tvRika" style="background:#2f9e62">🔬 理科トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${TT.isTester() ? "先生の確認用：中を見る" : "準備中"}</small></button>
     <button class="btn gray" id="tvBack">もどる</button>`);
   const close = popClose(o, back);
   o.querySelector("#tvGram").onclick = goGram;
@@ -323,6 +324,7 @@ async function boot() {
   if (!canSave) return showNoStorage();
   if (/[#&]fix=/.test(location.hash)) { const fx = TT.parseFix(location.hash); history.replaceState(null, "", location.href.split("#")[0]); return showFixConfirm(fx); }
   try { gramDropIfNoRecord(); applyGrammarPoints(); } catch (e) {}
+  try { rikaDropIfNoRecord(); applyRikaPoints(); } catch (e) {}
   const lc = TT.lifecycle();
   if (lc === "fresh") { TT.clearAll(); return showTitle("新しい旅を始めます"); }
   if (lc === "farewell") return showFarewell();
@@ -475,17 +477,7 @@ function tokaidoPromoHTML(small) {
     <div style="font-size:${small ? 17 : 18}px;font-weight:900;color:#c0392b;margin-top:2px">続きも乞うご期待！</div>
   </div>`;
 }
-/* タイトル画面に、この端末に登録した番号と名前を出す（2026-12-19 上村先生：まちがいに気づけるように）。
-   漢字トラベル・理科トラベルもこの番号に合わせる。登録がない・新しい学年の番号がまだのときは出さない。表示だけで、記録は変えない。 */
-function titleWhoHTML() {
-  try {
-    const s = TT.get(), n = TT.curNum(); if (!s || !s.entryYear || !n) return "";
-    const r = TT.checkNumber(n), lb = r && r.ok ? r.label : n;
-    return `<div class="card" style="margin:14px auto 0;padding:10px 14px;width:min(420px,90%);box-sizing:border-box;text-align:center">
-      <div style="font-size:22px;font-weight:900">${esc(lb)}　${esc(s.name || "")}${s.name ? " さん" : ""}</div>
-      <div style="font-size:14px;font-weight:700;color:#7a4b00;margin-top:2px">番号や名前がちがっていたら、先生に言ってね</div></div>`;
-  } catch (e) { return ""; }
-}
+/* 12/19 14:36 上村先生：タイトル画面の番号と名前の表示はやめた（2枚目のホーム画面の下のほうに出ているので十分） */
 function showTitle(msg) {
   const gate = iconGate();
   const isIOS = /iPad|iPhone/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
@@ -494,7 +486,6 @@ function showTitle(msg) {
     <div class="sound">${sndBtn()}</div>
     <div class="logo"><div class="en">TANGO <span>TRAVEL</span></div><div class="ja">単語トラベル</div>
       <div class="school">${esc(TT.C.SCHOOL_NAME || "")}</div></div>
-    ${titleWhoHTML()}
     ${msg ? `<div class="msg ok" style="margin-top:18px">${esc(msg)}</div>` : ""}
     ${gate ? "" : `<button id="travels" class="gramsky" aria-label="ほかのトラベル（英文法・漢字・理科）">🧳 ほかのトラベル</button>`}
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
@@ -658,8 +649,35 @@ function applyGrammarPoints() {
   return n;
 }
 // 記録を消すとき（卒業・新学期の消去・引っ越しの消去）は、英文法トラベルの受けとり待ちもいっしょに捨てる
-(function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} return r; }; })();
+// 12/19 dot さんの指摘：記録を消したら、理科トラベルの受けとり待ち（tt_rika_log）もいっしょに捨てる。消したあと同じ番号で登録し直しても、前に受けとったポイントが二重に入らないように
+(function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} try { localStorage.removeItem("tt_rika_log"); } catch (e) {} return r; }; })();
 // 2つの画面を同時に開いていても記録が消えないように（core.js は変えない）。そろえられたら true
+/* ---------- 理科トラベルのポイント受けとり（2026-12-19 上村先生） ----------
+   理科トラベル（/rika-travel/、同じ uemura17chu.github.io）は、localStorage "tt_rika_log" に
+   {w: "入学年-番号", q: 通し番号, b: ポイント} を足すだけ。単語トラベルの記録には書かない。
+   ここで、今の学年の番号と同じ w の、まだ受けとっていない q の分だけを、1回だけポイント通帳に入れる（英文法トラベルと同じやり方）。
+   1件は 1〜2000 ポイントまで（星のかけら1つ＝500、問題の正解＝10、読み終わり＝10）。 */
+const RIKA_T = "理科トラベル";
+function rikaLog() { try { const x = JSON.parse(localStorage.getItem("tt_rika_log")); return Array.isArray(x) ? x : []; } catch (e) { return []; } }
+function rikaDropIfNoRecord() { try { if (localStorage.getItem("tangoTravel_v1") == null) localStorage.removeItem("tt_rika_log"); } catch (e) {} }
+function rikaWho(s) { const n = TT.curNum(); return s && s.entryYear && n ? s.entryYear + "-" + n : ""; }
+function applyRikaPoints() {
+  if (!ttResync()) return 0;
+  const s = TT.get(), who = rikaWho(s); if (!who) return 0;
+  const r0 = s.rika && s.rika.w === who ? s.rika : {w: who, done: 0};
+  let sum = 0, top = +r0.done || 0;
+  rikaLog().forEach(e => { const q = +(e && e.q), b = Math.floor(+(e && e.b)); if (e && e.w === who && q > r0.done && b >= 1 && b <= 2000) { sum += b; if (q > top) top = q; } });
+  if (top === (+r0.done || 0)) return 0;
+  const keep = {points: s.points, book: s.book ? s.book.slice() : s.book, b0: s.book && s.book[0] ? Object.assign({}, s.book[0]) : null, rika: s.rika};
+  s.rika = {w: who, done: top};
+  if (sum > 0) {
+    const d = TT.jstToday(); s.points += sum;
+    const b = s.book && s.book[0];
+    if (b && b.d === d && b.t === RIKA_T) { b.n += sum; b.b = s.points; } else { (s.book = s.book || []).unshift({d, t: RIKA_T, n: sum, b: s.points}); if (s.book.length > 300) s.book.length = 300; }
+  }
+  if (!TT.save()) { s.points = keep.points; s.book = keep.book; if (keep.b0 && s.book && s.book[0]) Object.assign(s.book[0], keep.b0); s.rika = keep.rika; return 0; }
+  return sum;
+}
 function ttResync() {
   try {
     const raw = localStorage.getItem("tangoTravel_v1");
@@ -675,11 +693,12 @@ function ttResync() {
 // （開いたままの古い画面が古い記録を保存して、受けとった分が消えても、文法の記録は残してあるので、ここですぐ受けとりなおす）
 window.addEventListener("storage", e => {
   if (e.key === "tangoTravel_v1" || e.key === null || e.key === "tt_gram_log") { try { applyGrammarPoints(); } catch (x) {} }
+  if (e.key === "tangoTravel_v1" || e.key === null || e.key === "tt_rika_log") { try { applyRikaPoints(); } catch (x) {} }
 });
 // この画面にもどってきたとき（ほかのタブ・アプリから）も、まず最新にそろえる
-window.addEventListener("pageshow", () => { try { applyGrammarPoints(); } catch (e) {} });
-window.addEventListener("focus", () => { try { applyGrammarPoints(); } catch (e) {} });
-document.addEventListener("visibilitychange", () => { if (!document.hidden) try { applyGrammarPoints(); } catch (e) {} });
+window.addEventListener("pageshow", () => { try { applyGrammarPoints(); } catch (e) {} try { applyRikaPoints(); } catch (e) {} });
+window.addEventListener("focus", () => { try { applyGrammarPoints(); } catch (e) {} try { applyRikaPoints(); } catch (e) {} });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { try { applyGrammarPoints(); } catch (e) {} try { applyRikaPoints(); } catch (e) {} } });
 // 英文法トラベルのタイルから開いた画面は、「もどる」で英文法トラベルへ帰す（1回だけ）
 let backToGram = false;
 function showHome(first) {
@@ -727,7 +746,7 @@ function showHome(first) {
       ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>公開プレビュー</small></a>` : ""}
       <button class="tile" id="kotoba"><span class="ic">🌏</span>ことばの部屋<small>英語の級・中国語・ロシア語</small></button>
       <button class="tile" id="kanjiTile" style="background:#f3edfc;border:2px solid #7b4fc9"><span class="ic">✍️</span><span style="color:#5b33a6">漢字トラベル</span><small>指で漢字を書く（iPad）</small></button>
-      <button class="tile" id="rikaTile" style="background:#e8f7ef;border:2px solid #2f9e62"><span class="ic">🔬</span><span style="color:#1d6b40">理科トラベル</span><small>準備中</small></button>
+      <button class="tile" id="rikaTile" style="background:#e8f7ef;border:2px solid #2f9e62"><span class="ic">🔬</span><span style="color:#1d6b40">理科トラベル</span><small>${TT.isTester() ? "先生の確認用：中を見る" : "準備中"}</small></button>
       <button class="tile" id="book"><span class="ic">📒</span>ポイント通帳</button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
