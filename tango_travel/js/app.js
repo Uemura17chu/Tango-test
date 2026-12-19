@@ -251,13 +251,27 @@ function showRikaSoon(back) {
     <button class="btn gray" id="rikaBack">もどる</button>`);
   const close = popClose(o, back), b = o.querySelector("#rikaBack"); b.onclick = close; b.focus();
 }
+// 12/20 上村さん：歴史・地理・公民トラベルの入口だけ先に出す。公開したら、その教科だけ true にする（true にするまでは「準備中」の窓だけ。中のページには移らない）
+const SHAKAI_OPEN = {rekishi: false, chiri: false, koumin: false};
+const SHAKAI = {rekishi: ["🏺", "歴史トラベル", "#8a2a3a", "/rekishi-travel/"], chiri: ["🗺️", "地理トラベル", "#1f6f8b", "/chiri-travel/"], koumin: ["🏛️", "公民トラベル", "#c8661c", "/koumin-travel/"]};
+function showShakai(k, back) {
+  const t = SHAKAI[k];
+  if (SHAKAI_OPEN[k]) { location.href = t[3]; return; }
+  const o = overlay(`<div class="h1" style="font-size:22px">${t[0]} ${t[1]}</div>
+    <p style="font-size:17px;font-weight:800;margin:10px 0 4px">${t[1]}・準備中</p>
+    <p class="hint" style="margin:0 0 12px">もうすぐ始まります。楽しみに待っていてね。</p>
+    <button class="btn gray" id="skBack">もどる</button>`);
+  const close = popClose(o, back), b = o.querySelector("#skBack"); b.onclick = close; b.focus();
+}
 function showTravels(back) {
   const o = overlay(`<div class="h1" style="font-size:22px">🧳 ほかのトラベル</div>
     <button class="btn" id="tvGram" style="background:#2f7fd8">📘 英文法トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">英文法を一気に総復習</small></button>
     <button class="btn" id="tvKanji" style="background:#7b4fc9">✍️ 漢字トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">指で漢字を書く（iPad）</small></button>
     <button class="btn" id="tvRika" style="background:#2f9e62">🔬 理科トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${rikaLabel()}</small></button>
+    ${Object.keys(SHAKAI).map(k => `<button class="btn" id="tv_${k}" style="background:${SHAKAI[k][2]}">${SHAKAI[k][0]} ${SHAKAI[k][1]}<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${SHAKAI_OPEN[k] ? "第1話がはじまったよ" : "準備中"}</small></button>`).join("")}
     <button class="btn gray" id="tvBack">もどる</button>`);
   const close = popClose(o, back);
+  Object.keys(SHAKAI).forEach(k => { o.querySelector("#tv_" + k).onclick = () => { close(); showShakai(k, back); }; });
   o.querySelector("#tvGram").onclick = goGram;
   o.querySelector("#tvKanji").onclick = goKanji;
   o.querySelector("#tvRika").onclick = () => { close(); showRikaSoon(back); };
