@@ -125,10 +125,11 @@
     const s = get(); if (!s || !s.entryYear) return [];
     const t = dateOverride || jstToday(); const md = t.slice(5); const b = bonusBox(); const got = [];
     (C.BONUS_DAYS || []).forEach(e => {
-      if (!e.pts || md < e.from || md > e.to) return;
+      if (!e.pts || md > e.to) return;
+      if (md < e.from && !(e.teacherFrom && md >= e.teacherFrom && isTester())) return;  // 先生の確認用番号だけ、少し前から開ける
       if (e.grades && e.grades.indexOf(grade()) < 0) return;
       const key = e.id + t.slice(0, 4); if (b.ev[key]) return;
-      b.ev[key] = t; b.q.push({h: e.text, n: e.pts});
+      b.ev[key] = t; b.q.push(e.manga ? {h: e.text, n: e.pts, m: e.manga} : {h: e.text, n: e.pts}); if (e.manga) b.ms = {h: e.text, n: e.pts, m: e.manga};
       addPoints(e.pts, e.text.replace(/！$/, "")); got.push(e);
     });
     return got;
@@ -148,7 +149,8 @@
     w.tb = today();
     return addPoints(C.BONUS_RECOVER, "前にまちがえた単語が書けた");
   }
-  function takeBonusQueue() { const s = get(); if (!s || !s.bonus || !s.bonus.q.length) return []; const q = s.bonus.q.splice(0); save(); return q; }
+  function mangaSeen() { const s = get(); if (s && s.bonus && s.bonus.ms) { delete s.bonus.ms; save(); } }
+  function takeBonusQueue() { const s = get(); if (s && s.bonus && s.bonus.ms && !s.bonus.q.some(x => x.m)) s.bonus.q.push(s.bonus.ms); if (!s || !s.bonus || !s.bonus.q.length) return []; const q = s.bonus.q.splice(0); save(); return q; }
 
   /* ---------- 旅した日・会員カード ---------- */
   function activeDays30() {
@@ -336,6 +338,6 @@
     get, save, reset, clearAll, grade, curNum, isTester, name, needNumber, register, setGradeNumber,
     addPoints, earn, spend, rate, activeDays30, totalDays, rankInfo, checkRank, nextRankInfo,
     makeFix, parseFix, checkFix, applyFix, b64e, b64d,
-    record, mastered, masteredCount, step, jstToday, dayBonus, programDone, typeResult, takeBonusQueue, missionDay, missionData, missionComplete, reportText, chunks, lifecycle
+    mangaSeen, record, mastered, masteredCount, step, jstToday, dayBonus, programDone, typeResult, takeBonusQueue, missionDay, missionData, missionComplete, reportText, chunks, lifecycle
   };
 })();

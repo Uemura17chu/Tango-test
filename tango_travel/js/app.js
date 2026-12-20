@@ -199,10 +199,42 @@ function showBonus() {
   const one = () => {
     const x = q.shift(); if (!x) return;
     if (/^Program \d+ コンプリート！$/.test(x.h)) return pcReflect(x, one);
+    if (x.m && MANGA_GIFT[x.m]) return giftManga(x, one);
     const o = overlay(`<div class="center"><img src="img/ui/ui_trophy.webp" style="width:110px"><div class="h1" style="font-size:30px">${esc(x.h)}</div><div class="big">＋${x.n}ポイント</div><button class="btn gold" id="bnok">やったね！</button></div>`);
     o.querySelector("#bnok").onclick = () => { o.remove(); one(); };
   };
   one();
+}
+/* ---------- クリスマス・お年玉のスーパープレゼント（2026-12-20 上村先生） ----------
+   決めた期間（クリスマス12/23〜25、お年玉1/1〜3）のうち、最初に開いた日に1回。1000ポイント。
+   ポイントは TT.dayBonus() で先に足してある（ここでは足さない）。受け取りの記録は今までどおり1つ（二重につかない）。
+   箱をタップ→1コマ目→ボタン→2コマ目→ボタン→最後に＋ポイント。
+   最後の「やったね！」を押すまでは、途中で閉じても次に開いたとき最初から出る（ポイントは増えない）。
+   絵がまだないときは、絵文字の仮の絵で動く。絵は img/<id>/<id>1.webp・<id>2.webp（960×640）。 */
+const MANGA_GIFT = {
+  xmas: {icon: "🎄", box: "🎁", e1: "🎂", e2: "✉️",
+    s1: "メリークリスマス！　いつもがんばっているきみに、みんなでケーキを用意したよ。", b1: "🍰 一切れもらう",
+    s2: "最初の一切れは、きみの分。……あれ？　お皿の下に、何かあるよ。", b2: "✉️ 招待状を開く",
+    endIcon: "✉️", endTitle: "つぎの旅への招待状", endText: "来年も、いっしょに世界を回ろう！"},
+  otoshidama: {icon: "🎍", box: "🧧", e1: "🎍", e2: "🧧",
+    s1: "あけましておめでとう！　今年も、いっしょに旅をしよう。みんなから、きみにお年玉があるよ。", b1: "🧧 ポチ袋を受け取る",
+    s2: "開けてごらん。……中に、何か入っているよ。", b2: "✨ 中を見る",
+    endIcon: "🧧", endTitle: "お年玉", endText: "今年も、新しい言葉と出会う旅へ！"}
+};
+function giftManga(x, next) {
+  const g = MANGA_GIFT[x.m];
+  const pic = (f, alt) => `<div style="position:relative;width:100%;aspect-ratio:3/2;border-radius:14px;overflow:hidden;background:#e8f1fb"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:64px">${alt}</div><img src="img/${x.m}/${x.m}${f}.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.remove()"></div>`;
+  const say = t => `<div style="font-size:19px;font-weight:700;line-height:1.6;margin:12px 0">${t}</div>`;
+  const o = overlay(`<div class="center" id="xmbody"></div>`);
+  const body = o.querySelector("#xmbody");
+  const step = n => {
+    if (n === 0) { body.innerHTML = `<div class="h1" style="font-size:28px">${g.icon} ${esc(x.h)}</div><button id="xmbox" aria-label="プレゼントを開ける" style="font-size:110px;background:none;border:none;cursor:pointer;line-height:1.2">${g.box}</button>${say("タップして開けよう！")}`; body.querySelector("#xmbox").onclick = () => step(1); return; }
+    if (n === 1) { body.innerHTML = pic(1, g.e1) + say(g.s1) + `<button class="btn gold" id="xmgo" style="width:100%">${g.b1}</button>`; body.querySelector("#xmgo").onclick = () => step(2); return; }
+    if (n === 2) { body.innerHTML = pic(2, g.e2) + say(g.s2) + `<button class="btn gold" id="xmgo" style="width:100%">${g.b2}</button>`; body.querySelector("#xmgo").onclick = () => step(3); return; }
+    body.innerHTML = `<div style="font-size:60px">${g.endIcon}</div><div class="h1" style="font-size:26px">${g.endTitle}</div>${say(g.endText)}<div class="big">＋${x.n}ポイント</div><button class="btn gold" id="bnok">やったね！</button>`;
+    body.querySelector("#bnok").onclick = () => { TT.mangaSeen(); o.remove(); next(); };
+  };
+  step(0);
 }
 /* ---------- Programコンプリートのふり返りと星（2026-12-18 上村先生） ----------
    見せ方だけ。ポイントは TT.programDone() で今までどおり先に足してある（ここでは足さない・記録しない）。
