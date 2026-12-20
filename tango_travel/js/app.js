@@ -868,7 +868,7 @@ function showCard() {
 }
 function cardUp(r) {
   SND.fan();
-  const perks = {silver: "ポイント1.1倍・窓側の席", gold: "ポイント1.2倍・空港ラウンジ", platinum: "ポイント1.5倍・ビジネスクラス", bronze: "旅のはじまり"};
+  const perks = {silver: "ポイント1.1倍・窓側の席", gold: "ポイント1.2倍・空港ラウンジ", platinum: "ポイント2倍・ビジネスクラス", bronze: "旅のはじまり"};
   const o = overlay(`<div class="h1">おめでとう！</div><div style="font-size:20px;font-weight:800;margin-bottom:10px">${esc(r.name)}になりました</div>
     ${cardHTML(r)}<div class="msg ok">特典：${perks[r.id] || ""}</div><button class="btn gold" id="cok">OK</button>`);
   o.querySelector("#cok").onclick = () => o.remove();

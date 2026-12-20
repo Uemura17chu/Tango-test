@@ -46,7 +46,7 @@ window.TT_CONFIG = {
     {id: "bronze",   name: "ブロンズカード", days: 1,  rate: 1.0},
     {id: "silver",   name: "シルバーカード", days: 8,  rate: 1.1},
     {id: "gold",     name: "ゴールドカード", days: 15, rate: 1.2},
-    {id: "platinum", name: "プラチナカード", days: 22, rate: 1.5}
+    {id: "platinum", name: "プラチナカード", days: 22, rate: 2.0}  // 2026-12-20 上村先生：1.5倍→2倍
   ],
   ACTIVE_DAY_MIN: 5,
 
