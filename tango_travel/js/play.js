@@ -160,7 +160,8 @@ const Play = (() => {
     };
     if (owns(s, x)) return open();
     const what = x.type === "music" ? "音楽" : x.kind || "本";
-    ask(`${price(x)}コインを使って<br>${what}「${esc(x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, "").replace(/^(漫画|絵本)/, ""))}」を交換しますか？<div class="hint" style="margin-top:6px">1回交換すれば、何回でも${x.type === "music" ? "聞けます" : "読めます"}。</div>`, () => {
+    const qt = t => /「/.test(t) ? esc(t) : "「" + esc(t) + "」";
+    ask(`${price(x)}コインを使って<br>${what}${qt(x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, "").replace(/^(漫画|絵本)/, ""))}を交換しますか？<div class="hint" style="margin-top:6px">1回交換すれば、何回でも${x.type === "music" ? "聞けます" : "読めます"}。</div>`, () => {
       const st = TT.get();
       if (owns(st, x)) return open();
       if (!TT.spend(price(x), (x.type === "music" ? "音楽：" : what + "：") + x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))) return short();
