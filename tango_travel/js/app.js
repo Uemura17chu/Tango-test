@@ -739,12 +739,12 @@ function applyShakaiPoints() {
   const s = TT.get(), who = rikaWho(s); if (!who) return 0;
   const keep = {points: s.points, book: s.book ? s.book.slice() : s.book, b0: s.book && s.book[0] ? Object.assign({}, s.book[0]) : null};
   SHAKAI_LOGS.forEach(([id]) => { keep[id] = s[id]; });
-  let total = 0, changed = false;
+  let total = 0, changed = false, past = 0;
   const d = TT.jstToday();
   SHAKAI_LOGS.forEach(([id, key, title]) => {
     const r0 = s[id] && s[id].w === who ? s[id] : {w: who, done: 0};
     let sum = 0, top = +r0.done || 0;
-    shakaiLog(key).forEach(e => { const q = +(e && e.q), b = Math.floor(+(e && e.b)); if (e && e.w === who && q > r0.done && b >= 1 && b <= 2000) { sum += b; if (q > top) top = q; } });
+    shakaiLog(key).forEach(e => { const q = +(e && e.q), b = Math.floor(+(e && e.b)); if (e && e.w === who && q > r0.done && b >= 1 && b <= 2000) { sum += b; if (q > top) top = q; if (shakaiPastStar(e)) past += b; } });
     if (top === (+r0.done || 0)) return;
     changed = true; s[id] = {w: who, done: top};
     if (sum > 0) {
@@ -755,7 +755,24 @@ function applyShakaiPoints() {
   });
   if (!changed) return 0;
   if (!TT.save()) { s.points = keep.points; s.book = keep.book; if (keep.b0 && s.book && s.book[0]) Object.assign(s.book[0], keep.b0); SHAKAI_LOGS.forEach(([id]) => { s[id] = keep[id]; }); return 0; }
+  if (past > 0) { try { shakaiPastNotice(past); } catch (e) {} }   // 保存できたときだけ。お知らせは表示だけ（ポイントは上で1回だけ足した）
   return total;
+}
+/* 12/22 dot さん依頼：受けとりがなかったころ（修正 57b4fd7 が公開ページに届いた 2026-12-22 04:35 JST より前）に、星のかけらからかえた分が
+   今回はじめて入ったときだけ、1回お知らせを出す。
+   ・星のかけらの交換だけ：1件が500ポイント（STAR_PT）で、交換した時刻 t がある記録。問題の正解・読み終わり（10）は数えない。
+   ・時刻 t が公開ページに届いたときより前のものだけ。t がない・数字でない記録は「前の分」と決められないので数えない。
+   ・数えるのは、この受けとりで本当に入った記録だけ（受けとりずみ q は上で外れる）。保存に失敗したら出さない。
+   ・入った記録はもう受けとりずみなので、開き直し・ほかのタブでも、同じお知らせは二度と出ない。 */
+// 区切りの時刻：修正 57b4fd7 のコミットは 04:32:49 JST だが、公開ページは 04:33 台まで旧版、04:34 台に新版へ切りかわった（dot さんが配信を確認）。
+// 配信が終わった 04:35:00 JST を区切りにする（これより前に交換した分は、受けとるしくみがまだ届いていなかった分）。
+const SHAKAI_FIX_AT = Date.parse("2026-12-21T19:35:00Z"), SHAKAI_STAR_PT = 500;
+function shakaiPastStar(e) { const t = e && e.t; return typeof t === "number" && isFinite(t) && t > 0 && t < SHAKAI_FIX_AT && Math.floor(+e.b) === SHAKAI_STAR_PT; }
+function shakaiPastNotice(n) {
+  const o = overlay(`<div class="h1">⭐ ポイントが入りました</div>
+    <p style="font-size:17px;line-height:1.7">以前、星のかけらから交換した分が反映されました。<br><b style="font-size:22px">＋${Number(n).toLocaleString("ja-JP")}ポイント</b><br>交換し直す必要はありません。</p>
+    <button class="btn" id="shkOk">OK</button>`);
+  o.querySelector("#shkOk").onclick = () => o.remove();
 }
 window.addEventListener("storage", e => { if (e.key === "tangoTravel_v1" || e.key === null || SHAKAI_LOGS.some(([, k]) => k === e.key)) { try { applyShakaiPoints(); } catch (x) {} } });
 window.addEventListener("pageshow", () => { try { applyShakaiPoints(); } catch (e) {} });
