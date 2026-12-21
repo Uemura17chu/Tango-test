@@ -19,12 +19,14 @@ const Practice = (() => {
     if (set.t === "prog") return progWords(set.g, set.p);
     if (set.t === "cat") return set.r ? DB.words.filter(w => w.cat === set.c && w.region === set.r) : catWords(set.c);
     if (set.t === "basic") return basicWords(set.c);
+    if (set.t === "kadai") { const k = (TT.get() || {}).kadai, ids = k && k.cur ? k.cur.ids : []; const byId = {}; DB.words.forEach(w => { byId[w.id] = w; }); return ids.map(i => byId[i]).filter(Boolean); }   // 12/22 あなたの課題
     return [];
   }
   function setName(set) {
     if (set.t === "prog") return `${set.g}年 Program ${set.p}`;
     if (set.t === "cat") return set.r ? `${set.c}（${set.r}）` : set.c;
     if (set.t === "basic") return (set.first ? "小学校で出会った単語" : "基本の単語チャレンジ") + (set.c ? "：" + set.c : "");
+    if (set.t === "kadai") return "あなたの課題";
     return "";
   }
   const progs = g => [...new Set(DB.words.filter(w => w.req && w.grade === g).map(w => w.prog))].sort((a, b) => a - b);
@@ -169,7 +171,8 @@ const Practice = (() => {
       <div class="area">単語ゲームで練習（ポイントがたまる）</div><div class="grid">${GAMES.map(M).join("")}</div>
       ${kind === "game" ? "" : `<button class="btn gray" id="list">単語の一覧を見る</button>`}`);
     showBonus();
-    $("bk").onclick = () => set.t === "basic" ? basicMenu(!!set.first, kind) : menu(kind);
+    if (set.t === "kadai") setTimeout(() => { try { if (typeof kadaiCheck === "function") kadaiCheck(); } catch (e) {} }, 300);   // 課題を全部覚えたら、その場でボーナス
+    $("bk").onclick = () => set.t === "kadai" ? showKadai() : set.t === "basic" ? basicMenu(!!set.first, kind) : menu(kind);
     if ($("list")) $("list").onclick = () => wordList(set, kind);
     document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
       const id = b.dataset.m; const mo = MODES.find(m => m.id === id);
@@ -468,5 +471,5 @@ const Practice = (() => {
     tiles: tilesQ, speak: speakQ
   };
 
-  return {menu, basicMenu, recommend, startRecommend, testFocus, startTest, answer, finishSession, distractors, isRight, setName, setWords};
+  return {menu, basicMenu, recommend, startRecommend, testFocus, startTest, answer, finishSession, distractors, isRight, setName, setWords, modes};   // modes：「あなたの課題をこれで克服！！」から開く（12/22）
 })();

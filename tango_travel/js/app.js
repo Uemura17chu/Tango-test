@@ -515,15 +515,20 @@ function showIconGuide(back, mode) {
   $("igb").onclick = () => back ? back() : (reg && !iconGate() ? showHome() : showTitle());
   if ($("mvsend")) $("mvsend").onclick = () => Move.send();
 }
-/* ---------- 新しい漫画「漢字トラベル 東海道五十七次」の宣伝（タイトル画面とホーム画面） ---------- */
-document.addEventListener("click", e => { if (e.target.closest && e.target.closest(".tkpromo")) location.href = "books/tokaido/index.html"; });
+/* ---------- タイトル画面の宣伝（12/22 上村先生：東海道五十七次の宣伝を「あなたの課題をこれで克服！！」の宣伝に書きかえ） ----------
+   12/22 6:29 上村先生（dot さん経由）：宣伝は表示だけ。押しても、登録ずみ・まだにかかわらず、どの画面にも移動しない（押せる見た目・「押せば」の文言はなし）。
+   使うのは、登録したあとのホーム（2つ目の画面）の「あなたの課題をこれで克服！！」ボタンから。
+   時間のめやす：課題は約300問、1問20秒ほど（まちがえて答え直す分も入れて）→ 全部で約2時間。 */
+// 12/22 6:31 上村先生：名前・出席番号をまだ登録していない人には、宣伝を出さない
+function promoReady() { try { const s = TT.get(); return !!(s && s.entryYear && TT.curNum() && s.name); } catch (e) { return false; } }
 function tokaidoPromoHTML(small) {
-  return `<div class="card tkpromo" role="link" tabindex="0" style="cursor:pointer;margin:${small ? "16px auto 0" : "10px auto"};padding:10px 12px;border:3px solid #7b4fc9;background:#fbf8ff;width:min(${small ? "420px,90%" : "400px,100%"});box-sizing:border-box;text-align:center">
-    <div style="font-size:${small ? 15 : 16}px;font-weight:900;color:#7b4fc9">📖 新しい漫画が登場！</div>
-    <div style="font-size:${small ? 20 : 22}px;font-weight:900;color:#2a1a4a;line-height:1.3;margin:2px 0 6px">漢字トラベル 東海道五十七次</div>
-    <img src="books/tokaido/art/cover.webp" alt="5人が東海道を旅する漫画" style="width:100%;border-radius:10px;display:block">
-    <div style="font-size:${small ? 14 : 15}px;font-weight:800;line-height:1.6;margin-top:6px">5人が東京から大坂まで、東海道を旅するお話。<br>コイン交換所で交換できます。<b style="color:#c0392b">第1巻は100コイン！</b><br>第1話「地図アプリと江戸の町」公開中。</div>
-    <div style="font-size:${small ? 17 : 18}px;font-weight:900;color:#c0392b;margin-top:2px">続きも乞うご期待！</div>
+  return `<div class="card tkpromo" style="margin:${small ? "16px auto 0" : "10px auto"};padding:14px 14px;border:3px solid #f07c12;background:linear-gradient(135deg,#fff7ea,#ffe1b8);width:min(${small ? "420px,90%" : "400px,100%"});box-sizing:border-box;text-align:center">
+    <div style="font-size:${small ? 15 : 16}px;font-weight:900;color:#c25a00">🔥 新しく登場！</div>
+    <div style="font-size:${small ? 21 : 23}px;font-weight:900;color:#5a2500;line-height:1.35;margin:4px 0 8px">あなたの課題を、ボタン1つで解決！</div>
+    <div style="font-size:${small ? 15 : 16}px;font-weight:800;line-height:1.7;color:#3a2000">ホーム（2つ目の画面）の、オレンジ色のボタン<br><span style="display:inline-block;background:#f07c12;color:#fff;font-weight:900;font-size:${small ? 15 : 16}px;line-height:1.3;border-radius:999px;padding:2px 14px;margin:5px 0;box-shadow:0 1px 0 rgba(0,0,0,.12)">📊 あなたの課題をこれで克服！！</span><br>から、あなたの課題が一気に解決します。<br>いくつか質問に答えるだけで、あなたにぴったりの課題（約300問）ができます。</div>
+    <div style="font-size:${small ? 14 : 15}px;font-weight:800;line-height:1.6;color:#5a2500;background:rgba(255,255,255,.8);border-radius:10px;padding:6px 8px;margin-top:8px">⏱ 個人差はありますが、この課題を克服するのに、<br>全部で <b style="font-size:${small ? 19 : 21}px;color:#c0392b">約2時間</b>（1日20分なら、約1週間）。</div>
+    <div style="font-size:${small ? 17 : 18}px;font-weight:900;color:#c0392b;margin-top:8px">全部こなしたら、🎉 1500ポイント！</div>
+    <div style="font-size:${small ? 13 : 14}px;font-weight:700;color:#7a4a20;margin-top:6px">※ 登録したあとのホーム（2つ目の画面）から使えます。</div>
   </div>`;
 }
 /* 12/19 14:36 上村先生：タイトル画面の番号と名前の表示はやめた（2枚目のホーム画面の下のほうに出ているので十分） */
@@ -540,7 +545,7 @@ function showTitle(msg) {
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
-    ${gate ? "" : tokaidoPromoHTML(true)}
+    ${gate || !promoReady() ? "" : tokaidoPromoHTML(true)}
   </div>`);
   if ($("icg")) $("icg").onclick = () => showIconGuide(showTitle);
   if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(showTitle, "old");
@@ -801,6 +806,187 @@ window.addEventListener("focus", () => { try { applyGrammarPoints(); } catch (e)
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { try { applyGrammarPoints(); } catch (e) {} try { applyRikaPoints(); } catch (e) {} } });
 // 英文法トラベルのタイルから開いた画面は、「もどる」で英文法トラベルへ帰す（1回だけ）
 let backToGram = false;
+/* ---------- あなたの課題をこれで克服！！（2026-12-22 上村先生） ----------
+   今の自分のようす＋しつもん（単語を書くのが得意？苦手？）で、課題の単語リストを1つ作る。
+   ・課題＝まだ「覚えた」（合計5回正解）になっていない単語を約60語（1語5回正解なので、約300問）。得意な子は今のProgramから、
+     8割書けない子はまだ8割覚えていない最初のProgramから、苦手な子は小学校で出会った基本の単語（5級レベル）から順に集める。
+   ・課題の単語だけで練習できる（Practice の {t: "kadai"}。どの練習・ゲームでも数える）。
+   ・課題の単語を全部「覚えた」にしたら 1500ポイント（課題ごとに1回）。ふつうに自分で選んだ練習ではつかない。
+   ・ずるの防止：課題は作ったときに覚えていない単語だけ／20語より少ない課題は作らない（ボーナスなし）／同じ単語リストではもらえない（もらった課題のしるし done に残す）。
+     作り直すと、前の課題の進みは捨てる（覚えた単語の記録は消えない）。
+   ・記録は s.kadai = {cur: {ids, at, from}, done: {しるし: 日付}} の1つだけ。成績QR（reportText）・引っ越しQR（Move.pack）は決まった項目だけを使うので、入らない。
+   ・ポイントと「もらった印」は1回の保存でいっしょに書く。保存に失敗したらもとにもどす（二重にならない）。 */
+const KADAI_BONUS = 1500, KADAI_N = 60, KADAI_MIN = 20, KADAI_PER = 5;
+function kadaiState() { const s = TT.get(); return s && s.kadai && typeof s.kadai === "object" ? Object.assign({cur: null, done: {}}, s.kadai) : {cur: null, done: {}}; }
+function kadaiSig(ids) { const t = ids.slice().sort((a, b) => a - b).join(","); let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) >>> 0; return ids.length + ":" + h.toString(36); }
+function kadaiWords(cur) { const byId = {}; DB.words.forEach(w => { byId[w.id] = w; }); return (cur && cur.ids || []).map(i => byId[i]).filter(Boolean); }
+function kadaiLeft(cur) { return kadaiWords(cur).filter(w => !TT.mastered(w)).length; }
+function kadaiBtnHTML() {
+  const cur = kadaiState().cur;
+  const sub = cur ? `いまの課題：${cur.ids.length}語（約${cur.ids.length * KADAI_PER}問）　あと ${kadaiLeft(cur)} 語・全部覚えたら ${KADAI_BONUS}ポイント` : `自分のようすを見て、課題を決めよう（やりきったら ${KADAI_BONUS}ポイント）`;
+  return `<button class="btn" id="kadaiBig" style="background:#f07c12;margin-top:0">📊 あなたの課題をこれで克服！！<small style="display:block;font-size:13px;font-weight:700;opacity:.95">${sub}</small></button>`;
+}
+// 課題の単語を集める：まとまり（Program など）の順に、まだ覚えていない単語を、正解の少ない順に KADAI_N 語まで
+// 12/22 上村先生：苦手な子は、超かんたんな単語から。easy のときは、つづりの短い単語から（同じ長さなら正解の少ない順）
+function kadaiEasyLen(w) { return String(w.en || w.english || "").replace(/[^A-Za-z]/g, "").length || 99; }
+function kadaiPick(sets, easy) {
+  const R = (TT.get() || {}).words || {}, out = [], seen = {};
+  sets.forEach(set => {
+    if (out.length >= KADAI_N) return;
+    Practice.setWords(set).filter(w => !seen[w.id] && !TT.mastered(w)).sort((a, b) => (easy ? kadaiEasyLen(a) - kadaiEasyLen(b) : 0) || ((R[a.id] || {}).ok || 0) - ((R[b.id] || {}).ok || 0))
+      .forEach(w => { if (out.length < KADAI_N) { seen[w.id] = 1; out.push(w); } });
+  });
+  return out;
+}
+function progsOf(g) { return [...new Set(DB.words.filter(w => w.req && w.grade === g).map(w => w.prog))].sort((a, b) => a - b); }
+function kadaiPlan(kind) {   // kind：good（得意・書ける）／goodNo（得意・そこまでは書けない）／bad（苦手）。集める順のまとまり
+  const g = TT.grade() || 1, ps = progsOf(g), P = p => ({t: "prog", g, p});
+  if (kind === "bad") return [{t: "basic"}].concat(ps.map(P));
+  let start;
+  if (kind === "good") { const r = Practice.recommend().set; start = r && r.t === "prog" && r.g === g ? r.p : ps[0]; }
+  else start = ps.find(x => { const ws = Practice.setWords(P(x)); return ws.length && TT.masteredCount(ws) < ws.length * 0.8; }) || ps[0];
+  const i = Math.max(0, ps.indexOf(start));
+  return ps.slice(i).concat(ps.slice(0, i)).map(P);
+}
+function kadaiFrom(sets) { const names = []; sets.forEach(x => { const n = Practice.setName(x); if (names.indexOf(n) < 0) names.push(n); }); return names; }
+function kadaiMake(kind) {   // 課題を作る（作り直すと前の課題の進みは捨てる）。作れたら true
+  const s = TT.get(), k = kadaiState(), sets = kadaiPlan(kind), ws = kadaiPick(sets, kind === "bad");
+  if (ws.length < KADAI_MIN) return false;
+  const ids = ws.map(w => w.id);
+  if (k.done[kadaiSig(ids)]) return false;
+  const used = {}; ws.forEach(w => { const st = sets.find(x => Practice.setWords(x).some(y => y.id === w.id)); if (st) used[Practice.setName(st)] = 1; });
+  const keep = s.kadai;
+  s.kadai = {cur: {ids, at: TT.today(), kind, from: Object.keys(used)}, done: Object.assign({}, k.done)};
+  if (!TT.save()) { s.kadai = keep; return false; }
+  return true;
+}
+  /* コインがジャラジャラ落ちる＋ジャラジャラの音（約5秒）。12/22 上村先生「本当にジャラジャラ落として、音も5秒くらい」 */
+function coinShower(o, sec) {
+  sec = sec || 5;
+  var st = document.createElement("style");
+  st.textContent = "@keyframes cfDrop{0%{transform:translate(0,-14vh) rotate(0)}85%{transform:translate(var(--dx),var(--y)) rotate(var(--r))}92%{transform:translate(var(--dx),calc(var(--y) - 3vh)) rotate(var(--r))}100%{transform:translate(var(--dx),var(--y)) rotate(var(--r))}}";
+  o.appendChild(st);
+  var n = 170;
+  for (var i = 0; i < n; i++) {
+    var e = document.createElement("div"); e.textContent = "🪙";
+    var dur = 0.9 + (i * 7 % 10) / 10, delay = (i / n) * (sec - 0.9) + (i * 13 % 7) / 20;
+    e.style.cssText = "position:absolute;top:0;left:" + ((i * 61) % 100) + "%;font-size:" + (30 + (i * 17) % 34) + "px;pointer-events:none;opacity:1;" +
+      "--dx:" + (((i * 29) % 21) - 10) + "vw;--y:" + (78 + (i * 7) % 18) + "vh;--r:" + ((i * 97) % 720 - 360) + "deg;" +
+      "transform:translate(0,-14vh);animation:cfDrop " + dur + "s cubic-bezier(.45,0,.9,.6) " + delay + "s forwards;filter:drop-shadow(0 2px 2px rgba(120,60,0,.45))";
+    o.appendChild(e);
+  }
+}
+function coinJingle(sec, ctx) {
+  sec = sec || 5;
+  try {
+    var A = window.AudioContext || window.webkitAudioContext; if (!A) return;
+    var c = ctx || coinJingle.ctx || (coinJingle.ctx = new A());
+    if (c.state === "suspended" && c.resume) c.resume();
+    var t0 = c.currentTime + 0.05, master = c.createGain(); master.gain.value = 0.9; master.connect(c.destination);
+    var len = Math.floor(c.sampleRate * 0.05), nb = c.createBuffer(1, len, c.sampleRate), d = nb.getChannelData(0);
+    for (var j = 0; j < len; j++) d[j] = (Math.random() * 2 - 1) * Math.pow(1 - j / len, 3);
+    var count = Math.round(sec * 26);
+    for (var i = 0; i < count; i++) {
+      var t = t0 + Math.pow(Math.random(), 1.15) * sec * 0.97, f = 2300 + Math.random() * 3200, v = 0.05 + Math.random() * 0.07;
+      [1, 1.51, 2.27].forEach(function (m, k) {
+        var os = c.createOscillator(), g = c.createGain();
+        os.type = k ? "sine" : "triangle"; os.frequency.value = f * m;
+        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(v / (k + 1), t + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.09 + Math.random() * 0.12);
+        os.connect(g); g.connect(master); os.start(t); os.stop(t + 0.25);
+      });
+      if (i % 2 === 0) {
+        var ns = c.createBufferSource(), hp = c.createBiquadFilter(), ng = c.createGain();
+        ns.buffer = nb; hp.type = "highpass"; hp.frequency.value = 3500 + Math.random() * 2500; ng.gain.value = 0.12 + Math.random() * 0.1;
+        ns.connect(hp); hp.connect(ng); ng.connect(master); ns.start(t);
+      }
+    }
+    master.gain.setValueAtTime(0.9, t0 + sec - 0.6); master.gain.linearRampToValueAtTime(0.0001, t0 + sec + 0.3);
+  } catch (e) {}
+}
+// 課題を克服したときの、すごい画面（12/22 上村先生「全部こなした時に、すごい画面」「コインをジャラジャラ、音も5秒くらい」）
+function kadaiCelebrate(nw, nq) {
+  const o = document.createElement("div"); o.className = "overlay kdcel"; o.setAttribute("role", "alertdialog");
+  o.style.cssText = "position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:0;background:radial-gradient(circle at 50% 40%,#fff6c9 0%,#ffb347 45%,#f07c12 75%,#b54a00 100%)";
+  const st = document.createElement("style");
+  st.textContent = "@keyframes kcPop{0%{transform:scale(.2);opacity:0}60%{transform:scale(1.12);opacity:1}100%{transform:scale(1)}}@keyframes kcGlow{0%,100%{text-shadow:0 0 18px #fff,0 0 40px #ffd700}50%{text-shadow:0 0 30px #fff,0 0 80px #ffea00}}@keyframes kcSpin{to{transform:rotate(360deg)}}";
+  o.appendChild(st);
+  const ray = document.createElement("div");
+  ray.style.cssText = "position:absolute;width:180vmax;height:180vmax;left:50%;top:45%;margin:-90vmax 0 0 -90vmax;background:repeating-conic-gradient(rgba(255,255,255,.28) 0 10deg,transparent 10deg 20deg);animation:kcSpin 14s linear infinite";
+  o.appendChild(ray);
+  const c = document.createElement("div");
+  c.style.cssText = "position:relative;z-index:2;text-align:center;padding:24px;animation:kcPop .9s ease-out both;max-width:92vw";
+  c.innerHTML = `<div style="font-size:92px;line-height:1">🏆</div>
+    <div class="h1" style="font-size:40px;font-weight:900;margin:8px 0;color:#8a2a00;animation:kcGlow 1.6s ease-in-out infinite">🎉 課題を克服した！</div>
+    <div style="font-size:21px;font-weight:800;color:#5a2500;background:rgba(255,255,255,.88);border-radius:14px;padding:8px 14px;display:inline-block">課題の ${nw} 語（約${nq}問）を、全部「覚えた」にしました。すごい！</div>
+    <div style="font-size:64px;font-weight:900;margin:14px 0 4px;color:#8a2a00;animation:kcGlow 1.2s ease-in-out infinite">＋${KADAI_BONUS}ポイント</div>
+    <button class="btn gold" id="kdOk" style="margin-top:14px;font-size:22px;max-width:360px">やったね！</button>`;
+  o.appendChild(c);
+  coinShower(o, 5);
+  document.body.appendChild(o);
+  if (SND.on()) { try { SND.ctx = SND.ctx || new (window.AudioContext || window.webkitAudioContext)(); coinJingle(5, SND.ctx); } catch (e) {} }
+  o.querySelector("#kdOk").onclick = () => { o.remove(); showHome(); };
+}
+function kadaiCheck() {   // 課題の単語を全部覚えたら、課題ごとに1回だけ 1500ポイント
+  const s = TT.get(); if (!s || !s.entryYear) return 0;
+  const k = kadaiState(), cur = k.cur; if (!cur || !cur.ids || cur.ids.length < KADAI_MIN) return 0;
+  const sig = kadaiSig(cur.ids); if (k.done[sig] || kadaiLeft(cur) > 0) return 0;
+  const keep = {points: s.points, book: s.book ? s.book.slice() : s.book, kadai: s.kadai};
+  const done = Object.assign({}, k.done); done[sig] = TT.today();
+  s.kadai = {cur: null, done, last: {n: cur.ids.length, d: TT.today()}};
+  s.points += KADAI_BONUS; (s.book = s.book || []).unshift({d: TT.jstToday(), t: "課題をこれで克服ボーナス", n: KADAI_BONUS, b: s.points}); if (s.book.length > 300) s.book.length = 300;
+  if (!TT.save()) { s.points = keep.points; s.book = keep.book; s.kadai = keep.kadai; return 0; }
+  kadaiCelebrate(cur.ids.length, cur.ids.length * KADAI_PER);
+  return KADAI_BONUS;
+}
+function kadaiStatusHTML() {
+  const s = TT.get(), g = TT.grade() || 1, R = s.words || {};
+  const all = DB.words.filter(w => w.req && w.grade === g), mm = TT.masteredCount(all);
+  const rec = Practice.recommend(), cws = Practice.setWords(rec.set), cm = TT.masteredCount(cws);
+  const miss = DB.words.filter(w => R[w.id] && R[w.id].ng > 0 && !TT.mastered(w)).sort((a, b) => R[b.id].ng - R[a.id].ng).slice(0, 8);
+  const cur = kadaiState().cur;
+  return `<div class="card"><div class="h1">📊 今の自分</div>
+    <p style="font-size:18px;margin:4px 0">${g}年の教科書の単語：<b style="font-size:24px">${mm}</b> / ${all.length} 語 覚えた</p>
+    <div class="prog"><i style="width:${all.length ? mm / all.length * 100 : 0}%"></i></div>
+    <p style="font-size:17px;margin:8px 0">今の練習（${esc(Practice.setName(rec.set))}）：${cm} / ${cws.length} 語 覚えた</p>
+    <p style="font-size:17px;margin:8px 0">まちがえたことがある単語：${miss.length ? miss.map(w => `<b>${esc(w.en)}</b>`).join("、") : "まだありません"}</p>
+    <div class="hint">「覚えた」＝どの練習でも、合計5回正解した単語です。</div></div>
+    ${cur ? kadaiCurHTML(cur) : ""}`;
+}
+function kadaiCurHTML(cur) {
+  const n = cur.ids.length, left = kadaiLeft(cur);
+  return `<div class="card" style="border:3px solid #f07c12"><div class="h1" style="color:#c25e00">🔥 いまの課題</div>
+    <p style="font-size:18px;margin:4px 0">${esc((cur.from || []).join("・"))} から ${n} 語（約${n * KADAI_PER}問）</p>
+    <p style="font-size:22px;font-weight:900;margin:6px 0">あと ${left} 語</p>
+    <div class="prog"><i style="width:${(n - left) / n * 100}%;background:#f07c12"></i></div>
+    <p style="font-size:16px;font-weight:800;color:#c25e00">全部「覚えた」にしたら ${KADAI_BONUS}ポイント！（この課題で1回だけ）</p>
+    <button class="btn" id="kdGo" style="background:#f07c12">✏️ 課題の単語を練習する</button></div>`;
+}
+function kadaiPage(title, body, back) {
+  show(`<div class="bar"><button class="back" id="bk">← もどる</button><div class="t">${title}</div></div>${body}`);
+  $("bk").onclick = back;
+  if ($("kdGo")) $("kdGo").onclick = () => Practice.modes({t: "kadai"});
+}
+function kadaiResult(kind, msg) {
+  const has = kadaiState().cur, ok = kadaiMake(kind), cur = kadaiState().cur;
+  if (!ok) return kadaiPage("📊 あなたの課題をこれで克服！！", `<div class="card"><p style="font-size:19px;font-weight:800">${has ? "新しい課題は作れませんでした。" : ""}ここにはもう、まだ覚えていない単語が少ししかありません（${KADAI_MIN}語より少ない）。すごい！ ほかのProgramやカテゴリも練習しよう。</p></div>` + (has ? kadaiCurHTML(has) : ""), showKadai);
+  kadaiPage("📊 あなたの課題", `<div class="card"><p style="font-size:20px;font-weight:800">${msg}</p>
+    <p style="font-size:18px">課題：${esc(cur.from.join("・"))} から、まだ覚えていない単語 <b>${cur.ids.length}</b> 語（約<b>${cur.ids.length * KADAI_PER}</b>問）。1語を5回正解すると「覚えた」になります。</p></div>` + kadaiCurHTML(cur), showKadai);
+}
+function showKadai() {
+  const cur = kadaiState().cur;
+  kadaiPage("📊 あなたの課題をこれで克服！！", kadaiStatusHTML() + `<div class="card"><p style="font-size:21px;font-weight:800;margin:4px 0 12px">${cur ? "課題を作り直すときは、" : ""}しつもん①　あなたは、単語を書くのが得意ですか？ 苦手ですか？</p>
+    ${cur ? `<p class="hint">作り直すと、今の課題の進みはなくなります（覚えた単語の記録は消えません）。</p>` : ""}
+    <button class="btn" id="kdGood">😊 得意</button><button class="btn gray" id="kdBad">😣 苦手</button></div>`, showHome);
+  $("kdGood").onclick = kadaiGood;
+  $("kdBad").onclick = () => kadaiResult("bad", "だいじょうぶ。小学校で出会った、やさしい単語（5級レベル）から、1つずつ覚えていこう。");
+}
+function kadaiGood() {
+  const rec = Practice.recommend();
+  kadaiPage("📊 あなたの課題をこれで克服！！", `<div class="card"><p style="font-size:21px;font-weight:800;margin:4px 0 12px">しつもん②　今習っている「${esc(Practice.setName(rec.set))}」の単語の8割（10語のうち8語）以上を、書けますか？</p>
+    <button class="btn" id="kdYes">✍️ 書ける</button><button class="btn gray" id="kdNo">🤔 そこまでは書けない</button></div>`, showKadai);
+  $("kdYes").onclick = () => kadaiResult("good", "すごい！ 今習っているところから、まだ覚えていない単語を全部「覚えた」にしよう。");
+  $("kdNo").onclick = () => kadaiResult("goodNo", "だいじょうぶ。まだ8割覚えていない、いちばん最初のProgramから進めよう。");
+}
 function showHome(first) {
   if (backToGram) { backToGram = false; location.href = "eibunpo/index.html#/levels"; return; }
   if (iconGate()) return showTitle();
@@ -822,7 +1008,8 @@ function showHome(first) {
   show(`<div class="bar"><div class="t">単語トラベル</div>
       <button class="chip" id="toTravels" style="background:#2f7fd8;color:#fff;font-weight:800;border:none;cursor:pointer">🧳 ほかのトラベルへ</button>
       <button class="chip coinbtn" id="coin"><img src="img/ui/ui_coin.webp">${s.points}<span class="coinuse">つかう</span></button>
-      <span class="chip">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>${esc(r.name.replace("カード", ""))}` : "カードなし"}</span>
+      <button class="chip" id="kadaiTop" style="background:#f07c12;color:#fff;font-weight:800;border:none;cursor:pointer;font-size:12.5px;padding:6px 9px;white-space:nowrap">📊 あなたの課題をこれで克服！！</button>
+      <span class="chip" title="${r ? esc(r.name) : "カードなし"}">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>` : "カードなし"}</span>
       ${sndBtn()}</div>
     ${Date.now() >= Date.UTC(2026, 11, 13, 21, 0, 0) ? (needIcon() ? iconNoteHTML(false) : phoneHint()) : ""}
     ${lc === "final" ? `<div class="msg warn">🎓 3年間の旅もあと少し。「先生に報告」から最後の報告をしよう。<br>報告がすんだら、自分で記録を消して卒業できます（3月1日からは、開いたときに自動で消えます）。<button class="btn gray" id="gradErase" style="margin-top:8px;width:auto;padding:8px 18px;font-size:16px">記録を消して卒業する</button></div>` : ""}
@@ -832,6 +1019,7 @@ function showHome(first) {
       <div class="prog" style="margin-top:8px"><i style="width:${nx ? s.step / per * 100 : 100}%"></i></div>
       <div class="hint" style="margin-top:6px">🧭 ${esc(rec.text)}</div></div>
     </div><div class="homeR">
+    ${kadaiBtnHTML()}
     ${Practice.testFocus() ? `<button class="btn" id="rec" style="margin-top:0">📝 ${esc(Practice.testFocus().label)}<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${esc(Practice.testFocus().sub)}・タイルで全部</small></button>` : `<button class="btn" id="rec" style="margin-top:0">▶ おすすめ練習<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${esc(rec.short)}</small></button>`}
     <button class="btn green" id="prac">📚 練習する<small style="display:block;font-size:13px;font-weight:700;opacity:.9">Program・カテゴリ・単語ゲーム</small></button>
     ${basicTop ? `<button class="btn gold" id="basic">🎒 小学校で出会った単語で遊ぼう</button>` : ""}
@@ -862,6 +1050,8 @@ function showHome(first) {
   $("prac").onclick = () => Practice.menu();
   coinTipBind();
   $("coin").onclick = () => { Play.menu(); try { if (window.TTLock && TTLock.quiet()) TTLock.show(); } catch (e) {} };   // 平日の昼間はお知らせを出す
+  $("kadaiTop").onclick = showKadai; if ($("kadaiBig")) $("kadaiBig").onclick = showKadai;
+  setTimeout(() => { try { kadaiCheck(); } catch (e) {} }, 400);   // 課題を全部覚えていたら、ボーナス（課題ごとに1回）
   // 3年生の最後（1月25日から）：自分で記録を消して卒業できる。2回たしかめる
   if ($("gradErase")) $("gradErase").onclick = () => {
     const o = overlay(`<div class="h1" style="font-size:24px">記録を消して卒業する？</div>
