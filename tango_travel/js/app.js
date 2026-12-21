@@ -373,6 +373,7 @@ async function boot() {
   if (/[#&]fix=/.test(location.hash)) { const fx = TT.parseFix(location.hash); history.replaceState(null, "", location.href.split("#")[0]); return showFixConfirm(fx); }
   try { gramDropIfNoRecord(); applyGrammarPoints(); } catch (e) {}
   try { rikaDropIfNoRecord(); applyRikaPoints(); } catch (e) {}
+  try { shakaiDropIfNoRecord(); applyShakaiPoints(); } catch (e) {}
   const lc = TT.lifecycle();
   if (lc === "fresh") { TT.clearAll(); return showTitle("新しい旅を始めます"); }
   if (lc === "farewell") return showFarewell();
@@ -698,7 +699,7 @@ function applyGrammarPoints() {
 }
 // 記録を消すとき（卒業・新学期の消去・引っ越しの消去）は、英文法トラベルの受けとり待ちもいっしょに捨てる
 // 12/19 dot さんの指摘：記録を消したら、理科トラベルの受けとり待ち（tt_rika_log）もいっしょに捨てる。消したあと同じ番号で登録し直しても、前に受けとったポイントが二重に入らないように
-(function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} try { localStorage.removeItem("tt_rika_log"); } catch (e) {} return r; }; })();
+(function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} try { localStorage.removeItem("tt_rika_log"); } catch (e) {} ["tt_rekishi_log", "tt_chiri_log", "tt_koumin_log"].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} }); return r; }; })();
 // 2つの画面を同時に開いていても記録が消えないように（core.js は変えない）。そろえられたら true
 /* ---------- 理科トラベルのポイント受けとり（2026-12-19 上村先生） ----------
    理科トラベル（/rika-travel/、同じ uemura17chu.github.io）は、localStorage "tt_rika_log" に
@@ -726,6 +727,40 @@ function applyRikaPoints() {
   if (!TT.save()) { s.points = keep.points; s.book = keep.book; if (keep.b0 && s.book && s.book[0]) Object.assign(s.book[0], keep.b0); s.rika = keep.rika; return 0; }
   return sum;
 }
+/* ---------- 歴史・地理・公民トラベルのポイント受けとり（2026-12-22 上村先生「星からコインへの変換がうまくいかない」） ----------
+   3つのトラベルは、理科トラベルと同じく localStorage "tt_rekishi_log"／"tt_chiri_log"／"tt_koumin_log" に
+   {w: "入学年-番号", q: 通し番号, b: ポイント} を足すだけ。ここで、理科と同じやり方で1回だけポイント通帳に入れる。
+   受けとった所は s.rekishi／s.chiri／s.koumin（{w, done}）。成績QR・引っ越しQRには入らない（決まった項目だけを使うため）。 */
+const SHAKAI_LOGS = [["rekishi", "tt_rekishi_log", "歴史トラベル"], ["chiri", "tt_chiri_log", "地理トラベル"], ["koumin", "tt_koumin_log", "公民トラベル"]];
+function shakaiLog(k) { try { const x = JSON.parse(localStorage.getItem(k)); return Array.isArray(x) ? x : []; } catch (e) { return []; } }
+function shakaiDropIfNoRecord() { try { if (localStorage.getItem("tangoTravel_v1") == null) SHAKAI_LOGS.forEach(([, k]) => localStorage.removeItem(k)); } catch (e) {} }
+function applyShakaiPoints() {
+  if (!ttResync()) return 0;
+  const s = TT.get(), who = rikaWho(s); if (!who) return 0;
+  const keep = {points: s.points, book: s.book ? s.book.slice() : s.book, b0: s.book && s.book[0] ? Object.assign({}, s.book[0]) : null};
+  SHAKAI_LOGS.forEach(([id]) => { keep[id] = s[id]; });
+  let total = 0, changed = false;
+  const d = TT.jstToday();
+  SHAKAI_LOGS.forEach(([id, key, title]) => {
+    const r0 = s[id] && s[id].w === who ? s[id] : {w: who, done: 0};
+    let sum = 0, top = +r0.done || 0;
+    shakaiLog(key).forEach(e => { const q = +(e && e.q), b = Math.floor(+(e && e.b)); if (e && e.w === who && q > r0.done && b >= 1 && b <= 2000) { sum += b; if (q > top) top = q; } });
+    if (top === (+r0.done || 0)) return;
+    changed = true; s[id] = {w: who, done: top};
+    if (sum > 0) {
+      total += sum; s.points += sum;
+      const b = s.book && s.book[0];
+      if (b && b.d === d && b.t === title) { b.n += sum; b.b = s.points; } else { (s.book = s.book || []).unshift({d, t: title, n: sum, b: s.points}); if (s.book.length > 300) s.book.length = 300; }
+    }
+  });
+  if (!changed) return 0;
+  if (!TT.save()) { s.points = keep.points; s.book = keep.book; if (keep.b0 && s.book && s.book[0]) Object.assign(s.book[0], keep.b0); SHAKAI_LOGS.forEach(([id]) => { s[id] = keep[id]; }); return 0; }
+  return total;
+}
+window.addEventListener("storage", e => { if (e.key === "tangoTravel_v1" || e.key === null || SHAKAI_LOGS.some(([, k]) => k === e.key)) { try { applyShakaiPoints(); } catch (x) {} } });
+window.addEventListener("pageshow", () => { try { applyShakaiPoints(); } catch (e) {} });
+window.addEventListener("focus", () => { try { applyShakaiPoints(); } catch (e) {} });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { try { applyShakaiPoints(); } catch (e) {} } });
 function ttResync() {
   try {
     const raw = localStorage.getItem("tangoTravel_v1");
