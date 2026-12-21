@@ -704,7 +704,7 @@ function applyGrammarPoints() {
 }
 // 記録を消すとき（卒業・新学期の消去・引っ越しの消去）は、英文法トラベルの受けとり待ちもいっしょに捨てる
 // 12/19 dot さんの指摘：記録を消したら、理科トラベルの受けとり待ち（tt_rika_log）もいっしょに捨てる。消したあと同じ番号で登録し直しても、前に受けとったポイントが二重に入らないように
-(function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} try { localStorage.removeItem("tt_rika_log"); } catch (e) {} ["tt_rekishi_log", "tt_chiri_log", "tt_koumin_log"].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} }); return r; }; })();
+(function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} try { localStorage.removeItem("tt_rika_log"); } catch (e) {} ["tt_rekishi_log", "tt_chiri_log", "tt_koumin_log", "tt_kanji_log"].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} }); return r; }; })();
 // 2つの画面を同時に開いていても記録が消えないように（core.js は変えない）。そろえられたら true
 /* ---------- 理科トラベルのポイント受けとり（2026-12-19 上村先生） ----------
    理科トラベル（/rika-travel/、同じ uemura17chu.github.io）は、localStorage "tt_rika_log" に
@@ -736,7 +736,8 @@ function applyRikaPoints() {
    3つのトラベルは、理科トラベルと同じく localStorage "tt_rekishi_log"／"tt_chiri_log"／"tt_koumin_log" に
    {w: "入学年-番号", q: 通し番号, b: ポイント} を足すだけ。ここで、理科と同じやり方で1回だけポイント通帳に入れる。
    受けとった所は s.rekishi／s.chiri／s.koumin（{w, done}）。成績QR・引っ越しQRには入らない（決まった項目だけを使うため）。 */
-const SHAKAI_LOGS = [["rekishi", "tt_rekishi_log", "歴史トラベル"], ["chiri", "tt_chiri_log", "地理トラベル"], ["koumin", "tt_koumin_log", "公民トラベル"]];
+const SHAKAI_LOGS = [["rekishi", "tt_rekishi_log", "歴史トラベル"], ["chiri", "tt_chiri_log", "地理トラベル"], ["koumin", "tt_koumin_log", "公民トラベル"],
+  ["kanji", "tt_kanji_log", "漢字トラベル"]];   // 12/22 上村先生：漢字トラベルのコインもつなぐ（同じやり方。受けとった所は s.kanji）
 function shakaiLog(k) { try { const x = JSON.parse(localStorage.getItem(k)); return Array.isArray(x) ? x : []; } catch (e) { return []; } }
 function shakaiDropIfNoRecord() { try { if (localStorage.getItem("tangoTravel_v1") == null) SHAKAI_LOGS.forEach(([, k]) => localStorage.removeItem(k)); } catch (e) {} }
 function applyShakaiPoints() {
@@ -749,9 +750,14 @@ function applyShakaiPoints() {
   SHAKAI_LOGS.forEach(([id, key, title]) => {
     const r0 = s[id] && s[id].w === who ? s[id] : {w: who, done: 0};
     let sum = 0, top = +r0.done || 0;
-    shakaiLog(key).forEach(e => { const q = +(e && e.q), b = Math.floor(+(e && e.b)); if (e && e.w === who && q > r0.done && b >= 1 && b <= 2000) { sum += b; if (q > top) top = q; if (shakaiPastStar(e)) past += b; } });
+    // 漢字：1件ごとに「その記録が送った合計（c）」と記録の目じるし（r）がある。同じ分が2つのタブから2回届いても、
+    // 「今まで受けとった合計（cs[r]）より大きい分」だけを足すので、1回しか入らない（12/22 dot さんの指摘）。
+    const cs = Object.assign({}, r0.cs || {});
+    shakaiLog(key).forEach(e => { const q = +(e && e.q); let b = Math.floor(+(e && e.b)); if (e && e.w === who && q > r0.done && b >= 1 && b <= 2000) {
+      if (id === "kanji" && typeof e.r === "string" && e.r && isFinite(+e.c) && +e.c > 0) { const c = Math.floor(+e.c), was = +cs[e.r] || 0; b = Math.max(0, Math.min(b, c - was)); if (c > was) cs[e.r] = c; }
+      sum += b; if (q > top) top = q; if (id !== "kanji" && shakaiPastStar(e)) past += b; } });
     if (top === (+r0.done || 0)) return;
-    changed = true; s[id] = {w: who, done: top};
+    changed = true; s[id] = id === "kanji" ? {w: who, done: top, cs} : {w: who, done: top};
     if (sum > 0) {
       total += sum; s.points += sum;
       const b = s.book && s.book[0];
