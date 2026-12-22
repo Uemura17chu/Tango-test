@@ -31,6 +31,7 @@
   ITEMS.song21 = {title: "ONE TEAM! コートのビート", kind: "own", cost: COST.song || 100};
   ITEMS.song22 = {title: "空の色、覚えてる？", kind: "own", cost: 100};
   ITEMS.song23 = {title: "あの朝の、おはよう", kind: "own", cost: 100};
+  ITEMS.song24 = {title: "朝がほどけていく", kind: "own", cost: 100};   // 12/23
   var PROTO = !window.TT;   // 単語トラベル本体の外（試作ページ）だけ、試作用ポイントを使う
   var PLAY_KEY = PROTO ? "proto_rw_v1" : "tt_rewards_v1";
   var RUN_MS = 3 * 60 * 1000;   // 1回のゲームとみなす時間

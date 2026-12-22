@@ -300,7 +300,7 @@ function showTravels(back) {
     <button class="btn" id="tvGram" style="background:#2f7fd8">📘 英文法トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">英文法を一気に総復習</small></button>
     <button class="btn" id="tvKanji" style="background:#7b4fc9">✍️ 漢字トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">指で漢字を書く（iPad）</small></button>
     <button class="btn" id="tvRika" style="background:#2f9e62">🔬 理科トラベル${rikaLabel() ? `<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${rikaLabel()}</small>` : ""}</button>
-    ${Object.keys(SHAKAI).map(k => `<button class="btn" id="tv_${k}" style="background:${SHAKAI[k][2]}">${SHAKAI[k][0]} ${SHAKAI[k][1]}<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${SHAKAI_OPEN[k] ? "第1話は読めます（続きは制作中です）" : "制作中です"}</small></button>`).join("")}
+    ${Object.keys(SHAKAI).map(k => `<button class="btn" id="tv_${k}" style="background:${SHAKAI[k][2]}">${SHAKAI[k][0]} ${SHAKAI[k][1]}${SHAKAI_OPEN[k] ? "" /* 12/22 上村先生：「第1話は読めます（続きは制作中です）」はいらない */ : `<small style="display:block;font-size:13px;font-weight:700;opacity:.9">制作中です</small>`}</button>`).join("")}
     <button class="btn gray" id="tvBack">もどる</button>`);
   const close = popClose(o, back);
   Object.keys(SHAKAI).forEach(k => { o.querySelector("#tv_" + k).onclick = () => { close(); showShakai(k, back); }; });
@@ -686,8 +686,8 @@ function applyGrammarPoints() {
   }
   const who = gramWho(s);
   const g0 = s.gram, g = {done: +g0.done || 0, carry: +g0.carry || 0};
-  let sum = 0, top = g.done;
-  gramLog().forEach(e => { if (e && e.w === who && +e.q > g.done) { sum += +e.b || 0; if (+e.q > top) top = +e.q; } });
+  let sum = 0, top = g.done, kb = 0;   // kb：英文法トラベルの「課題をこれで克服」ボーナス（id が kadai: の行）。通帳では別の行に出す（12/22）
+  gramLog().forEach(e => { if (e && e.w === who && +e.q > g.done) { if (String(e.id || "").indexOf("kadai:") === 0) kb += Math.floor(+e.b || 0); else sum += +e.b || 0; if (+e.q > top) top = +e.q; } });
   if (top === g.done) return 0;
   const total = g.carry + sum, n = Math.floor(total + 1e-9);
   const keep = {points: s.points, book: s.book ? s.book.slice() : s.book, b0: s.book && s.book[0] ? Object.assign({}, s.book[0]) : null, gram: s.gram};
@@ -697,10 +697,11 @@ function applyGrammarPoints() {
     const b = s.book && s.book[0];
     if (b && b.d === d && (b.t === t || b.t === GRAM_OLD)) { b.t = t; b.n += n; b.b = s.points; } /* 同じ日の古い名前の行は、まとめて新しい名前に */ else { (s.book = s.book || []).unshift({d, t, n, b: s.points}); if (s.book.length > 300) s.book.length = 300; }
   }
+  if (kb > 0) { s.points += kb; (s.book = s.book || []).unshift({d: TT.jstToday(), t: "英文法トラベル 課題をこれで克服ボーナス", n: kb, b: s.points}); if (s.book.length > 300) s.book.length = 300; }
   if (!TT.save()) {   // 保存に失敗 → 画面の記録も元にもどす（次に開いたとき、もう一度受けとる）
     s.points = keep.points; s.book = keep.book; if (keep.b0 && s.book && s.book[0]) Object.assign(s.book[0], keep.b0); s.gram = keep.gram; return 0;
   }
-  return n;
+  return n + kb;
 }
 // 記録を消すとき（卒業・新学期の消去・引っ越しの消去）は、英文法トラベルの受けとり待ちもいっしょに捨てる
 // 12/19 dot さんの指摘：記録を消したら、理科トラベルの受けとり待ち（tt_rika_log）もいっしょに捨てる。消したあと同じ番号で登録し直しても、前に受けとったポイントが二重に入らないように
