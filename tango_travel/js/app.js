@@ -813,7 +813,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) { tr
 // 英文法トラベルのタイルから開いた画面は、「もどる」で英文法トラベルへ帰す（1回だけ）
 let backToGram = false;
 /* ---------- あなたの課題をこれで克服！！（2026-12-22 上村先生） ----------
-   今の自分のようす＋しつもん（単語を書くのが得意？苦手？）で、課題の単語リストを1つ作る。
+   今の自分のようす＋しつもん（英単語を、見ないで書けますか？ → まだほとんど書けない／少しは書ける。12/22 上村先生）で、課題の単語リストを1つ作る。
    ・課題＝まだ「覚えた」（合計5回正解）になっていない単語を約60語（1語5回正解なので、約300問）。得意な子は今のProgramから、
      8割書けない子はまだ8割覚えていない最初のProgramから、苦手な子は小学校で出会った基本の単語（5級レベル）から順に集める。
    ・課題の単語だけで練習できる（Practice の {t: "kadai"}。どの練習・ゲームでも数える）。
@@ -826,10 +826,16 @@ const KADAI_BONUS = 1500, KADAI_N = 60, KADAI_MIN = 20, KADAI_PER = 5;
 function kadaiState() { const s = TT.get(); return s && s.kadai && typeof s.kadai === "object" ? Object.assign({cur: null, done: {}}, s.kadai) : {cur: null, done: {}}; }
 function kadaiSig(ids) { const t = ids.slice().sort((a, b) => a - b).join(","); let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) >>> 0; return ids.length + ":" + h.toString(36); }
 function kadaiWords(cur) { const byId = {}; DB.words.forEach(w => { byId[w.id] = w; }); return (cur && cur.ids || []).map(i => byId[i]).filter(Boolean); }
-function kadaiLeft(cur) { return kadaiWords(cur).filter(w => !TT.mastered(w)).length; }
+// 12/22 上村先生：課題の練習は「スペルタイル（パネルを選ぶ）」と「意味から書く」だけ。どちらも、つづりを練習する単語（spell）だけが出る。
+// → 課題に入れるのは spell の単語だけ。前に作った課題に spell でない単語が入っていても、数えない（練習できないので）。
+// 8:05 dot さん：表示・練習できる語数・達成の判定で、同じ「有効な語」（spell の単語）を使う。
+// 有効な語が KADAI_MIN（20）語より少ない旧い課題は、ボーナスの最低条件を下げない：ボーナスなし・記録は消さない・作り直しを案内。
+function kadaiValid(cur) { return kadaiWords(cur).filter(w => w.spell); }
+function kadaiOK(cur) { return !!cur && kadaiValid(cur).length >= KADAI_MIN; }
+function kadaiLeft(cur) { return kadaiValid(cur).filter(w => !TT.mastered(w)).length; }
 function kadaiBtnHTML() {
   const cur = kadaiState().cur;
-  const sub = cur ? `いまの課題：${cur.ids.length}語（約${cur.ids.length * KADAI_PER}問）　あと ${kadaiLeft(cur)} 語・全部覚えたら ${KADAI_BONUS}ポイント` : `自分のようすを見て、課題を決めよう（やりきったら ${KADAI_BONUS}ポイント）`;
+  const sub = cur && !kadaiOK(cur) ? `この課題は、練習できる単語が少なくなりました。作り直してください（覚えた記録は消えません）` : cur ? `いまの課題：${kadaiValid(cur).length}語（約${kadaiValid(cur).length * KADAI_PER}問）　あと ${kadaiLeft(cur)} 語・全部覚えたら ${KADAI_BONUS}ポイント` : `自分のようすを見て、課題を決めよう（やりきったら ${KADAI_BONUS}ポイント）`;
   return `<button class="btn" id="kadaiBig" style="background:#f07c12;margin-top:0">📊 あなたの課題をこれで克服！！<small style="display:block;font-size:13px;font-weight:700;opacity:.95">${sub}</small></button>`;
 }
 // 課題の単語を集める：まとまり（Program など）の順に、まだ覚えていない単語を、正解の少ない順に KADAI_N 語まで
@@ -839,7 +845,7 @@ function kadaiPick(sets, easy) {
   const R = (TT.get() || {}).words || {}, out = [], seen = {};
   sets.forEach(set => {
     if (out.length >= KADAI_N) return;
-    Practice.setWords(set).filter(w => !seen[w.id] && !TT.mastered(w)).sort((a, b) => (easy ? kadaiEasyLen(a) - kadaiEasyLen(b) : 0) || ((R[a.id] || {}).ok || 0) - ((R[b.id] || {}).ok || 0))
+    Practice.setWords(set).filter(w => w.spell && !seen[w.id] && !TT.mastered(w)).sort((a, b) => (easy ? kadaiEasyLen(a) - kadaiEasyLen(b) : 0) || ((R[a.id] || {}).ok || 0) - ((R[b.id] || {}).ok || 0))
       .forEach(w => { if (out.length < KADAI_N) { seen[w.id] = 1; out.push(w); } });
   });
   return out;
@@ -934,14 +940,15 @@ function kadaiCelebrate(nw, nq) {
 }
 function kadaiCheck() {   // 課題の単語を全部覚えたら、課題ごとに1回だけ 1500ポイント
   const s = TT.get(); if (!s || !s.entryYear) return 0;
-  const k = kadaiState(), cur = k.cur; if (!cur || !cur.ids || cur.ids.length < KADAI_MIN) return 0;
+  const k = kadaiState(), cur = k.cur; if (!cur || !cur.ids || !kadaiOK(cur)) return 0;   // 有効な語が20語より少ない課題はボーナスなし
   const sig = kadaiSig(cur.ids); if (k.done[sig] || kadaiLeft(cur) > 0) return 0;
   const keep = {points: s.points, book: s.book ? s.book.slice() : s.book, kadai: s.kadai};
   const done = Object.assign({}, k.done); done[sig] = TT.today();
-  s.kadai = {cur: null, done, last: {n: cur.ids.length, d: TT.today()}};
+  const nv = kadaiValid(cur).length;
+  s.kadai = {cur: null, done, last: {n: nv, d: TT.today()}};
   s.points += KADAI_BONUS; (s.book = s.book || []).unshift({d: TT.jstToday(), t: "課題をこれで克服ボーナス", n: KADAI_BONUS, b: s.points}); if (s.book.length > 300) s.book.length = 300;
   if (!TT.save()) { s.points = keep.points; s.book = keep.book; s.kadai = keep.kadai; return 0; }
-  kadaiCelebrate(cur.ids.length, cur.ids.length * KADAI_PER);
+  kadaiCelebrate(nv, nv * KADAI_PER);
   return KADAI_BONUS;
 }
 function kadaiStatusHTML() {
@@ -959,7 +966,10 @@ function kadaiStatusHTML() {
     ${cur ? kadaiCurHTML(cur) : ""}`;
 }
 function kadaiCurHTML(cur) {
-  const n = cur.ids.length, left = kadaiLeft(cur);
+  const n = kadaiValid(cur).length, left = kadaiLeft(cur);
+  if (n < KADAI_MIN) return `<div class="card" style="border:3px solid #f07c12"><div class="h1" style="color:#c25e00">🔥 いまの課題</div>
+    <p style="font-size:18px;font-weight:800;margin:6px 0">この課題は、練習できる単語が少なくなりました（${n}語）。下の しつもん から、課題を作り直してください。</p>
+    <p class="hint">覚えた単語の記録は消えません。作り直した課題をやりきると ${KADAI_BONUS}ポイントです。</p></div>`;
   return `<div class="card" style="border:3px solid #f07c12"><div class="h1" style="color:#c25e00">🔥 いまの課題</div>
     <p style="font-size:18px;margin:4px 0">${esc((cur.from || []).join("・"))} から ${n} 語（約${n * KADAI_PER}問）</p>
     <p style="font-size:22px;font-weight:900;margin:6px 0">あと ${left} 語</p>
@@ -976,13 +986,13 @@ function kadaiResult(kind, msg) {
   const has = kadaiState().cur, ok = kadaiMake(kind), cur = kadaiState().cur;
   if (!ok) return kadaiPage("📊 あなたの課題をこれで克服！！", `<div class="card"><p style="font-size:19px;font-weight:800">${has ? "新しい課題は作れませんでした。" : ""}ここにはもう、まだ覚えていない単語が少ししかありません（${KADAI_MIN}語より少ない）。すごい！ ほかのProgramやカテゴリも練習しよう。</p></div>` + (has ? kadaiCurHTML(has) : ""), showKadai);
   kadaiPage("📊 あなたの課題", `<div class="card"><p style="font-size:20px;font-weight:800">${msg}</p>
-    <p style="font-size:18px">課題：${esc(cur.from.join("・"))} から、まだ覚えていない単語 <b>${cur.ids.length}</b> 語（約<b>${cur.ids.length * KADAI_PER}</b>問）。1語を5回正解すると「覚えた」になります。</p></div>` + kadaiCurHTML(cur), showKadai);
+    <p style="font-size:18px">課題：${esc(cur.from.join("・"))} から、まだ覚えていない単語 <b>${kadaiValid(cur).length}</b> 語（約<b>${kadaiValid(cur).length * KADAI_PER}</b>問）。1語を5回正解すると「覚えた」になります。</p></div>` + kadaiCurHTML(cur), showKadai);
 }
 function showKadai() {
   const cur = kadaiState().cur;
-  kadaiPage("📊 あなたの課題をこれで克服！！", kadaiStatusHTML() + `<div class="card"><p style="font-size:21px;font-weight:800;margin:4px 0 12px">${cur ? "課題を作り直すときは、" : ""}しつもん①　あなたは、単語を書くのが得意ですか？ 苦手ですか？</p>
+  kadaiPage("📊 あなたの課題をこれで克服！！", kadaiStatusHTML() + `<div class="card"><p style="font-size:21px;font-weight:800;margin:4px 0 12px">${cur ? "課題を作り直すときは、" : ""}しつもん①　英単語を、見ないで書けますか？</p>
     ${cur ? `<p class="hint">作り直すと、今の課題の進みはなくなります（覚えた単語の記録は消えません）。</p>` : ""}
-    <button class="btn" id="kdGood">😊 得意</button><button class="btn gray" id="kdBad">😣 苦手</button></div>`, showHome);
+    <button class="btn" id="kdBad">🌱 まだほとんど書けない</button><button class="btn" id="kdGood">✏️ 少しは書ける</button></div>`, showHome);
   $("kdGood").onclick = kadaiGood;
   $("kdBad").onclick = () => kadaiResult("bad", "だいじょうぶ。小学校で出会った、やさしい単語（5級レベル）から、1つずつ覚えていこう。");
 }

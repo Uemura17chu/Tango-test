@@ -19,7 +19,7 @@ const Practice = (() => {
     if (set.t === "prog") return progWords(set.g, set.p);
     if (set.t === "cat") return set.r ? DB.words.filter(w => w.cat === set.c && w.region === set.r) : catWords(set.c);
     if (set.t === "basic") return basicWords(set.c);
-    if (set.t === "kadai") { const k = (TT.get() || {}).kadai, ids = k && k.cur ? k.cur.ids : []; const byId = {}; DB.words.forEach(w => { byId[w.id] = w; }); return ids.map(i => byId[i]).filter(Boolean); }   // 12/22 あなたの課題
+    if (set.t === "kadai") { const k = (TT.get() || {}).kadai, ids = k && k.cur ? k.cur.ids : []; const byId = {}; DB.words.forEach(w => { byId[w.id] = w; }); return ids.map(i => byId[i]).filter(w => w && w.spell); }   // 12/22 あなたの課題（つづりを練習する単語だけ）
     return [];
   }
   function setName(set) {
@@ -159,17 +159,21 @@ const Practice = (() => {
     {id: "rocket", ic: "🚀", name: "ロケット発射", spell: 1},
     {id: "spell", ic: "📝", name: "スペルチャレンジ", spell: 1}
   ];
+  const KADAI_MODES = ["tiles", "type"];
   function modes(set, kind) {
     const ws = setWords(set); const sp = ws.filter(w => w.spell); const s = TT.get();
     if (set.t === "prog") { s.lastSet = set; TT.save(); }
     const cost = TT.C.GAME_COST || 10;
+    const kd = set.t === "kadai";   // 12/22 上村先生：あなたの課題は「スペルタイル（パネルを選ぶ）」と「意味から書く」だけ。ほかの練習・ゲームは出さない
     const M = m => { const n = m.spell ? sp.length : ws.length; const off = n < 4;
       return `<button class="tile ${off ? "off" : ""}" data-m="${m.id}" ${off ? "disabled" : ""}><span class="ic">${m.ic}</span>${m.name}${m.spell ? `<small>つづり ${sp.length} 語</small>` : ""}</button>`; };
     show(`<div class="bar"><button class="back" id="bk">← もどる</button><div class="t">${esc(setName(set))}</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
-      <div class="hint">${ws.length} 語のうち ${TT.masteredCount(ws)} 語を覚えた（どの練習でも合計5回正解で「覚えた」）</div>
+      <div class="hint">${ws.length} 語のうち ${TT.masteredCount(ws)} 語を覚えた（${kd ? "スペルタイルか意味から書くで" : "どの練習でも"}合計5回正解で「覚えた」）</div>
+      ${kd ? `<div class="area">あなたの課題の練習（ポイントがたまる）</div><div class="grid">${MODES.filter(m => KADAI_MODES.indexOf(m.id) >= 0).map(M).join("")}</div>
+      <button class="btn gray" id="list">単語の一覧を見る</button>` : `
       ${kind === "game" ? "" : `<div class="area">練習（ポイントがたまる）</div><div class="grid">${MODES.map(M).join("")}</div>`}
       <div class="area">単語ゲームで練習（ポイントがたまる）</div><div class="grid">${GAMES.map(M).join("")}</div>
-      ${kind === "game" ? "" : `<button class="btn gray" id="list">単語の一覧を見る</button>`}`);
+      ${kind === "game" ? "" : `<button class="btn gray" id="list">単語の一覧を見る</button>`}`}`);
     showBonus();
     if (set.t === "kadai") setTimeout(() => { try { if (typeof kadaiCheck === "function") kadaiCheck(); } catch (e) {} }, 300);   // 課題を全部覚えたら、その場でボーナス
     $("bk").onclick = () => set.t === "kadai" ? showKadai() : set.t === "basic" ? basicMenu(!!set.first, kind) : menu(kind);
