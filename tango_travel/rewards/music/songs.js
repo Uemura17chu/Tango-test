@@ -37,10 +37,10 @@ window.SONGS = [
   },
   {
     "id": "song20",
-    "title": "きっと負けない",
+    "title": "きっと負けない（関西弁編）",
     "artist": "単語トラベル",
     "credit": "Sunoで制作",
-    "file": "kitto-makenai.mp3",
+    "file": "kitto-makenai-kansai.mp3",
     "img": "kitto-makenai.webp",
     "added": "2026-12-10"
   },

@@ -46,7 +46,7 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
 <section id="lyricsPanel" hidden role="region" aria-labelledby="lyricsTitle"><div class="lyrics-head"><h2 id="lyricsTitle">きっと負けないの歌詞</h2><button type="button" id="lyricsClose">閉じる</button><div class="lyrics-controls" aria-label="曲のバージョン"><button type="button" id="lyricsStandard" aria-pressed="false">▶ 標準語版</button><button type="button" id="lyricsKansai" aria-pressed="false">▶ 関西弁版</button></div></div><p id="lyricsText"></p></section>
 <p id="notice" role="status" aria-live="polite"></p>
 <footer><a href="../../index.html">← 単語トラベルへもどる</a>　<a href="../../about.html">© 豊中市立第十七中学校 英語科</a></footer>
-<script src="../../js/config.js?v=2.29"></script><script src="../../js/core.js?v=2.29"></script><script src="../../js/spendlock.js?v=20261215-nomsg"></script><script src="../rw.js?v=2.55-hodokete"></script><script src="songs.js?v=11-hodokete"></script>
+<script src="../../js/config.js?v=2.29"></script><script src="../../js/core.js?v=2.29"></script><script src="../../js/spendlock.js?v=20261215-nomsg"></script><script src="../rw.js?v=2.56-kansai"></script><script src="songs.js?v=12-kansai"></script>
 <script>
 /* 2026-12-14 授業時間の案内：平日8:30〜15:40（TTLock.quiet と同じ判定）だけ表示。表示だけで、再生・交換は変えない */
 (function () {
@@ -99,7 +99,7 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
   var owns=function(s){return s.legacy?(TT.isTester()||!!((TT.get()||{}).music||{})[s.id]):!!(window.RW&&RW.owns(s.id))};
   function wallet(){$('#wallet').textContent=window.RW?(RW.PROTO?'試作用 ':'')+RW.points()+' コイン':'';}
   function notice(t){var n=$('#notice');n.textContent=t;n.style.display='block';clearTimeout(n._t);n._t=setTimeout(function(){n.style.display='none'},2600);}
-  function hasVersions(s){return !!s&&s.id==='song20';}
+  function hasVersions(s){return false;}   /* 12/23 上村先生：きっと負けないは関西弁編だけ。ほかの曲と同じ開き方（▶きく・イラストから1曲ページ） */
   function variantButton(i,version,label){
     var active=cur===i&&curVersion===version&&!au.paused;
     return '<button type="button" class="action play" data-play="'+i+'" data-version="'+version+'">'+(active?'⏸ ':'▶ ')+label+'</button>';
@@ -143,7 +143,7 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
   /* 12/23 上村先生：交換した曲のイラストを押すと、その1曲だけのページ（ジュークボックスの1曲ページ）を全画面で開く。
      1曲ページの×で閉じる（1曲ページから同じ origin へ {type:"jukebox-close",song:曲ID} が届く。origin・送り元・曲IDを確かめてから閉じる）。
      未交換の曲・ボタンの再生・交換のしかた・コイン・記録は変えない。全曲の一覧には行かない。 */
-  var SINGLE={"song24":"002d17a7ca4b6bfd9c8c5721ded6a2b6","song23":"d505d480ee4699452694b327361a0566","song22":"d0a1a679a74ebf7682e0d43d1d16b345","song21":"848a88233c3337921a49e752b3a7291d","song20":"287c628762e4b964622d0e8e43d37371","song19":"6f116e5c1aea4fd3ffce243f84f72202","song18":"28b7fc6b1a2781451d073f5dc0a5704a","song01":"4385d84264da1d66f5d504fe58200b07","song02":"b38c57c328d8bd9e072f4b1bfe09f505","song03":"03e74be5c068c38921d3b9af8fc1c82f","song04":"fd92062fd7e910e67b09d6564dea67ae","song05":"6457f8a677f2a36ed1a8c807336d1546","song06":"319c74aed0aac3d5c3c98ade57eedeee","song07":"6c5bf0b91ccc101f36ffca9b9e8d24fe","song08":"c01f041ad3b7dc90b4c551008afe829f","song09":"7c2a0a2e16447bc5c60a3b2bbb8ebb54","song10":"0d43899830bad7483255d2abda827149","song11":"7f972a5dfef704d39d8cc5e8b5920bda","song12":"f46473659b8581e65149ec089627074b","song13":"b6a8ed70196007be4546069ca1020667","song14":"258de178f83c49050fcc0668b0492206","song15":"f3925364d859e83ad878bf966e11fcdd","song16":"4f2365ab69e5c5ca7d83bd6c06cade87","song17":"b229ec344fe8d50365133a116bfac1b9","m_humming":"1d13e5b8df35da621ea9d39db3419506","m_semi":"95e3887efac7a76d47282dedc7504edd","m_cobalt":"b8c7e064a6af0265f3b334fbddf39ad6"};
+  var SINGLE={"song24":"002d17a7ca4b6bfd9c8c5721ded6a2b6","song23":"d505d480ee4699452694b327361a0566","song22":"d0a1a679a74ebf7682e0d43d1d16b345","song21":"848a88233c3337921a49e752b3a7291d","song20":"853d49f560d0e16450b902f3ab8ea2a5","song19":"6f116e5c1aea4fd3ffce243f84f72202","song18":"28b7fc6b1a2781451d073f5dc0a5704a","song01":"4385d84264da1d66f5d504fe58200b07","song02":"b38c57c328d8bd9e072f4b1bfe09f505","song03":"03e74be5c068c38921d3b9af8fc1c82f","song04":"fd92062fd7e910e67b09d6564dea67ae","song05":"6457f8a677f2a36ed1a8c807336d1546","song06":"319c74aed0aac3d5c3c98ade57eedeee","song07":"6c5bf0b91ccc101f36ffca9b9e8d24fe","song08":"c01f041ad3b7dc90b4c551008afe829f","song09":"7c2a0a2e16447bc5c60a3b2bbb8ebb54","song10":"0d43899830bad7483255d2abda827149","song11":"7f972a5dfef704d39d8cc5e8b5920bda","song12":"f46473659b8581e65149ec089627074b","song13":"b6a8ed70196007be4546069ca1020667","song14":"258de178f83c49050fcc0668b0492206","song15":"f3925364d859e83ad878bf966e11fcdd","song16":"4f2365ab69e5c5ca7d83bd6c06cade87","song17":"b229ec344fe8d50365133a116bfac1b9","m_humming":"1d13e5b8df35da621ea9d39db3419506","m_semi":"95e3887efac7a76d47282dedc7504edd","m_cobalt":"b8c7e064a6af0265f3b334fbddf39ad6"};
   var single=null;
   function closeSingle(){if(!single)return;window.removeEventListener('message',single.onmsg);document.removeEventListener('keydown',single.onkey);single.box.remove();document.body.style.overflow='';var f=single.focus;single=null;if(f&&f.focus)f.focus({preventScroll:true});}
   function openSingle(i){
@@ -153,7 +153,7 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
     box.style.cssText='position:fixed;inset:0;z-index:20;background:#000';
     var fr=document.createElement('iframe');fr.src='/jukebox/play/?s='+tk+'&from=koukan';fr.title=s.title;fr.allow='autoplay';fr.style.cssText='border:0;width:100%;height:100%;display:block';
     box.appendChild(fr);document.body.appendChild(box);document.body.style.overflow='hidden';
-    var onmsg=function(e){var d=e.data;if(e.origin!==location.origin||e.source!==fr.contentWindow||!d||d.type!=='jukebox-close'||d.song!==s.id)return;closeSingle();};
+    var onmsg=function(e){var d=e.data;if(e.origin!==location.origin||e.source!==fr.contentWindow||!d||d.type!=='jukebox-close'||d.song!==(s.id==='song20'?'song20-kansai':s.id))return;closeSingle();};   /* きっと負けないは関西弁編の1曲ページ（曲ID song20-kansai）から合図が来る */
     var onkey=function(e){if(e.key==='Escape')closeSingle();};
     window.addEventListener('message',onmsg);document.addEventListener('keydown',onkey);
     single={box:box,frame:fr,onmsg:onmsg,onkey:onkey,focus:document.activeElement};

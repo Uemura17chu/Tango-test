@@ -27,7 +27,7 @@
   // ミュージックルームの曲（song01〜song18）。曲名は rewards/music/songs.js
   for (var si = 1; si <= 18; si++) ITEMS["song" + (si < 10 ? "0" : "") + si] = {title: si === 18 ? "窓をひらく朝" : "曲" + si, kind: "own", cost: COST.song || 100};
   ITEMS.song19 = {title: "ほどける夜", kind: "own", cost: COST.song || 100};
-  ITEMS.song20 = {title: "きっと負けない", kind: "own", cost: COST.song || 100};
+  ITEMS.song20 = {title: "きっと負けない（関西弁編）", kind: "own", cost: COST.song || 100};
   ITEMS.song21 = {title: "ONE TEAM! コートのビート", kind: "own", cost: COST.song || 100};
   ITEMS.song22 = {title: "空の色、覚えてる？", kind: "own", cost: 100};
   ITEMS.song23 = {title: "あの朝の、おはよう", kind: "own", cost: 100};
