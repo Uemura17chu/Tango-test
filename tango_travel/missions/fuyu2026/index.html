@@ -16,6 +16,7 @@ button{font:inherit;border:none;border-radius:14px;padding:15px 18px;font-size:1
 .btn{background:var(--main);color:#fff;font-weight:bold}
 .sub{background:#e8eef9;color:var(--main)}
 .ghost{background:transparent;color:#888;font-size:15px;padding:10px}
+.speed{display:flex;gap:6px;justify-content:center;margin:2px 0 10px}.speed .sp{flex:1;max-width:150px;margin:0;padding:9px 4px;font-size:15px;background:#fff;color:#555;border:2px solid #d9dfea;border-radius:999px}.speed .sp.on{background:var(--main);color:#fff;border-color:var(--main)}
 .choice{background:#fff;border:2px solid #c9d5ea;color:var(--ink);text-align:left}
 .choice.ok{border-color:var(--ok);background:#e6f6ee}.choice.ng{border-color:var(--ng);background:#fbe9e8}
 .choice.sel{border-color:var(--main);background:#eaf1ff}
@@ -12564,6 +12565,14 @@ const AUD = {"f|I'm from Osaka.":"b517c1ff6c","f|I play soccer every day.":"74aa
 const audioFail = new Set();
 const player = new Audio(); player.preload = "auto";
 let speakTok = 0, pendingAudio = null;
+/* 2026-12-23 スピーキングの「質問を聞く」の速さ（ゆっくり・ふつう）。記録やQRには入れない */
+const SPEED_KEY = "fuyuSpeed_v1", SPEEDS = [[0.7, "🐢 ゆっくり"], [1, "ふつう"]];
+let speakRate = 1;
+function getSpeed() { try { const v = parseFloat(localStorage.getItem(SPEED_KEY)); if (SPEEDS.some(x => x[0] === v)) return v; } catch (e) {} return 1; }
+function speedBar() { const cur = getSpeed(); return `<div class="speed">${SPEEDS.map(([v, t]) => `<button type="button" class="sp${v === cur ? " on" : ""}" data-sp="${v}">${t}</button>`).join("")}</div>`; }
+function bindSpeed() { document.querySelectorAll(".speed .sp").forEach(b => b.onclick = () => {
+  try { localStorage.setItem(SPEED_KEY, b.dataset.sp); } catch (e) {}
+  document.querySelectorAll(".speed .sp").forEach(x => x.classList.toggle("on", x === b)); }); }
 function stopSpeak() {
   speakTok++;
   if (pendingAudio) pendingAudio("cancelled");
@@ -12572,9 +12581,9 @@ function stopSpeak() {
 }
 function ttsOne(t, pitch) { return new Promise(res => {
   let done = false; const fin = () => { if (!done) { done = true; res(); } };
-  try { const u = new SpeechSynthesisUtterance(t); u.lang = "en-US"; if (voice) u.voice = voice; u.rate = 0.9; u.pitch = pitch;
+  try { const u = new SpeechSynthesisUtterance(t); u.lang = "en-US"; if (voice) u.voice = voice; u.rate = 0.9 * speakRate; u.pitch = pitch;
     u.onend = fin; u.onerror = fin; window.speechSynthesis.speak(u); } catch (e) { fin(); }
-  setTimeout(fin, 2500 + t.length * 110);
+  setTimeout(fin, (2500 + t.length * 110) / speakRate);
 }); }
 function mp3One(file, text) { return new Promise(res => {
   let done = false, timer;
@@ -12590,11 +12599,12 @@ function mp3One(file, text) { return new Promise(res => {
   player.onerror = () => fin(player.error?.code === 4 ? "unavailable" : "retry");
   player.onplaying = () => {
     clearTimeout(timer);
-    timer = setTimeout(() => fin("retry"), Math.max(8000, 4500 + text.length * 120));
+    timer = setTimeout(() => fin("retry"), Math.max(8000, 4500 + text.length * 120) / speakRate);
   };
   timer = setTimeout(() => fin("retry"), 3500);
   try {
     player.src = "audio/" + file;
+    try { player.defaultPlaybackRate = player.playbackRate = speakRate; player.preservesPitch = true; player.webkitPreservesPitch = true; } catch (e) {}
     const pr = player.play();
     if (pr && pr.catch) pr.catch(e => fin(e?.name === "NotSupportedError" ? "unavailable" : "retry"));
   } catch (e) { fin("retry"); }
@@ -12610,7 +12620,8 @@ async function sayOne(v, t, pitch, tok) {
   if (!voice) { pickVoice(); if (!voice) await waitVoice(); }
   if (tok === speakTok) await ttsOne(t, pitch);
 }
-function speak(lines, no) {
+function speak(lines, no, rate) {
+  speakRate = rate || 1;   // ふだんは ふつうの速さ。スピーキングの質問だけ、えらんだ速さ
   // タップした瞬間に1つ目を鳴らす（iPadは、タップのあとに時間をおくと音を止めることがある）
   stopSpeak(); const tok = speakTok;
   const list = [];
@@ -13105,6 +13116,7 @@ function speakOne(item, label, onPass, onSkip, skipText) {
     <span class="tag">${label}</span>
     <div class="hint" style="background:#fff8e1;border-radius:10px;padding:8px 12px;margin-top:10px">🤫 静かなところで、iPadを口の近くにして話そう</div>
     <button class="sub" id="play">▶ 質問を聞く</button>
+    ${speedBar()}
     <div class="q" style="font-size:18px">${esc(item.h)}</div>
     <button class="mic" id="mic">🎤 タップして話す</button>
     <a href="mic_help.html" class="helplink" onclick="return openMicHelp()">🔧 声が入らないときは（設定のしかた）</a>
@@ -13119,7 +13131,8 @@ function speakOne(item, label, onPass, onSkip, skipText) {
   const live = () => !gone && mic.isConnected;
   const quit = () => { gone = true; clearTimeout(mic._t); recording = false; cancelRec(); };   // この問題から出るときは、録音も許可待ちも止める
   $("pause").onclick = () => { quit(); stopSpeak(); showHome(); };
-  $("play").onclick = () => speak([item.q]);
+  bindSpeed();
+  $("play").onclick = () => speak([item.q], 0, getSpeed());
   $("skip").onclick = () => { quit(); stopSpeak(); onSkip(); };
   function check(texts) {
     tries++;
