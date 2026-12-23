@@ -5,7 +5,7 @@ window.SONGS = [
     "artist": "単語トラベル",
     "credit": "Sunoで制作",
     "file": "/jukebox/song24.mp3",
-    "img": "/jukebox/song24.webp",
+    "img": "asa-ga-hodokete.webp",
     "added": "2026-12-23"
   },
   {
