@@ -521,15 +521,38 @@ function showIconGuide(back, mode) {
    時間のめやす：課題は約300問、1問20秒ほど（まちがえて答え直す分も入れて）→ 全部で約2時間。 */
 // 12/22 6:31 上村先生：名前・出席番号をまだ登録していない人には、宣伝を出さない
 function promoReady() { try { const s = TT.get(); return !!(s && s.entryYear && TT.curNum() && s.name); } catch (e) { return false; } }
+/* 12/24 上村先生：クリスマスなので、宣伝を「元気が出る曲 三選」（無料で聴ける）に入れかえ。
+   押すと、ジュークボックスの1曲ページを全画面の枠で開く（交換所と同じしくみ。×で閉じて、この画面にもどる）。コインは使わない・記録も変えない。
+   きっと負けないは、交換所・学級通信42号と同じ関西弁版。 */
+const PROMO_SONGS = [
+  ["853d49f560d0e16450b902f3ab8ea2a5", "song20-kansai", "きっと負けない"],
+  ["d505d480ee4699452694b327361a0566", "song23", "あの朝の、おはよう"],
+  ["002d17a7ca4b6bfd9c8c5721ded6a2b6", "song24", "朝がほどけていく"]
+];
 function tokaidoPromoHTML(small) {
-  return `<div class="card tkpromo" style="margin:${small ? "16px auto 0" : "10px auto"};padding:14px 14px;border:3px solid #f07c12;background:linear-gradient(135deg,#fff7ea,#ffe1b8);width:min(${small ? "420px,90%" : "400px,100%"});box-sizing:border-box;text-align:center">
-    <div style="font-size:${small ? 15 : 16}px;font-weight:900;color:#c25a00">🔥 新しく登場！</div>
-    <div style="font-size:${small ? 21 : 23}px;font-weight:900;color:#5a2500;line-height:1.35;margin:4px 0 8px">あなたの課題を、ボタン1つで解決！</div>
-    <div style="font-size:${small ? 15 : 16}px;font-weight:800;line-height:1.7;color:#3a2000">ホーム（2つ目の画面）の、オレンジ色のボタン<br><span style="display:inline-block;background:#f07c12;color:#fff;font-weight:900;font-size:${small ? 15 : 16}px;line-height:1.3;border-radius:999px;padding:2px 14px;margin:5px 0;box-shadow:0 1px 0 rgba(0,0,0,.12)">📊 あなたの課題をこれで克服！！</span><br>から、あなたの課題が一気に解決します。<br>いくつか質問に答えるだけで、あなたにぴったりの課題（約300問）ができます。</div>
-    <div style="font-size:${small ? 14 : 15}px;font-weight:800;line-height:1.6;color:#5a2500;background:rgba(255,255,255,.8);border-radius:10px;padding:6px 8px;margin-top:8px">⏱ 個人差はありますが、この課題を克服するのに、<br>全部で <b style="font-size:${small ? 19 : 21}px;color:#c0392b">約2時間</b>（1日20分なら、約1週間）。</div>
-    <div style="font-size:${small ? 17 : 18}px;font-weight:900;color:#c0392b;margin-top:8px">全部こなしたら、🎉 1500ポイント！</div>
-    <div style="font-size:${small ? 13 : 14}px;font-weight:700;color:#7a4a20;margin-top:6px">※ 登録したあとのホーム（2つ目の画面）から使えます。</div>
+  const btn = (x, i) => `<button type="button" class="pmsong" data-pm="${i}" style="display:block;width:100%;margin:7px 0 0;border:0;border-radius:12px;background:#fff;color:#7a1020;font-weight:900;font-size:${small ? 17 : 18}px;line-height:1.3;padding:10px 8px;box-shadow:0 2px 0 rgba(0,0,0,.15);cursor:pointer">🎵 ${i + 1}．${x[2]}<span style="display:block;font-size:12px;font-weight:800;color:#c0392b;margin-top:2px">▶ 押すと聴けます（無料）</span></button>`;
+  return `<div class="card tkpromo" style="margin:${small ? "16px auto 0" : "10px auto"};padding:14px 14px;border:3px solid #c0392b;background:linear-gradient(135deg,#e8f6ec,#ffe3e3);width:min(${small ? "420px,90%" : "400px,100%"});box-sizing:border-box;text-align:center">
+    <div style="font-size:${small ? 15 : 16}px;font-weight:900;color:#1e7a3c">🎄 クリスマスプレゼント 🎁</div>
+    <div style="font-size:${small ? 21 : 23}px;font-weight:900;color:#7a1020;line-height:1.35;margin:4px 0 4px">元気が出る曲 三選</div>
+    <div style="font-size:${small ? 14 : 15}px;font-weight:800;color:#3a2000">今だけ、コインなしで聴けます。</div>
+    ${PROMO_SONGS.map(btn).join("")}
   </div>`;
+}
+function bindPromoSongs() {
+  document.querySelectorAll(".pmsong").forEach(b => b.onclick = () => openPromoSong(+b.dataset.pm));
+}
+function openPromoSong(i) {
+  const x = PROMO_SONGS[i]; if (!x || document.getElementById("pmBox")) return;
+  try { SND.stop && SND.stop(); } catch (e) {}
+  const box = document.createElement("div"); box.id = "pmBox"; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", x[2]);
+  box.style.cssText = "position:fixed;inset:0;z-index:9999;background:#000";
+  const fr = document.createElement("iframe"); fr.src = "/jukebox/play/?s=" + x[0] + "&from=travel"; fr.title = x[2]; fr.allow = "autoplay";
+  fr.style.cssText = "border:0;width:100%;height:100%;display:block";
+  box.appendChild(fr); document.body.appendChild(box); document.body.style.overflow = "hidden";
+  const close = () => { window.removeEventListener("message", onmsg); document.removeEventListener("keydown", onkey); box.remove(); document.body.style.overflow = ""; };
+  const onmsg = e => { const d = e.data; if (e.origin !== location.origin || e.source !== fr.contentWindow || !d || d.type !== "jukebox-close" || d.song !== x[1]) return; close(); };
+  const onkey = e => { if (e.key === "Escape") close(); };
+  window.addEventListener("message", onmsg); document.addEventListener("keydown", onkey);
 }
 /* 12/19 14:36 上村先生：タイトル画面の番号と名前の表示はやめた（2枚目のホーム画面の下のほうに出ているので十分） */
 function showTitle(msg) {
@@ -547,6 +570,7 @@ function showTitle(msg) {
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
     ${gate || !promoReady() ? "" : tokaidoPromoHTML(true)}
   </div>`);
+  bindPromoSongs();
   if ($("icg")) $("icg").onclick = () => showIconGuide(showTitle);
   if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(showTitle, "old");
   if ($("icgNew")) $("icgNew").onclick = () => showIconGuide(showTitle, "new");
