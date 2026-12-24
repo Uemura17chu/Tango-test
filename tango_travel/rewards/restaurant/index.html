@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#7a2a2a">
+<title>レストランしりとり</title>
+<!-- 2026-12-25 上村先生：レストランは「レで終わっちゃいけないしりとり」（日本語）。
+     「レ」で終わると、次が「レストラン」になって「ン」で終わり → ブブー。絵は使わない。コインも使わない。
+     ポイント・成績QR・引っ越しQRには何もさわらない。最高記録だけ、この端末に残す（restaurantShiritori_v1）。 -->
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;background:#fff6ea;color:#2b1a12;min-height:100vh}
+header{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#7a2a2a;color:#fff}
+header a{color:#fff;text-decoration:none;font-weight:800;background:rgba(255,255,255,.18);border-radius:999px;padding:8px 14px;font-size:16px}
+header h1{font-size:19px;margin:0;flex:1;text-align:center}
+header span{font-weight:800;font-size:14px;min-width:96px;text-align:right}
+main{max-width:640px;margin:0 auto;padding:12px}
+.rule{background:#fff;border-radius:16px;padding:12px 14px;font-weight:700;font-size:15px;line-height:1.7;box-shadow:0 2px 0 #ead9c2}
+.rule b{color:#c0392b}
+#log{margin:12px 0;display:flex;flex-direction:column;gap:8px;min-height:120px}
+.w{max-width:86%;padding:10px 16px;border-radius:16px;font-size:32px;font-weight:900;letter-spacing:.04em;animation:in .25s ease}
+.w small{display:block;font-size:12px;font-weight:700;opacity:.75;letter-spacing:0}
+.w.c{align-self:flex-start;background:#fff;box-shadow:0 2px 0 #ead9c2}
+.w.me{align-self:flex-end;background:#ffd98a}
+.w u{text-decoration:none;color:#c0392b}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+#next{font-size:18px;font-weight:900;text-align:center;margin:6px 0}
+#next b{font-size:30px;color:#c0392b}
+form{display:flex;gap:8px}
+#inp{flex:1;font-size:38px;font-weight:900;letter-spacing:.08em;text-align:center;height:76px;padding:8px 14px;background:#fff;color:#2b1a12;border:3px solid #7a2a2a;border-radius:14px;min-width:0}
+button{font-family:inherit}
+#go{border:0;border-radius:14px;background:#7a2a2a;color:#fff;font-size:22px;font-weight:900;padding:0 18px}
+#pad{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;direction:rtl;margin:4px 0 8px}
+#pad button{direction:ltr;border:0;border-radius:10px;background:#fff;box-shadow:0 2px 0 #ead9c2;font-size:clamp(17px,4.8vw,28px);font-weight:900;padding:12px 0;color:#2b1a12}
+#pad button:active{transform:translateY(2px);box-shadow:none}
+#pad button.fn{background:#ffe2a8;font-size:clamp(11px,3vw,15px)}
+#pad i{display:block}
+#inp::placeholder{font-size:20px;letter-spacing:0;font-weight:700}
+#msg{min-height:26px;margin:8px 2px;font-weight:800;color:#c0392b;font-size:15px}
+#end{display:none;text-align:center;background:#fff;border-radius:18px;padding:18px;box-shadow:0 2px 0 #ead9c2;margin-top:10px}
+#end .big{font-size:30px;font-weight:900}
+#end p{font-size:17px;font-weight:800;line-height:1.7;margin:8px 0}
+#again,#giveup{border:0;border-radius:14px;font-size:18px;font-weight:900;padding:12px 22px}
+#again{background:#f0a919;color:#3a2600}
+#giveup{background:#e7ddcc;color:#2b1a12;font-size:14px;padding:8px 14px;margin-top:10px}
+</style>
+</head>
+<body>
+<header><a href="../../index.html">← もどる</a><h1>🍽️ レストランしりとり</h1><span id="best"></span></header>
+<main>
+<div class="rule"><b>あそびかた</b><br>コンピューターと、しりとりをします。<br>さいごに<b>「れ」</b>と言ったら、<b>「レストラン」</b>と来ちゃうので、終わってしまいます。<br>（「ん」で終わっても、終わりです。）</div>
+<div id="log"></div>
+<div id="play">
+  <div id="next"></div>
+  <form id="f" autocomplete="off"><input id="inp" readonly inputmode="none" placeholder="下のボタンで入れる" maxlength="16"><button id="go" type="submit">けってい</button></form>
+  <div id="msg"></div>
+  <div id="pad"></div>
+  <div style="text-align:center"><button id="giveup" type="button">こうさんする</button></div>
+</div>
+<div id="end"><div class="big" id="eTitle"></div><p id="eText"></p><button id="again" type="button">もう一回</button></div>
+</main>
+<script>
+(function () {
+  // コンピューターが使うことば（ひらがな）。「ん」「れ」で終わることばは入れない
+  var WORDS = ("あり あひる あさがお あめ あたま あいす あじさい あしか あくび いぬ いす いちご いか いるか いのしし いわし いと いえ うし うさぎ うま うみ うちわ うた うで うめ " +
+    "えび えき えのぐ えだまめ えんぴつ えりまき おに おかし おりがみ おにぎり おと おちゃ おの おまつり かに かめ かさ からす かば かき かたつむり かがみ かい かぼちゃ " +
+    "きつね きのこ きって きく きば きゅうり きもの くま くり くつ くるま くじら くも くち くすり けむし けしごむ けいと けむり けが こま こあら こども こおり こい ことり こめ こたつ " +
+    "さる さかな さくら さい さとう さら さめ しか しまうま しお しろ しっぽ しいたけ しるし すいか すずめ すし すな すべりだい すいとう すもう せみ せなか せかい せんろ せきゆ そら そり そば そうじき そと " +
+    "たこ たぬき たまご たいこ たけ たき たからもの たいよう ちず ちくわ ちりとり ちょうちょ ちから つき つくえ つる つばめ つの つみき つめ てがみ てぶくろ てつぼう てんき てら とら とり とけい とまと とうふ となかい とびら " +
+    "なす なし なつ なべ なわとび なまえ なみだ にわとり にじ にんじゃ にく にもつ にわ ぬいぐるみ ぬの ぬま ぬりえ ねこ ねずみ ねぎ ねじ ねんど ねつ のり のはら のこぎり のど のりもの " +
+    "はな はさみ はと はち はし はたけ はっぱ はがき ひつじ ひこうき ひまわり ひよこ ひも ひかり ひざ ふね ふくろう ふた ふゆ ふえ ふくろ へび へや へそ へちま へいたい ほし ほたる ほね ほうき ほっぺ ほたて " +
+    "まど まくら まめ まつり まいく まち まんが みず みみ みち みそ みどり みなと みつばち むし むぎ むら むね むかし むしめがね めだか めがね めいろ めだま めざましどけい もも もり もち もぐら ものさし もみじ " +
+    "やま やぎ やさい やね やきゅう やきいも ゆき ゆび ゆめ ゆかた ゆうひ ゆのみ よる よっと よこ ようふく よぞら らくだ らっぱ らっこ らくがき りす りんご りく りか りょうり るす るり るーる るびー ろうそく ろば ろけっと ろうか ろぼっと " +
+    "わに わし わたあめ わた わらい わごむ がっこう がむ がいこく がちょう ぎたー ぎゅうにゅう ぎんこう ぎょうざ ぐろーぶ ぐんて ぐみ げた げーむ げんき ごりら ごま ごみ ごぼう ざりがに ざる ざっし " +
+    "じてんしゃ じしゃく じゃがいも じどうしゃ ずこう ずつう ぜりー ぜんぶ ぜんまい ぞう ぞうり だちょう だんご だるま だいく でんわ でんしゃ でぐち でんち どあ どんぐり どうぶつ どろ どーなつ " +
+    "ばら ばなな ばす ばけつ ばった びる びわ びすけっと びっくり ぶた ぶどう ぶらんこ ぶり べる べんとう べっど べんきょう ぼうし ぼーる ぼく ぼうえんきょう " +
+    "ぱんだ ぱせり ぱずる ぱいなっぷる ぴあの ぴざ ぴえろ ぷーる ぷれぜんと ぷらも ぺっと ぺだる ぺーじ ぽすと ぽけっと ぽてと").split(" ");
+  // コンピューターが、うっかり言ってしまう「れ」で終わることば
+  var TRAPS = ["よだれ", "すみれ", "はれ", "むれ", "あられ", "みぞれ", "おしゃれ", "ながれ", "わかれ", "こわれ", "くれ", "たれ", "ひれ", "まぐれ", "ゆうぐれ", "つかれ", "あこがれ", "うれ"];
+  var SMALL = {"ぁ":"あ","ぃ":"い","ぅ":"う","ぇ":"え","ぉ":"お","ゃ":"や","ゅ":"ゆ","ょ":"よ","っ":"つ","ゎ":"わ"};
+  function hira(s) { return s.replace(/[\u30a1-\u30f6]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0x60); }); }
+  function first(w) { var c = w.charAt(0); return SMALL[c] || c; }
+  function last(w) { var i = w.length - 1; while (i > 0 && w.charAt(i) === "ー") i--; var c = w.charAt(i); return SMALL[c] || c; }
+  var KEY = "restaurantShiritori_v1", best = 0;
+  try { best = +JSON.parse(localStorage.getItem(KEY) || "{}").best || 0; } catch (e) {}
+  var $ = function (id) { return document.getElementById(id); };
+  var used, need, turns, over, waiting = false, round = 0;
+  function showBest() { $("best").textContent = best ? "最高 " + best + " こ" : ""; }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function say(w, who) {
+    var d = document.createElement("div"); d.className = "w " + who;
+    d.innerHTML = "<small>" + (who === "c" ? "コンピューター" : "あなた") + "</small>" + esc(w.slice(0, -1)) + "<u>" + esc(w.slice(-1)) + "</u>";
+    $("log").appendChild(d); d.scrollIntoView({block: "nearest", behavior: "smooth"});
+  }
+  function pick(k, allowTrap) {
+    if (allowTrap && Math.random() < .28) { var t = TRAPS.filter(function (w) { return first(w) === k && !used[w]; }); if (t.length) return t[Math.floor(Math.random() * t.length)]; }
+    var c = WORDS.filter(function (w) { return first(w) === k && !used[w] && last(w) !== "れ" && last(w) !== "ん"; });
+    return c.length ? c[Math.floor(Math.random() * c.length)] : null;
+  }
+  function finish(win, text) {
+    over = true; waiting = false; $("go").disabled = false; $("play").style.display = "none"; $("end").style.display = "block";
+    $("eTitle").textContent = win ? "🎉 あなたの勝ち！" : "ブブー！ おしまい";
+    $("eText").innerHTML = text + "<br>つづいた数：" + turns + " こ" + (turns > best ? "（新記録！）" : "");
+    if (turns > best) { best = turns; try { localStorage.setItem(KEY, JSON.stringify({best: best})); } catch (e) {} showBest(); }
+    $("end").scrollIntoView({block: "nearest", behavior: "smooth"});
+  }
+  function setNeed(k) { need = k; $("next").innerHTML = "つぎは <b>「" + k + "」</b> から"; }
+  function start() {
+    round++; used = {}; turns = 0; over = false; waiting = false; $("go").disabled = false; $("log").innerHTML = ""; $("msg").textContent = ""; $("inp").value = "";
+    $("play").style.display = "block"; $("end").style.display = "none";
+    var starts = ["しりとり", "りんご", "たまご", "さかな", "うさぎ", "つくえ"], w = starts[Math.floor(Math.random() * starts.length)];
+    used[w] = 1; say(w, "c"); setNeed(last(w)); showBest();
+  }
+  $("f").onsubmit = function (e) {
+    e.preventDefault(); if (over || waiting) return;
+    var raw = $("inp").value.replace(/\s/g, ""), w = hira(raw), m = $("msg");
+    if (!w) return;
+    if (!/^[\u3041-\u3096ー]+$/.test(w) || w.charAt(0) === "ー") { m.textContent = "ひらがな か カタカナで入れてね。"; return; }
+    if (w.length < 2) { m.textContent = "2文字以上のことばにしてね。"; return; }
+    if (first(w) !== need) { m.textContent = "「" + need + "」から始まることばだよ。"; return; }
+    if (used[w]) { m.textContent = "それは、もう出たことばだよ。"; return; }
+    m.textContent = ""; $("inp").value = ""; used[w] = 1; say(w, "me");
+    var l = last(w);
+    if (l === "ん") return finish(false, "「ん」で終わってしまいました。");
+    if (l === "れ") return finish(false, "「れ」で終わると…<b>レストラン</b>！ 「ン」がついて、ブブー！");
+    turns++; waiting = true; $("go").disabled = true;
+    var thisRound = round;
+    setTimeout(function () {
+      if (over || round !== thisRound) return;
+      var c = pick(l, turns >= 4);
+      if (!c) return finish(true, "コンピューター「『" + l + "』から始まることばが、もう出てこない…まいりました！」");
+      used[c] = 1; say(c, "c");
+      if (last(c) === "れ") return finish(true, "コンピューターが「れ」で終わりました。<b>レストラン</b>！ 「ン」がついて、ブブー！");
+      setNeed(last(c)); waiting = false; $("go").disabled = false; $("inp").focus();
+    }, 650);
+  };
+  // 12/25 上村先生：絶対ひらがな。漢字にさせない → 画面の五十音ボタンだけで入れる（キーボードは出さない）
+  (function () {
+    var COLS = ["あいうえお", "かきくけこ", "さしすせそ", "たちつてと", "なにぬねの", "はひふへほ", "まみむめも", "や　ゆ　よ", "らりるれろ", "わ　ん　ー"], FN = ["゛", "゜", "小", "", "けす"];
+    var DAK = {}, HAN = {}, SML = {};
+    "かが きぎ くぐ けげ こご さざ しじ すず せぜ そぞ ただ ちぢ つづ てで とど はば ひび ふぶ へべ ほぼ".split(" ").forEach(function (p) { DAK[p[0]] = p[1]; DAK[p[1]] = p[0]; });
+    "はぱ ひぴ ふぷ へぺ ほぽ ばぱ びぴ ぶぷ べぺ ぼぽ".split(" ").forEach(function (p) { HAN[p[0]] = p[1]; }); "ぱは ぴひ ぷふ ぺへ ぽほ".split(" ").forEach(function (p) { HAN[p[0]] = p[1]; });
+    "あぁ いぃ うぅ えぇ おぉ やゃ ゆゅ よょ つっ".split(" ").forEach(function (p) { SML[p[0]] = p[1]; SML[p[1]] = p[0]; });
+    var pad = $("pad"), inp = $("inp");
+    function key(t, fn) { if (!t || t === "　") { var i = document.createElement("i"); pad.appendChild(i); return; } var b = document.createElement("button"); b.type = "button"; b.textContent = t === "゛" ? "゛てんてん" : t === "゜" ? "゜まる" : t === "小" ? "小さく" : t; if (fn) b.className = "fn"; b.onclick = function () { press(t); }; pad.appendChild(b); }
+    function press(t) {
+      if (waiting || over) return;
+      var v = inp.value, l = v.slice(-1), m = null;
+      if (t === "けす") { inp.value = v.slice(0, -1); return; }
+      if (t === "゛") m = DAK; else if (t === "゜") m = HAN; else if (t === "小") m = SML;
+      if (m) { if (m[l]) inp.value = v.slice(0, -1) + m[l]; return; }
+      if (v.length < 16) inp.value = v + t;
+    }
+    // 右から「あ行」が並ぶ（五十音表と同じ）。いちばん左の列は、゛゜小・けす
+    for (var r = 0; r < 5; r++) { for (var c = 0; c < 10; c++) key(COLS[c].charAt(r)); key(FN[r], true); }
+  })();
+  $("giveup").onclick = function () { if (!over) finish(false, "こうさんしました。"); };
+  $("again").onclick = start;
+  window.__rs = {WORDS: WORDS, TRAPS: TRAPS, first: first, last: last};
+  start();
+})();
+</script>
+</body>
+</html>
