@@ -51,7 +51,8 @@ window.TT_CATALOG = [
   {id: "race", type: "game", builtin: true, added: "2026-11-01"},
   {id: "block", type: "game", builtin: true, added: "2026-11-01"},
   {id: "cities", type: "game", builtin: true, added: "2026-11-01"},
-  {id: "s_rest", type: "game", soon: true, title: "🍽️ レストラン", desc: "準備中", img: "img/game/game_hanabi_bg2.webp", added: "2000-01-01"},
+  // 12/25 上村先生：レストランは「レで終わっちゃいけないしりとり」（日本語）。絵もコインも使わない
+  {id: "restaurant", type: "game", free: true, freeTxt: "無料・何度でも", title: "🍽️ レストラン", desc: "「れ」で終わったら負けのしりとり", img: "img/game/game_hanabi_bg2.webp", href: "rewards/restaurant/index.html", added: "2026-12-25"},
   {id: "theater", type: "game", free: true, kind: "映画館", freeTxt: "入場無料・映画1本200コイン", title: "🎬 シアター17", desc: "英語のショート映画3本（字幕つき）", img: "rewards/theater/img/stars-02.webp", href: "rewards/theater/index.html", added: "2026-12-05"},
   {id: "music", type: "music", free: true, kind: "音楽", freeTxt: "入場無料・全20曲", title: "🎧 ミュージックルーム", desc: "新作17曲と既存3曲。交換後は何度でも聞ける", img: "rewards/music/art/song01.webp", href: "rewards/music/index.html", added: "2026-12-07"},
   {id: "russian", type: "game", free: true, kind: "ことば", freeTxt: "無料・何度でも", title: "🪆 はじめてのロシア語", desc: "マトリョーシカといっしょに、かずとあいさつ", img: "rewards/russian/img/entrance.webp", href: "rewards/russian/index.html", added: "2026-12-05"},
