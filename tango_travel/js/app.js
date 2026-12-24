@@ -287,7 +287,61 @@ function showRikaSoon(back) {
 // 12/25 上村先生：ほかのトラベル一覧に数学を追加。押したら準備中、本編へ移らない。
 const SHAKAI_OPEN = {rekishi: true, chiri: true, koumin: true, sugaku: false};
 const SHAKAI = {rekishi: ["🏺", "歴史トラベル", "#8a2a3a", "/rekishi-travel/"], chiri: ["🗺️", "地理トラベル", "#1f6f8b", "/chiri-travel/"], koumin: ["🏛️", "公民トラベル", "#c8661c", "/koumin-travel/"], sugaku: ["📐", "数学トラベル", "#3b5bdb", "/sugaku-travel/"]};
+// 12/25 数学トラベルの事前アンケート。フォーム送信後に自己申告で100ポイント、同じ学習記録では1回だけ。
+const MATH_SURVEY_URL = "https://forms.cloud.microsoft/r/qmab8LDv4W?origin=lprLink";
+const MATH_SURVEY_KEY = "mathSurvey20261225";
+function mathSurveyEntry(s) { return s && s.entryYear && TT.curNum() ? String(s.entryYear) + ":" + TT.curNum() : ""; }
+function mathSurveyClaimed(s) { return !!(s && s.bonus && s.bonus.ev && s.bonus.ev[MATH_SURVEY_KEY]); }
+function mathSurveyWasOpened(s) { try { return !!mathSurveyEntry(s) && sessionStorage.getItem(MATH_SURVEY_KEY) === mathSurveyEntry(s); } catch (_) { return false; } }
+function mathSurveyAward() {
+  const s = TT.get(); if (!s || !mathSurveyEntry(s) || !mathSurveyWasOpened(s)) return "notOpened";
+  if (mathSurveyClaimed(s)) return "already";
+  const k = TT.KEY || "tangoTravel_v1";
+  let raw, disk;
+  try { raw = localStorage.getItem(k); disk = JSON.parse(raw); } catch (_) { return "saveFailed"; }
+  // 別タブや引っ越しで記録が変わっていれば、古いメモリで上書きしない。
+  if (!disk || disk.v !== 1 || JSON.stringify(disk) !== JSON.stringify(s)) return "reload";
+  if (mathSurveyClaimed(disk)) return "already";
+  if (!Number.isFinite(s.points) || !Array.isArray(s.book)) return "reload";
+  const old = {points:s.points, book:s.book, bonus:s.bonus, hadBonus:Object.prototype.hasOwnProperty.call(s,"bonus")};
+  s.points += 100;
+  s.book = [{d:TT.today(),t:"数学トラベル アンケート",n:100,b:s.points}].concat(s.book).slice(0,300);
+  s.bonus = Object.assign({pc:{},ev:{},q:[]},s.bonus || {});
+  s.bonus.ev = Object.assign({},s.bonus.ev || {},{[MATH_SURVEY_KEY]:TT.today()});
+  let ok=false;
+  try { ok = localStorage.getItem(k) === raw && TT.save() === true; } catch (_) {}
+  if (!ok) { s.points=old.points; s.book=old.book; if(old.hadBonus)s.bonus=old.bonus;else delete s.bonus; return "saveFailed"; }
+  return "ok";
+}
+function showMathSurvey(back) {
+  const s=TT.get(), claimed=mathSurveyClaimed(s), opened=mathSurveyWasOpened(s);
+  const o=overlay(`<div class="h1" style="font-size:22px">📐 数学トラベル</div>
+    <p style="font-size:17px;font-weight:800">🚧 準備中です</p>
+    <p>中学校の数学を中心に、小学校から大学までの数学が物語でつながる旅です。みんなの意見を聞かせてね。</p>
+    <p style="font-weight:800;color:#8b5611">アンケートに回答してくれた人に100ポイントプレゼント！（1回限り）</p>
+    <a class="btn" id="mathSurveyForm" href="${MATH_SURVEY_URL}" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none;background:#3b5bdb">アンケートに答える</a>
+    <p class="hint">フォームを送信したら、この画面へ戻って「回答しました」を押してね。</p>
+    <button class="btn gold" id="mathSurveyClaim" ${claimed||!opened?"disabled":""}>${claimed?"100ポイント受け取り済み":"回答しました（100ポイント受け取る）"}</button>
+    <p class="hint" id="mathSurveyMsg" role="status"></p>
+    <button class="btn gray" id="mathSurveyBack">もどる</button>`);
+  const close=popClose(o,back), claim=o.querySelector("#mathSurveyClaim"), msg=o.querySelector("#mathSurveyMsg");
+  o.querySelector("#mathSurveyForm").onclick=()=>{
+    if(!mathSurveyEntry(TT.get()))return;
+    try { sessionStorage.setItem(MATH_SURVEY_KEY,mathSurveyEntry(TT.get())); } catch(_){ msg.textContent="回答後に同じ画面を開き直してください。";return; }
+    if(!mathSurveyClaimed(TT.get()))claim.disabled=false;
+  };
+  claim.onclick=()=>{
+    claim.disabled=true;
+    const result=mathSurveyAward();
+    if(result==="ok"||result==="already"){claim.textContent="100ポイント受け取り済み";msg.textContent=result==="ok"?"回答ありがとう！100ポイントをプレゼントしました。":"すでに受け取り済みです。";return;}
+    msg.textContent=result==="notOpened"?"先にアンケートを開いて、送信してね。":result==="reload"?"記録が変わったため、ページを開き直してもう一度ためしてね。":"保存できませんでした。ポイントは増えていません。";
+    claim.disabled=false;
+  };
+  o.querySelector("#mathSurveyBack").onclick=close;
+}
+
 function showShakai(k, back) {
+  if (k === "sugaku") return showMathSurvey(back);
   const t = SHAKAI[k];
   if (SHAKAI_OPEN[k]) { location.href = t[3]; return; }
   const o = overlay(`<div class="h1" style="font-size:22px">${t[0]} ${t[1]}</div>
