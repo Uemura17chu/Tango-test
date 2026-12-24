@@ -64,14 +64,14 @@ const Play = (() => {
       const isNew = !x.soon && dayDiff(x.added, today) >= 0 && dayDiff(x.added, today) < 14;
       const own = owns(s, x);
       const left = RWok(x) && RW.ITEMS[x.rw].kind === "plays" ? (TT.isTester() ? 99 : RW.plays(x.rw)) : -1;
-      const tag = x.soon ? "" : x.free ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">無料</span>` : left > 0 ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${TT.isTester() ? "遊べる" : "のこり" + left + "回"}</span>` : left === 0 ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">5回</small></span>` : own ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${x.type === "music" ? "聞ける" : x.kind === "楽器" ? "使える" : "読める"}</span>`
+      const tag = x.soon ? "" : x.free ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">無料</span>` : left > 0 ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${TT.isTester() ? "遊べる" : "のこり" + left + "回"}</span>` : left === 0 ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">${RW.ITEMS[x.rw].n}回</small></span>` : own ? `<span class="cost" style="color:#1d6b40;padding:3px 10px">${x.type === "music" ? "聞ける" : x.kind === "楽器" ? "使える" : "読める"}</span>`
         : x.ticket ? `<span class="cost"><img src="img/ui/ui_coin.webp">${price(x)}<small style="font-size:11px;margin-left:2px">5回</small></span>` : coin(price(x));
-      const sub = x.soon ? "準備中" : x.freeTxt ? x.freeTxt : x.hiTxt ? x.hiTxt : left >= 0 ? (left > 0 ? "" : "1回の交換で5回遊べる") : x.type === "game" ? (x.ticket ? "1回の交換で5回" : "1回ごと") : own ? "" : "1回交換すれば何回でも";
+      const sub = x.soon ? "準備中" : x.freeTxt ? x.freeTxt : x.hiTxt ? x.hiTxt : left >= 0 ? (left > 0 ? "" : "1回の交換で" + RW.ITEMS[x.rw].n + "回遊べる") : x.type === "game" ? (x.ticket ? "1回の交換で5回" : "1回ごと") : own ? "" : "1回交換すれば何回でも";
       return `<button class="pcard${x.soon ? " soon" : ""}" data-c="${x.k}" style="background-image:url(${esc(x.img)})${x.bg ? ";" + esc(x.bg) : ""}">${tag}
         ${isNew ? `<span class="newtag">NEW</span>` : ""}
         <span class="pt">${x.kind ? `<small style="font-weight:800">${esc(x.kind)}</small>` : ""}<b>${esc(x.title)}</b><small>${esc(x.desc || "")}</small>${sub ? `<i>${esc(sub)}</i>` : ""}</span></button>`;
     };
-    const hint = {all: "新しいものほど左上に並びます。", game: "ゲームは1回ごとにコインを使います。", music: "音楽は1回交換すれば、何回でも聞けます。", book: "本・漫画・絵本は1回交換すれば、何回でも読めます。"}[tab];
+    const hint = {all: "新しいものほど左上に並びます。", game: "ゲームは、1回の交換で決まった回数だけ遊べます（カードに回数が出ます）。", music: "音楽は1回交換すれば、何回でも聞けます。", book: "本・漫画・絵本は1回交換すれば、何回でも読めます。"}[tab];
     show(`${TT.isTester() ? `<div class="msg" style="background:#e6f7ee;color:#1d6b40;font-weight:800;margin-bottom:6px">先生の確認用の番号（${esc(String(TT.curNum()))}）です。コインを使わずに、全部ためせます。</div>` : ""}<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">コインで使えるもの</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span>${sndBtn()}</div>
       <div class="tabs">${TABS.map(([id, name]) => `<button class="tab${tab === id ? " on" : ""}" data-tab="${id}" aria-pressed="${tab === id}">${name}</button>`).join("")}</div>
       <div id="ttHoursNote" class="msg" style="background:#fff4d6;color:#5a3d00;border:2px solid #f0a919;font-weight:800;margin:8px 0 4px;line-height:1.6"${hoursOn() ? "" : " hidden"}>⏰ 平日の昼間（8時30分〜15時40分）は、コインの交換とゲームはできません。本や音楽など交換ずみのものは、いつでも使えます。<br>（今は使えない時間です）</div>
@@ -174,7 +174,10 @@ const Play = (() => {
   let rwBusy = false;
   function useRW(x) {
     const it = RW.ITEMS[x.rw], name = x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, "");
-    const go = () => { leave(x.href); };
+    // 12/25 上村先生：全部のゲームを「1回の交換で10回」に。中のゲーム（もぐらたたき など）は、始めるたびに1回へらす
+    const go = () => { if (x.builtin) { const g = LIST.find(y => y.id === x.id); RW.finish(x.rw); if (!RW.start(x.rw).ok) return menu(); return start(g); } leave(x.href); };
+    // 平日の昼間はゲームを開かない（今までどおり：中のゲーム・ソーラーダッシュ。レストランも同じ）。のこり回数があっても開かない
+    if (x.builtin || x.rw === "solar" || x.rw === "restaurant") { try { if (window.TTLock && TTLock.quiet()) { TTLock.show(TTLock.guardMessage); return; } } catch (e) {} }
     if (it.kind === "own" && RW.owns(x.rw)) return go();
     if (it.kind === "plays" && (RW.plays(x.rw) > 0 || TT.isTester())) return go();
     const text = it.kind === "plays"
@@ -214,10 +217,20 @@ const Play = (() => {
   function end(g, score, unit) {
     if (!alive) return; stop();
     const best = setHi(g.id, score); SND.fan();
+    const rid = "bi_" + g.id; RW.finish(rid);
+    const lf = RW.plays(rid), it = RW.ITEMS[rid];
+    const again = TT.isTester() ? "もう一度" : lf > 0 ? `もう一度（のこり${lf}回）` : `もう一度（${it.cost}コインで${it.n}回）`;
     const o = overlay(`<img src="img/ui/ui_${best ? "trophy" : "star"}.webp" style="width:110px"><div class="h1">${best ? "ハイスコア更新！" : "おしまい！"}</div>
       <div class="big">${score}${unit || ""}</div><div class="hint">ハイスコア ${hi(g.id)}${unit || ""}</div>
-      <button class="btn gold" id="pa">もう一度（${TT.C.GAME_COST || 120}コイン）</button><button class="btn gray" id="pm">もどる</button>`);
-    o.querySelector("#pa").onclick = () => { o.remove(); if (!TT.spend(TT.C.GAME_COST || 120, "ゲーム：" + g.name)) { if (!(function(){try{return !!(window.TTLock&&TTLock.justBlocked&&TTLock.justBlocked());}catch(e){return false;}})()) pop("ポイントが足りません", "#e04f4f"); return menu(); } start(g); };
+      <button class="btn gold" id="pa">${again}</button><button class="btn gray" id="pm">もどる</button>`);
+    o.querySelector("#pa").onclick = () => {
+      o.remove();
+      try { if (window.TTLock && TTLock.quiet()) { TTLock.show(TTLock.guardMessage); return menu(); } } catch (e) {}   // 「もう一度」も、平日の昼間は開かない
+      if (TT.isTester() || RW.plays(rid) > 0) { RW.finish(rid); if (!RW.start(rid).ok) return menu(); return start(g); }
+      const r = RW.buy(rid);
+      if (!r.ok) { if (!r.locked) pop(/足りません/.test(r.msg || "") ? "コインが足りません" : r.msg, "#e04f4f"); return menu(); }
+      RW.finish(rid); RW.start(rid); start(g);
+    };
     o.querySelector("#pm").onclick = () => { o.remove(); menu(); };
   }
   const hud = (l, r) => `<div class="hud"><span id="hl">${l}</span><span id="hr">${r}</span></div>`;
