@@ -408,5 +408,7 @@ const Play = (() => {
     });
   }
 
-  return {menu};
+  // 12/25 上村先生：最初の画面の宣伝からも、交換所と同じ道（コインの確認・時間の決まり・回数）で開く
+  function open(id) { const x = items().find(y => y.id === id); if (id === "rw_restaurant" && (!x || x.rw !== "restaurant" || !RWok(x))) { alert("ページを一度更新してから開いてね。"); return; } if (x) use(x); else menu(); }
+  return {menu, open};
 })();

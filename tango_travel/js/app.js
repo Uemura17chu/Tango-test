@@ -584,6 +584,19 @@ const PROMO_SONGS = [
   ["d505d480ee4699452694b327361a0566", "song23", "あの朝の、おはよう"],
   ["002d17a7ca4b6bfd9c8c5721ded6a2b6", "song24", "朝がほどけていく"]
 ];
+/* 12/25 上村先生：「元気が出る曲 三選」の宣伝は消して、レストランしりとりの宣伝にする。
+   「トップ画面から行くにしても30ポイントは必要」→ ボタンは Play.open("rw_restaurant")。交換所でカードを押したときと同じ道を通るので、
+   30コインの確認が出て、「はい」で引かれる（のこり回数があるときは、引かずにそのまま開く）。平日の昼間は開かない。 */
+function restaurantPromoHTML() {
+  let it = null; try { it = RW.ITEMS.restaurant; } catch (e) {}
+  if (!it) return "";
+  return `<div class="card tkpromo" style="margin:16px auto 0;padding:14px 14px;border:3px solid #7a2a2a;background:linear-gradient(135deg,#fff6ea,#ffe2a8);width:min(420px,90%);box-sizing:border-box;text-align:center">
+    <div style="font-size:15px;font-weight:900;color:#c0392b">🆕 新しいゲームができました</div>
+    <div style="font-size:23px;font-weight:900;color:#7a2a2a;line-height:1.35;margin:4px 0 4px">🍽️ レストランしりとり</div>
+    <div style="font-size:15px;font-weight:800;color:#3a2000;line-height:1.6">コンピューターと、しりとりで勝負！<br>「れ」で終わったら…<b>レストラン</b>！ ブブー！</div>
+    <button type="button" id="pmRest" style="display:block;width:100%;margin:10px 0 0;border:0;border-radius:12px;background:#7a2a2a;color:#fff;font-weight:900;font-size:18px;line-height:1.3;padding:12px 8px;cursor:pointer">あそぶ（${it.cost}コインで${it.n}回）</button>
+  </div>`;
+}
 function tokaidoPromoHTML(small) {
   const btn = (x, i) => `<button type="button" class="pmsong" data-pm="${i}" style="display:block;width:100%;margin:7px 0 0;border:0;border-radius:12px;background:#fff;color:#7a1020;font-weight:900;font-size:${small ? 17 : 18}px;line-height:1.3;padding:10px 8px;box-shadow:0 2px 0 rgba(0,0,0,.15);cursor:pointer">🎵 ${i + 1}．${x[2]}<span style="display:block;font-size:12px;font-weight:800;color:#c0392b;margin-top:2px">▶ 押すと聴けます（無料）</span></button>`;
   return `<div class="card tkpromo" style="margin:${small ? "16px auto 0" : "10px auto"};padding:14px 14px;border:3px solid #c0392b;background:linear-gradient(135deg,#e8f6ec,#ffe3e3);width:min(${small ? "420px,90%" : "400px,100%"});box-sizing:border-box;text-align:center">
@@ -623,9 +636,9 @@ function showTitle(msg) {
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
-    ${gate || !promoReady() ? "" : tokaidoPromoHTML(true)}
+    ${gate || !promoReady() ? "" : restaurantPromoHTML()}
   </div>`);
-  bindPromoSongs();
+  if ($("pmRest")) $("pmRest").onclick = () => { if (typeof Play !== "undefined" && typeof Play.open === "function") Play.open("rw_restaurant"); else alert("ページを一度更新してから開いてね。"); };
   if ($("icg")) $("icg").onclick = () => showIconGuide(showTitle);
   if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(showTitle, "old");
   if ($("icgNew")) $("icgNew").onclick = () => showIconGuide(showTitle, "new");
