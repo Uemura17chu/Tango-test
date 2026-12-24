@@ -19,7 +19,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
 <div class="cap" id="cap"></div>
 <div class="center" id="start"></div>
 <script src="../../js/config.js?v=2.21"></script><script src="../../js/core.js?v=2.21"></script>
-<script src="../../js/spendlock.js?v=20261215-nomsg"></script><script src="../rw.js?v=2.53-nomsg"></script>
+<script src="../../js/spendlock.js?v=20261215-nomsg"></script><script src="../rw.js?v=2.61-all10"></script>
 <script>
 if (!RW.registered()) { document.body.insertAdjacentHTML("beforeend", `<div class="center" style="display:flex;z-index:99"><div class="panel"><h2>まだ登録されていません</h2><p>先に単語トラベルで、出席番号を登録してね。</p><a class="btn" href="../../index.html" style="display:inline-block;text-decoration:none">単語トラベルへ</a></div></div>`); throw new Error("not registered"); }
 const ID = "town";
@@ -44,7 +44,7 @@ function startPanel() {
   let body;
   if (resume) body = `<p>さっき始めた回が、まだ終わっていません。<br>つづきから遊べます（回数はへりません）。</p><button class="btn" id="go">つづきから遊ぶ</button>`;
   else if (n > 0 || RW.isTester()) body = `<p>のこり <b>${RW.isTester() ? "∞" : n}回</b>。「はじめる」を押すと1回使います。</p><button class="btn" id="go">はじめる</button>`;
-  else body = `<p>のこり <b>0回</b> です。<br>単語トラベルの「コインで使えるもの」で、${RW.ITEMS[ID].cost}コインで5回分を交換できます。</p>`;
+  else body = `<p>のこり <b>0回</b> です。<br>単語トラベルの「コインで使えるもの」で、${RW.ITEMS[ID].cost}コインで${RW.ITEMS[ID].n}回分を交換できます。</p>`;
   $("start").innerHTML = `<div class="panel"><h2>街に明かりをつける</h2>
     <p style="font-family:Avenir Next,Arial,sans-serif;font-weight:800;font-size:24px;color:#9a5b00;margin:6px 0">Light up the town.</p>
     <p class="small" style="color:#5b6576">指でなぞるか、さわったところに明かりがつくよ。点数も失敗もありません。</p>${body}
