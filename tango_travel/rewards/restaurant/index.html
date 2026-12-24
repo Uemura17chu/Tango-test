@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#7a2a2a">
 <title>レストランしりとり</title>
 <!-- 2026-12-25 上村先生：レストランは「レで終わっちゃいけないしりとり」（日本語）。
-     「レ」で終わると、次が「レストラン」になって「ン」で終わり → ブブー。絵は使わない。コインも使わない。
+     「レ」で終わると、次が「レストラン」になって「ン」で終わり → ブブー。絵は使わない。交換所で30コイン → 10回遊べる（rewards/rw.js の restaurant。しりとりを1回始めるたびに1回へる。コインはこのページでは引かない）。
      ポイント・成績QR・引っ越しQRには何もさわらない。最高記録だけ、この端末に残す（restaurantShiritori_v1）。 -->
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -61,6 +61,10 @@ button{font-family:inherit}
 </div>
 <div id="end"><div class="big" id="eTitle"></div><p id="eText"></p><button id="again" type="button">もう一回</button></div>
 </main>
+<script src="../../js/config.js?v=2.21"></script>
+<script src="../../js/core.js?v=2.21"></script>
+<script src="../../js/spendlock.js?v=20261215-nomsg" data-guard></script>
+<script src="../rw.js?v=2.61-all10"></script>
 <script>
 (function () {
   // コンピューターが使うことば（ひらがな）。「ん」「れ」で終わることばは入れない
@@ -87,7 +91,10 @@ button{font-family:inherit}
   try { best = +JSON.parse(localStorage.getItem(KEY) || "{}").best || 0; } catch (e) {}
   var $ = function (id) { return document.getElementById(id); };
   var used, need, turns, over, waiting = false, round = 0;
-  function showBest() { $("best").textContent = best ? "最高 " + best + " こ" : ""; }
+  // 回数は rewards/rw.js で数える。RW が読めない・番号の登録がないときは、ゲームを開かない
+  var ID = "restaurant", HAS = !!(window.RW && RW.ITEMS && RW.ITEMS[ID] && RW.registered && RW.registered());
+  function leftTxt() { if (!HAS) return ""; return RW.isTester && RW.isTester() ? "のこり ∞" : "のこり " + RW.plays(ID) + " 回"; }
+  function showBest() { $("best").innerHTML = leftTxt() + (best ? "<br>最高 " + best + " こ" : ""); }
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
   function say(w, who) {
     var d = document.createElement("div"); d.className = "w " + who;
@@ -100,14 +107,21 @@ button{font-family:inherit}
     return c.length ? c[Math.floor(Math.random() * c.length)] : null;
   }
   function finish(win, text) {
-    over = true; waiting = false; $("go").disabled = false; $("play").style.display = "none"; $("end").style.display = "block";
+    over = true; waiting = false; $("go").disabled = false; if (HAS) RW.finish(ID); $("play").style.display = "none"; $("end").style.display = "block"; $("again").style.display = "";
     $("eTitle").textContent = win ? "🎉 あなたの勝ち！" : "ブブー！ おしまい";
     $("eText").innerHTML = text + "<br>つづいた数：" + turns + " こ" + (turns > best ? "（新記録！）" : "");
     if (turns > best) { best = turns; try { localStorage.setItem(KEY, JSON.stringify({best: best})); } catch (e) {} showBest(); }
     $("end").scrollIntoView({block: "nearest", behavior: "smooth"});
   }
   function setNeed(k) { need = k; $("next").innerHTML = "つぎは <b>「" + k + "」</b> から"; }
+  function noMore() {
+    round++; over = true; waiting = false; $("log").innerHTML = ""; $("play").style.display = "none"; $("end").style.display = "block"; $("again").style.display = "none";
+    $("eTitle").textContent = HAS ? "のこりの回数がありません" : "ここからは遊べません";
+    $("eText").innerHTML = (HAS ? "コイン交換所で、" + RW.ITEMS[ID].cost + "コインと交換すると、" + RW.ITEMS[ID].n + "回遊べます。" : "単語トラベルのコイン交換所から入ってね。") + "<br><a href=\"../../index.html\" style=\"font-weight:900\">← 単語トラベルにもどる</a>"; showBest();
+  }
   function start() {
+    if (!HAS) return noMore();
+    var g = RW.start(ID); if (!g.ok) return noMore();
     round++; used = {}; turns = 0; over = false; waiting = false; $("go").disabled = false; $("log").innerHTML = ""; $("msg").textContent = ""; $("inp").value = "";
     $("play").style.display = "block"; $("end").style.display = "none";
     var starts = ["しりとり", "りんご", "たまご", "さかな", "うさぎ", "つくえ"], w = starts[Math.floor(Math.random() * starts.length)];
