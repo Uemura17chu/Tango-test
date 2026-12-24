@@ -41,7 +41,7 @@ window.TT_CATALOG = [
   {id: "ep01", type: "book", kind: "漫画", manga: true, title: "漫画「ケシゴム団をやっつけろ！」", desc: "第1話「消えた Thank you」　京都編", img: "img/cities/city002.webp", added: "2026-11-29"},
 
   // ---- ゲーム（外のページ） ----
-  {id: "solar", rw: "solar", type: "game", title: "🚀 ソーラーダッシュ", desc: "光の輪をくぐって、太陽系を横断しよう", img: "games/solar/cover.webp", href: "games/solar/index.html", added: "2026-12-04"},
+  {id: "solar", rw: "solar", type: "game", title: "🚀 ソーラーダッシュ", desc: "光の輪をくぐって、太陽系を横断しよう", img: "games/solar/cover.webp", href: "games/solar/ten.html", added: "2026-12-04"},
   {id: "yoake", type: "game", ticket: true, title: "🌌 夜明けまで、あと5枚", desc: "1回の交換で5回遊べる、オーロラの駅の物語", img: "games/yoake/aurora.webp", href: "games/yoake/index.html", added: "2026-12-04"},
   // ---- ゲーム（単語トラベルの中のごほうびゲーム：play.js） ----
   {id: "mole", rw: "bi_mole", type: "game", builtin: true, added: "2026-11-01"},
