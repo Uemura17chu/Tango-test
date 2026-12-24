@@ -67,9 +67,7 @@ function attempt(){
  else {status='次の光の輪を狙おう';hitTime=clock;}
 }
 let approach=0;
-// 12/25 上村先生：ソーラーダッシュも「120コインで10回」。飛ぶたびに1回へる（先生の番号はへらない）
-function launch(){if(!(window.RW&&RW.ITEMS&&RW.ITEMS.solar&&RW.registered&&RW.registered())){alertNoPlays();return;}RW.finish('solar');if(!RW.start('solar').ok){alertNoPlays();return;}approach=0;begin();}
-function alertNoPlays(){var d=document.createElement('div');d.style.cssText='position:fixed;inset:0;z-index:9999;background:rgba(4,10,24,.86);display:flex;align-items:center;justify-content:center;padding:20px';var ok=!!(window.RW&&RW.ITEMS&&RW.ITEMS.solar);d.innerHTML='<div style="background:#fff;color:#1a2340;border-radius:18px;padding:22px;max-width:420px;text-align:center;font-weight:800;font-size:18px;line-height:1.7">'+(ok?'のこりの回数がありません。<br>コイン交換所で、'+RW.ITEMS.solar.cost+'コインと交換すると、'+RW.ITEMS.solar.n+'回遊べます。':'単語トラベルのコイン交換所から入ってね。')+'<br><a href="../../index.html" style="display:inline-block;margin-top:12px;background:#f0a919;color:#3a2600;border-radius:12px;padding:10px 18px;text-decoration:none">← 単語トラベルにもどる</a></div>';document.body.appendChild(d);}
+function launch(){approach=0;begin();}
 $('launch').onclick=launch;$('replay').onclick=launch;$('dash').onclick=attempt;
 $('openGallery').onclick=()=>{switchMode('gallery');gallery(8);$('next').focus({preventScroll:true});};
 $('closeGallery').onclick=()=>{switchMode('arrival');paintRoute(8);$('openGallery').focus({preventScroll:true});};
