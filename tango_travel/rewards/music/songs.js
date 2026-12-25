@@ -1,5 +1,14 @@
 window.SONGS = [
   {
+    "id": "song25",
+    "title": "昨日より一歩、私らしく",
+    "artist": "単語トラベル",
+    "credit": "Sunoで制作",
+    "file": "/jukebox/song25.mp3",
+    "img": "kinou-yori-ippo.webp",
+    "added": "2026-12-26"
+  },
+  {
     "id": "song24",
     "title": "朝がほどけていく",
     "artist": "単語トラベル",
