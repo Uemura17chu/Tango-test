@@ -585,8 +585,7 @@ const PROMO_SONGS = [
   ["002d17a7ca4b6bfd9c8c5721ded6a2b6", "song24", "朝がほどけていく"]
 ];
 /* 12/25 上村先生：「元気が出る曲 三選」の宣伝は消して、レストランしりとりの宣伝にする。
-   「トップ画面から行くにしても30ポイントは必要」→ ボタンは Play.open("rw_restaurant")。交換所でカードを押したときと同じ道を通るので、
-   30コインの確認が出て、「はい」で引かれる（のこり回数があるときは、引かずにそのまま開く）。平日の昼間は開かない。 */
+   宣伝のボタンはゲームのたなを開くのみ。交換・回数消費・ゲーム開始は交換所のカードから。 */
 function restaurantPromoHTML() {
   let it = null; try { it = RW.ITEMS.restaurant; } catch (e) {}
   if (!it) return "";
@@ -594,7 +593,7 @@ function restaurantPromoHTML() {
     <div style="font-size:15px;font-weight:900;color:#c0392b">🆕 新しいゲームができました</div>
     <div style="font-size:23px;font-weight:900;color:#7a2a2a;line-height:1.35;margin:4px 0 4px">🍽️ レストランしりとり</div>
     <div style="font-size:15px;font-weight:800;color:#3a2000;line-height:1.6">コンピューターと、しりとりで勝負！<br>「れ」で終わったら…<b>レストラン</b>！ ブブー！</div>
-    <button type="button" id="pmRest" style="display:block;width:100%;margin:10px 0 0;border:0;border-radius:12px;background:#7a2a2a;color:#fff;font-weight:900;font-size:18px;line-height:1.3;padding:12px 8px;cursor:pointer">あそぶ（${it.cost}コインで${it.n}回）</button>
+    <button type="button" id="pmRest" style="display:block;width:100%;margin:10px 0 0;border:0;border-radius:12px;background:#7a2a2a;color:#fff;font-weight:900;font-size:18px;line-height:1.3;padding:12px 8px;cursor:pointer">コイン交換所へ（${it.cost}コインで${it.n}回）</button>
   </div>`;
 }
 function tokaidoPromoHTML(small) {
@@ -638,7 +637,8 @@ function showTitle(msg) {
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
     ${gate || !promoReady() ? "" : restaurantPromoHTML()}
   </div>`);
-  if ($("pmRest")) $("pmRest").onclick = () => { if (typeof Play !== "undefined" && typeof Play.open === "function") Play.open("rw_restaurant"); else alert("ページを一度更新してから開いてね。"); };
+  // 12/25 7:44 上村先生：宣伝からゲームは始めない。コイン交換所（ゲームのたな）を開くだけ。交換は、交換所でレストランを押してから
+  if ($("pmRest")) $("pmRest").onclick = () => { if (typeof Play !== "undefined" && typeof Play.menu === "function") Play.menu("game"); else alert("ページを一度更新してから開いてね。"); };
   if ($("icg")) $("icg").onclick = () => showIconGuide(showTitle);
   if ($("icgOld")) $("icgOld").onclick = () => showIconGuide(showTitle, "old");
   if ($("icgNew")) $("icgNew").onclick = () => showIconGuide(showTitle, "new");
