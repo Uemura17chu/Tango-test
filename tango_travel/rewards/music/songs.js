@@ -1,4 +1,5 @@
 window.SONGS = [
+  {"id":"song26","title":"ほどけた糸","artist":"単語トラベル","credit":"Sunoで制作","file":"/jukebox/song26.mp3","img":"hodoketa-ito.webp","added":"2026-12-26"},
   {
     "id": "song25",
     "title": "昨日より一歩、私らしく",
