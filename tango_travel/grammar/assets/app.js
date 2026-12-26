@@ -348,9 +348,9 @@
     var st = (window.TT && TT.get && TT.get()) || {};
     var tiles = [
       ["card", "💳", "会員カード", ""], ["map", "🗺️", "旅の地図", (st.city || 1) + " / 217都市"], ["alb", "📸", "旅のアルバム", ""],
-      ["kotoba", "🌏", "ことばの部屋", "英語の級・中国語・ロシア語"], ["book", "📒", "ポイント通帳", ""], ["rep", "📮", "先生に報告", "報告QR"]
+      ["book", "📒", "ポイント通帳", ""], ["rep", "📮", "先生に報告", "報告QR"]
     ];
-    if (window.TT && TT.isTester && TT.isTester()) tiles.splice(3, 0, ["allalb", "🗺️", "全都市アルバム", "公開プレビュー"]);
+    if (window.TT && TT.isTester && TT.isTester()) tiles.splice(3, 0, ["allalb", "🗺️", "全都市アルバム", "先生だけ確認できます"]);
     wrap.appendChild(h("div", { class: "tt-tiles" }, tiles.map(function (t) {
       var href = t[0] === "kotoba" ? "../kotoba.html" : t[0] === "allalb" ? "../album-preview.html" : "../index.html";
       return h("a", { class: "kotoba-tile", href: href, "data-go": t[0] }, [h("span", { class: "ic" }, [t[1]]), h("b", null, [t[2]])].concat(t[3] ? [h("small", null, [t[3]])] : []));
