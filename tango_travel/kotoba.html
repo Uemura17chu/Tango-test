@@ -45,9 +45,10 @@ main{max-width:980px;margin:0 auto;padding:14px 14px 40px}
 // ことばの部屋の「←」は、入ってきた方（英文法トラベル／単語トラベルのホーム）へ帰る。記録には何もさわらない。
 (function () {
   function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k) || ""; sessionStorage.setItem(k, v); } catch (e) { return ""; } }
-  var from = ss("tt_kfrom") === "gram" ? "gram" : "home";
+  var kf = ss("tt_kfrom"), from = kf === "gram" ? "gram" : kf === "play" ? "play:all" : "home";
   var back = document.querySelector("header a");
   if (from === "gram" && back) back.textContent = "← 英文法トラベル";
+  if (from === "play:all" && back) back.textContent = "← 交換所";
   if (back) back.addEventListener("click", function () { ss("tt_back", from); });
   document.querySelectorAll("a.card").forEach(function (a) { a.addEventListener("click", function () { ss("tt_back", "kotoba"); }); });
 })();
