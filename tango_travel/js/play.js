@@ -135,6 +135,7 @@ const Play = (() => {
   const short = () => { if ((function(){try{return !!(window.TTLock&&TTLock.justBlocked&&TTLock.justBlocked());}catch(e){return false;}})()) return; pop("コインが足りません", "#e04f4f"); };   // 昼間に止めたときは「足りません」を出さない
   function use(x) {
     if (!x || x.soon) return;
+    if (x.study) { try { sessionStorage.setItem("tt_kfrom", "play"); } catch (e) {} return leave(x.href); }   // ことばの部屋：無料の勉強なので、いつでも開く
     if (x.song) return leave("rewards/music/index.html?deck=morning-20261208-all&song=" + encodeURIComponent(x.id));
     const s = TT.get();
     if (RWok(x)) return useRW(x);

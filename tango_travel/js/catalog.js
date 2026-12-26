@@ -55,6 +55,8 @@ window.TT_CATALOG = [
   {id: "rw_restaurant", rw: "restaurant", type: "game", title: "🍽️ レストラン", desc: "「れ」で終わったら負けのしりとり", img: "img/game/game_hanabi_bg2.webp", href: "rewards/restaurant/index.html", added: "2026-12-25"},
   {id: "theater", type: "game", free: true, kind: "映画館", freeTxt: "入場無料・映画1本200コイン", title: "🎬 シアター17", desc: "英語のショート映画3本（字幕つき）", img: "rewards/theater/img/stars-02.webp", href: "rewards/theater/index.html", added: "2026-12-05"},
   {id: "music", type: "music", free: true, kind: "音楽", freeTxt: "入場無料・全20曲", title: "🎧 ミュージックルーム", desc: "新作17曲と既存3曲。交換後は何度でも聞ける", img: "rewards/music/art/song01.webp", href: "rewards/music/index.html", added: "2026-12-07"},
+  // 12/27：ことばの部屋を最初の画面からここへ移した（無料）。勉強なので、平日の昼間も開く（study）
+  {id: "kotoba", type: "game", free: true, study: true, kind: "ことば", freeTxt: "無料・何度でも", title: "🌏 ことばの部屋", desc: "英語の級・中国語・ロシア語", img: "img/cities/city031.webp", href: "kotoba.html", added: "2026-12-05"},
   {id: "russian", type: "game", free: true, kind: "ことば", freeTxt: "無料・何度でも", title: "🪆 はじめてのロシア語", desc: "マトリョーシカといっしょに、かずとあいさつ", img: "rewards/russian/img/entrance.webp", href: "rewards/russian/index.html", added: "2026-12-05"},
   {id: "dino", type: "game", free: true, freeTxt: "卵は無料・おせわ1回10コイン", title: "🥚 ひとりぼっちの卵", desc: "卵を育てて、仲間の島へ帰そう。恐竜図鑑つき", img: "rewards/dino/img/forest.webp", href: "rewards/dino/index.html", added: "2026-12-05"},
   {id: "rw_gakki", rw: "gakki", type: "game", kind: "楽器", title: "🎵 にじいろ木琴", desc: "タップでドレミ。木琴・ピアノ・ふえ・ベル", img: "rewards/gakki/img/thumb.webp", href: "rewards/gakki/index.html", added: "2026-12-05"},

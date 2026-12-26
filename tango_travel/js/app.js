@@ -1140,10 +1140,8 @@ function showHome(first) {
       <button class="tile" id="card"><span class="ic">💳</span>会員カード</button>
       <button class="tile" id="map"><span class="ic">🗺️</span>旅の地図<small>${s.city} / 217都市</small></button>
       <button class="tile" id="alb"><span class="ic">📸</span>旅のアルバム</button>
-      ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>公開プレビュー</small></a>` : ""}
-      <button class="tile" id="kotoba"><span class="ic">🌏</span>ことばの部屋<small>英語の級・中国語・ロシア語</small></button>
-      <button class="tile" id="kanjiTile" style="background:#f3edfc;border:2px solid #7b4fc9"><span class="ic">✍️</span><span style="color:#5b33a6">漢字トラベル</span><small>指で漢字を書く（iPad）</small></button>
-      <button class="tile" id="rikaTile" style="background:#e8f7ef;border:2px solid #2f9e62"><span class="ic">🔬</span><span style="color:#1d6b40">理科トラベル</span>${rikaLabel() ? `<small>${rikaLabel()}</small>` : ""}</button>
+      ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>先生だけ確認できます</small></a>` : ""}
+      ${""/* 12/27：漢字・理科のタイルはここから外した。上の「ほかのトラベルへ」から行く。ことばの部屋は交換所の中（無料）へ移した */}
       <button class="tile" id="book"><span class="ic">📒</span>ポイント通帳</button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
     </div>
@@ -1171,7 +1169,6 @@ function showHome(first) {
   };
   $("card").onclick = showCard; $("map").onclick = showMap; $("alb").onclick = showAlbum;
   $("book").onclick = showBook; $("rep").onclick = showReport;
-  $("kotoba").onclick = () => { try { sessionStorage.setItem("tt_kfrom", "home"); } catch (e) {} location.href = "kotoba.html"; };
   if ($("toTravels")) $("toTravels").onclick = () => showTravels($("toTravels"));   // 上の帯は「ほかのトラベルへ」1つだけ（コインの交換所のじゃまにならないように）
   if ($("kanjiTile")) $("kanjiTile").onclick = goKanji;   // 下のパネル（今までどおり）
   if ($("rikaTile")) $("rikaTile").onclick = () => showRikaSoon($("rikaTile"));
