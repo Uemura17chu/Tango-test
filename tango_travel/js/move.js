@@ -213,7 +213,7 @@ const Move = (() => {
     Object.entries(m.bo.pc || {}).forEach(([k, v]) => { if (s.bonus.pc[k]) { if (!inSnap.pc[k]) { dup += C0.BONUS_PROGRAM || 0; why.push("Program " + k.split("-")[1] + " コンプリート"); } } else s.bonus.pc[k] = v; });
     Object.entries(m.bo.ev || {}).forEach(([k, v]) => {
       if (s.bonus.ev[k] && inSnap.ev[k]) return;
-      if (s.bonus.ev[k]) { const e = (C0.BONUS_DAYS || []).find(x => k.indexOf(x.id) === 0); if (e) { dup += e.pts; why.push(e.text.replace(/！$/, "")); } }
+      if (s.bonus.ev[k]) { const e = (C0.BONUS_DAYS || []).find(x => k.indexOf(x.id) === 0) || (/^korean-[0-3]$/.test(k) ? {pts: 500, text: "チャレッソヨ"} : null); if (e) { dup += e.pts; why.push(e.text.replace(/！$/, "")); } }
       else s.bonus.ev[k] = v;
     });
     // 冬休みミッションの記録

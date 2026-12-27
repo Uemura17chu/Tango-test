@@ -350,14 +350,25 @@ function showShakai(k, back) {
     <button class="btn gray" id="skBack">もどる</button>`);
   const close = popClose(o, back), b = o.querySelector("#skBack"); b.onclick = close; b.focus();
 }
+// 12/27 上村先生：「ほかのトラベル」の下の方に、すき間をあけて、級別・中国語・ロシア語・韓国語（チャレッソヨ）。全生徒に公開
+const LANGS = [
+  ["eiken", "📝", "級別英語練習", "聞く・読む・語順を練習", "#b0436e", "/eiken/"],
+  ["chuken", "🐼", "中国語", "はじめての中国語", "#b3541e", "/chuken/"],
+  ["russian", "🪆", "ロシア語", "はじめてのロシア語", "#a8323e", "rewards/russian/index.html"],
+  ["korean", "🗣️", "チャレッソヨ！", "聞いて、まねする韓国語", "#5b3fa8", "korean/index.html"]
+];
+function goLang(k) { try { sessionStorage.setItem("tt_back", "home"); } catch (e) {} location.href = LANGS.find(x => x[0] === k)[5]; }
 function showTravels(back) {
   const o = overlay(`<div class="h1" style="font-size:22px">🧳 ほかのトラベル</div>
     <button class="btn" id="tvGram" style="background:#2f7fd8">📘 英文法トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">英文法を一気に総復習</small></button>
     <button class="btn" id="tvKanji" style="background:#7b4fc9">✍️ 漢字トラベル<small style="display:block;font-size:13px;font-weight:700;opacity:.9">指で漢字を書く（iPad）</small></button>
     <button class="btn" id="tvRika" style="background:#2f9e62">🔬 理科トラベル${rikaLabel() ? `<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${rikaLabel()}</small>` : ""}</button>
     ${Object.keys(SHAKAI).map(k => `<button class="btn" id="tv_${k}" style="background:${SHAKAI[k][2]}">${SHAKAI[k][0]} ${SHAKAI[k][1]}${(SHAKAI_OPEN[k] || k === "sugaku") ? "" /* 12/22 上村先生：「第1話は読めます（続きは制作中です）」はいらない */ : `<small style="display:block;font-size:13px;font-weight:700;opacity:.9">制作中です</small>`}</button>`).join("")}
+    <div id="tvLangs" style="margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));column-gap:10px">${LANGS.map(x => `<button class="btn" id="tl_${x[0]}" style="background:${x[4]}">${x[1]} ${x[2]}<small style="display:block;font-size:13px;font-weight:700;opacity:.9">${x[3]}</small></button>`).join("")}</div>
     <button class="btn gray" id="tvBack">もどる</button>`);
+  const cd = o.querySelector(".card"); cd.style.maxHeight = "100%"; cd.style.overflowY = "auto"; cd.style.webkitOverflowScrolling = "touch";   // ボタンがふえたので、小さい画面では中をスクロール
   const close = popClose(o, back);
+  LANGS.forEach(x => { o.querySelector("#tl_" + x[0]).onclick = () => goLang(x[0]); });
   Object.keys(SHAKAI).forEach(k => { o.querySelector("#tv_" + k).onclick = () => { close(); showShakai(k, back); }; });
   o.querySelector("#tvGram").onclick = goGram;
   o.querySelector("#tvKanji").onclick = goKanji;
