@@ -13132,7 +13132,7 @@ function speakOne(item, label, onPass, onSkip, skipText) {
     <div id="aite"></div>
     <button class="sub" id="play">▶ 質問を聞く</button>
     ${speedBar()}
-    <div class="q" style="font-size:18px">${esc(item.h)}</div>
+    <div class="q" id="howto" style="font-size:18px">英語の文で答えよう <button id="hintb" style="width:auto;margin:0 0 0 8px;padding:8px 14px;font-size:16px;font-weight:bold;border:2px solid #f0c04a;border-radius:999px;background:#fff8e1;color:#5a4300">💡 ヒントを見る</button></div>
     <button class="mic" id="mic">🎤 タップして話す</button>
     <a href="mic_help.html" class="helplink" onclick="return openMicHelp()">🔧 声が入らないときは（設定のしかた）</a>
     <div class="heard" id="heard">（ここにあなたの英語が出ます）</div>
@@ -13149,6 +13149,9 @@ function speakOne(item, label, onPass, onSkip, skipText) {
   $("pause").onclick = () => { quit(); stopSpeak(); showHome(); };
   bindSpeed();
   $("play").onclick = () => speak([item.q], 0, getSpeed());
+  // 答え方（ヒント）は、はじめはかくす。ボタンを押すか、1回言ってみてちがっていたら出る（12/27）
+  const showHint = () => { const h = $("howto"); if (h) h.textContent = "💡 " + item.h; };
+  $("hintb").onclick = showHint;
   $("skip").onclick = () => { quit(); stopSpeak(); onSkip(); };
   function check(texts) {
     tries++;
@@ -13159,8 +13162,8 @@ function speakOne(item, label, onPass, onSkip, skipText) {
       aite("great"); setTimeout(onPass, 2200); return; }
     aite("again");
     msg.className = "msg ng";
-    if (!texts[0]) empties++;
-    msg.textContent = yesOnly(texts) ? "Yes / No のあとも最後まで言ってみよう（例：Yes, I do.）" : texts[0] ? "おしい！ 指示の形で、もう一回言ってみよう" : "もう一回、はっきり言ってみよう";
+    if (!texts[0]) empties++; else showHint();   // 声が入らなかっただけのときは、ヒントは自動では出さない
+    msg.textContent = yesOnly(texts) ? "Yes / No のあとも最後まで言ってみよう（例：Yes, I do.）" : texts[0] ? "おしい！ ヒントの形で、もう一回言ってみよう" : "もう一回、はっきり言ってみよう";
     if (!texts[0] && empties >= 2) $("mhelp").innerHTML = `<div class="notice" style="border-color:var(--main);background:#eef4ff"><b>声が入らないみたい。</b>iPadを口に近づけて、🎤が赤くなってから、ひと息で言ってみよう。それでもだめなら、設定を確かめよう。<a href="mic_help.html" class="helplink" onclick="return openMicHelp()">🔧 声が入らないときは（設定のしかた）</a></div>`;
     mic.disabled = false; mic.textContent = "🎤 タップして話す";
   }
