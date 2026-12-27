@@ -13111,10 +13111,25 @@ function closeMicHelp() { const o = $("michelp"); if (o) o.remove(); }
 window.addEventListener("message", e => { if (e.origin === location.origin && e.data === "closeMicHelp") closeMicHelp(); });
 
 /* ---------- スピーキング ---------- */
+/* 話す相手（2026-12-27）：質問に合わせて口を動かし、聞いてうなずく絵。中身は aite.js。
+   今は先生の確認用番号だけに出す。生徒にも出すときは AITE_ALL を true にする。
+   aite.js が読めないときは何も出ず、スピーキングは今まで通り動く。記録・コイン・QRにはさわらない。 */
+const AITE_ALL = false;
+const aite = k => { try { if (window.Aite) Aite.do(k); } catch (e) {} };
+const aiteOn = () => { try { return !!(window.Aite && Aite.on()); } catch (e) { return false; } };
+function aiteMount() {
+  try {
+    const b = $("aite"); if (!b || !(AITE_ALL || TT.isTester())) return;
+    const go = () => { try { if (b.isConnected) Aite.mount(b, player); } catch (e) {} };
+    if (window.Aite) return go();
+    const s = document.createElement("script"); s.src = "aite.js?v=20261227"; s.onload = go; document.head.appendChild(s);
+  } catch (e) {}
+}
 function speakOne(item, label, onPass, onSkip, skipText) {
   show(`<div class="card">
     <span class="tag">${label}</span>
     <div class="hint" style="background:#fff8e1;border-radius:10px;padding:8px 12px;margin-top:10px">🤫 静かなところで、iPadを口の近くにして話そう</div>
+    <div id="aite"></div>
     <button class="sub" id="play">▶ 質問を聞く</button>
     ${speedBar()}
     <div class="q" style="font-size:18px">${esc(item.h)}</div>
@@ -13126,6 +13141,7 @@ function speakOne(item, label, onPass, onSkip, skipText) {
     <button class="ghost" id="skip">${skipText}</button>
     <button class="ghost" id="pause">中断する（続きから再開できます）</button>
   </div>`);
+  aiteMount();
   const mic = $("mic"), heard = $("heard"), msg = $("msg");
   let recording = false, starting = false, gone = false, tries = 0, empties = 0;
   const live = () => !gone && mic.isConnected;
@@ -13137,7 +13153,11 @@ function speakOne(item, label, onPass, onSkip, skipText) {
   function check(texts) {
     tries++;
     heard.textContent = texts[0] ? "🗣 " + texts[0] : "（聞きとれませんでした）";
-    if (judge(texts, item.k)) { msg.className = "msg ok"; msg.textContent = "Great! 伝わったよ！"; mic.disabled = true; setTimeout(onPass, 1200); return; }
+    if (judge(texts, item.k)) { msg.className = "msg ok"; msg.textContent = "Great! 伝わったよ！"; mic.disabled = true;
+      if (!aiteOn()) { setTimeout(onPass, 1200); return; }
+      $("skip").disabled = $("pause").disabled = true;   // ほめているあいだに押して、画面が行ったり来たりしないように
+      aite("great"); setTimeout(() => { try { speak(["Great!"]); } catch (e) {} }, 380); setTimeout(onPass, 2200); return; }
+    aite("again");
     msg.className = "msg ng";
     if (!texts[0]) empties++;
     msg.textContent = yesOnly(texts) ? "Yes / No のあとも最後まで言ってみよう（例：Yes, I do.）" : texts[0] ? "おしい！ 指示の形で、もう一回言ってみよう" : "もう一回、はっきり言ってみよう";
@@ -13158,8 +13178,8 @@ function speakOne(item, label, onPass, onSkip, skipText) {
   mic.onclick = async () => {
     stopSpeak(); msg.textContent = "";
     if (engine === "web") {
-      mic.disabled = true; mic.classList.add("rec"); mic.textContent = "● 聞いています…話してね";
-      try { const t = await listenWeb(x => { heard.textContent = "🗣 " + x; }); mic.classList.remove("rec"); check(t); }
+      mic.disabled = true; mic.classList.add("rec"); mic.textContent = "● 聞いています…話してね"; aite("listen");
+      try { const t = await listenWeb(x => { heard.textContent = "🗣 " + x; aite("heard"); }); mic.classList.remove("rec"); check(t); }
       catch (err) {
         mic.classList.remove("rec");
         if (err === "not-allowed" || err === "audio-capture") return micDenied();
@@ -13181,10 +13201,10 @@ function speakOne(item, label, onPass, onSkip, skipText) {
       try { await startRec(live); } catch (e) { starting = false; if (!live()) return; return micDenied(); }
       starting = false;
       if (!live()) { cancelRec(); return; }
-      recording = true; mic.classList.add("rec"); mic.textContent = "● 録音中… 話し終わったら、もう一度タップ";
+      recording = true; mic.classList.add("rec"); mic.textContent = "● 録音中… 話し終わったら、もう一度タップ"; aite("listen");
       mic._t = setTimeout(() => { if (!live()) return quit(); if (recording) mic.click(); }, 10000);   // 10秒で自動で止める
     } else {
-      clearTimeout(mic._t); recording = false; mic.classList.remove("rec"); mic.disabled = true; mic.textContent = "文字にしています…";
+      clearTimeout(mic._t); recording = false; mic.classList.remove("rec"); mic.disabled = true; mic.textContent = "文字にしています…"; aite("heard");
       try { const a = await to16k(await stopRec()); const o = await asr(a); if (!live()) return; check([(o && o.text || "").trim()]); }
       catch (e) { msg.className = "msg ng"; msg.textContent = "うまく録音できませんでした。もう一度どうぞ。"; mic.disabled = false; mic.textContent = "🎤 タップして話す"; }
     }
