@@ -13112,9 +13112,9 @@ window.addEventListener("message", e => { if (e.origin === location.origin && e.
 
 /* ---------- スピーキング ---------- */
 /* 話す相手（2026-12-27）：質問に合わせて口を動かし、聞いてうなずく絵。中身は aite.js。
-   今は先生の確認用番号だけに出す。生徒にも出すときは AITE_ALL を true にする。
+   2026-12-27から生徒にも出す。止めるときは AITE_ALL を false にする。
    aite.js が読めないときは何も出ず、スピーキングは今まで通り動く。記録・コイン・QRにはさわらない。 */
-const AITE_ALL = false;
+const AITE_ALL = true;
 const aite = k => { try { if (window.Aite) Aite.do(k); } catch (e) {} };
 const aiteOn = () => { try { return !!(window.Aite && Aite.on()); } catch (e) { return false; } };
 function aiteMount() {
@@ -13156,7 +13156,7 @@ function speakOne(item, label, onPass, onSkip, skipText) {
     if (judge(texts, item.k)) { msg.className = "msg ok"; msg.textContent = "Great! 伝わったよ！"; mic.disabled = true;
       if (!aiteOn()) { setTimeout(onPass, 1200); return; }
       $("skip").disabled = $("pause").disabled = true;   // ほめているあいだに押して、画面が行ったり来たりしないように
-      aite("great"); setTimeout(() => { try { speak(["Great!"]); } catch (e) {} }, 380); setTimeout(onPass, 2200); return; }
+      aite("great"); setTimeout(onPass, 2200); return; }
     aite("again");
     msg.className = "msg ng";
     if (!texts[0]) empties++;
