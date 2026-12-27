@@ -13122,7 +13122,7 @@ function aiteMount() {
     const b = $("aite"); if (!b || !(AITE_ALL || TT.isTester())) return;
     const go = () => { try { if (b.isConnected) Aite.mount(b, player); } catch (e) {} };
     if (window.Aite) return go();
-    const s = document.createElement("script"); s.src = "aite.js?v=20261227b"; s.onload = go; document.head.appendChild(s);
+    const s = document.createElement("script"); s.src = "aite.js?v=20261227c"; s.onload = go; document.head.appendChild(s);
   } catch (e) {}
 }
 function speakOne(item, label, onPass, onSkip, skipText) {
