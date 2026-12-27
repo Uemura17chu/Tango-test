@@ -1281,7 +1281,30 @@ function showBook() {
   const tLegacyGrammarReason = "文法トラベルで正解";
   const s = TT.get();
   show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">ポイント通帳</div><span class="chip"><img src="img/ui/ui_coin.webp">${s.points}</span></div>
+    <button class="btn" id="calgo" style="background:#fff;color:#24303f;box-shadow:0 4px 12px rgba(20,40,80,.12);text-align:left;font-size:17px">📅 練習カレンダー<small style="display:block;font-size:13px;font-weight:700;color:#5d6b7c">いつ、どれだけやったか</small></button>
     <div class="list">${s.book.length ? s.book.map(b => `<div class="it"><span class="hint" style="width:92px">${esc(b.d.slice(5).replace("-", "/"))}</span><span style="flex:1">${esc(b.t === tLegacyGrammarReason ? "英文法トラベルで正解" : b.t)}</span><b style="color:${b.n < 0 ? "var(--ng)" : "var(--ok)"}">${b.n > 0 ? "+" : ""}${b.n}</b><span class="hint" style="width:60px;text-align:right">${b.b}</span></div>`).join("") : `<div class="it">まだ記録がありません</div>`}</div>`);
+  $("calgo").onclick = () => showCal();
+}
+/* ---------- 練習カレンダー（12/27 上村先生：何をやったかが見えるもの。最初の画面には出さず、ポイント通帳の中に置く） ----------
+   今までの日ごとの記録（days＝といた数、dok＝正解、dm＝新しく覚えた単語）を見せるだけ。何も保存しない。 */
+function showCal(ym, sel) {
+  const s = TT.get(), D = s.days || {}, now = TT.today(), keys = Object.keys(D).filter(k => D[k] > 0).sort(), min = (keys[0] || now).slice(0, 7), max = now.slice(0, 7), p2 = n => String(n).padStart(2, "0");
+  ym = ym || max; if (sel === undefined) sel = keys.filter(k => k.slice(0, 7) === ym).pop() || "";
+  const y = +ym.slice(0, 4), m = +ym.slice(5), shift = n => { const d = new Date(y, m - 1 + n, 1); return d.getFullYear() + "-" + p2(d.getMonth() + 1); };
+  let c = ["日", "月", "火", "水", "木", "金", "土"].map(w => `<span class="w">${w}</span>`).join("") + "<span></span>".repeat(new Date(y, m - 1, 1).getDay()), days = 0, q = 0, w = 0;
+  for (let i = 1; i <= new Date(y, m, 0).getDate(); i++) {
+    const k = ym + "-" + p2(i), n = D[k] || 0, td = k === now ? " today" : ""; q += n; w += (s.dm || {})[k] || 0; if (n >= 5) days++;
+    c += n ? `<button class="on l${n >= 30 ? 3 : n >= 15 ? 2 : n >= 5 ? 1 : 0}${k === sel ? " sel" : ""}${td}" data-d="${k}" aria-label="${m}月${i}日 ${n}問">${i}<em aria-hidden="true">${n >= 5 ? "✈" : "・"}</em></button>` : `<span class="d${td}">${i}</span>`;
+  }
+  show(`<style>.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.cal .w{font-size:12px;color:#5d6b7c;font-weight:700}.cal button,.cal .d{aspect-ratio:1/1.05;border:0;border-radius:10px;font:700 13px/1.2 inherit;font-size:13px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f3f7fb;color:#66758a;padding:0}.cal .d{background:none}.cal .on{color:#0f3d75;cursor:pointer}.cal .l1{background:#dbeaff}.cal .l2{background:#a9cdfb}.cal .l3{background:#6fa9f2;color:#06264d}.cal em{font-style:normal;font-size:15px}.cal .today{box-shadow:inset 0 0 0 2px #2368c4}.cal .sel{outline:3px solid #f0a919}
+    .calm{display:flex;align-items:center;justify-content:space-between;font-weight:800;font-size:18px;margin-bottom:8px}.calm button{width:44px;height:44px;border:0;border-radius:50%;background:#e9eef4;color:#24303f;font-size:17px}.calm button:disabled{opacity:.3}.calk{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#5d6b7c;margin-top:10px}.calk i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px}.caln{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin-top:6px}.caln b{display:block;font-size:24px}.caln small{color:#5d6b7c}#calw{max-width:600px;margin:0 auto}#calw .card{margin:12px 0}</style>
+    <div class="bar"><button class="back" id="calb">← もどる</button><div class="t">練習カレンダー</div></div><div id="calw">
+    <div class="card"><div class="calm"><button id="calp" aria-label="前の月"${ym <= min ? " disabled" : ""}>◀</button>${y}年${m}月<button id="caln" aria-label="次の月"${ym >= max ? " disabled" : ""}>▶</button></div><div class="cal">${c}</div>
+      <div class="calk"><span><i style="background:#dbeaff"></i>5問から</span><span><i style="background:#a9cdfb"></i>15問から</span><span><i style="background:#6fa9f2"></i>30問から</span></div></div>
+    <div class="card"><b>${sel ? +sel.slice(5, 7) + "月" + +sel.slice(8) + "日" : "日をえらんでね"}</b>${sel ? `<div>といた問題 ${D[sel]}問　／　正解 ${(s.dok || {})[sel] || 0}問　／　新しく覚えた単語 ${(s.dm || {})[sel] || 0}語</div>` : `<div class="hint">✈ のついた日を押すと、その日の記録が出るよ。</div>`}</div>
+    <div class="card"><b>${m}月のまとめ</b><div class="caln"><div><b>${days}</b><small>練習した日</small></div><div><b>${q}</b><small>といた問題</small></div><div><b>${w}</b><small>覚えた単語</small></div></div></div></div>`);
+  $("calb").onclick = showBook; $("calp").onclick = () => showCal(shift(-1)); $("caln").onclick = () => showCal(shift(1));
+  document.querySelectorAll("#calw [data-d]").forEach(b => b.onclick = () => { const y0 = scrollY; showCal(ym, b.dataset.d); scrollTo(0, y0); });
 }
 
 /* ---------- 旅先のお楽しみ ---------- */
