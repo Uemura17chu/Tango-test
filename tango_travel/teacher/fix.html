@@ -43,6 +43,7 @@
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+{ const m = location.hash.match(/^#w=(\d{4})$/); if (m) { $("w").value = m[1]; $("r").focus(); } }   // 回収ページの「番号の重なり」から来たとき
 $("mk").onclick = () => {
   $("err").innerHTML = "";
   const w = TT.checkNumber($("w").value), r = TT.checkNumber($("r").value), nm = $("n").value.trim();

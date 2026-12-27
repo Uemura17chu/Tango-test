@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<!-- 写真・動画・読んだ記録を、外へ送らない（このサイトの外との通信を、ブラウザが止める） -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>先生用：QRを読みとって回収する</title>
 <style>
@@ -23,22 +25,47 @@
   .x{background:none;border:0;color:#c33;font-size:18px;cursor:pointer}
   .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
   select{font-size:16px;padding:8px;border-radius:10px}
+  .num{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:10px 0 4px}.num b{font-size:42px;line-height:1.05}.num span{font-weight:700}
+  #bar{height:8px;border-radius:4px;background:#e9eef4;overflow:hidden}#bar i{display:block;height:100%;width:0;background:#25a05c}
+  #st{font-weight:700;min-height:1.6em;margin:6px 0}#cv{display:none;width:100%;max-height:30vh;object-fit:contain;border-radius:12px;background:#222}
+  #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:6px;margin-top:10px}
+  #grid div{padding:6px 0;border-radius:10px;border:2px solid #ccd5e2;text-align:center;font-weight:800;font-size:19px;line-height:1.15}#grid small{display:block;font-size:12px}
+  #grid .ok{background:#2368c4;border-color:#2368c4;color:#fff}#grid .half{background:#ffd34d;border-color:#ffd34d;color:#2b1d00}#grid .peer{background:#25a05c;border-color:#25a05c;color:#fff}#grid .dup{background:#c8241c;border-color:#c8241c;color:#fff}
+  .row input{width:64px;font-size:17px;padding:8px;border-radius:10px;border:2px solid #ccd5e2;text-align:center}
+  .alarm{border:5px solid #c8241c;border-radius:18px;background:#fff;margin:12px 0;overflow:hidden}.alarm h2{margin:0;background:#c8241c;color:#fff;font-size:22px;padding:10px 16px}.alarm>div{padding:12px 16px}
+  .alarm .nm{display:flex;gap:10px;flex-wrap:wrap}.alarm .nm div{flex:1 1 300px;border:3px solid #c8241c;border-radius:14px;padding:8px 14px;font-size:clamp(44px,11vw,64px);font-weight:900;line-height:1.2;word-break:keep-all;overflow-wrap:anywhere}.alarm .nm small{display:block;font-size:15px;font-weight:700;color:#6b7a8c}.alarm .nm .done{border-color:#25a05c;background:#e6f7ee}
+  .alarm ol{margin:12px 0 6px;padding-left:1.5em;line-height:1.7}.alarm a.btn{text-decoration:none}tr.warn td{background:#fde9e9;color:#9b2525;font-weight:700}
+  .nav{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.nav a{background:#fff;color:#1f3a5f;border:2px solid #b9cbe0;border-radius:999px;padding:9px 16px;font-weight:800;text-decoration:none;font-size:15px}
+  #left{background:#eef5ff;border-radius:12px;padding:10px 14px;margin-top:10px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>📥 QRを読みとって回収する（先生用）</h1>
+  <div class="nav"><a href="../index.html">← 単語トラベル</a><a href="collect_old.html">📷 前の読みとり画面（旧版）へ</a></div>
+  <div id="alarm" role="alert"></div>
   <div class="card">
-    <div class="hint">班の机の真ん中に生徒のiPadを並べ（6台くらいまで）、上から写真を1枚撮ります。下のボタンで写真を選ぶと、写っているQRをぜんぶ読みとります。何枚まとめて選んでもOKです。<br>
-    読めるQR：<b>単語トラベルの「先生に報告」のQR</b>（冬休みの記録入り）と、<b>冬休みミッションの成果QR</b>。同じ生徒を何回読んでも、新しいほうだけが残ります。<br>
-    <b>コツ</b>：画面を明るく、天井の照明が映りこまない角度で。QRが小さすぎたら、近づいて2〜3台ずつ撮る。</div>
-    <label class="btn gold">📷 QRの写真を選ぶ・撮る<input type="file" id="f" accept="image/*" multiple style="display:none"></label>
+    <div class="hint"><b>生徒は「先生に報告」のQRを出します。</b>「カメラで次々に読む」を押して、QRにカメラを向けると、撮らなくても、順番に関係なく次々に読みます。教室全体をまとめて読むときは、生徒にタブレットを高く上げてもらい、端から端まで動画でゆっくり写して、「動画か写真を選ぶ」でその動画を選びます。どちらも、読めた番号から色がつきます。残った人だけ、前に来てもらって撮り直します。写真でも読めます（何枚まとめて選んでもOK）。前にスクショしたQRは、QRが1つのものだけ読めます。2つ以上に分かれているものは、まちがいを防ぐために読みません。<br>
+    読めるQR：<b>単語トラベルの「先生に報告」のQR</b>（冬休みの記録入り）と、<b>冬休みミッションの成果QR</b>。同じ生徒を何回読んでも、報告日の新しいほうだけが残ります。<br>
+    <b>先生2人で読むとき</b>：とちゅうで何回でも「もう1人の先生に、読めた人をQRで伝える」を押して、出たQRを相手の先生に写してもらいます（生徒のQRと同じボタンで読めます）。相手が読めた人は、緑の「相手」になります。回収期間は「この期間をQRで伝える」で合わせられます（学年と組は、それぞれで入れます）。成績は、読んだ先生の端末に入ります。最後に1人にまとめるときは、下の一覧の「このデータをQRで、もう1人の先生に送る」を使います。<br>
+    <b>コツ</b>：画面を明るく、天井の照明が映りこまない角度で。QRが小さすぎたら、近づいて撮る。カメラは、ゆっくり動かす。<b>動画は4Kで撮る</b>（iPhoneは「設定 → カメラ → ビデオ撮影」で4Kをえらぶ）。QRが3つ、4つある子は小さくなるので、フルHDだと読めないことがあります。</div>
+    <div class="row" style="margin:8px 0"><label>学年と組 <input id="gc" inputmode="numeric" maxlength="2" placeholder="17"></label><label>最後の番号 <input id="gx" inputmode="numeric" maxlength="2" value="40"></label></div>
+    <div class="row" style="margin:8px 0"><label>回収期間 <input type="date" id="tf" style="width:auto"> から <input type="date" id="te" style="width:auto"> まで</label><button class="btn gray" id="tx" style="font-size:14px;padding:8px 12px;margin:0">期間を消す</button><button class="btn gray" id="tq" style="font-size:14px;padding:8px 12px;margin:0">📤 この期間をQRで伝える</button></div>
+    <div class="hint" id="tm"></div>
+    <button class="btn gold" id="lv">📷 カメラで次々に読む</button>
+    <label class="btn gold">📹 動画か写真を選ぶ・撮る<input type="file" id="f" accept="video/*,image/*" multiple style="display:none"></label>
+    <button class="btn gray" id="again">今回の色を消して、はじめから</button>
+    <button class="btn green" id="pq">📤 もう1人の先生に、読めた人をQRで伝える</button>
+    <div class="num"><b id="gn">0人</b><span id="gt"></span></div>
+    <div id="bar"><i></i></div><div id="st" role="status"></div><video id="live" playsinline muted style="display:none;width:100%;max-height:50vh;border-radius:12px;background:#222"></video><canvas id="cv"></canvas>
+    <div id="grid"></div><div id="left"></div>
     <div id="m"></div>
   </div>
   <div class="card">
     <div class="row"><b id="cnt">0人</b>
       <select id="cls"></select>
       <button class="btn green" id="xl">Excelで保存</button>
+      <button class="btn" id="xq">📤 このデータをQRで、もう1人の先生に送る</button>
       <button class="btn gray" id="clr">記録をぜんぶ消す</button></div>
     <div class="hint">この一覧は、この端末（ブラウザ）に残ります。別の日に続けて読みとっても大丈夫です。Excelには、報告22列のあとに、1年夏・冬・春…3年春の順で65列ずつ並びます（全607列）。</div>
     <div class="tw" style="margin-top:8px"><table id="tb"></table></div>
@@ -46,213 +73,147 @@
 </div>
 <script src="../js/config.js"></script>
 <script src="../js/core.js"></script>
+<script src="../js/qrcode.js"></script>
+<script src="../js/pako.min.js?v=2.1.0"></script>
 <script src="../missions/missions.js"></script>
 <script src="../js/jsqr.js"></script>
 <script src="../js/qrread.js"></script>
+<script src="zxing/reader.js?v=319"></script>
 <script src="layout.js"></script>
 <script src="xlsx.full.min.js"></script>
+<script src="collect-core.js?v=4"></script>
 <script>
-const $ = id => document.getElementById(id);
-const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
-const KEY = "tt_teacher_collect_v1";
-let DB = {}; try { DB = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
-DB.st = DB.st || {}; DB.parts = DB.parts || {};
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(DB)); } catch (e) {} };
-
-/* ---------- 冬休みミッションの成果QR（fuyu_eigo と同じ読み方） ---------- */
-const FUYU_SALT = "kami-fuyu-2026";
-function fnv16(s) { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h.toString(16); }
-function parseFuyu(code) {
+/* ---------- 動画・写真から、まとめて読む（12/27）。むずかしいQRに強い読みとり部品（zxing/）を使い、動かないときは前の読み方で写真だけ読む ---------- */
+let zx = null;
+const boot = () => zx = zx || (async () => {
+  const r = await fetch("zxing/zxing_reader.wasm"); if (!r.ok) throw Error("wasm");
+  await ZXingWASM.prepareZXingModule({overrides: {wasmBinary: await r.arrayBuffer(), locateFile: x => "zxing/" + x}, fireImmediately: true});
+})();
+function grid() {
+  if (document.activeElement !== $("gc") && !/^\d\d$/.test($("gc").value)) { const w = Object.keys(R.who)[0] || Object.keys(R.dup)[0]; $("gc").value = DB.set.c || (w ? w.slice(0, 2) : ""); }
+  if (document.activeElement !== $("gx") && DB.set.n && !grid.on) $("gx").value = DB.set.n; grid.on = 1;
+  if (/^\d\d$/.test($("gc").value) && (DB.set.c !== $("gc").value || DB.set.n !== $("gx").value)) { DB.set = {c: $("gc").value, n: $("gx").value}; save(); }
+  const c = $("gc").value, ok = /^\d\d$/.test(c), n = Math.max(0, Math.min(50, +$("gx").value || 0));
+  const all = ok ? Array.from({length: n}, (_, i) => c + String(i + 1).padStart(2, "0")) : [], left = all.filter(x => !done(x) && !byPeer(x)), pn = all.filter(x => !done(x) && byPeer(x)).length, tot = Object.keys(R.who).length;
+  $("gn").textContent = (ok ? all.filter(done).length : tot) + "人"; $("gt").textContent = ok ? `読めました（${n}人のうち）` : "読めました";
+  $("grid").innerHTML = all.map(x => { const w = done(x), h = R.half[x], d = DB.dup[x] && !DB.dup[x].wait, p = byPeer(x); return `<div class="${d ? "dup" : w ? "ok" : p ? "peer" : h ? "half" : ""}">${+x.slice(2)}<small>${d ? "重なり" : w ? "読めた" : p ? "相手" : h ? "あと" + h + "枚" : "まだ"}</small></div>`; }).join("");
+  const ex = Object.keys(R.who).filter(x => !all.includes(x)).sort(), dp = Object.entries(DB.dup), ms = [];
+  const tm = DB.term, md = d => +d.slice(5, 7) + "月" + +d.slice(8) + "日", td = TT.today();
+  if (document.activeElement !== $("tf")) $("tf").value = tm.from || ""; if (document.activeElement !== $("te")) $("te").value = tm.to || "";
+  $("tm").textContent = tm.from ? `${md(tm.from)}から${tm.to ? md(tm.to) + "まで" : ""}。${td < tm.from ? "まだ始まっていません。" : tm.to && td > tm.to ? "期間は終わりました。" : tm.to ? "あと" + Math.round((new Date(tm.to) - new Date(td)) / 864e5) + "日。" : ""}この間に読めた人は、ページを閉じても「読めた」のままです。` : "決めると、次の日も「読めた」が残り、休んだ人が「まだ」でわかります。";
+  if (ok) ms.push(`<b>${left.length ? "まだの人 " + left.length + "人" : "全員そろいました"}</b>　${left.map(x => x + (R.half[x] ? "（あと" + R.half[x] + "枚）" : "")).join("　")}`);
+  if (R.xp) ms.push(`<b>データを受けとり中：あと ${R.xp.rest} 枚</b>（${R.xp.n}枚のうち）。相手の画面を、そのまま写し続けてください。`);
+  if (R.note) ms.push("✔ " + esc(R.note));
+  if (pn) ms.push(`もう1人の先生が読めた人：${pn}人（緑の「相手」。成績は相手の端末に入っています）`);
+  if (ok && ex.length) ms.push("ほかの組の人：" + ex.map(esc).join("、"));
+  if (dp.length) ms.push(`<b>番号の重なり：${dp.map(([x, d]) => esc(x) + "（" + d.n.map(y => esc(y) + " さん").join("・") + "）").join("、")}</b>　ページのいちばん上の赤い枠を見てください。`);
+  R.fixed.forEach(x => ms.push("✔ 番号の重なりが解決しました：" + esc(x)));
+  Object.entries(R.ms).forEach(([x, w]) => ms.push(`${esc(x)}：中に入っていた冬休みの記録は、${esc(w)}ので入れていません。`.replace(/(番号が \d+)ので/, "$1 で、ちがうので")));
+  if (Object.keys(R.redo).length) ms.push("記録をやり直した人（アプリの記録を消して、登録し直した人）：" + Object.keys(R.redo).sort().map(esc).join("、") + "。新しい日の成績を入れました。冬休みなどの前の記録は残しています。");
+  if (R.old) ms.push("<b>" + esc(OLDMULTI) + "</b>" + (Object.keys(R.oldm).length ? "（" + Object.keys(R.oldm).sort().map(esc).join("、") + "）" : ""));
+  if (R.again) ms.push("つながらなかったQRがあります。「まだ」の人は、「先生に報告」を開き直して、もう一度写してください。");
+  if (saveNG) ms.push("<b>この端末に保存できませんでした。</b>ページを閉じる前に「Excelで保存」を押してください。");
+  if (R.bad) ms.push("中身がおかしいので入れなかったQR：" + R.bad + "こ"); if (R.other) ms.push("回収用ではないQR：" + R.other + "こ");
+  $("left").innerHTML = ms.join("<br>"); $("left").style.display = ms.length ? "" : "none";
+}
+const cvs = $("cv"), cx0 = cvs.getContext("2d", {willReadFrequently: true});
+async function look(src, w, h, big) {
+  const k = Math.min(big || 1, 3840 / Math.max(w, h)); cvs.width = Math.round(w * k); cvs.height = Math.round(h * k); cx0.drawImage(src, 0, 0, cvs.width, cvs.height);
+  const r = await ZXingWASM.readBarcodes(cx0.getImageData(0, 0, cvs.width, cvs.height), {formats: ["QRCode"], tryHarder: true, tryInvert: false, maxNumberOfSymbols: 0});
+  r.forEach(x => { if (x.isValid !== false && x.text) got(x.text); }); return r.length;
+}
+const say = (t, p) => { $("st").textContent = t; if (p != null) document.querySelector("#bar i").style.width = p + "%"; };
+const once = (v, e, ms) => new Promise((ok, ng) => {
+  const end = f => { clearTimeout(t); v.removeEventListener(e, a); v.removeEventListener("error", b); f(); }, a = () => end(ok), b = () => end(() => ng(Error("video"))), t = setTimeout(() => end(() => ng(Error("late"))), ms);
+  v.addEventListener(e, a); v.addEventListener("error", b);
+});
+async function video(f, tag) {
+  const v = document.createElement("video"), u = URL.createObjectURL(f); v.muted = true; v.playsInline = true; v.preload = "auto"; v.src = u;
+  // 絵を1つ出す。同じ時刻への移動は合図が来ない機種があるので、少しずらす。1回だけやり直し、だめならその絵はとばす
+  const seek = async t => { for (const d of [0, .03]) { const s = once(v, "seeked", 4000); v.currentTime = Math.abs(v.currentTime - t - d) < .001 ? t + d + .01 : t + d; try { await s; return true; } catch (e) { if (e.message === "video") throw e; } } return false; };
   try {
-    const m = String(code).match(/(?:^|[#&]q=)(3\.[A-Za-z0-9_.-]+)/); if (!m) return null;
-    const f = m[1].split("."); if (f.length !== 10 || f[0] !== "3") return null;
-    const body = f.slice(0, 9).join(".");
-    if (parseInt(fnv16(body + FUYU_SALT), 16).toString(36) !== f[9]) return {bad: true};
-    const days = f[8].padEnd(120, "0"), d = [];
-    for (let i = 0; i < 20; i++) {
-      const g = days.substr(i * 6, 6), a = parseInt(g[0], 36);
-      d.push({c: a & 1, l: parseInt(g[1], 36), k: (a >> 1) & 1, s: a >> 2, b: parseInt(g.substr(2, 2), 16), r: parseInt(g[4], 36), w: parseInt(g[5], 36)});
+    const m = once(v, "loadeddata", 20000); v.load(); v.play().then(() => v.pause()).catch(() => {}); await m; v.pause();
+    const D = v.duration; if (!isFinite(D) || !v.videoWidth) throw Error("video"); const step = Math.max(.12, D / 600); let ng = 0, hit = 0;
+    for (let t = 0; t < D; t += step) {
+      if (await seek(t)) { ng = 0; hit++; await look(v, v.videoWidth, v.videoHeight); } else if (++ng >= 5) break;
+      say(`${tag}動画を読んでいます… ${Math.round(t * 100 / D)}%`, t * 100 / D); await new Promise(r => setTimeout(r, 0));
     }
-    const pr = f[6] ? f[6].split("-").map(x => parseInt(x, 36)) : null, po = f[7] ? f[7].split("-").map(x => parseInt(x, 36)) : null;
-    return {n: f[1], nm: TT.b64d(f[2]), t: parseInt(f[3], 36), course: +f[4], pre: pr, post: po, d};
-  } catch (e) { return null; }
+    if (!hit || ng >= 5) throw Error("video");
+  } finally { v.removeAttribute("src"); v.load(); URL.revokeObjectURL(u); }
 }
-// 冬休みの65列：名前・番号・スタンプ数・力だめし前・後・20日×（リスニング点・スピーキング・つづり）
-function fuyuCols(p) {
-  const done = p.d.filter(x => x.k === 1 && x.s >= 1 && x.w > 0).length;
-  const out = [p.nm, p.n, done, p.pre ? p.pre[0] : "", p.post ? p.post[0] : ""];
-  p.d.forEach(x => out.push(x.k || x.l ? x.l : "", x.s ? (x.s >= 2 ? "クリア" : "飛ばした") : "", x.w ? "済" : ""));
-  return out;
+async function photo(f, tag, z) {
+  let n = 0;
+  if (z) { const i = await loadImage(f), w = i.naturalWidth || i.width, h = i.naturalHeight || i.height; n = await look(i, w, h); if (Math.max(w, h) < 2600) n = Math.max(n, await look(i, w, h, 2)); if (i.close) i.close(); }
+  if (!n) { const r = await readAll(f, t => say(`${tag}写真を読みとり中…（${t}）`)); if (r.err) throw Error("img"); r.list.forEach(got); }
 }
-
-/* ---------- 単語トラベルの報告QR ---------- */
-function parseTT(text) {
-  const f = String(text).split("|"); if (f[0] !== "TT1" || f.length < 22) return null;
-  const g = +f[1];
-  const r = {g, serial: +f[2], nums: {1: f[3], 2: f[4], 3: f[5]}, rank: f[6], city: +f[7], mastered: +f[8], q: +f[9], ok: +f[10],
-    L: +f[11], S: +f[12], W: +f[13], R: +f[14], G: +f[15], d30: +f[16], days: +f[17], points: +f[18], ms: f[19], prog: f[20], date: f[21],
-    missions: {}, name: ""};
-  (f[22] || "").split(",").filter(Boolean).forEach(x => { const i = x.indexOf("="); r.missions[x.slice(0, i)] = x.slice(i + 1); });
-  try { if (f[23]) r.name = TT.b64d(f[23]); } catch (e) {}
-  // 日ごとの記録：MMDD問題数.正解数.覚えた数（36進）。年は報告日から決める
-  r.daily = {};
-  (f[24] || "").split(",").filter(Boolean).forEach(x => {
-    const m = x.match(/^(\d\d)(\d\d)([0-9a-z]+)\.([0-9a-z]+)\.([0-9a-z]+)$/); if (!m || !/^\d{8}$/.test(r.date)) return;
-    let y = +r.date.slice(0, 4); if (+m[1] > +r.date.slice(4, 6)) y--;
-    r.daily[y + "-" + m[1] + "-" + m[2]] = [parseInt(m[3], 36), parseInt(m[4], 36), parseInt(m[5], 36)];
-  });
-  r.num = r.nums[g];
-  return r;
-}
-const RANK = {bronze: "ブロンズ", silver: "シルバー", gold: "ゴールド", platinum: "プラチナ", "-": ""};
-
-/* ---------- 1人分の記録をしまう（新しいものだけ残す） ---------- */
-function stu(num) { return DB.st[num] || (DB.st[num] = {num, name: "", tt: null, ms: {}, at: 0}); }
-function putTT(r) {
-  if (!r.num) return "番号なし";
-  const s = stu(r.num);
-  // 日ごとの記録は、読むたびに足していく（同じ日は大きいほう＝あとの記録を残す）
-  s.daily = s.daily || {};
-  Object.entries(r.daily || {}).forEach(([k, v]) => { const o = s.daily[k]; if (!o || v[0] >= o[0]) s.daily[k] = v; });
-  if (s.tt && s.tt.g === r.g && s.tt.serial >= r.serial) return "same";
-  s.tt = r; if (r.name) s.name = r.name; s.at = Date.now();
-  Object.entries(r.missions).forEach(([id, code]) => putMission(id, code, s));
-  return "ok";
-}
-function putMission(id, code, s) {
-  if (id === "fuyu2026") {
-    const p = parseFuyu(code); if (!p || p.bad) return "bad";
-    s = s || stu(p.n); if (p.nm && !s.name) s.name = p.nm;
-    const old = s.ms[id]; if (old && old.t >= p.t) return "same";
-    s.ms[id] = {t: p.t, cols: fuyuCols(p), sum: p.d.filter(x => x.k === 1 && x.s >= 1 && x.w > 0).length}; s.at = Date.now(); return "ok";
-  }
-  // ひな形で作ったミッション：. で区切った値を、そのまま65列に入れる
-  s.ms[id] = {t: Date.now(), cols: String(code).split(".").slice(0, TT_LAYOUT.COLS)}; return "ok";
-}
-function take(data) {
-  // 長い報告は何枚かに分かれる（TTP|id|1/2|…）
-  let m = String(data).match(/^TTP\|([a-z0-9]+)\|(\d+)\/(\d+)\|([\s\S]*)$/);
-  if (m) {
-    const P = DB.parts[m[1]] || (DB.parts[m[1]] = {n: +m[3], p: {}}); P.p[m[2]] = m[4];
-    if (Object.keys(P.p).length < P.n) return {k: "part", msg: `分かれたQRの ${Object.keys(P.p).length} / ${P.n} 枚目`};
-    data = Array.from({length: P.n}, (_, i) => P.p[i + 1]).join(""); delete DB.parts[m[1]];
-  }
-  if (/^TT1\|/.test(data)) { const r = parseTT(data); if (!r) return {k: "bad"}; const x = putTT(r); return {k: x, who: r.num, name: r.name || stu(r.num).name, kind: "単語トラベル"}; }
-  const p = parseFuyu(data);
-  if (p && !p.bad) { const x = putMission("fuyu2026", data.replace(/^.*[#&]q=/, ""), stu(p.n)); return {k: x, who: p.n, name: p.nm, kind: "冬休み"}; }
-  if (p && p.bad) return {k: "bad"};
-  if (/[#&]fix=/.test(data)) return {k: "fix"};
-  return {k: "other"};
-}
-
-/* ---------- 1枚の写真から、QRをいくつでも読む ---------- */
-async function readAll(file, prog) {
-  let img; try { img = await loadImage(file); } catch (e) { return {err: "img", list: []}; }
-  const iw = img.naturalWidth || img.width, ih = img.naturalHeight || img.height;
-  const found = new Set();
-  const cv = document.createElement("canvas"), cx = cv.getContext("2d", {willReadFrequently: true});
-  const scan = (sx, sy, sw, sh, size) => {
-    const sc = Math.min(2.5, size / Math.max(sw, sh));
-    cv.width = Math.max(1, Math.round(sw * sc)); cv.height = Math.max(1, Math.round(sh * sc));
-    cx.fillStyle = "#fff"; cx.fillRect(0, 0, cv.width, cv.height); cx.imageSmoothingQuality = "high";
-    cx.drawImage(img, sx, sy, sw, sh, 0, 0, cv.width, cv.height);
-    // 見つけたQRは白でぬりつぶして、同じ写真をもう一度探す
-    for (let t = 0; t < 8; t++) {
-      let hit = null;
-      for (const mode of [0, 1]) {
-        let id = cx.getImageData(0, 0, cv.width, cv.height); if (mode) id = enhance(id);
-        const r = jsQR(id.data, id.width, id.height, {inversionAttempts: mode ? "attemptBoth" : "dontInvert"});
-        if (r && r.data) { hit = r; break; }
-      }
-      if (!hit) break;
-      found.add(hit.data);
-      const L = hit.location, xs = [L.topLeftCorner.x, L.topRightCorner.x, L.bottomLeftCorner.x, L.bottomRightCorner.x], ys = [L.topLeftCorner.y, L.topRightCorner.y, L.bottomLeftCorner.y, L.bottomRightCorner.y];
-      const pad = (Math.max(...xs) - Math.min(...xs)) * .12;
-      cx.fillStyle = "#fff"; cx.fillRect(Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) - Math.min(...xs) + pad * 2, Math.max(...ys) - Math.min(...ys) + pad * 2);
-    }
-  };
-  const grids = [[1, 1], [2, 1], [1, 2], [2, 2], [3, 2], [2, 3], [3, 3]];
-  let n = 0; const total = grids.reduce((a, g) => a + g[0] * g[1], 0) * 2;
-  for (const [gx, gy] of grids) {
-    for (let a = 0; a < gx; a++) for (let b = 0; b < gy; b++) {
-      const ow = .18; // となりの区切りと少し重ねる
-      const sw = iw / gx * (1 + ow), sh = ih / gy * (1 + ow);
-      const sx = Math.max(0, Math.min(iw - sw, iw / gx * a - iw / gx * ow / 2)), sy = Math.max(0, Math.min(ih - sh, ih / gy * b - ih / gy * ow / 2));
-      for (const size of [900, 1400]) { scan(sx, sy, Math.min(sw, iw), Math.min(sh, ih), size); n++; if (n % 4 === 0) { prog(Math.round(n * 100 / total) + "%"); await new Promise(r => setTimeout(r, 0)); } }
-    }
-  }
-  if (img.close) img.close();
-  return {list: [...found]};
-}
-
 $("f").onchange = async e => {
-  const files = [...e.target.files]; if (!files.length) return;
-  const m = $("m"); m.innerHTML = ""; const lines = []; let got = 0;
+  const files = [...e.target.files]; e.target.value = ""; if (!files.length || busy) return; wake();
+  await reading(async () => {
+  cvs.style.display = "block"; const a = Object.keys(R.who).length; let er = 0, z = true;
+  try { say("準備しています…", 0); await boot(); } catch (x) { z = false; zx = null; }
   for (let i = 0; i < files.length; i++) {
-    const st = document.createElement("div"); st.className = "msg info"; st.textContent = `${i + 1} / ${files.length}枚目を読みとり中…`; m.prepend(st);
-    const r = await readAll(files[i], t => st.textContent = `${i + 1} / ${files.length}枚目を読みとり中…（${t}）`);
-    if (r.err) { st.className = "msg ng"; st.textContent = `${i + 1}枚目：写真を読みこめませんでした`; continue; }
-    const res = r.list.map(take);
-    const okk = res.filter(x => x.k === "ok"); got += okk.length;
-    st.className = "msg " + (r.list.length ? "ok" : "ng");
-    st.textContent = `${i + 1}枚目：QRを ${r.list.length} こ見つけました\n` + (res.map(x =>
-      x.k === "ok" ? `✔ ${x.who} ${x.name || ""}（${x.kind}）` : x.k === "same" ? `・${x.who} ${x.name || ""}（もう入っている記録と同じか古い）` :
-      x.k === "part" ? `・${x.msg}（のこりも写してください）` : x.k === "fix" ? "・修正QR（回収には使いません）" : x.k === "bad" ? "✖ こわれたQR" : "✖ 回収用ではないQR").join("\n") || "QRが見つかりませんでした。もう少し近づいて撮ってください");
+    const f = files[i], tag = files.length > 1 ? `${i + 1} / ${files.length}　` : "", mv = /^video|\.(mov|mp4|m4v|webm)$/i.test(f.type || f.name);
+    try { if (mv && !z) throw Error("nozx"); await (mv ? video(f, tag) : photo(f, tag, z)); } catch (x) { er++; }
+    save(); draw();
   }
-  save(); draw(); e.target.value = "";
-};
-
-/* ---------- 一覧 ---------- */
-function rows() {
-  const c = $("cls").value;
-  return Object.values(DB.st).filter(s => !c || s.num.slice(0, 2) === c).sort((a, b) => a.num.localeCompare(b.num));
-}
-function draw() {
-  const all = Object.values(DB.st); const sel = $("cls").value;
-  const cl = [...new Set(all.map(s => s.num.slice(0, 2)))].sort();
-  $("cls").innerHTML = `<option value="">全員</option>` + cl.map(c => `<option value="${c}" ${c === sel ? "selected" : ""}>${c[0]}年${c[1]}組</option>`).join("");
-  const rs = rows(); $("cnt").textContent = rs.length + "人";
-  $("tb").innerHTML = `<tr><th>番号</th><th>名前</th><th>カード</th><th>都市</th><th>覚えた単語</th><th>正解数</th><th>冬休み 終えた日</th><th>力だめし 前→後</th><th>報告日</th><th></th></tr>` +
-    rs.map(s => { const t = s.tt, f = s.ms.fuyu2026;
-      return `<tr><td>${esc(s.num)}</td><td>${esc(s.name)}</td><td>${t ? RANK[t.rank] || "" : ""}</td><td>${t ? t.city : ""}</td><td>${t ? t.mastered : ""}</td><td>${t ? t.ok : ""}</td>
-        <td>${f ? f.sum + " / 20" : ""}</td><td>${f ? (f.cols[3] === "" ? "－" : f.cols[3]) + " → " + (f.cols[4] === "" ? "－" : f.cols[4]) : ""}</td>
-        <td>${t ? esc(t.date.replace(/(\d{4})(\d\d)(\d\d)/, "$2/$3")) : ""}</td><td><button class="x" data-del="${esc(s.num)}">✖</button></td></tr>`; }).join("");
-  document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { if (confirm(b.dataset.del + " の記録を消しますか？")) { delete DB.st[b.dataset.del]; save(); draw(); } });
-}
-$("cls").onchange = draw;
-$("clr").onclick = () => { if (confirm("この端末に読みとった記録を、ぜんぶ消しますか？（生徒のiPadの記録は消えません）")) { DB = {st: {}, parts: {}}; save(); draw(); } };
-
-/* ---------- Excel（607列） ---------- */
-function blockOf(id) {
-  const m = (window.TT_MISSIONS || []).find(x => x.id === id); if (!m) return null;
-  return TT_LAYOUT.missions.findIndex(b => b.grade === (m.grades || [])[0] && b.season === m.season);
-}
-$("xl").onclick = () => {
-  const L = TT_LAYOUT, rs = rows();
-  const h1 = L.base.map((x, i) => i ? "" : "単語トラベル"), h2 = L.base.slice();
-  L.missions.forEach(b => b.cols.forEach((c, i) => { h1.push(i ? "" : b.title); h2.push(c); }));
-  const data = [h1, h2];
-  rs.forEach(s => {
-    const t = s.tt || {};
-    const row = [s.num, s.name, t.g || "", t.serial || "", t.nums ? t.nums[1] : "", t.nums ? t.nums[2] : "", t.nums ? t.nums[3] : "", RANK[t.rank] || "", t.city || "",
-      t.mastered ?? "", t.q ?? "", t.ok ?? "", t.L ?? "", t.S ?? "", t.W ?? "", t.R ?? "", t.G ?? "", t.d30 ?? "", t.days ?? "", t.points ?? "", t.prog || "",
-      t.date ? t.date.replace(/(\d{4})(\d\d)(\d\d)/, "$1/$2/$3") : ""];
-    const blocks = L.missions.map(() => Array(L.COLS).fill(""));
-    Object.entries(s.ms).forEach(([id, v]) => { const k = blockOf(id); if (k >= 0) v.cols.forEach((x, i) => blocks[k][i] = x); });
-    blocks.forEach(b => row.push(...b));
-    data.push(row);
+  cvs.style.display = "none"; grid();
+  say((er ? (z ? "読みこめないファイルがありました。" : "動画を読む部品を読みこめませんでした。ネットのつながりを確かめて、ページを開き直してください。") : "") + `終わりました。新しく ${Object.keys(R.who).length - a}人 読めました。` + (er ? "" : "まだの人がいたら、もう一度撮って選んでください。"), 100);
   });
-  const ws = XLSX.utils.aoa_to_sheet(data);
-  ws["!freeze"] = {xSplit: 2, ySplit: 2};
-  const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, "回収");
-  // 2枚目：日ごとの記録（1行＝1人の1日）
-  const dl = [["出席番号", "名前", "日付", "解いた数", "正解した数", "新しく覚えた単語"]];
-  rs.forEach(s => Object.keys(s.daily || {}).sort().forEach(k => { const v = s.daily[k]; dl.push([s.num, s.name, k.replace(/-/g, "/"), v[0], v[1], v[2]]); }));
-  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(dl), "日ごとの記録");
-  const d = new Date(), y = d.getFullYear() + String(d.getMonth() + 1).padStart(2, "0") + String(d.getDate()).padStart(2, "0");
-  XLSX.writeFile(wb, `単語トラベル回収_${$("cls").value || "全員"}_${y}.xlsx`);
 };
-draw();
+$("again").onclick = () => { if (busy) return; R = fresh(); DB.parts = {}; save(); grid(); say(DB.term.from ? "回収期間の中に読めた人は、「読めた」のまま残ります。新しい回収を始めるときは、始まりの日を変えてください。" : "", 0); };
+$("gc").oninput = $("gx").oninput = grid;
+$("tf").onchange = $("te").onchange = () => { const f = $("tf").value, t = $("te").value; if (f && t && t < f) { $("te").value = ""; say("終わりの日は、始まりの日よりあとにしてください。"); } DB.term = {from: f, to: $("te").value}; save(); grid(); };
+$("tx").onclick = () => { DB.term = {}; save(); grid(); };
+/* ---------- カメラを向けたまま、次々に読む（12/27 上村先生） ---------- */
+let cam = null;
+$("lv").onclick = async () => {
+  if (cam) { cam.stop = 1; return; }
+  if (busy) return; wake();
+  await reading(async () => {
+    const v = $("live"); let st;
+    try { say("カメラを準備しています…", 0); await boot(); } catch (e) { zx = null; return say("読みとる部品を読みこめませんでした。ネットのつながりを確かめて、ページを開き直してください。"); }
+    try { st = await navigator.mediaDevices.getUserMedia({audio: false, video: {facingMode: {ideal: "environment"}, width: {ideal: 1920}, height: {ideal: 1080}}}); }
+    catch (e) { return say("カメラを使えませんでした。カメラを許可するか、「動画か写真を選ぶ」を使ってください。"); }
+    cam = {stop: 0}; v.srcObject = st; v.style.display = "block"; $("lv").textContent = "■ カメラを止める"; try { await v.play(); } catch (e) {}
+    const hide = () => { if (document.hidden && cam) cam.stop = 1; }; document.addEventListener("visibilitychange", hide);
+    let k0 = -1; say("カメラで読んでいます。QRに向けると、次々に読みます。");
+    while (!cam.stop && st.active) {
+      if (v.videoWidth) try { await look(v, v.videoWidth, v.videoHeight); } catch (e) {}
+      const k = R.seen.size; if (k !== k0) { k0 = k; save(); draw(); }
+      await new Promise(r => setTimeout(r, 80));
+    }
+    document.removeEventListener("visibilitychange", hide); st.getTracks().forEach(t => t.stop()); v.srcObject = null; v.style.display = "none"; cam = null; $("lv").textContent = "📷 カメラで次々に読む";
+    save(); draw(); grid(); say("カメラを止めました。", 100);
+  });
+};
+/* ---------- 回収したデータを、QRで送る（紙しばいのように、自動でめくる） ---------- */
+$("xq").onclick = () => {
+  if (busy && !cam) return; const rs = rows().filter(s => has(s) && !DB.dup[s.num]), c = $("cls").value;   // 番号の重なりが解決していない人は送らない
+  if (!rs.length) { say("送るデータが、まだありません。"); return $("st").scrollIntoView({block: "center"}); }
+  const parts = xferParts(rs, 460); let i = 0, ms = 700;
+  const o = document.createElement("div"); o.id = "pqo"; o.style.cssText = "position:fixed;inset:0;z-index:50;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;box-sizing:border-box";
+  o.innerHTML = `<b style="font-size:19px;text-align:center">${c ? c[0] + "年" + c[1] + "組" : "全員"}　${rs.length}人のデータ（QR ${parts.length}枚・自動でめくります）</b><div class="hint" style="text-align:center">相手の先生は「カメラで次々に読む」で、この画面を写し続けます。相手の画面に「データを受けとりました」と出たら、とじます。</div>
+    <div id="xqr" style="flex:1;min-height:0;width:100%;display:flex;justify-content:center"></div><b id="xqn" style="font-size:22px"></b><div><button class="btn gray" id="xqs">ゆっくりにする</button><button class="btn gray" id="pqx">とじる</button></div>`;
+  document.body.appendChild(o);
+  const show1 = () => { const qr = qrcode(0, "L"); qr.addData(parts[i]); qr.make(); $("xqr").innerHTML = qr.createSvgTag({cellSize: 4, margin: 16, scalable: true}); $("xqr").firstChild.style.cssText = "height:100%;max-width:100%"; $("xqn").textContent = `${i + 1} / ${parts.length}`; i = (i + 1) % parts.length; };
+  let tm = setInterval(show1, ms); show1();
+  $("xqs").onclick = () => { ms = ms === 700 ? 1500 : 700; $("xqs").textContent = ms === 700 ? "ゆっくりにする" : "はやくする"; clearInterval(tm); tm = setInterval(show1, ms); };
+  $("pqx").onclick = () => { clearInterval(tm); o.remove(); };
+};
+function showQR(text, title) {
+  const qr = qrcode(0, "L"); qr.addData(text); qr.make();
+  const o = document.createElement("div"); o.id = "pqo"; o.style.cssText = "position:fixed;inset:0;z-index:50;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:12px;box-sizing:border-box";
+  o.innerHTML = `<b style="font-size:20px;text-align:center">${title}<br>もう1人の先生に、この画面を写してもらいます</b><div style="flex:1;min-height:0;width:100%;display:flex;justify-content:center">${qr.createSvgTag({cellSize: 4, margin: 16, scalable: true})}</div><button class="btn gray" id="pqx">とじる</button>`;
+  document.body.appendChild(o); o.querySelector("svg").style.cssText = "height:100%;max-width:100%"; $("pqx").onclick = () => o.remove();
+}
+$("pq").onclick = () => {
+  const c = $("gc").value; if (busy && !cam) return;
+  if (!/^\d\d$/.test(c) || !peerList(c).length) return say("まだ、この組で読めた人がいません。読んでから押してください。");
+  showQR(peerText(c), `${c[0]}年${c[1]}組　読めた人 ${peerList(c).length}人`);
+};
+$("tq").onclick = () => { if (busy && !cam) return; if (!DB.term.from) return say("先に、回収期間の始まりの日を選んでください。"); showQR(termText(), "回収期間　" + $("tm").textContent.split("。")[0]); };
+
+alarm(); draw(); grid();
 </script>
 </body>
 </html>
