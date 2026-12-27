@@ -1152,7 +1152,7 @@ function showHome(first) {
       <button class="tile" id="card"><span class="ic">💳</span>会員カード</button>
       <button class="tile" id="map"><span class="ic">🗺️</span>旅の地図<small>${s.city} / 217都市</small></button>
       <button class="tile" id="alb"><span class="ic">📸</span>旅のアルバム</button>
-      ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>先生だけ確認できます</small></a>` : ""}
+      ${TT.isTester() ? `<a class="tile" href="album-preview.html" style="text-decoration:none"><span class="ic">🗺️</span>全都市アルバム<small>先生だけ確認できます</small></a><button class="tile" id="colq"><span class="ic">📥</span>QRを読みとる<small>先生だけ・暗証番号</small></button>` : ""}
       ${""/* 12/27：漢字・理科のタイルはここから外した。上の「ほかのトラベルへ」から行く。ことばの部屋は交換所の中（無料）へ移した */}
       <button class="tile" id="book"><span class="ic">📒</span>ポイント通帳</button>
       <button class="tile" id="rep"><span class="ic">📮</span>先生に報告<small>報告QR</small></button>
@@ -1163,7 +1163,7 @@ function showHome(first) {
     <div class="center"><a class="back" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=XAOYFsFhPEKzm9cxCnYU2k8mXNtKdMdCvBv4jfAeObRUQVdLTjE3UUU1Uk5RMU85UFBSOU1PWlhQVC4u" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-size:14px;color:inherit;text-decoration:none">✉️ 質問・エラー・感想報告</a></div>
     <div class="center"><a class="cr" href="about.html">© 豊中市立第十七中学校　著作権と利用について</a></div>
     <div class="center"><button type="button" class="zhon" id="zhOn" aria-label="中国語（簡体字）の切りかえを使う">${window.TTZH && TTZH.enabled() ? "中文 ✓" : "中文"}</button></div>`);
-  $("fixq").onclick = showFixRead;
+  $("fixq").onclick = showFixRead; if ($("colq")) $("colq").onclick = () => showCollectGate($("colq"));
   if ($("mvq")) $("mvq").onclick = () => Move.menu();
   $("rec").onclick = () => Practice.testFocus() ? Practice.startTest() : Practice.startRecommend();
   $("prac").onclick = () => Practice.menu();
@@ -1372,21 +1372,44 @@ function progMap() {
   const progs = {}; ws.filter(w => w.grade === g).forEach(w => { const p = progs[w.prog] || (progs[w.prog] = [0, 0]); p[1]++; if (TT.mastered(w)) p[0]++; });
   return {total, text: Object.entries(progs).map(([p, v]) => `P${p}:${v[0]}/${v[1]}`).join(",")};
 }
+// 12/27 上村先生：QRは1つの画面に全部出す（1つの人は1つ、4つの人は4つ）。生徒はタブレットを上げて、先生が動画でまとめて読む。
+// 報告の中身（TT.reportText）も分け方（TT.chunks）も変えていない。分かれたQRの合い言葉だけ「4けたの番号＋中身全体から計算した14文字」にする。
+// ちがう報告なら必ずちがう合い言葉になり、回収ページは、つないだ中身から同じ14文字が出るかを確かめる（teacher/collect-core.js の sum と同じ計算）。前の回収ページでも読める。
+function repSum(t) {
+  let a = 0xdeadbeef, b = 0x41c6ce57;
+  for (let i = 0; i < t.length; i++) { const c = t.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); }
+  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+  return [a, b].map(x => (x >>> 0).toString(36).padStart(7, "0")).join("");
+}
+// 12/27 上村先生：先生の番号で入ったときだけ、暗証番号を入れて回収ページへ行ける（番号そのものは、ここには書かない）
+function showCollectGate(back) {
+  const o = overlay(`<div class="h1" style="font-size:22px">📥 QRを読みとる（先生用）</div><label class="hint" for="cgp" style="display:block">暗証番号</label>
+    <input id="cgp" type="password" inputmode="numeric" maxlength="6" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:30px;letter-spacing:.3em;text-align:center;padding:10px;border-radius:12px;border:3px solid #cfdcea;margin:6px 0">
+    <div class="msg ng hide" id="cgm" role="alert">暗証番号がちがいます</div>
+    <button class="btn green" id="cgo">ひらく</button><button class="btn gray" id="cgb">もどる</button>`);
+  const close = popClose(o, back), q = x => o.querySelector(x), p = q("#cgp");
+  const go = () => { if (repSum("col" + p.value.trim()) === "1agxirk12r1aun") { try { sessionStorage.setItem("tt_col_ok", "1"); } catch (e) {} location.href = "teacher/collect.html"; return; } q("#cgm").classList.remove("hide"); p.value = ""; p.focus(); };
+  q("#cgo").onclick = go; p.onkeydown = e => { if (e.key === "Enter") go(); }; q("#cgb").onclick = close; p.focus();
+}
 function showReport() {
-  const text = TT.reportText(progMap());
-  const parts = TT.chunks(text); const s = TT.get(); const g = TT.grade();
-  let i = 0;
-  const draw = () => {
-    const qr = qrcode(0, "M"); qr.addData(parts[i]); qr.make();
-    show(`<div class="bar"><button class="back" onclick="showHome()">← もどる</button><div class="t">先生に報告</div></div>
-      <div class="card center"><div class="hint">${esc(numLabel())}　${g}年生の記録（No.${s.serial[g]}）</div>
-      <div class="qrwrap" style="margin:12px 0">${qr.createSvgTag({cellSize: 6, margin: 2, scalable: true})}</div>
-      ${parts.length > 1 ? `<div class="h1">${i + 1} / ${parts.length} 枚目</div><button class="btn" id="nx">${i + 1 < parts.length ? "次のQRへ" : "最初のQRへ"}</button>` : ""}
-      <div class="hint">先生のタブレットで読みとってもらおう。同じQRを2回読んでも大丈夫です。</div>${formBox(parts.length)}</div>`);
-    if ($("nx")) $("nx").onclick = () => { i = (i + 1) % parts.length; draw(); };
-    bindForm();
+  const s = TT.get(), g = TT.grade(), num = TT.curNum();
+  const text = TT.reportText(progMap()), sid = num + repSum(text), parts = TT.chunks(text).map(p => p.replace(/^TTP\|[a-z0-9]+\|/, "TTP|" + sid + "|")), k = parts.length, near = k >= 7;
+  show(`<div class="repfull" id="rep1" style="position:fixed;inset:0;z-index:60;background:#fff;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)">
+    <div style="display:flex;align-items:center;gap:10px;padding:8px 12px 2px"><button class="back" onclick="showHome()">← もどる</button>
+      <div style="flex:1;text-align:right;line-height:1.15"><b style="display:block;font-size:clamp(26px,6vw,46px);letter-spacing:.04em">${esc(num)}</b><span class="hint">${g}年生の記録（No.${s.serial[g]}）${k > 1 ? "　QR " + k + "こ" : ""}</span></div></div>
+    <div style="text-align:center;font-weight:800;font-size:clamp(15px,3.2vw,24px);padding:2px 10px 4px${near ? ";background:#fff3cc;color:#5a4100;margin:0 12px 4px;border-radius:14px" : ""}">${near ? "QRが" + k + "こあるので、先生のところへ来てね" : "タブレットを高く上げて、先生のほうへ向けてね"}</div>
+    <div id="repbox" style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 6px 6px"><div id="repg" style="display:grid"></div></div>
+    ${formURL() ? `<div style="padding:0 12px 8px">${formBox(k)}</div>` : ""}</div>`);
+  $("repg").innerHTML = parts.map((p, i) => { const qr = qrcode(0, "M"); qr.addData(p); qr.make(); return `<div role="img" aria-label="QR ${i + 1} / ${k}">${qr.createSvgTag({cellSize: 4, margin: 16, scalable: true})}</div>`; }).join("");
+  $("repg").querySelectorAll("svg").forEach(v => { v.style.cssText = "display:block;width:100%;height:100%"; });
+  // いちばん大きく出せる並べ方をえらぶ（向きを変えたら、並べ直す）
+  const box = $("repbox"), fit = () => {
+    if (!box.isConnected) return removeEventListener("resize", fit);
+    const W = box.clientWidth - 12, H = box.clientHeight - 6; let best = 0, c = 1;
+    for (let x = 1; x <= k; x++) { const z = Math.min(W / x, H / Math.ceil(k / x)); if (z > best + 1) { best = z; c = x; } }
+    best = Math.floor(best); $("repg").style.gridTemplateColumns = `repeat(${c},${best}px)`; $("repg").style.gridAutoRows = best + "px";
   };
-  draw();
+  addEventListener("resize", fit); fit(); bindForm();
 }
 // 自分でFormsで送る（QRのスクリーンショットを送る）。URLが設定されているときだけ出す
 const formURL = () => { const u = String(TT.C.REPORT_FORM_URL || "").trim(); return /^https:\/\//.test(u) ? u : ""; };
@@ -1394,7 +1417,7 @@ let formReach = null;  // null：まだ確かめていない / true：つなが�
 function formBox(n) {
   if (!formURL()) return "";
   return `<a class="btn green" id="form" href="${esc(formURL())}" target="_blank" rel="noopener" style="display:block;text-decoration:none;margin-top:14px">📨 自分でFormsで送る</a>
-    <div class="hint" style="font-size:14px">（学校を休んだときや、先生のスキャンができなかったときなどは、この画面をスクリーンショットして、自分で送ることもできます${n > 1 ? "。QRが" + n + "枚あるときは、全部の画面をスクリーンショットしてね" : ""}）</div>
+    <div class="hint" style="font-size:14px">（学校を休んだときや、先生のスキャンができなかったときなどは、この画面をスクリーンショットして、自分で送ることもできます${n > 1 ? "。QRが" + n + "枚あるときは、全部のQRが写るようにスクリーンショットしてね" : ""}）</div>
     <div class="msg ng hide" id="formng">今はインターネットにつながっていないため、Formsを開けません。スクリーンショットを撮っておいて、つながったときに、もう一度ここから送ってね。</div>`;
 }
 function bindForm() {
