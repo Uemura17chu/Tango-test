@@ -323,6 +323,7 @@ function showMathSurvey(back) {
     <p class="hint">フォームを送信したら、この画面へ戻って「回答しました」を押してね。</p>
     <button class="btn gold" id="mathSurveyClaim" ${claimed||!opened?"disabled":""}>${claimed?"100ポイント受け取り済み":"回答しました（100ポイント受け取る）"}</button>
     <p class="hint" id="mathSurveyMsg" role="status"></p>
+    ${TT.isTester() ? `<a class="btn" href="/sugaku-travel/" style="display:block;text-align:center;text-decoration:none;background:#3b5bdb">先生用の枠を開く</a>` : ""}
     <button class="btn gray" id="mathSurveyBack">もどる</button>`);
   const close=popClose(o,back), claim=o.querySelector("#mathSurveyClaim"), msg=o.querySelector("#mathSurveyMsg");
   o.querySelector("#mathSurveyForm").onclick=()=>{
