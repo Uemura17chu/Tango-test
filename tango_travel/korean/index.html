@@ -33,10 +33,10 @@ button:disabled{opacity:.55}button:focus-visible,a:focus-visible{outline:3px sol
 <main id="app"></main>
 <script src="../js/config.js"></script><script src="../js/core.js"></script>
 <script>
-/* チャレッソヨ！（話せる韓国語・見本1課）2026-12-27 4版（語順の説明を追加）
+/* チャレッソヨ！（話せる韓国語・見本1課）2026-12-27 5版（音読さんの声25本）
    先生の確認用番号だけで開く。単語トラベルからのリンクはまだない。コイン・記録・成績QRには、さわらない（保存もしない）。
    マイクと合否の判定は使わない（iPadの韓国語の聞きとりが不安定だったため）。言えたと思ったら、自分で「言えた！」を押す。
-   声は、いまは端末の韓国語の読み上げ。話す相手の絵は、冬休みミッションの aite.js を借りている。 */
+   声は audio/ の25本（韓国語 k・日本語 j）。声のファイルが鳴らないときだけ、端末の読み上げにかえる。話す相手の絵は、冬休みミッションの aite.js を借りている。 */
 "use strict";
 const $ = id => document.getElementById(id), app = $("app");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
@@ -73,21 +73,59 @@ let rate = 1;
 /* ---------- 声 ---------- */
 let voice = null;
 const S = window.speechSynthesis;
+// 読む文 → ［ファイル名, 声がとぎれている所（秒）］。とぎれている間は、女の子の口をとじる
+const VO = {
+  "안녕하세요?": ["k01",[[0.0,0.22],[1.05,1.32]]],
+  "잘 지냈어요?": ["k02",[[0.0,0.21],[1.27,1.53]]],
+  "네, 잘 지냈어요.": ["k03",[[0.0,0.21],[0.54,0.85],[1.94,2.17]]],
+  "감사합니다.": ["k04",[[0.0,0.2],[1.05,1.4]]],
+  "안녕히 가세요.": ["k05",[[0.0,0.21],[1.15,1.4]]],
+  "하나, 둘, 셋": ["k06",[[0.0,0.24],[0.67,1.02],[1.41,1.72],[2.0,2.25]]],
+  "넷, 다섯, 여섯": ["k07",[[0.0,0.25],[0.49,0.84],[1.2,1.49],[1.88,2.13]]],
+  "일곱, 여덟": ["k08",[[0.0,0.26],[0.68,0.96],[1.49,1.77]]],
+  "아홉, 열": ["k09",[[0.0,0.23],[0.58,0.91],[1.3,1.57]]],
+  "엄마": ["k10",[[0.0,0.26],[0.74,1.01]]],
+  "아빠": ["k11",[[0.0,0.25],[0.37,0.59],[0.85,1.09]]],
+  "할머니": ["k12",[[0.0,0.24],[0.87,1.12]]],
+  "할아버지": ["k13",[[0.0,0.23],[0.93,1.17]]],
+  "동생": ["k14",[[0.0,0.26],[0.84,1.16]]],
+  "셋": ["k15",[[0.0,0.25],[0.53,0.78]]],
+  "저는": ["k16",[[0.0,0.26],[0.75,1.02]]],
+  "학교에": ["k17",[[0.0,0.24],[0.82,1.07]]],
+  "가요": ["k18",[[0.0,0.26],[0.67,0.93]]],
+  "저는 학교에 가요.": ["k19",[[0.0,0.2],[1.41,1.66]]],
+  "빵을": ["k20",[[0.0,0.28],[0.72,1.0]]],
+  "먹어요": ["k21",[[0.0,0.22],[0.82,1.06]]],
+  "저는 빵을 먹어요.": ["k22",[[0.0,0.2],[1.43,1.66]]],
+  "韓国語って、むずかしそう？ じつは、日本語と、ならび方が同じ！": ["j01",[[0.0,0.2],[1.35,1.66],[2.5,3.53],[4.08,4.39],[5.19,5.49],[6.9,7.15]]],
+  "わたしは、学校に、行きます。": ["j02",[[0.0,0.24],[0.98,1.2],[1.91,2.16],[2.78,3.03]]],
+  "英語は、行く、が先に来る！ 韓国語は、ならべかえなくてオーケー。": ["j03",[[0.0,0.21],[0.79,1.1],[2.34,3.36],[6.34,6.61]]]
+};
+const pl = new Audio(); let noFile = false, gaps = [];
+const file = t => "audio/" + VO[t][0] + ".mp3?v=1";
+const face = {get paused() { return pl.paused || gaps.some(g => pl.currentTime >= g[0] && pl.currentTime < g[1]); }, get ended() { return pl.ended; }, get currentTime() { return pl.currentTime; }, currentSrc: "", src: ""};
 const pick = () => { if (S) voice = S.getVoices().find(v => /^ko/i.test(v.lang)) || null; };
 pick(); if (S) S.onvoiceschanged = pick;
 let turn = 0;
 function speak(t, after, lang) {   // after：声が終わったとき。声が出ない端末でも止まらないように、時間でも進む
   const n = ++turn, end = () => { if (n === turn && after) { const f = after; after = null; f(); } };
-  if (!S) return end(); pick(); S.cancel();
+  try { S && S.cancel(); pl.pause(); } catch (e) {}
+  if (!VO[t]) return tts(t, end, lang);
+  let st = 0; const alt = () => { if (n !== turn || st) return; st = 2; noFile = true; try { pl.pause(); } catch (e) {} tts(t, end, lang); };
+  gaps = VO[t][1]; pl.onended = () => { if (st === 1) end(); }; pl.onplaying = () => { if (n === turn && !st) { st = 1; noFile = false; setTimeout(end, 12000); } }; pl.onerror = alt;
+  pl.src = file(t); pl.defaultPlaybackRate = pl.playbackRate = lang || rate === 1 ? 1 : .7;
+  const p = pl.play(); if (p && p.catch) p.catch(alt); setTimeout(alt, 4000);
+}
+function tts(t, end, lang) {
+  if (!S) return end(); pick();
   const u = new SpeechSynthesisUtterance(t); u.lang = lang || "ko-KR"; if (voice && !lang) u.voice = voice; u.rate = lang ? 1 : rate === 1 ? .9 : .6;
   u.onend = () => setTimeout(end, 150); u.onerror = end; window._u = u; S.speak(u); setTimeout(end, lang ? 9000 : 6000);
 }
-const hush = () => { turn++; try { S && S.cancel(); } catch (e) {} };
+const hush = () => { turn++; try { pl.pause(); S && S.cancel(); } catch (e) {} };
 
 /* ---------- 話す相手 ---------- */
-const mute = new Audio();
 function mount() {
-  const go = () => { try { const b = $("aite"); if (!b) return; Aite.mount(b, mute); const g = b.querySelector(".g"); if (g) g.textContent = "잘했어요!"; } catch (e) {} };
+  const go = () => { try { const b = $("aite"); if (!b) return; Aite.mount(b, face); const g = b.querySelector(".g"); if (g) g.textContent = "잘했어요!"; } catch (e) {} };
   if (window.Aite) return go();
   const s = document.createElement("script"); s.src = "../missions/fuyu2026/aite.js?v=20261227c"; s.onload = go; document.head.appendChild(s);
 }
@@ -101,8 +139,9 @@ function home() {
     <button class="sub" id="t">🔊 音を確かめる</button><div id="n"></div>
     <button class="go" id="ord" style="background:var(--main)">🔑 はじめに：日本語と同じ順番！</button>
     ${SETS.map((x, i) => `<button class="go" data-s="${i}">${x.e} ${x.n}</button>`).join("")}<button class="go" data-s="3">⭐ 自分で言ってみよう</button>`);
-  $("t").onclick = () => { speak("안녕하세요?"); if (!voice) $("n").innerHTML = '<p class="ng">この端末に、韓国語の声が見つかりません。音が出ないときは、iPadの「設定」→「アクセシビリティ」→「読み上げコンテンツ」→「声」で、韓国語を入れてください。</p>'; };
+  $("t").onclick = () => { speak("안녕하세요?", () => { if (noFile && $("n")) $("n").innerHTML = '<p class="ng">声のファイルが読めませんでした。ネットのつながりを確かめて、ページを開き直してください。</p>'; }); };
   $("ord").onclick = () => order(0);
+  if (!home.got) { home.got = 1; Object.keys(VO).forEach(t => fetch(file(t)).catch(() => {})); }   // 先に読んでおく（25本で約0.6MB）
   app.querySelectorAll("[data-s]").forEach(b => b.onclick = () => +b.dataset.s < 3 ? say(+b.dataset.s, 0) : self(0));
 }
 function talk(tag, body, t, next) {   // t：q＝先に聞くお手本／a＝言ったあとに聞く答え
