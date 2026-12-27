@@ -16,9 +16,13 @@ const at = (y, T) => { let i = 0; while (y > T[i + 1][0]) i++; const a = T[i], b
 function mount(box, player) {
   if (now) now.off = true;
   const me = now = {off: false, pose: "01", old: "01", mix: 1, ph: 0, phT: 0, hop: -9, lean: 0, leanTo: 0, big: 0, hx: 0, hy: 0, tx: 0, ty: 0, beat: 0, eye: 0, blink: 1500, tm: []};
-  box.innerHTML = '<div style="position:relative;height:clamp(150px,25vh,250px);border-radius:16px;overflow:hidden;background:#dcecf5;margin-top:10px" aria-hidden="true">' +
-    '<canvas width="' + W + '" height="' + H + '" style="position:absolute;left:50%;bottom:-3%;height:100%;transform-origin:50% 100%;transform:translateX(-50%) scale(.86)"></canvas>' +
-    '<div style="position:absolute;right:10px;top:10px;background:#fff;border:2px solid #222;border-radius:14px;padding:4px 14px;font-size:22px;font-weight:bold;display:none">Great!</div></div>';
+  // iPadを横にしたときは、女の子を「質問を聞く」の右どなりに置く（下のボタンを押し下げない）
+  box.innerHTML = '<style>#aite .f{position:relative;height:clamp(130px,21vh,210px);border-radius:16px;overflow:hidden;background:#dcecf5;margin-top:10px}' +
+    '#aite canvas{position:absolute;left:50%;bottom:-4%;height:120%;transform-origin:50% 100%;transform:translateX(-50%) scale(.86)}' +
+    '#aite .g{position:absolute;right:10px;top:10px;background:#fff;border:2px solid #222;border-radius:14px;padding:4px 14px;font-size:22px;font-weight:bold}' +
+    '@media(min-width:700px) and (max-height:900px){#aite{float:right;width:250px;margin-left:14px}#aite .f{height:160px}#aite canvas{left:42%}#aite .g{padding:2px 8px;font-size:18px;right:6px;top:8px}' +
+    '#aite~#play{width:calc(100% - 264px)}#aite~#mic{clear:both}}</style>' +
+    '<div class="f" aria-hidden="true"><canvas width="' + W + '" height="' + H + '"></canvas><div class="g" style="display:none">Great!</div></div>';
   const cv = box.querySelector("canvas"), say = cv.nextSibling, mx = cv.getContext("2d"), buf = document.createElement("canvas"), cx = buf.getContext("2d");
   buf.width = W; buf.height = H; me.say = say;
   const calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -55,7 +59,7 @@ function mount(box, player) {
     mx.drawImage(buf, 0, 408, W, H - 408, 0, 408, W, H - 408);
     me.big += ((talk ? 1 : 0) - me.big) * Math.min(1, dt / 150); me.lean += (me.leanTo * .6 - me.lean) * Math.min(1, dt / 160);   // 話すときだけ少し大きく
     const h = (t - me.hop) / 1000, v = h > 0 && h < .8 && !calm ? Math.abs(Math.sin(h / .8 * Math.PI * 2)) : 0;
-    cv.style.transform = "translateX(-50%) translateY(" + (-v * 3) + "%) rotate(" + me.lean + "deg) scale(" + (.86 + me.big * .13) + ")";
+    cv.style.transform = "translateX(-50%) translateY(" + (-v * 3) + "%) rotate(" + me.lean + "deg) scale(" + (.86 + me.big * .06) + ")";
   }
   load().then(() => requestAnimationFrame(t => { last = t - 16; frame(t); })).catch(() => { box.innerHTML = ""; });
 }
