@@ -20,12 +20,20 @@ button:disabled{opacity:.55}button:focus-visible,a:focus-visible{outline:3px sol
 .kana{color:var(--pink);font-weight:bold}.ja{color:#55516b}
 .msg{font-weight:bold;min-height:30px;margin-top:6px}.ok{color:var(--ok)}.ng{color:var(--ng)}
 .lead{font-weight:bold;margin:10px 0 0}.mean{font-size:23px;font-weight:bold;line-height:1.4;color:var(--main)}#hint{margin-top:8px;font-size:20px}
+.say{overflow:hidden;background:#fff8e1;border-radius:12px;padding:10px 14px;margin-top:10px;font-weight:bold;font-size:20px;line-height:1.5}
+.cards{clear:both;padding-top:10px}.rowl{font-size:14px;font-weight:bold;color:#55516b;margin:6px 0 2px}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cd{border-radius:14px;color:#fff;font-weight:bold;font-size:clamp(18px,5.4vw,27px);line-height:1.3;padding:14px 2px;text-align:center;opacity:0;transform:translateY(-22px) scale(.9);transition:opacity .25s,transform .35s cubic-bezier(.3,1.6,.5,1),left .7s;margin:0;width:auto}
+.cd.on{opacity:1;transform:none}.cd.hot{outline:4px solid #f0a020;transform:scale(1.05)}.b{background:#2463c9}.g{background:#1b7f4f}.r{background:#c93434}
+.sw{position:relative;height:66px}.sw .cd{position:absolute;top:0;width:calc(33.33% - 6px)}
+.slot{border:3px dashed #b9add9;border-radius:14px;min-height:64px}.pickrow .cd{opacity:1;transform:none;cursor:pointer}.pickrow .cd:disabled{opacity:.25}
+@media(prefers-reduced-motion:reduce){.cd{transition:none}}
 </style></head><body>
 <div class="top"><a href="../index.html">← 単語トラベル</a><span class="tag">見本・先生だけ</span></div>
 <main id="app"></main>
 <script src="../js/config.js"></script><script src="../js/core.js"></script>
 <script>
-/* チャレッソヨ！（話せる韓国語・見本1課）2026-12-27 3版
+/* チャレッソヨ！（話せる韓国語・見本1課）2026-12-27 4版（語順の説明を追加）
    先生の確認用番号だけで開く。単語トラベルからのリンクはまだない。コイン・記録・成績QRには、さわらない（保存もしない）。
    マイクと合否の判定は使わない（iPadの韓国語の聞きとりが不安定だったため）。言えたと思ったら、自分で「言えた！」を押す。
    声は、いまは端末の韓国語の読み上げ。話す相手の絵は、冬休みミッションの aite.js を借りている。 */
@@ -68,11 +76,11 @@ const S = window.speechSynthesis;
 const pick = () => { if (S) voice = S.getVoices().find(v => /^ko/i.test(v.lang)) || null; };
 pick(); if (S) S.onvoiceschanged = pick;
 let turn = 0;
-function speak(t, after) {   // after：声が終わったとき。声が出ない端末でも止まらないように、時間でも進む
+function speak(t, after, lang) {   // after：声が終わったとき。声が出ない端末でも止まらないように、時間でも進む
   const n = ++turn, end = () => { if (n === turn && after) { const f = after; after = null; f(); } };
   if (!S) return end(); pick(); S.cancel();
-  const u = new SpeechSynthesisUtterance(t); u.lang = "ko-KR"; if (voice) u.voice = voice; u.rate = rate === 1 ? .9 : .6;
-  u.onend = () => setTimeout(end, 150); u.onerror = end; window._u = u; S.speak(u); setTimeout(end, 6000);
+  const u = new SpeechSynthesisUtterance(t); u.lang = lang || "ko-KR"; if (voice && !lang) u.voice = voice; u.rate = lang ? 1 : rate === 1 ? .9 : .6;
+  u.onend = () => setTimeout(end, 150); u.onerror = end; window._u = u; S.speak(u); setTimeout(end, lang ? 9000 : 6000);
 }
 const hush = () => { turn++; try { S && S.cancel(); } catch (e) {} };
 
@@ -91,8 +99,10 @@ function home() {
   show(`<h1>チャレッソヨ！ <span lang="ko" style="font-size:19px;color:var(--pink)">잘했어요!</span></h1><p class="ja" style="margin-top:0">韓国語で「よくできました！」という意味だよ。</p><span class="tag">第1課　聞いて、まねして言おう</span>
     <p>韓国語の声を聞いて、そのまままねして、声に出して言おう。<br>言えたら「言えた！」を押してね。文字は、読めなくてだいじょうぶ。</p>
     <button class="sub" id="t">🔊 音を確かめる</button><div id="n"></div>
+    <button class="go" id="ord" style="background:var(--main)">🔑 はじめに：日本語と同じ順番！</button>
     ${SETS.map((x, i) => `<button class="go" data-s="${i}">${x.e} ${x.n}</button>`).join("")}<button class="go" data-s="3">⭐ 自分で言ってみよう</button>`);
   $("t").onclick = () => { speak("안녕하세요?"); if (!voice) $("n").innerHTML = '<p class="ng">この端末に、韓国語の声が見つかりません。音が出ないときは、iPadの「設定」→「アクセシビリティ」→「読み上げコンテンツ」→「声」で、韓国語を入れてください。</p>'; };
+  $("ord").onclick = () => order(0);
   app.querySelectorAll("[data-s]").forEach(b => b.onclick = () => +b.dataset.s < 3 ? say(+b.dataset.s, 0) : self(0));
 }
 function talk(tag, body, t, next) {   // t：q＝先に聞くお手本／a＝言ったあとに聞く答え
@@ -114,6 +124,50 @@ function talk(tag, body, t, next) {   // t：q＝先に聞くお手本／a＝言
   $("body").addEventListener("click", e => { const b = e.target.closest("[data-r]"); if (b) { rate = rate === 1 ? 0 : 1; b.textContent = rate ? "🐢 ゆっくりにする" : "ふつうの速さにする"; } });
 }
 const slow = () => `<button class="pill" data-r>${rate ? "🐢 ゆっくりにする" : "ふつうの速さにする"}</button>`;
+/* ---------- はじめに：韓国語は、日本語と同じ語順（女の子の説明とカード） ---------- */
+const C3 = ["b", "g", "r"], cards = (a, ko) => a.map((t, i) => `<div class="cd ${C3[i]}"${ko ? ' lang="ko"' : ""}>${t}</div>`).join("");
+function order(k) {
+  const JA = ["わたしは", "学校に", "行きます"], KO = ["저는", "학교에", "가요"], PJ = ["わたしは", "パンを", "食べます"], PK = ["저는", "빵을", "먹어요"];
+  const body = [
+    `<div class="say" id="sy">韓国語って、むずかしそう？<br>じつは、日本語と ならび方が同じ！</div>`,
+    `<div class="say" id="sy">「わたしは 学校に 行きます」</div><div class="cards"><div class="rowl">日本語</div><div class="row3" id="r1">${cards(JA)}</div><div class="rowl">韓国語</div><div class="row3" id="r2">${cards(KO, 1)}</div></div>`,
+    `<div class="say" id="sy">英語だと、どうなる？</div><div class="cards"><div class="rowl">日本語・韓国語の順番</div><div class="row3" id="r1">${cards(JA)}</div><div class="rowl">英語の順番</div><div class="sw" id="r2"><div class="cd b" style="left:0">I</div><div class="cd g" style="left:33.33%">to school</div><div class="cd r" style="left:66.66%">go</div></div></div>`,
+    `<div class="say" id="sy">「わたしは パンを 食べます」<br>日本語と同じ順番に、カードをおそう！</div><div class="cards"><div class="row3" id="r1">${cards(PJ)}</div><div class="row3" id="r2" style="margin-top:8px"><div class="slot"></div><div class="slot"></div><div class="slot"></div></div><div class="rowl" style="margin-top:12px">ここから えらぶ</div><div class="row3 pickrow" id="pk">${[1, 2, 0].map(i => `<button class="cd ${C3[i]}" lang="ko" data-i="${i}">${PK[i]}</button>`).join("")}</div></div>`
+  ][k];
+  show(`<span class="tag">🔑 日本語と同じ順番！ ${k + 1} / 4</span><div id="aite"></div>${body}<div class="msg" id="msg" role="status"></div>
+    <button class="sub" id="again" style="clear:both">${k === 3 ? "↺ もう一度ならべる" : "▶ もう一回"}</button><button class="go" id="nx">${k < 3 ? "次へ" : SETS[0].e + " " + SETS[0].n + "へ"}</button><button class="ghost" id="quit">やめる</button>`);
+  mount();
+  $("quit").onclick = home; $("again").onclick = () => order(k); $("nx").onclick = () => k < 3 ? order(k + 1) : say(0, 0);
+  const root = $("sy"), live = () => root.isConnected, nap = ms => new Promise(r => setTimeout(r, ms));
+  const talkTo = (t, l) => new Promise(r => speak(t, r, l)), kids = id => [...$(id).children], sy = h => { root.innerHTML = h; };
+  const drop3 = async (id, ms) => { for (const c of kids(id)) { if (!live()) return; c.classList.add("on"); await nap(ms); } };
+  const read = async (id, w) => { for (let i = 0; i < 3; i++) { if (!live()) return; const c = kids(id)[i]; c.classList.add("on", "hot"); await talkTo(w[i]); c.classList.remove("hot"); await nap(120); } };
+  (async () => {
+    if (k === 0) { await talkTo("韓国語って、むずかしそう？ じつは、日本語と、ならび方が同じ！", "ja-JP"); }
+    if (k === 1) {
+      const a = talkTo("わたしは、学校に、行きます。", "ja-JP"); await drop3("r1", 650); await a; if (!live()) return;
+      sy("韓国語も、同じ順番！"); await read("r2", KO); if (!live()) return;
+      sy('<span lang="ko">저는 학교에 가요.</span>'); await talkTo("저는 학교에 가요."); if (!live()) return;
+      sy("「は」が <span lang=\"ko\">는</span>、「に」が <span lang=\"ko\">에</span>。くっつく言葉まで、そっくり！"); act("great");
+    }
+    if (k === 2) {
+      kids("r1").forEach(c => c.classList.add("on")); await drop3("r2", 300); await nap(700); if (!live()) return;
+      kids("r2")[1].style.left = "66.66%"; kids("r2")[2].style.left = "33.33%"; await nap(800); if (!live()) return;
+      sy("英語は「行く」が先に来る！<br>韓国語は、ならべかえなくてOK。"); act("again"); await talkTo("英語は、行く、が先に来る！ 韓国語は、ならべかえなくてオーケー。", "ja-JP");
+    }
+    if (k === 3) {
+      let n = 0; kids("r1").forEach(c => c.classList.add("on"));
+      $("pk").querySelectorAll("button").forEach(b => b.onclick = async () => {
+        const i = +b.dataset.i, m = $("msg");
+        if (i !== n) { m.className = "msg ng"; m.textContent = "おしい！ 上の日本語と、同じ順番だよ"; act("again"); return; }
+        b.disabled = true; m.textContent = ""; act("calm"); const sl = kids("r2")[n++]; sl.className = "cd on " + C3[i]; sl.lang = "ko"; sl.textContent = PK[i];
+        await talkTo(PK[i]); if (n < 3 || !live()) return;
+        sy('<span lang="ko">저는 빵을 먹어요.</span>'); await talkTo("저는 빵을 먹어요."); if (!live()) return;
+        m.className = "msg ok"; m.textContent = "잘했어요! 日本語の順番で、韓国語が話せるね！"; act("great");
+      });
+    }
+  })();
+}
 const hintBox = (k, y) => { const h = $("hint"); if (h) h.innerHTML = `💡 <b lang="ko">${esc(k)}</b>　<span class="kana">${esc(y)}</span>`; };
 function say(s, i) {
   const set = SETS[s]; if (i >= set.w.length) return done(s);
