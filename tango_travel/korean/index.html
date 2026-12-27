@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow"><title>チャレッソヨ！（韓国語・見本）</title>
+<meta name="robots" content="noindex,nofollow"><title>チャレッソヨ！（韓国語） ― 単語トラベル</title>
 <style>
 :root{--main:#5b3fa8;--pink:#d9357a;--ok:#1d8a55;--ng:#c0392b}
 *{box-sizing:border-box}[hidden]{display:none!important}
@@ -28,13 +28,16 @@ button:disabled{opacity:.55}button:focus-visible,a:focus-visible{outline:3px sol
 .sw{position:relative;height:66px}.sw .cd{position:absolute;top:0;width:calc(33.33% - 6px)}
 .slot{border:3px dashed #b9add9;border-radius:14px;min-height:64px}.pickrow .cd{opacity:1;transform:none;cursor:pointer}.pickrow .cd:disabled{opacity:.25}
 @media(prefers-reduced-motion:reduce){.cd{transition:none}}
+.korea-banner{height:clamp(110px,18vh,155px);margin:12px 0;border-radius:14px;background:#e6eaf2 url("seoul.webp") center 10%/cover no-repeat}
+#aite .f{background:#e6eaf2 url("seoul.webp") center 25%/cover no-repeat!important}
+.go small{display:block;font-size:14px;opacity:.95}.coin{background:#fff3cf;border:2px solid #f5b21b;border-radius:14px;padding:10px 14px;color:#6b4a00;font-weight:bold}
 </style></head><body>
-<div class="top"><a href="../index.html">← 単語トラベル</a><span class="tag">見本・先生だけ</span></div>
+<div class="top"><a href="../index.html">← 単語トラベル</a></div>
 <main id="app"></main>
 <script src="../js/config.js"></script><script src="../js/core.js"></script>
 <script>
-/* チャレッソヨ！（話せる韓国語・見本1課）2026-12-27 5版（音読さんの声25本）
-   先生の確認用番号だけで開く。単語トラベルからのリンクはまだない。コイン・記録・成績QRには、さわらない（保存もしない）。
+/* チャレッソヨ！（話せる韓国語・第1課）2026-12-27 6版（全生徒に公開・ソウルの背景・500ポイント）
+   入口は単語トラベルの「ほかのトラベル」。4つの練習を、とばさずに最後まで言えたら、はじめの1回だけ500ポイント（下の award）。成績QRの作り・単語の記録には、さわらない。
    マイクと合否の判定は使わない（iPadの韓国語の聞きとりが不安定だったため）。言えたと思ったら、自分で「言えた！」を押す。
    声は audio/ の25本（韓国語 k・日本語 j）。声のファイルが鳴らないときだけ、端末の読み上げにかえる。話す相手の絵は、冬休みミッションの aite.js を借りている。 */
 "use strict";
@@ -69,6 +72,25 @@ const TRY = [
   ["帰る友だちに「さようなら」", "안녕히 가세요.", "アンニョンヒ ガセヨ"]
 ];
 let rate = 1;
+
+/* ---------- ポイント：4つの練習それぞれ、はじめの1回だけ 500（カードの倍率はかけない） ----------
+   印は単語トラベルの bonus.ev に「korean-0〜3」で残す（引っ越しでもいっしょに移る）。ポイントと印は、1回の保存でまとめて書く。
+   ほかの画面が先に保存していても古い記録で上書きしないように、いつも保存ずみの記録を読み直してから足す。 */
+const PT = 500, PKEY = s => "korean-" + s, NAMES = SETS.map(x => x.n).concat("自分で言ってみよう");
+const readTT = () => { try { const raw = localStorage.getItem(TT.KEY || "tangoTravel_v1"), d = JSON.parse(raw); return d && d.v === 1 ? {raw, d} : null; } catch (e) { return null; } };
+const joined = () => { try { return !!(readTT() && TT.get() && TT.get().entryYear && TT.curNum()); } catch (e) { return false; } };
+const claimed = s => { const x = readTT(); return !!(x && x.d.bonus && x.d.bonus.ev && x.d.bonus.ev[PKEY(s)]); };
+function award(s) {   // ok＝足した／already＝もうもらった／none＝登録がない／fail＝保存できない（何も変わらない）
+  if (!joined()) return "none";
+  const x = readTT(), k = TT.KEY || "tangoTravel_v1"; if (!x) return "none";
+  const d = x.d; if (claimed(s)) return "already";
+  if (!Number.isFinite(d.points) || !Array.isArray(d.book)) return "fail";
+  const day = TT.today(); d.points += PT;
+  d.book = [{d: day, t: "チャレッソヨ：" + NAMES[s], n: PT, b: d.points}].concat(d.book).slice(0, 300);
+  d.bonus = Object.assign({pc: {}, ev: {}, q: []}, d.bonus || {}); d.bonus.ev = Object.assign({}, d.bonus.ev || {}, {[PKEY(s)]: day});
+  try { if (localStorage.getItem(k) !== x.raw) return "fail"; localStorage.setItem(k, JSON.stringify(d)); return "ok"; } catch (e) { return "fail"; }
+}
+let said = new Set();   // 今回「言えた！」を押した番号（とばした所があれば、ポイントはまだ）
 
 /* ---------- 声 ---------- */
 let voice = null;
@@ -133,18 +155,20 @@ const act = k => { try { if (window.Aite && Aite.on()) Aite.do(k); } catch (e) {
 
 /* ---------- 画面 ---------- */
 const show = h => { hush(); app.innerHTML = '<div class="card">' + h + "</div>"; scrollTo(0, 0); };
+const pt = s => !joined() ? "" : claimed(s) ? "<small>✓ 500ポイント もらったよ</small>" : "<small>🪙 はじめて全部言えたら 500ポイント</small>";
 function home() {
-  show(`<h1>チャレッソヨ！ <span lang="ko" style="font-size:19px;color:var(--pink)">잘했어요!</span></h1><p class="ja" style="margin-top:0">韓国語で「よくできました！」という意味だよ。</p><span class="tag">第1課　聞いて、まねして言おう</span>
+  show(`<h1>チャレッソヨ！ <span lang="ko" style="font-size:19px;color:var(--pink)">잘했어요!</span></h1><p class="ja" style="margin-top:0">韓国語で「よくできました！」という意味だよ。</p><div class="korea-banner" role="img" aria-label="ソウルの町並み"></div><span class="tag">第1課　聞いて、まねして言おう</span>
     <p>韓国語の声を聞いて、そのまままねして、声に出して言おう。<br>言えたら「言えた！」を押してね。文字は、読めなくてだいじょうぶ。</p>
+    ${joined() ? "" : '<p class="ja">※ ポイントは、単語トラベルに登録している端末でもらえます。</p>'}
     <button class="sub" id="t">🔊 音を確かめる</button><div id="n"></div>
     <button class="go" id="ord" style="background:var(--main)">🔑 はじめに：日本語と同じ順番！</button>
-    ${SETS.map((x, i) => `<button class="go" data-s="${i}">${x.e} ${x.n}</button>`).join("")}<button class="go" data-s="3">⭐ 自分で言ってみよう</button>`);
+    ${SETS.map((x, i) => `<button class="go" data-s="${i}">${x.e} ${x.n}${pt(i)}</button>`).join("")}<button class="go" data-s="3">⭐ 自分で言ってみよう${pt(3)}</button>`);
   $("t").onclick = () => { speak("안녕하세요?", () => { if (noFile && $("n")) $("n").innerHTML = '<p class="ng">声のファイルが読めませんでした。ネットのつながりを確かめて、ページを開き直してください。</p>'; }); };
   $("ord").onclick = () => order(0);
   if (!home.got) { home.got = 1; Object.keys(VO).forEach(t => fetch(file(t)).catch(() => {})); }   // 先に読んでおく（25本で約0.6MB）
   app.querySelectorAll("[data-s]").forEach(b => b.onclick = () => +b.dataset.s < 3 ? say(+b.dataset.s, 0) : self(0));
 }
-function talk(tag, body, t, next) {   // t：q＝先に聞くお手本／a＝言ったあとに聞く答え
+function talk(tag, body, t, next, yes) {   // t：q＝先に聞くお手本／a＝言ったあとに聞く答え
   show(`<span class="tag">${tag}</span><div id="aite"></div>
     ${t.q ? '<button class="sub" id="play">▶ 聞く</button>' : ""}<div id="body">${body}</div>
     ${t.a ? '<button class="sub" id="ans">言ってみたら ▶ 答えを聞く</button>' : ""}
@@ -157,7 +181,7 @@ function talk(tag, body, t, next) {   // t：q＝先に聞くお手本／a＝言
   if (t.a) $("ans").onclick = () => { if (t.show) t.show(); say1(t.a); };
   $("skip").onclick = next; $("quit").onclick = home;
   ok.onclick = () => {
-    if (!here()) return; ok.dataset.done = 1; hush(); ok.disabled = $("skip").disabled = true; if ($("play")) $("play").disabled = true; if ($("ans")) $("ans").disabled = true;
+    if (!here()) return; ok.dataset.done = 1; yes(); hush(); ok.disabled = $("skip").disabled = true; if ($("play")) $("play").disabled = true; if ($("ans")) $("ans").disabled = true;
     msg.className = "msg ok"; msg.textContent = "잘했어요!（チャレッソヨ＝よくできました）"; act("great"); setTimeout(() => { if (ok.isConnected) next(); }, 1900);
   };
   $("body").addEventListener("click", e => { const b = e.target.closest("[data-r]"); if (b) { rate = rate === 1 ? 0 : 1; b.textContent = rate ? "🐢 ゆっくりにする" : "ふつうの速さにする"; } });
@@ -209,24 +233,28 @@ function order(k) {
 }
 const hintBox = (k, y) => { const h = $("hint"); if (h) h.innerHTML = `💡 <b lang="ko">${esc(k)}</b>　<span class="kana">${esc(y)}</span>`; };
 function say(s, i) {
+  if (!i) said = new Set();
   const set = SETS[s]; if (i >= set.w.length) return done(s);
   const [k, y, j] = set.w[i], hint = () => hintBox(k, y);
   talk(`${set.e} ${set.n} ${i + 1} / ${set.w.length}`, `<p class="lead">聞いて、まねして言おう</p><div class="mean">${esc(j)}</div>${slow()}<button class="pill" id="hb">💡 ヒント</button><div id="hint"></div>`,
-    {q: k}, () => say(s, i + 1));
+    {q: k}, () => say(s, i + 1), () => said.add(i));
   $("hb").onclick = hint;
 }
 function self(i) {
+  if (!i) said = new Set();
   if (i >= TRY.length) return done(3);
   const [m, k, y] = TRY[i], hint = () => hintBox(k, y);
   talk(`⭐ 自分で言ってみよう ${i + 1} / ${TRY.length}`, `<p class="lead">韓国語で言ってみよう</p><div class="mean">${esc(m)}</div><button class="pill" id="hb">💡 ヒント</button><div id="hint"></div>`,
-    {a: k, show: hint}, () => self(i + 1));
+    {a: k, show: hint}, () => self(i + 1), () => said.add(i));
   $("hb").onclick = hint;
 }
 function done(s) {
-  show(`<h1>잘했어요! よくできました！</h1><p>${s < 3 ? SETS[s].e + " " + SETS[s].n : "⭐ 自分で言ってみよう"}が おわりました。</p>
+  const all = said.size === (s < 3 ? SETS[s].w : TRY).length, r = claimed(s) ? "already" : all ? award(s) : joined() ? "skip" : "none";
+  const coin = {ok: "🪙 500ポイント もらったよ！", already: "✓ この練習の500ポイントは、もうもらっているよ。", skip: "とばした所があるよ。全部「言えた！」になったら、500ポイント！",
+    fail: "保存できなかったので、ポイントはまだ増えていません。", none: "ポイントは、単語トラベルに登録している端末でもらえます。"}[r];
+  show(`<h1>잘했어요! よくできました！</h1><p>${s < 3 ? SETS[s].e + " " + SETS[s].n : "⭐ 自分で言ってみよう"}が おわりました。</p><p class="coin" id="coin" role="status">${coin}</p>${r === "fail" ? '<button class="sub" id="re">もう一度 受け取る</button>' : ""}
     ${s < 3 ? `<button class="go" id="n">${s < 2 ? SETS[s + 1].e + " " + SETS[s + 1].n : "⭐ 自分で言ってみよう"}へ</button>` : `<p><b class="kana">또 만나요!</b>（また会いましょう）</p>`}<button class="sub" id="h">さいしょの画面へ</button>`);
-  if ($("n")) $("n").onclick = () => s < 2 ? say(s + 1, 0) : self(0); $("h").onclick = home;
+  if ($("n")) $("n").onclick = () => s < 2 ? say(s + 1, 0) : self(0); $("h").onclick = home; if ($("re")) $("re").onclick = () => done(s);
 }
-if (window.TT && TT.isTester && TT.isTester()) home();
-else app.innerHTML = '<div class="card"><h1>ただいま準備中です</h1><p>できあがるまで、もう少し待っていてね。</p></div>';
+home();
 </script></body></html>
