@@ -13150,7 +13150,7 @@ function speakOne(item, label, onPass, onSkip, skipText) {
   bindSpeed();
   $("play").onclick = () => speak([item.q], 0, getSpeed());
   // 答え方（ヒント）は、はじめはかくす。ボタンを押すか、1回言ってみてちがっていたら出る（12/27）
-  const showHint = () => { const h = $("howto"); if (h) h.textContent = "💡 " + item.h; };
+  const showHint = () => { const h = $("howto"); if (h) h.innerHTML = "<span>💡 </span><span>" + esc(item.h) + "</span>"; };   // 文だけを1つにして、中文の訳と合うように
   $("hintb").onclick = showHint;
   $("skip").onclick = () => { quit(); stopSpeak(); onSkip(); };
   function check(texts) {
@@ -13580,7 +13580,7 @@ start();
   function zh() { return st().lang === "zh" && !!D; }
   function load() {
     if (D) return Promise.resolve(D); if (loading) return loading;
-    loading = fetch("zh.json?v=20261219").then(function (r) { return r.json(); }).then(function (j) { D = j; return D; }).catch(function () { loading = null; return null; });
+    loading = fetch("zh.json?v=20261227").then(function (r) { return r.json(); }).then(function (j) { D = j; return D; }).catch(function () { loading = null; return null; });
     return loading;
   }
   var JP = /[\u3041-\u3096\u30a1-\u30fa\u4e00-\u9fa5]/;
