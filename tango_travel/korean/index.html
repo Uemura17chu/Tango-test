@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>話せる韓国語（見本）</title>
+<style>
+:root{--main:#5b3fa8;--pink:#d9357a;--ok:#1d8a55;--ng:#c0392b}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#f3f0fb;color:#24213a;font:18px/1.6 "Hiragino Sans","Hiragino Kaku Gothic ProN","Apple SD Gothic Neo","Noto Sans JP","Noto Sans KR",sans-serif}
+main{max-width:728px;margin:0 auto;padding:12px 14px 60px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;max-width:728px;margin:0 auto;padding:12px 14px 0}
+.top a{color:var(--main);font-weight:bold;text-decoration:none;background:#fff;border-radius:999px;padding:9px 16px}
+.card{background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 2px 12px #5b3fa81f}
+.card:after{content:"";display:block;clear:both}
+h1{font-size:25px;margin:4px 0 8px}p{margin:8px 0}
+button{font:inherit;font-weight:bold;border:0;border-radius:14px;padding:13px 16px;width:100%;margin-top:8px;cursor:pointer;touch-action:manipulation;color:inherit}
+button:disabled{opacity:.55}button:focus-visible,a:focus-visible{outline:3px solid #f0a020;outline-offset:2px}
+.tag{display:inline-block;background:var(--main);color:#fff;border-radius:999px;padding:3px 14px;font-size:15px;font-weight:bold}
+.go,.mic{background:var(--pink);color:#fff;font-size:21px}.sub{background:#ebe5fa;color:var(--main)}
+.ghost{background:none;color:#6b6780;font-size:15px}
+.pill{width:auto;margin:6px 6px 0 0;padding:8px 14px;font-size:15px;border:2px solid #f0c04a;border-radius:999px;background:#fff8e1;color:#5a4300}
+.kana{color:var(--pink);font-weight:bold}.ja{color:#55516b}
+.heard{background:#f1f0f6;border-radius:12px;padding:9px 14px;margin-top:10px}
+.msg{font-weight:bold;min-height:30px;margin-top:6px}.ok{color:var(--ok)}.ng{color:var(--ng)}
+.lead{font-weight:bold;margin:10px 0 0}.mean{font-size:23px;font-weight:bold;line-height:1.4;color:var(--main)}#hint{margin-top:8px;font-size:20px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #e3deef;padding:7px 4px;text-align:left;vertical-align:top}
+</style></head><body>
+<div class="top"><a href="../index.html">← 単語トラベル</a><span class="tag">見本・先生だけ</span></div>
+<main id="app"></main>
+<script src="../js/config.js"></script><script src="../js/core.js"></script>
+<script>
+/* 話せる韓国語（見本1課）2026-12-27
+   先生の確認用番号だけで開く。単語トラベルからのリンクはまだない。コイン・記録・成績QRには、さわらない（保存もしない）。
+   声は、いまは端末の韓国語の読み上げ。話す相手の絵は、冬休みミッションの aite.js を借りている。 */
+"use strict";
+const $ = id => document.getElementById(id), app = $("app");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+// 聞いてリピート：韓国語・読み・意味。読みと文字は「ヒント」を押したときだけ出す（はじめは耳だけ）
+const SETS = [
+  {n: "あいさつ", e: "👋", w: [
+    ["안녕하세요?", "アンニョンハセヨ", "こんにちは（朝の「おはようございます」も同じ）"],
+    ["잘 지냈어요?", "チャル ジネッソヨ", "元気でしたか"],
+    ["네, 잘 지냈어요.", "ネ、チャル ジネッソヨ", "はい、元気でした"],
+    ["감사합니다.", "カムサハムニダ", "ありがとうございます"],
+    ["안녕히 가세요.", "アンニョンヒ ガセヨ", "さようなら（帰る人に）"]]},
+  {n: "数字 1〜10", e: "🔢", w: [
+    ["하나, 둘, 셋", "ハナ、トゥル、セッ", "1、2、3"],
+    ["넷, 다섯, 여섯", "ネッ、タソッ、ヨソッ", "4、5、6"],
+    ["일곱, 여덟", "イルゴプ、ヨドル", "7、8"],
+    ["아홉, 열", "アホプ、ヨル", "9、10"]]},
+  {n: "家族", e: "🏠", w: [
+    ["엄마", "オンマ", "お母さん"],
+    ["아빠", "アッパ", "お父さん"],
+    ["할머니", "ハルモニ", "おばあさん"],
+    ["할아버지", "ハラボジ", "おじいさん"],
+    ["동생", "トンセン", "弟・妹"]]}
+];
+// 自分で言ってみよう：見るもの・韓国語・読み・合っているとみなす言葉
+const TRY = [
+  ["「こんにちは」", "안녕하세요?", "アンニョンハセヨ", ["안녕하"]],
+  ["🍎🍎🍎　いくつ？", "셋", "セッ", ["셋", "세개", "하나둘셋"]],
+  ["「お母さん」", "엄마", "オンマ", ["엄마"]],
+  ["「ありがとうございます」", "감사합니다.", "カムサハムニダ", ["감사", "고맙", "고마"]],
+  ["帰る友だちに「さようなら」", "안녕히 가세요.", "アンニョンヒ ガセヨ", ["안녕히", "안녕"]]
+];
+let rate = 1, log = [];
+
+/* ---------- 声 ---------- */
+let voice = null;
+const S = window.speechSynthesis;
+const pick = () => { if (S) voice = S.getVoices().find(v => /^ko/i.test(v.lang)) || null; };
+pick(); if (S) S.onvoiceschanged = pick;
+function speak(t) {
+  if (!S) return; pick(); S.cancel();
+  const u = new SpeechSynthesisUtterance(t); u.lang = "ko-KR"; if (voice) u.voice = voice; u.rate = rate === 1 ? .9 : .6; window._u = u; S.speak(u);
+}
+const hush = () => { try { S && S.cancel(); } catch (e) {} };
+
+/* ---------- 聞きとり ---------- */
+let cur = null;
+function listen(onHeard) {
+  return new Promise((res, rej) => {
+    const r = new SR(); cur = r; r.lang = "ko-KR"; r.interimResults = true; r.maxAlternatives = 3; r.continuous = true;
+    let texts = [], done = false, quiet = null, wait = null;
+    const stop = () => { try { r.stop(); } catch (e) {} };
+    const end = () => { if (done) return; done = true; clearTimeout(hard); clearTimeout(quiet); clearTimeout(wait); cur = null; res(texts); };
+    const hard = setTimeout(() => { stop(); setTimeout(end, 1500); }, 12000);
+    r.onresult = e => {
+      const n = Math.max(1, ...Array.from(e.results, x => x.length)), out = [];
+      for (let j = 0; j < Math.min(3, n); j++) out.push(Array.from(e.results, x => (x[j] || x[0]).transcript.trim()).filter(Boolean).join(" "));
+      const got = [...new Set(out.filter(Boolean))]; if (!got.length) return;
+      texts = got; onHeard(got[0]); clearTimeout(quiet); quiet = setTimeout(() => { stop(); setTimeout(end, 1500); }, 1500);
+    };
+    r.onerror = e => {
+      if (texts.length || e.error === "no-speech" || e.error === "aborted") { wait = setTimeout(end, 700); return; }
+      if (done) return; done = true; clearTimeout(hard); clearTimeout(quiet); cur = null; rej(e.error || "error");
+    };
+    r.onend = end;
+    try { r.start(); } catch (e) { done = true; clearTimeout(hard); cur = null; rej("start"); }
+  });
+}
+const drop = () => { const r = cur; cur = null; if (r) try { r.abort(); } catch (e) {} };
+
+/* ---------- 合っているか：字を部品に分けて、どれくらい同じかを見る ---------- */
+const norm = s => String(s).toLowerCase().replace(/k[\s-]*(pop|팝)|케이\s*팝/g, "케이팝").replace(/[\s.,?!~。、？！]/g, "")
+  .replace(/10|[1-9]/g, d => ["하나", "둘", "셋", "넷", "다섯", "여섯", "일곱", "여덟", "아홉", "열"][d - 1]);   // 数字で書かれたときは言葉にもどす
+function same(a, b) {
+  a = [...norm(a).normalize("NFD")]; b = [...norm(b).normalize("NFD")]; if (!a.length || !b.length) return 0;
+  let p = b.map((_, i) => i + 1); p.unshift(0);
+  for (let i = 1; i <= a.length; i++) { const q = [i]; for (let j = 1; j <= b.length; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = q; }
+  return Math.round((1 - p[b.length] / Math.max(a.length, b.length)) * 100);
+}
+
+/* ---------- 話す相手 ---------- */
+const mute = new Audio();
+function mount() {
+  const go = () => { try { const b = $("aite"); if (!b) return; Aite.mount(b, mute); const g = b.querySelector(".g"); if (g) g.textContent = "잘했어요!"; } catch (e) {} };
+  if (window.Aite) return go();
+  const s = document.createElement("script"); s.src = "../missions/fuyu2026/aite.js?v=20261227c"; s.onload = go; document.head.appendChild(s);
+}
+const act = k => { try { if (window.Aite && Aite.on()) Aite.do(k); } catch (e) {} };
+
+/* ---------- 画面 ---------- */
+const show = h => { hush(); drop(); app.innerHTML = '<div class="card">' + h + "</div>"; scrollTo(0, 0); };
+function home() {
+  show(`<span class="tag">第1課</span><h1>聞いて、リピート！</h1>
+    <p>韓国語の声を聞いて、そのまままねして言おう。<br>文字は、読めなくてだいじょうぶ。</p>
+    <button class="sub" id="t">🔊 音を確かめる</button><div id="n"></div>
+    ${SETS.map((x, i) => `<button class="go" data-s="${i}">${x.e} ${x.n}</button>`).join("")}<button class="go" data-s="3">⭐ 自分で言ってみよう</button>
+    <button class="ghost" id="r">先生用：聞きとりの結果を見る</button>`);
+  $("t").onclick = () => { speak("안녕하세요?"); if (!voice) $("n").innerHTML = '<p class="ng">この端末に、韓国語の声が見つかりません。音が出ないときは、iPadの「設定」→「アクセシビリティ」→「読み上げコンテンツ」→「声」で、韓国語を入れてください。</p>'; };
+  app.querySelectorAll("[data-s]").forEach(b => b.onclick = () => +b.dataset.s < 3 ? say(+b.dataset.s, 0) : self(0));
+  $("r").onclick = result;
+}
+function talk(tag, body, target, judge, next) {
+  show(`<span class="tag">${tag}</span><div id="aite"></div>
+    ${target.q ? '<button class="sub" id="play">▶ 聞く</button>' : ""}
+    <div id="body">${body}</div>
+    <button class="mic" id="mic">🎤 タップして話す</button>
+    <div class="heard" id="heard">（ここに、あなたの韓国語が出ます）</div><div class="msg" id="msg" role="status"></div>
+    <button class="ghost" id="skip">次へ進む</button><button class="ghost" id="quit">やめる</button>`);
+  mount();
+  const mic = $("mic"), heard = $("heard"), msg = $("msg"); let leave = false, tries = 0;
+  const live = () => !leave && mic.isConnected;
+  if ($("play")) $("play").onclick = () => speak(target.q);
+  $("skip").onclick = () => { leave = true; next(); }; $("quit").onclick = () => { leave = true; home(); };
+  if (!SR) { mic.disabled = true; msg.className = "msg ng"; msg.textContent = "このブラウザーでは、声の聞きとりが使えません。iPadのSafariで開いてください。"; }
+  mic.onclick = async () => {
+    hush(); mic.disabled = true; mic.textContent = "● 聞いています…話してね"; msg.textContent = ""; act("listen");
+    try {
+      const t = await listen(x => { if (live()) { heard.textContent = "🗣 " + x; act("heard"); } }); if (!live()) return;
+      const r = judge(t); log.push([target.a || target.q, t[0] || "（聞きとれず）", r.n, r.ok]);
+      if (!t[0]) { heard.textContent = "（聞きとれませんでした）"; msg.className = "msg ng"; msg.textContent = "もう一回、はっきり言ってみよう"; act("again"); }
+      else if (r.ok) { msg.className = "msg ok"; msg.textContent = "잘했어요!（チャレッソヨ＝よくできました）"; act("great"); $("skip").disabled = true; setTimeout(() => { if (live()) next(); }, 2300); return; }
+      else { tries++; msg.className = "msg ng"; msg.textContent = tries > 1 ? "いい挑戦！ 次へ進んでもOKだよ" : "おしい！ もう一回聞いて、言ってみよう"; act("again"); if (target.miss) target.miss(); }
+    } catch (e) {
+      if (!live()) return; act("calm"); msg.className = "msg ng";
+      msg.textContent = e === "not-allowed" || e === "audio-capture" ? "マイクが許可されていません。Safariの「ぁあ」→「Webサイトの設定」→「マイク」を「許可」にしてください。" : "聞きとりが使えませんでした（" + e + "）。もう一度タップしてね。";
+      log.push([target.a || target.q, "エラー：" + e, 0, false]);
+    }
+    mic.disabled = false; mic.textContent = "🎤 タップして話す";
+  };
+  $("body").addEventListener("click", e => { const b = e.target.closest("[data-r]"); if (b) { rate = rate === 1 ? 0 : 1; b.textContent = rate ? "🐢 ゆっくりにする" : "ふつうの速さにする"; } });
+}
+const slow = () => `<button class="pill" data-r>${rate ? "🐢 ゆっくりにする" : "ふつうの速さにする"}</button>`;
+const hintBox = (k, y) => { const h = $("hint"); if (h) h.innerHTML = `💡 <b lang="ko">${esc(k)}</b>　<span class="kana">${esc(y)}</span>`; };
+function say(s, i) {
+  const set = SETS[s]; if (i >= set.w.length) return done(s);
+  const [k, y, j] = set.w[i], hint = () => hintBox(k, y);
+  talk(`${set.e} ${set.n} ${i + 1} / ${set.w.length}`, `<p class="lead">聞いて、リピートしてね</p><div class="mean">${esc(j)}</div>${slow()}<button class="pill" id="hb">💡 ヒント</button><div id="hint"></div>`,
+    {q: k, miss: hint}, t => { const n = Math.max(0, ...t.map(x => same(x, k))); return {n, ok: n >= 60}; }, () => say(s, i + 1));
+  $("hb").onclick = hint;
+}
+function self(i) {
+  if (i >= TRY.length) return done(3);
+  const [m, k, y, ok] = TRY[i], hint = () => { hintBox(k, y); speak(k); };
+  talk(`⭐ 自分で言ってみよう ${i + 1} / ${TRY.length}`, `<p class="lead">韓国語で言ってみよう</p><div class="mean">${esc(m)}</div><button class="pill" id="hb">💡 ヒントを聞く</button><div id="hint"></div>`,
+    {a: "自分で：" + k, miss: () => hintBox(k, y)}, t => { const o = t.some(x => ok.some(w => norm(x).includes(w))); return {n: o ? 100 : 0, ok: o}; }, () => self(i + 1));
+  $("hb").onclick = hint;
+}
+function done(s) {
+  show(`<h1>잘했어요! よくできました！</h1><p>${s < 3 ? SETS[s].e + " " + SETS[s].n : "⭐ 自分で言ってみよう"}が おわりました。</p>
+    ${s < 3 ? `<button class="go" id="n">${s < 2 ? SETS[s + 1].e + " " + SETS[s + 1].n : "⭐ 自分で言ってみよう"}へ</button>` : `<p><b class="kana">또 만나요!</b>（また会いましょう）</p>`}<button class="sub" id="h">さいしょの画面へ</button>`);
+  if ($("n")) $("n").onclick = () => s < 2 ? say(s + 1, 0) : self(0); $("h").onclick = home;
+}
+function result() {
+  show(`<h1>先生用：聞きとりの結果</h1><p class="ja">画面を閉じると消えます。</p>
+    ${log.length ? `<p style="font-weight:bold">iPadの聞きとり（${log.filter(x => x[3]).length} / ${log.length}回 通った）</p><table><tr><th>言う言葉</th><th>聞こえた言葉</th><th>近さ</th></tr>${log.map(x => `<tr><td lang="ko">${esc(x[0])}</td><td lang="ko">${esc(x[1])}</td><td>${x[3] ? "⭕" : "△"} ${x[2]}%</td></tr>`).join("")}</table>` : "<p>まだ、話した記録がありません。</p>"}
+    <button class="go" id="g">さいしょの画面へ</button>`);
+  $("g").onclick = home;
+}
+if (window.TT && TT.isTester && TT.isTester()) home();
+else app.innerHTML = '<div class="card"><h1>ただいま準備中です</h1><p>できあがるまで、もう少し待っていてね。</p></div>';
+</script></body></html>
