@@ -98,7 +98,7 @@ function grid() {
   if (document.activeElement !== $("gc") && !/^\d\d$/.test($("gc").value)) { const w = Object.keys(R.who)[0] || Object.keys(R.dup)[0]; $("gc").value = DB.set.c || (w ? w.slice(0, 2) : ""); }
   if (document.activeElement !== $("gx") && DB.set.n && !grid.on) $("gx").value = DB.set.n; grid.on = 1;
   if (/^\d\d$/.test($("gc").value) && (DB.set.c !== $("gc").value || DB.set.n !== $("gx").value)) { DB.set = {c: $("gc").value, n: $("gx").value}; save(); }
-  const c = $("gc").value, ok = /^\d\d$/.test(c), n = Math.max(0, Math.min(50, +$("gx").value || 0));
+  const c = $("gc").value, ok = /^\d\d$/.test(c), n = Math.max(0, Math.min(70, +$("gx").value || 0));   // 70番まで（12/28：試し用の51〜53番も、ます目に出せるように。前は50番まで）
   const all = ok ? Array.from({length: n}, (_, i) => c + String(i + 1).padStart(2, "0")) : [], left = all.filter(x => !done(x) && !byPeer(x)), pn = all.filter(x => !done(x) && byPeer(x)).length, tot = Object.keys(R.who).length;
   $("gn").textContent = (ok ? all.filter(done).length : tot) + "人"; $("gt").textContent = ok ? `読めました（${n}人のうち）` : "読めました";
   $("grid").innerHTML = all.map(x => { const w = done(x), h = R.half[x], d = DB.dup[x] && !DB.dup[x].wait, p = byPeer(x); return `<div class="${d ? "dup" : w ? "ok" : p ? "peer" : h ? "half" : ""}">${+x.slice(2)}<small>${d ? "重なり" : w ? "読めた" : p ? "相手" : h ? "あと" + h + "枚" : "まだ"}</small></div>`; }).join("");
