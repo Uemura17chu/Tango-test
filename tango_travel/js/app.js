@@ -4,7 +4,7 @@
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const app = $("app");
-const show = h => { app.innerHTML = h; window.scrollTo(0, 0); };
+const show = h => { app.innerHTML = h; window.scrollTo(0, 0); try { demoTag(); } catch (e) {} };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 /* ---------- 旅の後半：次の都市までに必要な正解数（2026-12 変更） ----------
@@ -442,6 +442,8 @@ async function boot() {
   try { rikaDropIfNoRecord(); applyRikaPoints(); } catch (e) {}
   try { shakaiDropIfNoRecord(); applyShakaiPoints(); } catch (e) {}
   const lc = TT.lifecycle();
+  // 試し用の番号（作りものの記録）は、次の学年の番号に引きつがない。学年が変わったら消して、最初から
+  if (TT.isDemo() && lc !== "fresh" && TT.needNumber()) { try { Move.wipe(); } catch (e) { TT.clearAll(); } return showTitle("試し用の記録は消しました"); }
   if (lc === "fresh") { TT.clearAll(); return showTitle("新しい旅を始めます"); }
   if (lc === "farewell") return showFarewell();
   // 作品やミッションから「もどる」で帰ってきたときは、最初の画面ではなく元の画面へ
@@ -693,9 +695,59 @@ function numberForm(title, sub, onok, needGrade, askName) {
     $("y").onclick = () => onok(r.num, nm); $("n").onclick = () => numberForm(title, sub, onok, needGrade, askName);
   };
 }
+/* ---------- QRの読みとりを試すための番号（12/28 上村先生） ----------
+   1851・1852・1853 で登録すると、単語トラベルも冬休みミッションも、最初から全部やってある状態で始まる（作りものの記録）。
+   先生が回収ページを試すためのもの。成績の報告（TT.reportText）と保存のしくみは変えていない。3人の数字は、見分けられるように少しずつちがう。
+   冬休みミッションの記録は、ミッションのページと同じ形（保存先 fuyuLS_v2、成果QRと同じ中身）で入れる。 */
+const DEMO_NUMS = {"1851": 0, "1852": 1, "1853": 2};
+// 暗証番号（回収ページと同じ。番号そのものは、ここには書かない）が合ったときだけ、試し用の番号で登録できる。生徒が打ちまちがえても、作りものの記録は入らない
+function showDemoGate(ok) {
+  const o = overlay(`<div class="h1" style="font-size:22px">🧪 試し用の番号です（先生用）</div><div class="hint">1851〜1853は、先生がQRの読みとりを試すための番号です。全部やってある作りものの記録で始まります。<br>生徒のみなさんは「もどる」を押して、自分の番号を入れてください。</div>
+    <label class="hint" for="dgp" style="display:block;margin-top:8px">暗証番号</label>
+    <input id="dgp" type="password" inputmode="numeric" maxlength="6" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:30px;letter-spacing:.3em;text-align:center;padding:10px;border-radius:12px;border:3px solid #cfdcea;margin:6px 0">
+    <div class="msg ng hide" id="dgm" role="alert">暗証番号がちがいます</div>
+    <button class="btn green" id="dgo">試し用で始める</button><button class="btn gray" id="dgb">もどる</button>`);
+  const q = x => o.querySelector(x), p = q("#dgp");
+  const go = () => { if (repSum("col" + p.value.trim()) === "1agxirk12r1aun") { o.remove(); return ok(); } q("#dgm").classList.remove("hide"); p.value = ""; p.focus(); };
+  q("#dgo").onclick = go; p.onkeydown = e => { if (e.key === "Enter") go(); }; q("#dgb").onclick = () => { o.remove(); showRegister(); }; p.focus();
+}
+// 試し用の端末には、どの画面でも左下に小さく「試し用」と出す（QRにはかからない位置）
+function demoTag() {
+  const on = TT.isDemo && TT.isDemo(); let e = document.getElementById("demoTag");
+  if (!on) { if (e) e.remove(); return; }
+  if (!e) { e = document.createElement("div"); e.id = "demoTag"; e.textContent = "🧪 試し用（作りものの記録）"; e.style.cssText = "position:fixed;left:6px;bottom:6px;z-index:9999;background:#b3261e;color:#fff;font-weight:800;font-size:13px;padding:4px 10px;border-radius:999px;pointer-events:none;opacity:.92"; document.body.appendChild(e); }
+}
+function demoFill(num) {
+  const k = DEMO_NUMS[num]; if (k === undefined) return;
+  const s = TT.get(); s.demo = 1; const g = TT.grade() || 1, t = TT.today(), ago = i => { const d = new Date(); d.setDate(d.getDate() - i); return TT.ymd(d); };
+  // 単語：全部「覚えた」（5回以上正解・聞いて正解・つづり正解）
+  DB.words.forEach(w => { s.words[w.id] = {d: [ago(2), ago(1), t], L: 1, W: 1, ok: (TT.C.MASTER_OK || 5) + 3 - k, ng: k}; });
+  // Programコンプリートは「もらった」ことにしておく（何十回もお祝いの画面が出て、QRがかくれないように）
+  { const b = s.bonus || (s.bonus = {pc: {}, ev: {}, q: []}); DB.words.forEach(w => { if (w.req && w.prog) b.pc[w.grade + "-" + w.prog] = t; }); }
+  // 毎日の練習：35日分（日ごとの記録・旅した日・会員カード）
+  let q = 0, ok = 0; s.dok = {}; s.dm = {};
+  for (let i = 0; i < 35; i++) { const d = ago(i), n = 60 - k * 10 + (i % 5) * 4, o = Math.round(n * (.96 - k * .06)); s.days[d] = n; s.dok[d] = o; s.dm[d] = 6 - k + (i % 3); q += n; ok += o; }
+  s.stat[g] = {L: Math.round(ok * .3), S: Math.round(ok * .1), W: Math.round(ok * .3), R: Math.round(ok * .2), G: Math.round(ok * .1), q, ok, sess: 35};
+  s.rank = "platinum"; s.rankSince = t;
+  // 旅：217都市を全部まわった
+  s.city = 217; s.step = TT.C.STEPS_PER_CITY || 40; s.stamps = []; for (let c = 2; c <= 217; c++) s.stamps.push({no: c, d: t});
+  s.points = [12000, 9800, 7600][k]; s.book.unshift({d: t, t: "試し用の記録（先生の確認用）", n: s.points, b: s.points});
+  // 冬休みミッション：力だめし（前・後）と20日分を全部
+  const now = Date.now(), d = {};
+  for (let i = 1; i <= 20; i++) d[i] = {c: 0, l: Math.max(0, 10 - k - (i % 3 ? 0 : 1)), k: 1, s: 2, r: 3, b: [255, 15, 3][k], w: i};
+  const st = {v: 2, num, nm: s.name || "", course: 0, pre: {sc: [12, 10, 8][k], ts: now - 14 * 864e5}, post: {sc: [19, 17, 15][k], ts: now, done: 20}, d, prog: null, yes: -1, prompted: 20, tp: 160, cur: null, tcur: null};
+  let days = ""; for (let i = 1; i <= 20; i++) { const x = d[i]; days += (x.c + 2 * x.k + 4 * x.s).toString(36) + x.l.toString(36) + x.b.toString(16).padStart(2, "0") + x.r.toString(36) + x.w.toString(36); }
+  const fnv = x => { let h = 0x811c9dc5; for (let i = 0; i < x.length; i++) { h ^= x.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h.toString(16); };
+  const f = [3, num, TT.b64e(st.nm), now.toString(36), st.course, st.tp.toString(36), st.pre.sc.toString(36) + "-" + st.pre.ts.toString(36), st.post.sc.toString(36) + "-" + st.post.ts.toString(36) + "-" + st.post.done.toString(36), days.replace(/0+$/, "")].join(".");
+  s.missions.fuyu2026 = {days: Array.from({length: 20}, (_, i) => (i + 1) + "日目"), done: t, g, p: f + "." + parseInt(fnv(f + "kami-fuyu-2026"), 16).toString(36)};
+  try { localStorage.setItem("fuyuLS_v2", JSON.stringify(st)); } catch (e) {}
+}
 function showRegister() {
   numberForm("はじめての登録", "出席番号を4けたで入れてください。<br>（学年・組・番号　例：1年8組1番 → 1801）", (num, nm) => {
-    const r = TT.register(num); if (!r.ok) return showRegister(); TT.get().name = nm; TT.save(); showAvatar();
+    const go = () => { const r = TT.register(num); if (!r.ok) return showRegister(); TT.get().name = nm; demoFill(num); TT.save(); showAvatar(); };
+    if (TT.isDemoNum(num)) return showDemoGate(go);   // 試し用の番号は、暗証番号を知っている先生だけ
+    try { const f = JSON.parse(localStorage.getItem("fuyuLS_v2")); if (f && TT.isDemoNum(f.num)) localStorage.removeItem("fuyuLS_v2"); } catch (e) {}   // 前に試し用で使った端末に、作りものの冬休みの記録を残さない
+    go();
   }, 0, true);
 }
 function showGradeNumber() {

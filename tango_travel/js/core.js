@@ -73,6 +73,11 @@
   function name() { const s = get(); return (s && s.name) || ""; }
   function curNum() { const s = get(); const g = grade(); return s && s.nums[g] ? s.nums[g] : ""; }
   function needNumber() { const s = get(); if (!s || !s.entryYear) return 1; const g = grade(); return s.nums[g] ? 0 : g; }
+  /* 試し用の番号（先生がQRの読みとりを試すための、作りものの記録。12/28）
+     この3つの番号の記録は、ふつうの番号に移せないようにする（修正QR・進級の番号入れ・引っ越しのどれでも）。 */
+  const DEMO_NUMS = ["1851", "1852", "1853"];
+  const isDemoNum = n => DEMO_NUMS.indexOf(String(n)) >= 0;
+  function isDemo() { const s = get(); return !!s && (!!s.demo || [1, 2, 3].some(g => isDemoNum((s.nums || {})[g]))); }
   function register(num) {
     const r = checkNumber(num); if (!r.ok) return r;
     S = blank(); S.entryYear = entryYearFor(r.g); S.nums[r.g] = r.num; S.created = today();
@@ -81,6 +86,7 @@
   }
   function setGradeNumber(num) {
     const g = grade(); const r = checkNumber(num, g); if (!r.ok) return r;
+    if (isDemo() || isDemoNum(r.num)) return {ok: false, msg: "試し用の番号（1851〜1853）の記録は、作りものです。ほかの番号には移せません"};
     S.nums[g] = r.num; save(); return r;
   }
 
@@ -305,6 +311,7 @@
   function checkFix(fx) {
     const s = get(); if (!fx || fx.bad) return {ok: false, msg: "このQRは修正QRではないか、こわれています"};
     if (!s || !s.entryYear) return {ok: false, msg: "まだ登録していない端末です。ふつうに登録してください"};
+    if (isDemo() || isDemoNum(fx.wrong) || isDemoNum(fx.right)) return {ok: false, msg: "試し用の番号（1851〜1853）の記録は、作りものです。ほかの番号には移せません。ふつうの番号で使うときは、引っ越しの画面の「この端末の記録を消す」で消してから、登録し直してください"};
     if (today().replace(/-/g, "") > fx.until) return {ok: false, msg: "このQRは期限（7日）が切れています。先生にもう一度出してもらってください"};
     if ((s.fixUsed || []).indexOf(fx.id) >= 0) return {ok: false, msg: "このQRは、この端末でもう使いました"};
     const cur = curNum();
@@ -337,7 +344,7 @@
     C, KEY: TT_KEY, today, ymd, parseYmd, jpDate, gradeOf, entryYearFor, checkNumber,
     get, save, reset, clearAll, grade, curNum, isTester, name, needNumber, register, setGradeNumber,
     addPoints, earn, spend, rate, activeDays30, totalDays, rankInfo, checkRank, nextRankInfo,
-    makeFix, parseFix, checkFix, applyFix, b64e, b64d,
+    makeFix, parseFix, checkFix, applyFix, b64e, b64d, isDemo, isDemoNum,
     mangaSeen, record, mastered, masteredCount, step, jstToday, dayBonus, programDone, typeResult, takeBonusQueue, missionDay, missionData, missionComplete, reportText, chunks, lifecycle
   };
 })();

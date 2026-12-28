@@ -140,6 +140,8 @@ const Move = (() => {
   /* ---------- 取りこめるか確かめる ---------- */
   function check(m) {
     const s = TT.get();
+    // 試し用の番号（作りものの記録）は、引っ越しで出し入れしない（12/28）
+    if (TT.isDemo && (TT.isDemo() || (m.nums || []).some(TT.isDemoNum))) return "試し用の番号（1851〜1853）の記録は、作りものです。ほかの番号には移せません（引っ越しもできません）。";
     if (m.v !== VER) return "この引っ越しQRは、アプリの版がちがいます。両方の端末で単語トラベルを開き直してから、もう一度出してください。";
     if (m.db !== dbSig()) return "単語の一覧がちがいます。両方の端末で単語トラベルを開き直してから（最新にしてから）、もう一度出してください。";
     if (s && s.entryYear) {
@@ -271,7 +273,9 @@ const Move = (() => {
     $("recv").onclick = recv;
   }
   let out = null;
+  const demoStop = () => { show(`<div class="card center"><div class="msg warn">試し用の番号（1851〜1853）の記録は、作りものです。ほかの番号には移せません（引っ越しはできません）。</div><button class="btn" id="dmb">もどる</button></div>`); $("dmb").onclick = menu; return true; };
   function send() {
+    if (TT.isDemo && TT.isDemo()) return demoStop();
     if (!window.pako) return show(`<div class="card"><div class="msg ng">引っ越しの準備ができませんでした。ネットにつないで開き直してください。</div><button class="btn" onclick="showHome()">もどる</button></div>`);
     out = makeQR(); if (!out) return showHome();
     let i = 0;
@@ -302,6 +306,7 @@ const Move = (() => {
   }
   let got = [];
   function recv() {
+    if (TT.isDemo && TT.isDemo()) return demoStop();
     got = [];
     if (!window.pako) return show(`<div class="card"><div class="msg ng">引っ越しの準備ができませんでした。ネットにつないで開き直してください。</div><button class="btn" id="mb">もどる</button></div>`), ($("mb").onclick = menu);
     drawRecv("");
