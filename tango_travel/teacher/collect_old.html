@@ -34,7 +34,7 @@
 <body>
 <div class="wrap">
   <h1>📥 QRを読みとって回収する（先生用・旧版）</h1>
-  <div class="nav"><a href="../index.html">← 単語トラベル</a><a href="collect.html">📹 新しい読みとり画面へ</a></div>
+  <div class="nav"><a href="../index.html">← 単語トラベル</a><a href="collect.html">📹 新しい読みとり画面へ</a><a href="fix.html">🔧 番号・名前を直す</a></div>
   <div id="alarm" role="alert"></div>
   <div class="card">
     <div class="hint">班の机の真ん中に生徒のiPadを並べ（6台くらいまで）、上から写真を1枚撮ります。下のボタンで写真を選ぶと、写っているQRをぜんぶ読みとります。何枚まとめて選んでもOKです。<br>
@@ -51,6 +51,11 @@
     <div class="hint"><b>新しい画面と同じ一覧です。</b>どちらで読んでも、ここに入ります。この一覧は、この端末（ブラウザ）に残ります。別の日に続けて読みとっても大丈夫です。Excelには、報告22列のあとに、1年夏・冬・春…3年春の順で65列ずつ並びます（全607列）。</div>
     <div class="tw" style="margin-top:8px"><table id="tb"></table></div>
   </div>
+  <div class="card">
+    <b>生徒が、出席番号や名前をまちがえて登録していたとき</b>
+    <div class="hint">番号や名前を直すQRを作って、生徒の単語トラベルで読んでもらいます。ポイントや練習の記録は、そのまま残ります。</div>
+    <div class="nav"><a href="fix.html">🔧 番号・名前を直すページへ</a></div>
+  </div>
 </div>
 <script src="../js/config.js"></script>
 <script src="../js/core.js"></script>
@@ -60,7 +65,7 @@
 <script src="../js/qrread.js"></script>
 <script src="layout.js"></script>
 <script src="xlsx.full.min.js"></script>
-<script src="collect-core.js?v=4"></script>
+<script src="collect-core.js?v=5"></script>
 <script>
 const grid = () => {}, say = t => { const d = document.createElement("div"); d.className = "msg info"; d.textContent = t; $("m").prepend(d); };
 $("f").onchange = async e => {

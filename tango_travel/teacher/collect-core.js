@@ -243,7 +243,7 @@ function peer(data) {
 const b64 = u => { let s = ""; for (let i = 0; i < u.length; i += 8192) s += String.fromCharCode.apply(null, u.subarray(i, i + 8192)); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
 const unb64 = t => Uint8Array.from(atob(t.replace(/-/g, "+").replace(/_/g, "/")), x => x.charCodeAt(0));
 function xferParts(list, size) {
-  const body = b64(pako.deflate(new TextEncoder().encode(JSON.stringify(list.map(s => ({num: s.num, name: s.name, tt: s.tt, ms: s.ms, daily: s.daily || {}, seen: s.seen || 0}))))));
+  const body = b64(pako.deflate(new TextEncoder().encode(JSON.stringify(list.filter(s => !isDemo(s.num)).map(s => ({num: s.num, name: s.name, tt: s.tt, ms: s.ms, daily: s.daily || {}, seen: s.seen || 0}))))));
   const id = sum(body), n = Math.ceil(body.length / size);
   return Array.from({length: n}, (_, i) => `TTD|${id}|${i + 1}/${n}|` + body.slice(i * size, (i + 1) * size));
 }
@@ -381,6 +381,9 @@ function got(text) {   // 読めた文字を1つ入れる。同じ文字は1回�
 }
 
 /* ---------- 一覧 ---------- */
+/* 試し用の番号（単語トラベルの 1851・1852・1853。作りものの記録。12/28）
+   カメラの試しには使えるが、一覧に「試し用」と出し、Excelにも、ほかの先生へ送るデータにも入れない。 */
+const DEMO_NUMS = ["1851", "1852", "1853"], isDemo = n => DEMO_NUMS.indexOf(String(n)) >= 0;
 function rows() {
   const c = $("cls").value;
   return Object.values(DB.st).filter(s => !c || s.num.slice(0, 2) === c).sort((a, b) => a.num.localeCompare(b.num));
@@ -392,7 +395,7 @@ function draw() {
   const rs = rows(); $("cnt").textContent = rs.length + "人";
   $("tb").innerHTML = `<tr><th>番号</th><th>名前</th><th>カード</th><th>都市</th><th>覚えた単語</th><th>正解数</th><th>冬休み 終えた日</th><th>力だめし 前→後</th><th>報告日</th><th></th></tr>` +
     rs.map(s => { const t = s.tt, f = s.ms.fuyu2026;
-      return `<tr${DB.dup[s.num] ? ' class="warn"' : ""}><td>${esc(s.num)}${DB.dup[s.num] ? " ⚠確認中" : ""}</td><td>${esc(s.name)}</td><td>${t ? RANK[t.rank] || "" : ""}</td><td>${t ? esc(t.city) : ""}</td><td>${t ? esc(t.mastered) : ""}</td><td>${t ? esc(t.ok) : ""}</td>
+      return `<tr${DB.dup[s.num] ? ' class="warn"' : ""}><td>${esc(s.num)}${DB.dup[s.num] ? " ⚠確認中" : ""}${isDemo(s.num) ? ' <b style="color:#b3261e">🧪試し用</b>' : ""}</td><td>${esc(s.name)}</td><td>${t ? RANK[t.rank] || "" : ""}</td><td>${t ? esc(t.city) : ""}</td><td>${t ? esc(t.mastered) : ""}</td><td>${t ? esc(t.ok) : ""}</td>
         <td>${f ? esc(f.sum) + " / 20" : ""}</td><td>${f ? esc(f.cols[3] === "" ? "－" : f.cols[3]) + " → " + esc(f.cols[4] === "" ? "－" : f.cols[4]) : ""}</td>
         <td>${t ? esc(t.date.replace(/(\d{4})(\d\d)(\d\d)/, "$2/$3")) : ""}</td><td><button class="x" data-del="${esc(s.num)}">✖</button></td></tr>`; }).join("");
   document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { if (confirm(b.dataset.del + " の記録を消しますか？")) { const n = b.dataset.del; delete DB.st[n]; delete R.who[n]; delete R.dup[n]; delete DB.dup[n]; delete holds()[n]; delete R.ms[n]; R.seen = new Set(); save(); alarm(); draw(); grid(); } });
@@ -407,7 +410,8 @@ function blockOf(id) {
 }
 $("xl").onclick = () => {
   // 番号の重なりが解決していない番号は、だれの成績かわからないので、Excelに入れない（12/27 22:27 チャットさんの指摘）
-  const dd = Object.keys(DB.dup).filter(k => DB.st[k]).sort(), L = TT_LAYOUT, rs = rows().filter(s => !DB.dup[s.num]);
+  const dd = Object.keys(DB.dup).filter(k => DB.st[k]).sort(), L = TT_LAYOUT, rs = rows().filter(s => !DB.dup[s.num] && !isDemo(s.num)), dm = rows().filter(s => isDemo(s.num)).map(s => s.num);
+  if (dm.length) alert("試し用の番号（" + dm.join("、") + "）は、作りものの記録なので、Excelに入れていません。");
   if (dd.length) alert("番号の重なりが、まだ解決していません（" + dd.join("、") + "）。\nこの番号の成績は、Excelに入れていません。解決してから、もう一度保存してください。");
   const h1 = L.base.map((x, i) => i ? "" : "単語トラベル"), h2 = L.base.slice();
   L.missions.forEach(b => b.cols.forEach((c, i) => { h1.push(i ? "" : b.title); h2.push(c); }));

@@ -42,7 +42,7 @@
 <body>
 <div class="wrap">
   <h1>📥 QRを読みとって回収する（先生用）</h1>
-  <div class="nav"><a href="../index.html">← 単語トラベル</a><a href="collect_old.html">📷 前の読みとり画面（旧版）へ</a></div>
+  <div class="nav"><a href="../index.html">← 単語トラベル</a><a href="collect_old.html">📷 前の読みとり画面（旧版）へ</a><a href="fix.html">🔧 番号・名前を直す</a></div>
   <div id="alarm" role="alert"></div>
   <div class="card">
     <div class="hint"><b>生徒は「先生に報告」のQRを出します。</b>「カメラで次々に読む」を押して、QRにカメラを向けると、撮らなくても、順番に関係なく次々に読みます。教室全体をまとめて読むときは、生徒にタブレットを高く上げてもらい、端から端まで動画でゆっくり写して、「動画か写真を選ぶ」でその動画を選びます。どちらも、読めた番号から色がつきます。残った人だけ、前に来てもらって撮り直します。写真でも読めます（何枚まとめて選んでもOK）。前にスクショしたQRは、QRが1つのものだけ読めます。2つ以上に分かれているものは、まちがいを防ぐために読みません。<br>
@@ -70,6 +70,11 @@
     <div class="hint">この一覧は、この端末（ブラウザ）に残ります。別の日に続けて読みとっても大丈夫です。Excelには、報告22列のあとに、1年夏・冬・春…3年春の順で65列ずつ並びます（全607列）。</div>
     <div class="tw" style="margin-top:8px"><table id="tb"></table></div>
   </div>
+  <div class="card">
+    <b>生徒が、出席番号や名前をまちがえて登録していたとき</b>
+    <div class="hint">番号や名前を直すQRを作って、生徒の単語トラベルで読んでもらいます。ポイントや練習の記録は、そのまま残ります。</div>
+    <div class="nav"><a href="fix.html">🔧 番号・名前を直すページへ</a></div>
+  </div>
 </div>
 <script src="../js/config.js"></script>
 <script src="../js/core.js"></script>
@@ -81,7 +86,7 @@
 <script src="zxing/reader.js?v=319"></script>
 <script src="layout.js"></script>
 <script src="xlsx.full.min.js"></script>
-<script src="collect-core.js?v=4"></script>
+<script src="collect-core.js?v=5"></script>
 <script>
 /* ---------- 動画・写真から、まとめて読む（12/27）。むずかしいQRに強い読みとり部品（zxing/）を使い、動かないときは前の読み方で写真だけ読む ---------- */
 let zx = null;
@@ -188,7 +193,7 @@ $("lv").onclick = async () => {
 };
 /* ---------- 回収したデータを、QRで送る（紙しばいのように、自動でめくる） ---------- */
 $("xq").onclick = () => {
-  if (busy && !cam) return; const rs = rows().filter(s => has(s) && !DB.dup[s.num]), c = $("cls").value;   // 番号の重なりが解決していない人は送らない
+  if (busy && !cam) return; const rs = rows().filter(s => has(s) && !DB.dup[s.num] && !isDemo(s.num)), c = $("cls").value;   // 番号の重なりが解決していない人は送らない
   if (!rs.length) { say("送るデータが、まだありません。"); return $("st").scrollIntoView({block: "center"}); }
   const parts = xferParts(rs, 460); let i = 0, ms = 700;
   const o = document.createElement("div"); o.id = "pqo"; o.style.cssText = "position:fixed;inset:0;z-index:50;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;box-sizing:border-box";
