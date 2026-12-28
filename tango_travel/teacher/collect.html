@@ -37,6 +37,8 @@
   .alarm ol{margin:12px 0 6px;padding-left:1.5em;line-height:1.7}.alarm a.btn{text-decoration:none}tr.warn td{background:#fde9e9;color:#9b2525;font-weight:700}
   .nav{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.nav a{background:#fff;color:#1f3a5f;border:2px solid #b9cbe0;border-radius:999px;padding:9px 16px;font-weight:800;text-decoration:none;font-size:15px}
   #left{background:#eef5ff;border-radius:12px;padding:10px 14px;margin-top:10px}
+  /* 使い方は、ボタンを押したときだけ見せる（12/28）。「もどる」で読みとりの画面にもどる */
+  #help{display:none}body.helping .wrap>*{display:none}body.helping .wrap>h1,body.helping #help{display:block}#help .hint{font-size:16px;color:#33475b}
 </style>
 </head>
 <body>
@@ -44,11 +46,17 @@
   <h1>📥 QRを読みとって回収する（先生用）</h1>
   <div class="nav"><a href="../index.html">← 単語トラベル</a><a href="collect_old.html">📷 前の読みとり画面（旧版）へ</a><a href="fix.html">🔧 番号・名前を直す</a></div>
   <div id="alarm" role="alert"></div>
-  <div class="card">
+  <div class="card" id="help">
+    <button class="btn gray hbk">← もどる</button>
+    <b style="display:block;font-size:20px;margin:8px 0">📖 使い方</b>
     <div class="hint"><b>生徒は「先生に報告」のQRを出します。</b>「カメラで次々に読む」を押して、QRにカメラを向けると、撮らなくても、順番に関係なく次々に読みます。教室全体をまとめて読むときは、生徒にタブレットを高く上げてもらい、端から端まで動画でゆっくり写して、「動画か写真を選ぶ」でその動画を選びます。どちらも、読めた番号から色がつきます。残った人だけ、前に来てもらって撮り直します。写真でも読めます（何枚まとめて選んでもOK）。前にスクショしたQRは、QRが1つのものだけ読めます。2つ以上に分かれているものは、まちがいを防ぐために読みません。<br>
     読めるQR：<b>単語トラベルの「先生に報告」のQR</b>（冬休みの記録入り）と、<b>冬休みミッションの成果QR</b>。同じ生徒を何回読んでも、報告日の新しいほうだけが残ります。<br>
     <b>先生2人で読むとき</b>：とちゅうで何回でも「もう1人の先生に、読めた人をQRで伝える」を押して、出たQRを相手の先生に写してもらいます（生徒のQRと同じボタンで読めます）。相手が読めた人は、緑の「相手」になります。回収期間は「この期間をQRで伝える」で合わせられます（学年と組は、それぞれで入れます）。成績は、読んだ先生の端末に入ります。最後に1人にまとめるときは、下の一覧の「このデータをQRで、もう1人の先生に送る」を使います。<br>
     <b>コツ</b>：画面を明るく、天井の照明が映りこまない角度で。QRが小さすぎたら、近づいて撮る。カメラは、ゆっくり動かす。<b>動画は4Kで撮る</b>（iPhoneは「設定 → カメラ → ビデオ撮影」で4Kをえらぶ）。QRが3つ、4つある子は小さくなるので、フルHDだと読めないことがあります。</div>
+    <button class="btn gray hbk" style="margin-top:12px">← もどる</button>
+  </div>
+  <div class="card">
+    <button class="btn gray" id="hb" style="margin:0 0 8px">📖 使い方を読む</button>
     <div class="row" style="margin:8px 0"><label>学年と組 <input id="gc" inputmode="numeric" maxlength="2" placeholder="17"></label><label>最後の番号 <input id="gx" inputmode="numeric" maxlength="2" value="40"></label></div>
     <div class="row" style="margin:8px 0"><label>回収期間 <input type="date" id="tf" style="width:auto"> から <input type="date" id="te" style="width:auto"> まで</label><button class="btn gray" id="tx" style="font-size:14px;padding:8px 12px;margin:0">期間を消す</button><button class="btn gray" id="tq" style="font-size:14px;padding:8px 12px;margin:0">📤 この期間をQRで伝える</button></div>
     <div class="hint" id="tm"></div>
@@ -219,6 +227,12 @@ $("pq").onclick = () => {
 $("tq").onclick = () => { if (busy && !cam) return; if (!DB.term.from) return say("先に、回収期間の始まりの日を選んでください。"); showQR(termText(), "回収期間　" + $("tm").textContent.split("。")[0]); };
 
 alarm(); draw(); grid();
+</script>
+<script>
+/* 使い方の表示（12/28）：ボタンで開き、「もどる」で閉じる。読みとりの記録や、読みとり中のカメラには、さわらない */
+(() => { const on = v => { document.body.classList.toggle("helping", v); window.scrollTo(0, 0); };
+  document.getElementById("hb").onclick = () => on(true);
+  document.querySelectorAll(".hbk").forEach(b => b.onclick = () => on(false)); })();
 </script>
 </body>
 </html>
