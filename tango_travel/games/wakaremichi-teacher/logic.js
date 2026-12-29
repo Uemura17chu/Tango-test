@@ -108,7 +108,8 @@
     var ch = function (ic, q, labels, extra) { var o = {t: "choice", ic: ic, q: q, o: labels}; if (extra) for (var k in extra) o[k] = extra[k]; return o; };
     switch (m.k) {
       case "intro": return {t: "intro", st: m.st, name: W.WK_STAGES[m.st].n, age: W.WK_STAGES[m.st].age, ic: W.WK_STAGES[m.st].ic};
-      case "c": return ch(m.ic || S.ic, m.q, m.o.map(function (x) { return x[0]; }), {big: m.big});
+      case "c": if (m.a) life.age = Math.min(END, Math.max(life.age, m.a));   // マスを見せるときに、その年れいにする（文は「30歳。」なのに、右上が29歳のままになっていた）
+        return ch(m.ic || S.ic, m.q, m.o.map(function (x) { return x[0]; }), {big: m.big});
       case "len": return ch("🛤️", "この先、どちらの道を行く？", ["いろいろ経験する道（マスが多い。そのぶん、力がたくさんのびる）", "早く進む道（マスが少ない。早く次へ行ける）"]);
       case "ev": return {t: "event", ic: S.ic, text: m.x[0]};
       case "eng": var q = W.WK_ENG[m.qi]; return {t: "eng", ic: "🗣️", scene: q[0], q: q[1], o: m.ord.map(function (j) { return q[2 + j]; })};

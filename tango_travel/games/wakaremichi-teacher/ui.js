@@ -110,13 +110,15 @@
   function play() {
     if(!previewAllowed())return home();
     var life = D.life; if (!life) return home();
-    chrome(true);
     var v = L.view(life), c = WK_CHARS[life.ch];
+    chrome(true);   // view のあとで（マスの年れいを、右上に正しく出すため）
     if (v.t === "intro") {
-      show('<div class="card"><div class="big">' + v.ic + '</div><h1>' + esc(v.name) + '</h1><p class="q" style="text-align:center">' + esc(v.age) + "</p>" + (v.st === 0 ? '<p class="sub" style="text-align:center">' + c.ic + " " + esc(c.n) + "の人生が、始まる。</p>" : "") + '<button class="btn" id="nx">すすむ →</button></div>');
+      // 時期の絵（12/29 チャットさん作・切り絵ふう。0〜6の時期。7「大人の道」は、30歳のマスで絵を出す）
+      show('<div class="card">' + (v.st <= 6 ? '<img class="hero h32" src="img/st' + v.st + '.webp" alt="">' : '<div class="big">' + v.ic + '</div>') + '<h1>' + esc(v.name) + '</h1>' + (v.age === v.name ? "" : '<p class="q" style="text-align:center">' + esc(v.age) + "</p>") + (v.st === 0 ? '<p class="sub" style="text-align:center">' + face(life.ch, 1) + esc(c.n) + "の人生が、始まる。</p>" : "") + '<button class="btn" id="nx">すすむ →</button></div>');
       $("nx").onclick = function () { L.act(life, 0, Math.random); next(); };
     } else if (v.t === "choice") {
-      show('<div class="card"><div class="big">' + v.ic + "</div>" + (v.big ? '<p class="sub" style="text-align:center;font-weight:900;color:#b0532a">— 分かれ道 —</p>' : "") + '<p class="q">' + esc(v.q) + "</p>" + v.o.map(function (o, i) { return '<button class="opt" data-i="' + i + '">' + esc(o) + "</button>"; }).join("") + "</div>");
+      var m30 = life.st === 7 && life.q[life.i] && life.q[life.i].a === 30;   // 30歳：職場体験の中学生に聞かれる場面
+      show('<div class="card">' + (m30 ? '<img class="hero h32" src="img/adult30.webp" alt="">' : '<div class="big">' + v.ic + "</div>") + (v.big ? '<p class="sub" style="text-align:center;font-weight:900;color:#b0532a">— 分かれ道 —</p>' : "") + '<p class="q">' + esc(v.q) + "</p>" + v.o.map(function (o, i) { return '<button class="opt" data-i="' + i + '">' + esc(o) + "</button>"; }).join("") + "</div>");
       app.querySelectorAll(".opt").forEach(function (b) {
         b.onclick = function () {
           if (busy) return; busy = true; var i = +b.getAttribute("data-i"), label = v.o[i], r = L.act(life, i, Math.random); busy = false; save();

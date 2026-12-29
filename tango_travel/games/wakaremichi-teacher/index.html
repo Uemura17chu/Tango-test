@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#2f6fd6">
 <title>人生 分かれ道ゲーム（先生用試作）</title>
-<link rel="stylesheet" href="./style.css?v=teacher3">
+<link rel="stylesheet" href="./style.css?v=teacher4">
 <script src="../../js/config.js?v=2.18"></script>
 <script src="../../js/core.js?v=20261228-demo"></script>
 
@@ -27,7 +27,7 @@
   const app=document.getElementById("app");
   const allowed=()=>{try{return String(TT.curNum())==="1899"&&TT.isTester();}catch(e){return false;}};
   if(!allowed()){app.innerHTML='<div class="card"><h1>先生用の試作です</h1><p>現在、生徒向けには公開していません。</p><a class="btn" href="../../index.html">単語トラベルへ</a></div>';return;}
-  const srcs=["story.js?v=teacher3","jobs.js?v=teacher1","logic.js?v=teacher4","ui.js?v=teacher4"];
+  const srcs=["story.js?v=teacher3","jobs.js?v=teacher1","logic.js?v=teacher5","ui.js?v=teacher5"];
   function next(){if(!srcs.length)return;const s=document.createElement("script");s.src="./"+srcs.shift();s.onload=next;s.onerror=()=>{app.textContent="読み込みに失敗しました。ページを開き直してください。";};document.body.appendChild(s);}
   next();
 })();

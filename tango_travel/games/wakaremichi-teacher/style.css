@@ -62,3 +62,7 @@ select{font:inherit;width:100%;padding:10px;border-radius:12px;border:2px solid 
 .hero{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin:0 0 10px;background:#f6e7c3}
 /* 終わりの言葉（12/29 上村先生「これからどうなるかわからない、それはあなた次第」） */
 .q.open{text-align:center;font-weight:900;line-height:2;margin:6px 0 16px}
+/* 時期の絵・30歳の場面（3:2） */
+.hero.h32{aspect-ratio:3/2}
+/* 右下の「力を見る」のボタンが、いちばん下のえらぶボタンに重ならないように */
+#app{padding-bottom:76px}
