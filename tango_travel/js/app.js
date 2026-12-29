@@ -602,6 +602,19 @@ const PROMO_SONGS = [
    宣伝のボタンはゲームのたなを開くのみ。交換・回数消費・ゲーム開始は交換所のカードから。 */
 /* 12/29 上村先生：タイトル画面の宣伝を「人生 分かれ道ゲーム」にする（イラストつき）。
    これまでと同じく、宣伝のボタンはゲームのたなを開くのみ。コインは、ゲームを始めるときに、ゲームの中でへる。 */
+/* 12/30 上村先生：レオとキラ（会話してくれる相手）の宣伝は、トップ画面だけに出す。レオとキラが2人そろってから出す。
+   ボタンは、自己紹介のページ（games/kaiwa/intro.html）を開くだけ。コインは使わない。交換は、1月1日から、交換所のカードで。
+   人生 分かれ道ゲームの宣伝は、その下に、そのまま残す。 */
+function kaiwaPromoHTML() {
+  const f = (w, n) => `<div style="flex:1;min-width:0"><img src="games/kaiwa-teacher/img/${w}_08.webp?v=20261230-v7" alt="" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 12%;border-radius:14px;background:#f4ecd8"><div style="font-size:17px;font-weight:900;color:#22304a;margin-top:4px">${n}</div></div>`;
+  return `<div class="card tkpromo" style="margin:16px auto 0;padding:14px 14px;border:3px solid #c8566a;background:linear-gradient(135deg,#fff4dc,#ffe9ee);width:min(420px,90%);box-sizing:border-box;text-align:center">
+    <div style="font-size:15px;font-weight:900;color:#c0392b">🗓 1月1日 登場</div>
+    <div style="font-size:21px;font-weight:900;color:#7a2a3a;line-height:1.35;margin:4px 0 8px;overflow-wrap:anywhere">レオとキラが やってくる！</div>
+    <div style="display:flex;gap:10px">${f("boy", "レオ")}${f("girl", "キラ")}</div>
+    <div style="font-size:15px;font-weight:800;color:#22304a;line-height:1.6;margin-top:8px">コイン交換所で会える、話せる友だち。<br>まずは、<b>自己紹介</b>を聞いてみよう。</div>
+    <button type="button" id="pmKaiwa" style="display:block;width:100%;margin:10px 0 0;border:0;border-radius:12px;background:#c8566a;color:#fff;font-weight:900;font-size:18px;line-height:1.3;padding:12px 8px;cursor:pointer">▶ 自己紹介を聞く</button>
+  </div>`;
+}
 function wakarePromoHTML() {
   return `<div class="card tkpromo" style="margin:16px auto 0;padding:14px 14px;border:3px solid #2f6fd6;background:linear-gradient(135deg,#eaf3ff,#fff4dc);width:min(420px,90%);box-sizing:border-box;text-align:center">
     <div style="font-size:15px;font-weight:900;color:#c0392b">🆕 新しいゲームができました</div>
@@ -660,9 +673,10 @@ function showTitle(msg) {
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
-    ${gate || !promoReady() ? "" : wakarePromoHTML()}
+    ${gate || !promoReady() ? "" : kaiwaPromoHTML() + wakarePromoHTML()}
   </div>`);
   // 12/25 7:44 上村先生：宣伝からゲームは始めない。コイン交換所（ゲームのたな）を開くだけ。交換は、交換所でレストランを押してから
+  if ($("pmKaiwa")) $("pmKaiwa").onclick = () => { location.href = "games/kaiwa/intro.html"; };
   if ($("pmWakare")) $("pmWakare").onclick = () => { if (typeof Play !== "undefined" && typeof Play.menu === "function") Play.menu("game"); else alert("ページを一度更新してから開いてね。"); };
   if ($("pmRest")) $("pmRest").onclick = () => { if (typeof Play !== "undefined" && typeof Play.menu === "function") Play.menu("game"); else alert("ページを一度更新してから開いてね。"); };
   if ($("icg")) $("icg").onclick = () => showIconGuide(showTitle);
