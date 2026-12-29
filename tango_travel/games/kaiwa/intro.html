@@ -49,10 +49,10 @@ h1{font-size:22px;margin:4px 0 6px;text-align:center}
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]; }); };
   var BASE = "../kaiwa-teacher/";
   var WHO = {
-    b: {n: "レオ", p: "boy_", cls: "", t: ["やあ、みんな、元気？　ぼくの名前は、レオ。", "好きな教科は、体育。とくに、サッカーが好きなんだ。", "給食も、好きだよ。米粉パンの日は、朝から、うれしくなる。", "ぼくと、学校のことや、好きなもののこと、いろいろ話そう。1万ポイントで、待ってるよ。ぼくのこと、えらんでね。"],
-        a: [{"d":3.02,"s":[[1.28,1.95]]},{"d":4.22,"s":[[2.06,2.68]]},{"d":4.37,"s":[[1.28,1.89],[2.91,3.25]]},{"d":7.75,"s":[[0.48,0.77],[2.76,3.09],[3.91,4.61],[6.07,6.63]]}]},
-    g: {n: "キラ", p: "girl_", cls: " pink", t: ["ねえねえ、みんな、元気？　わたしの名前は、キラ。", "歌うことと、おどることが、大好き！　おふろでは、いつも歌ってるんだ。", "みんなの話を聞くのも、好きだよ。うれしかったことも、ちょっと、いやだったことも。", "わたしと、たくさん、おしゃべりしよう。1万ポイントで、待ってるね。わたしのこと、えらんでね！"],
-        a: [{"d":3.62,"s":[[1.58,2.27]]},{"d":5.74,"s":[[1.09,1.37],[2.06,2.3],[2.95,3.45]]},{"d":6.36,"s":[[1.7,1.92],[2.5,3.33],[4.54,4.86],[4.99,5.14]]},{"d":6.24,"s":[[2.24,2.61],[4.19,4.83]]}]}
+    b: {n: "レオ", p: "boy_", cls: "", t: ["やあ、みんな、元気？　ぼくの名前は、レオ。", "好きな教科は、体育。とくに、サッカーが好きなんだ。", "給食も、好きだよ。米粉パンの日は、朝から、うれしくなる。", "ぼくと、学校のことや、好きなもののこと、いろいろ話そう。"],
+        a: [{"d":3.02,"s":[[1.28,1.95]]},{"d":4.22,"s":[[2.06,2.68]]},{"d":4.37,"s":[[1.28,1.89],[2.91,3.25]]},{"d":3.96,"s":[[2.9,3.18]]}]},
+    g: {n: "キラ", p: "girl_", cls: " pink", t: ["ねえねえ、みんな、元気？　わたしの名前は、キラ。", "歌うことと、おどることが、大好き！　おふろでは、いつも歌ってるんだ。", "みんなの話を聞くのも、好きだよ。うれしかったことも、ちょっと、いやだったことも。", "わたしと、たくさん、おしゃべりしよう。"],
+        a: [{"d":3.62,"s":[[1.58,2.27]]},{"d":5.74,"s":[[1.09,1.37],[2.06,2.3],[2.95,3.45]]},{"d":6.36,"s":[[1.7,1.92],[2.5,3.33],[4.54,4.86],[4.99,5.14]]},{"d":2.21,"s":[[0.6,0.91]]}]}
   };
   var NUM = {rest: "01", blink: "02", m1: "03", m2: "04", m3: "05", smile: "08", big: "09", wink: "10"};
   var src = function (w, k) { return BASE + "img/" + WHO[w].p + NUM[k] + ".webp?v=20261230-v7"; };
@@ -82,7 +82,7 @@ h1{font-size:22px;margin:4px 0 6px;text-align:center}
       $("bubble").textContent = text;
       var fin = function () { if (my !== seq || ended) return; ended = true; if (timer) { clearInterval(timer); timer = null; } setFace(w, i === P.t.length - 1 ? "wink" : "smile"); i++; setTimeout(line, 550); };
       var mute = function () { audio = null; if (my === seq && $("mute")) $("mute").hidden = false; };
-      try { if (!player) throw new Error("audio unavailable"); audio = player; audio.src = BASE + "audio/" + w + "_pr_" + (i + 1) + ".mp3?v=20261230-v7"; audio.onended = fin; audio.onplaying = function () { t0 = Date.now(); }; audio.onerror = mute; var p = audio.play(); if (p && p.catch) p.catch(mute); } catch (e) { mute(); }
+      try { if (!player) throw new Error("audio unavailable"); audio = player; audio.src = BASE + "audio/" + w + "_pr_" + (i + 1) + ".mp3?v=" + (i === 3 ? "20261230-promo2" : "20261230-v7"); audio.onended = fin; audio.onplaying = function () { t0 = Date.now(); }; audio.onerror = mute; var p = audio.play(); if (p && p.catch) p.catch(mute); } catch (e) { mute(); }
       timer = setInterval(function () {
         if (my !== seq) return;
         var t = audio && !isNaN(audio.currentTime) && audio.currentTime > 0 ? audio.currentTime : (Date.now() - t0) / 1000, silent = false;
