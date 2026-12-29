@@ -1,4 +1,4 @@
-/* レオと話そう（会話してくれる相手）　先生用の試し
+/* レオ・キラと話そう（会話してくれる相手）　先生用の試し
    ・1899 だけ。無料。単語トラベルの記録（TT）は、番号を読むだけ。1文字も書かない。
    ・AI・会話の外部送信なし。マイクは任意の端末音声認識のみ。台本（script.js）の中から返事をえらぶだけ。
    ・自分で打った文は、その場で話題を見るだけ。どこにも送らない・残さない（変数もすぐ空にする）。
@@ -9,8 +9,11 @@
   if (!allowed()) return;
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]; }); };
-  var LINES = window.KW_LINES, THEMES = window.KW_THEMES, AUDIO = window.KW_AUDIO, WHO = "b";   // b＝男の子（レオ）。女の子は、声と絵が届いてから
-  var KEY = "tt_kaiwa_teacher_preview_1899_v1";
+  var LINES = window.KW_LINES, THEMES = window.KW_THEMES, AUDIO = window.KW_AUDIO, WHO = "b";   // b＝レオ、g＝キラ。はじめの画面でえらぶ（先生は、どちらも無料）
+  var NAMES = {b: "レオ", g: "キラ"}, NAME = "レオ", WKEY = "tt_kaiwa_teacher_preview_1899_who";
+  try { if (localStorage.getItem(WKEY) === "g") WHO = "g"; } catch (e) {}
+  NAME = NAMES[WHO];
+  var KEY0 = "tt_kaiwa_teacher_preview_1899_v1", KEY = KEY0 + (WHO === "g" ? "_g" : "");   // おぼえることは、レオとキラで、べつべつ
   var app = $("app");
 
   /* ---------- おぼえておくこと（端末の中だけ） ---------- */
@@ -20,21 +23,24 @@
   var ymd = function (d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); };
 
   /* ---------- 絵と声 ---------- */
-  var IMG = {rest: "01", blink: "02", m1: "03", m2: "04", m3: "05", listen: "06", think: "07", smile: "08"};
-  var imgSrc = function (k) { return "img/boy_" + IMG[k] + ".webp"; };
-  Object.keys(IMG).forEach(function (k) { var i = new Image(); i.src = imgSrc(k); });   // 先に読みこんでおく（口の動きが、ちらつかないように）
+  var IMG = {rest: "01", blink: "02", m1: "03", m2: "04", m3: "05", listen: "06", think: "07", smile: "08", big: "09", wink: "10"};
+  var HAS = {b: 10, g: 10};   // 入っている絵の枚数。09（とびきりの笑顔）・10（ウインク）がまだない子は、08（笑顔）で代わりにする
+  var imgSrc = function (k, who) { who = who || WHO; var n = IMG[k]; if (+n > HAS[who]) n = IMG.smile; return "img/" + (who === "g" ? "girl_" : "boy_") + n + ".webp?v=20261230-v7"; };
+  function preload() { Object.keys(IMG).forEach(function (k) { var i = new Image(); i.src = imgSrc(k); }); }   // 先に読みこんでおく（口の動きが、ちらつかないように）
+  preload();
   var face = "rest", timer = null, blinkT = null, audio = null, seq = 0;
   function setFace(k) { face = k; var el = $("who"); if (el && el.getAttribute("data-k") !== k) { el.src = imgSrc(k); el.setAttribute("data-k", k); } }
   function stopTalk() { seq++; if (timer) { clearInterval(timer); timer = null; } if (audio) { try { audio.pause(); } catch (e) {} audio = null; } }
   function startBlink() { if (blinkT) clearInterval(blinkT); blinkT = setInterval(function () { if (face === "rest") { setFace("blink"); setTimeout(function () { if (face === "blink") setFace("rest"); }, 140); } }, 3400); }
-  var AFTER = {"笑顔": "smile", "うれしい": "smile", "考える": "think"};
+  var AFTER = {"笑顔": "smile", "うれしい": "big", "考える": "think", "しんぱい": "think"};
+  var WINK = {bye_1: 1, bye_2: 1, bye_3: 1, pick_any: 1, fav_game: 1, fav_song: 1, pr_4: 1};   // 言い終わったあと、ウインクする言葉
   // 口を動かす。声があれば、声のない時間（s）は口を閉じる。声がなければ、文の長さに合わせて動かす
   function speak(id, done, shown) {
     stopTalk(); var my = seq, L = LINES[id]; if (!L) { if (done) done(); return; }
     var text = L[WHO] || L.b, meta = (AUDIO[WHO] || {})[id], t0 = Date.now(), dur = meta ? meta.d : Math.min(7, 0.6 + text.replace(/[、。！？　\s]/g, "").length * 0.11);
     $("bubble").textContent = shown || text; var nv = $("novoice"); nv.textContent = "（この言葉の声は、まだ入っていません）"; nv.hidden = !!meta;
     var mute = function () { audio = null; if (my === seq && $("novoice")) { $("novoice").textContent = "（声を出せませんでした。字で読んでね）"; $("novoice").hidden = false; } };
-    var ended = false, fin = function () { if (my !== seq || ended) return; ended = true; if (timer) { clearInterval(timer); timer = null; } setFace(AFTER[L.f] || "rest"); if (done) done(); };
+    var ended = false, fin = function () { if (my !== seq || ended) return; ended = true; if (timer) { clearInterval(timer); timer = null; } setFace(WINK[id] ? "wink" : (AFTER[L.f] || "rest")); if (done) done(); };
     var mouths = ["m1", "m2", "m1", "m3", "rest"], step = 0;
     var tick = function () {
       if (my !== seq) return; var t = audio && !isNaN(audio.currentTime) && audio.currentTime > 0 ? audio.currentTime : (Date.now() - t0) / 1000;
@@ -44,14 +50,14 @@
       if (t >= dur + 0.05 || (Date.now() - t0) / 1000 >= dur + 0.6) fin();   // 声の終わりの合図が来ない端末でも、止まらないように、時計でも終わらせる
     };
     if (meta) {
-      try { audio = new Audio("audio/" + WHO + "_" + id + ".mp3"); audio.onended = fin; audio.onplaying = function () { t0 = Date.now(); }; audio.onerror = mute; var p = audio.play(); if (p && p.catch) p.catch(mute); } catch (e) { mute(); }
+      try { audio = new Audio("audio/" + WHO + "_" + id + ".mp3?v=20261230-v7"); audio.onended = fin; audio.onplaying = function () { t0 = Date.now(); }; audio.onerror = mute; var p = audio.play(); if (p && p.catch) p.catch(mute); } catch (e) { mute(); }
     }
     timer = setInterval(tick, 115); tick();
   }
 
   /* ---------- 画面 ---------- */
   function screen(optsHtml) {
-    app.innerHTML = '<div class="card"><div class="stage"><div class="who"><img id="who" data-k="' + face + '" src="' + imgSrc(face) + '" alt="レオ"></div><div class="talk"><p class="name">レオ</p><div class="bubble" id="bubble"></div><p class="novoice" id="novoice" hidden>（この言葉の声は、まだ入っていません）</p></div></div><div class="opts" id="opts">' + (optsHtml || "") + "</div></div>";
+    app.innerHTML = '<div class="card"><div class="stage"><div class="who"><img id="who" data-k="' + face + '" src="' + imgSrc(face) + '" alt="' + NAME + '"></div><div class="talk"><p class="name">' + NAME + '</p><div class="bubble" id="bubble"></div><p class="novoice" id="novoice" hidden>（この言葉の声は、まだ入っていません）</p></div></div><div class="opts" id="opts">' + (optsHtml || "") + "</div></div>";
   }
   function setOpts(html) { var o = $("opts"); if (o) o.innerHTML = html; }
   // 相手が話す → 終わったら、えらぶボタンを出す
@@ -68,7 +74,7 @@
     setOpts(h); setTimeout(function () { if (face === "rest") setFace("listen"); }, 900);
     Array.prototype.forEach.call(document.querySelectorAll(".opt[data-i]"), function (b) { b.onclick = function () { opts[+b.getAttribute("data-i")].go("button"); }; });
     if ($("freeBtn")) $("freeBtn").onclick = function () { freeBox(opts, extra); };
-    if ($("micBtn")) $("micBtn").onclick = function () {
+    if ($("micBtn")) $("micBtn").onclick = function () {   // 声を使う直前に、毎回ひとこと説明する
       setOpts('<p class="tiny">音声を聞き取るため、端末の音声認識サービス（Appleなど）に音声が送られる場合があります。このアプリは録音や聞き取った文章を保存しません。画面のボタンの言葉だけ話してね。</p><button class="opt" id="micAgree">わかった、声で答える</button><button class="opt sub2" id="micCancel">ボタンでえらぶ</button>');
       $("micAgree").onclick = function () { listen(opts, extra); }; $("micCancel").onclick = function () { choices(opts, extra); };
     };
@@ -167,18 +173,18 @@
   var heavyHtml = function () { return '<div class="heavy">' + ["heavy_1", "heavy_2", "heavy_3"].map(function (k) { return esc(LINES[k][WHO] || LINES[k].b); }).join("<br>") + "</div>"; };
   function heavyFlow() {   // ふつうの会話は止める。軽い返事をしない
     stopListen(); stopTalk(); setFace("rest");
-    app.innerHTML = '<div class="card"><div class="stage"><div class="who"><img id="who" data-k="rest" src="' + imgSrc("rest") + '" alt="レオ"></div><div class="talk"><p class="name">レオ</p>' + heavyHtml() + '</div></div><p class="sub">レオは、用意された言葉で話すキャラクターです。きみの話を、人やAIが聞いているわけではありません。だから、本当にこまっていることは、まわりの大人に話してね。</p><button class="btn gray" id="hvBack">はじめの画面にもどる</button></div>';
+    app.innerHTML = '<div class="card"><div class="stage"><div class="who"><img id="who" data-k="rest" src="' + imgSrc("rest") + '" alt="' + NAME + '"></div><div class="talk"><p class="name">' + NAME + "</p>" + heavyHtml() + '</div></div><p class="sub">' + NAME + 'は、用意された言葉で話すキャラクターです。きみの話を、人やAIが聞いているわけではありません。だから、本当にこまっていることは、まわりの大人に話してね。</p><button class="btn gray" id="hvBack">はじめの画面にもどる</button></div>';
     $("hvBack").onclick = home;
   }
   $("helpBtn").onclick = function () {
-    $("sheetin").innerHTML = "<h1>こまったとき</h1>" + heavyHtml() + '<p class="sub">レオは、用意された言葉で話すキャラクターです。人やAIが聞いているわけではありません。</p><button class="btn gray" id="shClose">とじる</button>';
+    $("sheetin").innerHTML = "<h1>こまったとき</h1>" + heavyHtml() + '<p class="sub">' + NAME + 'は、用意された言葉で話すキャラクターです。人やAIが聞いているわけではありません。</p><button class="btn gray" id="shClose">とじる</button>';
     $("sheet").hidden = false; $("shClose").onclick = function () { $("sheet").hidden = true; };
   };
   /* しくみと、プライバシーについて（12/30 上村先生：くわしい説明は、表に大きく出さない。気になった大人が、ボタンを押して読めるようにする） */
   var PRIV = [
-    ["これは、どんなものですか", "レオは、あらかじめ用意した言葉（台本）の中から、返事をえらんで出すキャラクターです。AIではありません。人が、会話を聞いたり、読んだりしているのでもありません。"],
+    ["これは、どんなものですか", "レオとキラは、あらかじめ用意した言葉（台本）の中から、返事をえらんで出すキャラクターです。AIではありません。人が、会話を聞いたり、読んだりしているのでもありません。"],
     ["会話の中身は、だれかに伝わりますか", "伝わりません。このアプリは、えらんだ答えや打った言葉、会話の中身を外部へ送信しません。ただし「声で答える」機能には、下に説明する端末の音声認識サービスによる処理があります。先生（教員）にも、学校にも、このアプリを作った人にも、伝わりません。先生が集める成績のQRコードにも、入りません。"],
-    ["端末の中に、何をおぼえますか", "同じ話をくり返さないために、次のものだけを、この端末の中におぼえます。①ボタンでえらんだ答え（質問の番号と、何番目のボタンか、という数字）　②来た回数と、最後に来た日　③話したテーマ　④気分を聞かれて、元気じゃない答えがつづいた回数（数字だけ）　⑤「いやなことがあった」をえらんだときの、種類（友だち・家・勉強や部活）と日づけ。\n⑤は、次に話すとき「もう、大丈夫？」と聞くためのものです。「もう大丈夫」「この前のことは、わすれてね」をえらぶと、すぐ消えます。何もしなくても、14日で消えます。\n自分で打った言葉そのものは、おぼえません。\nはじめの画面の「全部わすれてもらう」で、いつでも、全部消せます。"],
+    ["端末の中に、何をおぼえますか", "同じ話をくり返さないために、次のものだけを、この端末の中におぼえます。①ボタンでえらんだ答え（質問の番号と、何番目のボタンか、という数字）　②来た回数と、最後に来た日　③話したテーマ　④気分を聞かれて、元気じゃない答えがつづいた回数（数字だけ）　⑤「いやなことがあった」をえらんだときの、種類（友だち・家・勉強や部活）と日づけ。\n⑤は、次に話すとき「もう、大丈夫？」と聞くためのものです。「もう大丈夫」「この前のことは、わすれてね」をえらぶと、すぐ消えます。何もしなくても、14日で消えます。\n自分で打った言葉そのものは、おぼえません。\nはじめの画面で、レオとキラそれぞれの記憶を消すことも、二人の記憶をまとめて消すこともできます。"],
     ["「声で答える」について", "「🎤 声で答える」は、使いたい人だけが使う、おまけの機能です。押したときだけ、端末にもともと入っている「聞き取り」の機能を使います。声でえらべるのは、画面に出ているボタンの内容だけです。\nこのアプリは、声を録音しません。聞き取った文も、ボタンと見くらべたら、すぐ捨てます。\nなお、聞き取りのために、声が、端末を作っている会社（iPadなら Apple）などの音声認識サービスに送られて処理されることがあります。これは、キーボードのマイクで文字を入れるときと、よく似たしくみです。\n使わなくても、すべての会話ができます。"],
     ["心配な言葉があったとき", "命や安全にかかわる言葉、深い悩みを思わせる言葉があったときは、ふつうの会話を止めて、先生や、家の人、近くの信頼できる大人に相談するよう、すすめる言葉を出します。画面の右上の「こまったとき」からも、いつでも同じ言葉を読めます。\nただし、言葉の見つけ方は、完全ではありません。また、先生に知らせが届くしくみは、ありません。気になることがあるときは、直接、声をかけてあげてください。"],
     ["そのほか", "・好きだと言われたときは、気持ちに「ありがとう」と言ったうえで、「画面の中のキャラクターだから、恋人にはなれない」と、やさしく、はっきり伝えます。\n・勉強の質問には、答えを作りません。英語は単語トラベルへ、ほかは「メモして、先生に聞いてみよう」と返します。\n・名前や連絡先は、聞きません。書かないように、とも伝えています。\n・このページは、ふつうのウェブサイトと同じように、インターネットから読みこみます。読みこむときの接続の記録が、配信元（GitHub）に残ることがありますが、会話の中身は、ふくまれません。"]
@@ -192,11 +198,15 @@
   /* ---------- 会話の流れ ---------- */
   function home() {
     stopListen(); stopTalk(); setFace("rest");
-    app.innerHTML = '<div class="card"><div class="who" style="width:44%;max-width:240px;margin:0 auto 8px"><img id="who" data-k="rest" src="' + imgSrc("rest") + '" alt="レオ"></div><h1>レオと話そう</h1>' +
+    app.innerHTML = '<div class="card"><div class="who" style="width:44%;max-width:240px;margin:0 auto 8px"><img id="who" data-k="rest" src="' + imgSrc("rest") + '" alt="' + NAME + '"></div><h1>' + NAME + 'と話そう</h1>' +
+      '<div class="whosel"><button type="button" id="whoB" class="' + (WHO === "b" ? "on" : "") + '"><img src="' + imgSrc("smile", "b") + '" alt="">レオ</button><button type="button" id="whoG" class="' + (WHO === "g" ? "on" : "") + '"><img src="' + imgSrc("smile", "g") + '" alt="">キラ</button></div>' +
       '<div class="note">これは、<b>用意された会話</b>です。人やAIが、きみの話を聞いているわけではありません。<br>えらんだ答えや、打った言葉は、先生にも、だれにも、伝わりません。</div>' +
-      '<div class="note">先生用の試しです。レオの声は、ほとんど入りました。12月30日に足した19の言葉（恋愛・勉強の質問・気にかける言葉など）だけ、まだ字と口の動きだけです。</div>' +
-      '<button class="btn" id="go">話す</button>' + (M.n || M.keep.sub || M.ans || M.care ? '<button class="btn gray small" id="forget">レオがおぼえていることを、全部わすれてもらう</button>' : "") + "<button class=\"privlink\" id=\"privBtn\" type=\"button\">しくみと、プライバシーについて</button></div>";
+      '<div class="note">先生用の試しです。レオとキラを、えらべます（先生は、どちらも無料）。レオの声は、全部入っています。キラの声は、まだこれからです（字と口の動きだけ）。</div>' +
+      '<button class="btn" id="go">話す</button>' + (M.n || M.keep.sub || M.ans || M.care ? '<button class="btn gray small" id="forget">' + NAME + 'がおぼえていることを、全部わすれてもらう</button>' : "") + '<button class="btn gray small" id="forgetBoth">二人の記憶を、全部わすれてもらう</button>' + "<button class=\"privlink\" id=\"privBtn\" type=\"button\">しくみと、プライバシーについて</button></div>";
     $("privBtn").onclick = showPriv;
+    var sw = function (w) { return function () { if (w === WHO) return; stopListen(); stopTalk(); WHO = w; NAME = NAMES[w]; KEY = KEY0 + (w === "g" ? "_g" : ""); try { localStorage.setItem(WKEY, w); } catch (e) {} M = load(); face = "rest"; preload(); home(); }; };
+    $("whoB").onclick = sw("b"); $("whoG").onclick = sw("g");
+    $("forgetBoth").onclick = function () { try { localStorage.removeItem(KEY0); localStorage.removeItem(KEY0 + "_g"); localStorage.removeItem(WKEY); } catch (e) {} M = {v: 1, n: 0, last: "", keep: {}, done: []}; screen(""); say("mem_forget", function () { setTimeout(home, 900); }); };
     $("go").onclick = start; if ($("forget")) $("forget").onclick = function () { M = {v: 1, n: 0, last: "", keep: {}, done: []}; save(); screen(""); say("mem_forget", function () { setTimeout(home, 900); }); };
     startBlink();
   }
@@ -278,7 +288,7 @@
       if (asked) say("mem_again", function () { setTimeout(ask, 300); }); else ask();
     })();
   }
-  function after() { choices([{t: "もう1つ、話す", go: pick}, {t: "レオに、聞いてみる", go: ask}], {end: true}); }
+  function after() { choices([{t: "もう1つ、話す", go: pick}, {t: NAME + "に、聞いてみる", go: ask}], {end: true}); }
   function sayDate() {   // 「今日は、12月」＋「29日だよ。」の2つの声をつなぐ。画面には、1つの文で出す
     var d = new Date(), z = function (n) { return ("0" + n).slice(-2); }, a = "dm_" + z(d.getMonth() + 1), b = "dd_" + z(d.getDate()), full = LINES[a][WHO] + LINES[b][WHO];
     say(a, function () { setTimeout(function () { say(b, function () { setTimeout(after, 500); }, full); }, 60); }, full);
