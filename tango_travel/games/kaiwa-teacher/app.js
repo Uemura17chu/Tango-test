@@ -50,7 +50,7 @@
       if (t >= dur + 0.05 || (Date.now() - t0) / 1000 >= dur + 0.6) fin();   // 声の終わりの合図が来ない端末でも、止まらないように、時計でも終わらせる
     };
     if (meta) {
-      try { audio = new Audio("audio/" + WHO + "_" + id + ".mp3?v=20261230-v7"); audio.onended = fin; audio.onplaying = function () { t0 = Date.now(); }; audio.onerror = mute; var p = audio.play(); if (p && p.catch) p.catch(mute); } catch (e) { mute(); }
+      try { audio = new Audio("audio/" + WHO + "_" + id + ".mp3?v=" + (id === "pr_4" ? "20261230-promo2" : "20261230-v7")); audio.onended = fin; audio.onplaying = function () { t0 = Date.now(); }; audio.onerror = mute; var p = audio.play(); if (p && p.catch) p.catch(mute); } catch (e) { mute(); }
     }
     timer = setInterval(tick, 115); tick();
   }
