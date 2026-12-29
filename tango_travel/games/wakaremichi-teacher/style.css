@@ -60,3 +60,5 @@ select{font:inherit;width:100%;padding:10px;border-radius:12px;border:2px solid 
 .fc.s{width:1.7em;height:1.7em;display:inline-block;margin:0 .2em 0 0;vertical-align:middle}
 @media(min-width:620px){.fc{width:92px;height:92px}.fc.s{width:1.7em;height:1.7em}}
 .hero{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin:0 0 10px;background:#f6e7c3}
+/* 終わりの言葉（12/29 上村先生「これからどうなるかわからない、それはあなた次第」） */
+.q.open{text-align:center;font-weight:900;line-height:2;margin:6px 0 16px}

@@ -10,7 +10,8 @@
   var REF = {hs: 2000, kosen: 1500, u6: 30000, job: 110000};
   var CUT = [[1, 2, "とても大きい"], [0.6, 3, "大きい"], [0.3, 5, "ふつう"], [0.12, 10, "小さい"], [0, 50, "とても小さい"]];
   // 「どんな人になったか」は、ふつうの人生とくらべて、とくに大きく育った力で決める（試し遊び3000回の、まん中の数）
-  var TYPEMED = {T: 6225, Y: 41115, U: 27030, G: 15155, D: 17030, C: 25030, A: 15675, O: 12020, L: 27965, N: 37235};
+  var TYPEMED = {T: 10205, Y: 135400, U: 78040, G: 18195, D: 60030, C: 60450, A: 29835, O: 21270, L: 59105, N: 90790};   // 30歳までの通しで取り直した まん中の値（12/29）
+  var END = 30;   // ゴールの年れい（12/29 上村先生：25歳 → 30歳。医学部など6年の学部や、入り直した人も、仕事につくところまで行けるように）
   function pick(rng, a) { return a[Math.floor(rng() * a.length)]; }
   function sample(rng, a, n) { var b = a.slice(), o = []; while (o.length < n && b.length) o.push(b.splice(Math.floor(rng() * b.length), 1)[0]); return o; }
   function parse(g) { var o = []; (g || "").split(/\s+/).forEach(function (t) { if (t) o.push([t[0], +t.slice(1) || 1]); }); return o; }
@@ -28,7 +29,17 @@
 
   function stageQueue(life, rng, st) {
     var fix = JSON.parse(JSON.stringify(W.WK_FIX[st])), q = [{k: "intro", st: st}];
-    var evs = ev(rng, st, st === 6 ? 0 : 2), at = [Math.max(2, Math.floor(fix.length / 2)), fix.length - 1];
+    /* 大人の道（26〜30歳）：仕事についた年れい（ja）に合わせて、出すマスをえらぶ（12/29 チャットさんの点検：28歳で仕事についた直後に
+       「仕事にも、なれてきた」「はたらき始めて、何年かたった」と出ていた）。
+       マスの a（そのマスの年れい）が、ja ＋ x（そのマスに必要な、はたらいた年数）以上のものだけ出す。30歳のマス（x:0）は、かならず出る。 */
+    var nev = st === 6 ? 0 : 2;
+    if (st === 7) {
+      var ja = life.f.ja === undefined ? life.age : life.f.ja;
+      fix = fix.filter(function (m) { return m.k === "goal" || (m.k === "eng" ? ja <= 27 : m.a >= ja + (m.x || 0)); });
+      nev = ja <= 25 ? 2 : ja <= 27 ? 1 : 0;
+    }
+    var evs = ev(rng, st, nev + (st === 7 ? 1 : 0)), at = [Math.max(2, Math.floor(fix.length / 2)), fix.length - 1];
+    if (st === 7) { if (ja > 25) evs = evs.filter(function (e) { return e.x[0].indexOf("後から入った人") < 0; }); evs = evs.slice(0, nev); }   // 1つ多く引いておき、合わない出来事をはずす
     fix.forEach(function (m, i) {
       if (m.k === "eng") m = engQ(rng);
       if (evs.length && i === at[0]) { var e = evs.shift(); e.base = 1; q.push(e); at.shift(); }
@@ -36,6 +47,7 @@
     });
     // のこった出来事は、最後のマスの前に入れる（最後のマスは、次の道を決めるマスのことが多い）
     while (evs.length) { var e2 = evs.shift(); e2.base = 1; q.splice(q.length - 1, 0, e2); }
+    if (st === 7 && life.f.m === "later") { for (var qi = 0; qi < q.length; qi++) if (q[qi].a >= 29) { q.splice(qi, 0, {k: "marry2"}); break; } }   // 「今はしない」と答えた人に、大人になってからもう一度聞く
     return q;
   }
   function newLife(ci, rng) {
@@ -44,11 +56,13 @@
     return life;
   }
   function nextStage(life, rng) {
-    if (life.st >= 6) return;
+    if (life.st >= 7) return;
+    if (life.st === 6 && life.f.ja === undefined) life.f.ja = life.age;   // 仕事についた年れい（前の版でとちゅうだった人生は、ここで入れる）
     life.st++; life.age = Math.max(life.age, W.WK_STAGES[life.st].a0);
-    if (life.st === 6) life.age = Math.min(25, Math.max(life.age, (life.f.edu === "6" || life.f.redo ? 24 : 22) + (life.f.ron || 0)));
+    if (life.st === 6) life.age = Math.min(END, Math.max(life.age, (life.f.edu === "6" || life.f.redo ? 24 : 22) + (life.f.ron || 0)));
     life.q = life.q.concat(stageQueue(life, rng, life.st));
   }
+  function u6again(life, m) { return (m.redo ? 20 : 18) + 6 + (life.f.ron || 0) + 1 <= END; }   // もう1年受け直しても、卒業が30歳までに間に合うか
   function log(life, head, text) { life.log.push([head, text]); }
   /* ---------- 資格と、学ぶ課程（12/29 チャットさんの点検で直した） ----------
      f：この課程（のどれか）を出ていることが必要　y：その課程の年数　ex：そのあと、さらに必要な年数（大学院・上の課程など）
@@ -83,7 +97,7 @@
     else if (r.edu) { study = (eduOK(life, r.edu) ? 0 : r.y) + ex; way = r.edu === "u" ? "大学" : "専門学校・大学など"; }
     var ex2 = r.exp !== undefined ? Math.max(0, r.exp - worked(life)) : Infinity, years = Math.min(study, ex2), byExp = ex2 < study;
     var txt = byExp ? "あと" + years + "年、はたらいて経験をつむ" : (r.f ? (enr[way] !== undefined ? way + "を卒業する" : way + "で学ぶ（" + r.y + "年）") : way + "で学ぶ") + (ex ? "＋さらに" + ex + "年" : "");
-    return {ok: years === 0, years: years, byExp: byExp, way: way, txt: txt, note: r.note || "", late: life.age + years > 25};
+    return {ok: years === 0, years: years, byExp: byExp, way: way, txt: txt, note: r.note || "", late: life.age + years > END};
   }
   function need(life, name) { return status(life, name).ok; }
 
@@ -100,19 +114,23 @@
       case "eng": var q = W.WK_ENG[m.qi]; return {t: "eng", ic: "🗣️", scene: q[0], q: q[1], o: m.ord.map(function (j) { return q[2 + j]; })};
       case "club": return ch("🏅", "中学生になった。部活は、どうする？", W.WK_CLUBS.map(function (x) { return x[0]; }), {big: 1});
       case "clubev": return {t: "event", ic: "🏅", text: (W.WK_CLUBS[life.f.club] ? "【" + W.WK_CLUBS[life.f.club][2] + "】" : "") + W.WK_CLUBEV[m.x === undefined ? 0 : m.x][0]};
-      case "after15": return ch("🧭", "もうすぐ15歳。中学を出たら、どの道へ進む？", ["高校を受ける", "高専（5年間、技術を深く学ぶ学校）を受ける", "はたらきながら学ぶ（定時制・通信制の高校）"], {big: 1});
+      case "after15": return ch("🧭", "もうすぐ15歳。中学を出たら、どの道へ進む？", ["高校を受ける", "高専（5年間、技術を深く学ぶ学校）を受ける", "通信制の高校に進む（学ぶ時間と場所を、自分で決める）", "定時制の高校に進む（昼・夕方・夜から、自分に合う時間に通う）"], {big: 1});
       case "hspick": return ch("🏫", "どんな高校を受ける？　（その高校に合う力が大きいほど、受かりやすい）", W.WK_HS.map(function (x) { return x[0] + "　［" + x[1].split("").map(function (c) { return NAME[c]; }).join("・") + "］"; }));
       case "roul": var lv = level(life, m.keys, REF[m.ref]); return {t: "roul", ic: "🎡", title: m.title, keys: m.keys.split("").map(function (c) { return NAME[c]; }), mult: lv.mult, word: lv.word, n: lv.n};
       case "track":
         if (life.f.path === "kosen") return ch("⚙️", "高専に入った。どの学科で学ぶ？", ["機械・電気", "情報", "建築"], {big: 1});
-        if (life.f.path === "work") return ch("🧰", "はたらきながら学ぶ毎日が始まった。昼の仕事は？", ["工場ではたらく", "お店ではたらく", "介護や保育の仕事を手伝う"], {big: 1});
+        if (life.f.path === "tsushin") return ch("🗓️", "通信制の高校での毎日が始まった。\nこの道をえらぶ理由は、人それぞれ。きみは、何をいちばん大事にする？", ["好きなこと・夢と、両立する", "自分のペースで、じっくり学ぶ", "少ない人数の中で、少しずつ人とつながる", "はたらいて、社会を知る"], {big: 1});
+        if (life.f.path === "teiji") return ch("🗓️", "定時制の高校での毎日が始まった。\nこの道をえらぶ理由は、人それぞれ。きみは、何をいちばん大事にする？", ["好きなこと・夢と、両立する", "自分のペースで、じっくり学ぶ", "少ない人数の中で、少しずつ人とつながる", "はたらいて、社会を知る"], {big: 1});
         return ch("📚", "高校生になった。どちらを中心に学ぶ？", ["文系（国語・社会・英語）", "理系（数学・理科）", "どちらも広く"], {big: 1});
       case "after18":
         if (life.f.path === "kosen") return ch("🧭", "18歳。高専は、あと2年ある。そのあとは？", ["高専を卒業して、はたらく", "高専から大学に編入する"], {big: 1});
         return ch("🧭", "18歳。卒業したら、どの道へ進む？", ["大学へ進む", "専門学校へ進む", "はたらく"], {big: 1});
       case "unipick": return ch("🎓", "どの学部で学ぶ？", W.WK_UNI.map(function (x) { return x[0]; }).concat(["6年制の学部（医・歯・薬・獣医）を受ける"]), {big: 1});
       case "u6pick": return ch("🩺", "どの学部を受ける？　（試験はルーレット）", W.WK_UNI6.map(function (x) { return x[0]; }));
-      case "u6fail": return ch("🌧️", "不合格だった。でも、力はへっていない。ねばり強さは、ふえた。\nどうする？", ["別の学部をえらぶ", "1年、勉強をつづけて、もう一度受ける"]);
+      case "u6fail":
+        // もう1年受け直すと、卒業が30歳をこえるときは、「受け直す」を出さない（12/29 チャットさんの点検：受け直しつづけると31歳になっていた）
+        if (!u6again(life, m)) return ch("🌧️", "不合格だった。でも、力はへっていない。ねばり強さは、ふえた。\n（これ以上受け直すと、卒業が" + END + "歳をこえる）\nどうする？", ["別の学部をえらぶ", "それでも、めざしつづける（" + END + "歳のゴールは「めざしているとちゅう」になる）"]);
+        return ch("🌧️", "不合格だった。でも、力はへっていない。ねばり強さは、ふえた。\nどうする？", ["別の学部をえらぶ", "1年、勉強をつづけて、もう一度受ける"]);
       case "senpick": return ch("🏫", "どの専門学校で学ぶ？", W.WK_SEN.map(function (x) { return x[0]; }), {big: 1});
       case "course": return ch("📋", m.sch + "。どの資格の課程で学ぶ？\n（資格ごとに、学ぶ課程が決まっている）", W.WK_COURSE[m.sch].map(function (x) { return x + "の課程"; }), {big: 1});
       case "workpick": return ch("💼", "どんなふうに、はたらき始める？", W.WK_WORK18.map(function (x) { return x[0]; }), {big: 1});
@@ -124,7 +142,7 @@
         return ch("💭", "ある日、ふと思った。「やっぱり、これがやりたい」。\n道は、とちゅうで変えてもいい。", ["このまま進む", "別の学校に入り直す（2年、遠回りになる。でも、今までの経験は力として残る）"], {big: 1});
       case "repick": return ch("🔁", "どこに入り直す？", ["大学", "専門学校", "6年制の学部（医・歯・薬・獣医）"]);
       case "jobpick": return {t: "jobpick", ic: "🧭", first: !life.f.tried};
-      case "jobfail": var o = []; if (life.age < 25) o.push("1年、力をのばして、もう一度受ける"); o.push("ほかの仕事をえらぶ"); if (life.age >= 25) o.push("この夢を、追いつづける"); return ch("🌧️", "「" + m.job.n + "」は、今回は不合格だった。\nでも、力はへっていない。ねばり強さは、ふえた。どうする？", o);
+      case "jobfail": var o = []; if (life.age < END) o.push("1年、力をのばして、もう一度受ける"); o.push("ほかの仕事をえらぶ"); if (life.age >= END) o.push("この夢を、追いつづける"); return ch("🌧️", "「" + m.job.n + "」は、今回は不合格だった。\nでも、力はへっていない。ねばり強さは、ふえた。どうする？", o);
       case "workev": return {t: "event", ic: "💼", text: (m.friend ? "【中学の仲間】こまっていたとき、" + m.friend + "の仲間が、助けに来てくれた。「昔、助けてもらったからな」。" : "【" + (life.job ? life.job.n : "仕事") + "】" + W.WK_WORKEV[m.x][0])};
       case "goal": return {t: "goal"};
     }
@@ -142,6 +160,7 @@
       case "c":
         o = m.o[idx]; count(m.o.length);
         if (o[4] === "subj") { ins(life, [{k: "c", ic: "✏️", q: "どの教科を、のばす？", o: W.WK_SUBJ}]); break; }
+        if (m.a) life.age = Math.min(END, Math.max(life.age, m.a));
         add(o[1]); r.text = o[2]; if (m.big) log(life, m.big, o[3] || o[0]);
         break;
       case "len":
@@ -158,10 +177,16 @@
         var cx = sample(rng, [0, 1, 2, 3, 4], 5); for (var c2 = life.i + 1; c2 < life.q.length; c2++) if (life.q[c2].k === "clubev") life.q[c2].x = cx.pop();
         break;
       case "clubev": var ce = W.WK_CLUBEV[m.x === undefined ? 0 : m.x], cl = W.WK_CLUBS[life.f.club || 0]; if (ce[1]) add(cl[1].replace(/2/g, "1")); add(ce[2]); break;
-      case "after15": count(3);
+      case "after15": count(4);
         if (idx === 0) { life.f.path = "hs"; ins(life, [{k: "hspick"}]); }
         else if (idx === 1) { ins(life, [{k: "roul", ref: "kosen", id: "kosen", keys: "MRG", title: "高専の入学試験"}]); }
-        else { life.f.path = "work"; life.f.wf = 15; life.f.school = "定時制・通信制の高校"; log(life, "中学を出てから", "はたらきながら学ぶ"); add("N2 S1"); r.text = "昼ははたらき、夜や休みの日に学ぶ。大変だけれど、自分で決めた道だ。"; }
+        /* 通信制・定時制（12/29 上村先生「はたらきながらとは限らない。最近多い道」「特に大阪では、どのような生徒が選択しているか調べて、うまく表現して」）
+           調べたこと：通信制は全国で約31万人、高校生のおよそ10人に1人（文部科学省 学校基本調査 令和8年度）。えらぶ理由は、自分のペースで学びたい・
+           好きなことや夢と両立したい・人の多い教室が合わなかった・体調に合わせたい・はたらきたい、など。大阪府の定時制は、夜だけでなく、昼・夕方・夜から
+           時間をえらべる学校があり、はたらく人だけでなく、学校に行きづらかった経験のある人、日本語を学んでいる人など、いろいろな人が学んでいる（大阪府教育庁
+           「府立高校改革グランドデザイン」令和7年3月）。ゲームでは「どんな人が行くか」と決めつけず、「何を大事にしてえらぶか」で書く。 */
+        else if (idx === 2) { life.f.path = "tsushin"; life.f.school = "通信制の高校"; log(life, "中学を出てから", "通信制の高校"); add("D1 N1 A1"); r.text = "通信制の高校に進んだ。\n今、高校生のおよそ10人に1人が、この道をえらんでいる。\n学ぶ時間も、学ぶ場所も、自分で決める。時間の使い方は、きみしだいだ。"; }
+        else { life.f.path = "teiji"; life.f.school = "定時制の高校"; log(life, "中学を出てから", "定時制の高校"); add("Y1 N1 L1"); r.text = "定時制の高校に進んだ。\n昼・夕方・夜から、自分に合う時間をえらんで通う。\n年れいも、生まれた国も、くらし方も、いろいろな仲間がいる。"; }
         break;
       case "hspick": count(W.WK_HS.length); ins(life, [{k: "roul", ref: "hs", id: "hs", x: idx, keys: W.WK_HS[idx][1], title: W.WK_HS[idx][0] + "の入学試験"}]); break;
       case "roul":
@@ -176,22 +201,22 @@
           log(life, "中学を出てから", life.f.school);
         } else if (m.id === "u6") {
           var u = W.WK_UNI6[m.x];
-          if (r.pass) { life.f.edu = "6"; life.f.field = u[0]; add(u[2]); log(life, m.redo ? "入り直した" : "18歳から", u[0]); enroll(life, u[0], (m.redo ? 20 : 18) + 6 + (life.f.ron || 0)); r.text = "合格！　" + u[0] + "で、6年間学ぶ。" + (m.redo ? "\n（卒業は" + ((m.redo ? 20 : 18) + 6 + (life.f.ron || 0)) + "歳。25歳のときは、まだ学んでいるとちゅうになる）" : ""); if (m.redo) life.f.redo = 1; }
+          if (r.pass) { life.f.edu = "6"; life.f.field = u[0]; add(u[2]); log(life, m.redo ? "入り直した" : "18歳から", u[0]); enroll(life, u[0], (m.redo ? 20 : 18) + 6 + (life.f.ron || 0)); r.text = "合格！　" + u[0] + "で、6年間学ぶ。" + (m.redo ? "\n（卒業は" + ((m.redo ? 20 : 18) + 6 + (life.f.ron || 0)) + "歳。遠回りだけれど、今までの経験は力として残る）" : ""); if (m.redo) life.f.redo = 1; }
           else { add("N1"); ins(life, [{k: "u6fail", x: m.x, redo: m.redo}]); r.text = ""; }
         } else if (m.id === "job") {
           life.f.tried = 1;
           if (r.pass) {
-            life.job = m.job; log(life, "えらんだ仕事", m.job.n); r.text = "合格！　「" + m.job.n + "」として、はたらき始める。" + (REQ[m.job.n] && REQ[m.job.n].note ? "\n（" + REQ[m.job.n].note + "）" : ""); if (life.f.wf === undefined) life.f.wf = life.age;
+            life.job = m.job; life.f.ja = life.age; log(life, "えらんだ仕事", m.job.n); r.text = "合格！　「" + m.job.n + "」として、はたらき始める。" + (REQ[m.job.n] && REQ[m.job.n].note ? "\n（" + REQ[m.job.n].note + "）" : ""); if (life.f.wf === undefined) life.f.wf = life.age;
             var w = sample(rng, [0, 1, 2, 3, 4, 5], 2).map(function (x) { return {k: "workev", x: x}; });
             if (life.f.club !== undefined && life.f.club < 7) w.splice(1, 0, {k: "workev", friend: W.WK_CLUBS[life.f.club][2]});
-            if (life.f.m === "later") w.push({k: "marry2"});
-            w.push({k: "goal"}); ins(life, w);
+            ins(life, w);   // このあと「大人の道（26〜30歳）」へ進み、30歳でゴール
           } else { add("N1", W.WK_BASE[5]); ins(life, [{k: "jobfail", job: m.job}]); }
         }
         break;
-      case "track": count(3);
-        var TR = life.f.path === "kosen" ? [["G3 R1 M1", "機械・電気科"], ["M2 G2 A1", "情報科"], ["M1 G2 A2", "建築科"]] : life.f.path === "work" ? [["G3 N1", "工場ではたらきながら"], ["O2 Y1 L1", "お店ではたらきながら"], ["Y3 T1", "介護・保育を手伝いながら"]] : [["K2 S2 E1", "文系"], ["M2 R2 G1", "理系"], ["K1 M1 S1 R1 E1", "文系も理系も"]];
-        add(TR[idx][0]); log(life, "15〜18歳", TR[idx][1]); r.text = "新しい毎日が始まった。"; break;
+      case "track": var flex = life.f.path === "tsushin" || life.f.path === "teiji"; count(flex ? 4 : 3);
+        var TR = life.f.path === "kosen" ? [["G3 R1 M1", "機械・電気科"], ["M2 G2 A1", "情報科"], ["M1 G2 A2", "建築科"]] : flex ? [["A2 C2", "好きなこと・夢と両立しながら"], ["K1 M1 S1 E1 N1", "自分のペースで学びながら"], ["Y2 D1 U1", "少しずつ人とつながりながら"], ["O1 L1 N1 G1", "はたらきながら"]] : [["K2 S2 E1", "文系"], ["M2 R2 G1", "理系"], ["K1 M1 S1 R1 E1", "文系も理系も"]];
+        if (flex && idx === 3) life.f.wf = 15;   // はたらくことをえらんだときだけ、15歳からはたらいた年数に数える
+        add(TR[idx][0]); log(life, "15〜18歳", TR[idx][1]); r.text = flex ? ["好きなことに使える時間が、たっぷりある。その分、自分で計画を立てる力が育つ。", "わかるところまでもどって、自分の速さで進む。それも、りっぱな学び方だ。", "あいさつから。ひとこと話すところから。少しずつ、安心できる人がふえていく。", "はたらいて、お金をもらう。学校とはちがう学びが、そこにある。"][idx] : "新しい毎日が始まった。"; break;
       case "after18":
         if (life.f.path === "kosen") { count(2); if (idx === 0) { life.age = 20; life.f.wf = 20; add("G2 N1", W.WK_BASE[5]); log(life, "18歳から", "高専を卒業して、はたらく"); r.text = "20歳で高専を卒業した。学んだ技術を、仕事で使う。"; } else { life.f.edu = "u"; life.f.field = "工学部（編入）"; enroll(life, "工学部", 22); add("G2 M2", W.WK_BASE[5]); log(life, "18歳から", "高専から大学に編入"); r.text = "20歳で高専を卒業して、大学の3年生に編入した。"; } break; }
         count(3); ins(life, [{k: idx === 0 ? "unipick" : idx === 1 ? "senpick" : "workpick"}]); break;
@@ -202,6 +227,7 @@
       case "u6pick": count(4); ins(life, [{k: "roul", ref: "u6", id: "u6", x: idx, keys: W.WK_UNI6[idx][1], title: W.WK_UNI6[idx][0] + "の入学試験", redo: m.redo}]); break;
       case "u6fail": count(2);
         if (idx === 0) ins(life, [{k: "unipick", redo: m.redo}]);
+        else if (!u6again(life, m)) { life.aim = {n: W.WK_UNI6[m.x][0]}; life.f.aimStudy = 1; life.f.aimTxt = "受験の勉強をつづけているところ"; add("N3 R2", W.WK_BASE[5]); log(life, "めざしている道", W.WK_UNI6[m.x][0] + "をめざして、勉強をつづける"); life.age = END; life.q.splice(life.i + 1, life.q.length, {k: "goal"}); r.text = "あきらめない。受かるまで、勉強をつづけると決めた。\n今までの勉強は、全部、力として残っている。"; }
         else { life.age++; life.f.ron = (life.f.ron || 0) + 1; add("R3 M1 N2", W.WK_BASE[5]); ins(life, [{k: "roul", ref: "u6", id: "u6", x: m.x, keys: W.WK_UNI6[m.x][1], title: W.WK_UNI6[m.x][0] + "の入学試験（2回目）", redo: m.redo}]); r.text = "1年、勉強をつづけた。力がのびた。"; }
         break;
       case "senpick": count(W.WK_SEN.length); life.f.edu = "s"; life.f.field = W.WK_SEN[idx][0]; add(W.WK_SEN[idx][1], W.WK_BASE[5]); if (m.redo) life.f.redo = 1;
@@ -229,7 +255,7 @@
         else { life.aim = m.job; ins(life, [{k: "goal"}]); }
         break;
       case "workev": add(m.friend ? "Y1 L1" : W.WK_WORKEV[m.x][1]); break;
-      case "goal": life.done = true; life.age = 25; return r;
+      case "goal": life.done = true; life.age = END; return r;
     }
     life.i++;
     if (life.i >= life.q.length) nextStage(life, rng);
@@ -258,7 +284,7 @@
   }
   function company(life, ii, ri) { var a = W.WK_IND[ii], b = W.WK_ROLES[ri], s = b.s; a.s.split("").forEach(function (c) { if (s.indexOf(c) < 0) s += c; }); var co = a.co[(ii + ri) % a.co.length]; return info(life, {n: co + "（" + a.n + "）の" + b.n.replace(/（.*$/, ""), s: s, c: "会社員", p: b.d}); }
   // 仕事をえらぶ。受けるための課程や経験が足りないときは、go=true で「学ぶ／経験をつむ」を選んだことになる。
-  // 25歳までに終わらないときは、試験には進まず、「めざして学んでいるとちゅう」のゴールになる。
+  // 30歳までに終わらないときは、試験には進まず、「めざして学んでいるとちゅう」のゴールになる。
   function chooseJob(life, j, rng, go) {
     var job = {n: j.n, s: j.s}, r = {text: "", gains: []}, st = status(life, j.n);
     mulCombo(life, 10);
@@ -266,11 +292,11 @@
       if (!go) return {needRedo: true, needTxt: st.txt, years: st.years, late: st.late};
       var up = job.s.split("").map(function (c) { return c + Math.min(6, st.years + 1); }).join(" ");
       if (st.late) {
-        var left = 25 - life.age; life.aim = job; life.f.aimStudy = 1; life.f.aimTxt = st.byExp ? "経験をつんでいるところ" : "学んでいるところ";
+        var left = END - life.age; life.aim = job; life.f.aimStudy = 1; life.f.aimTxt = st.byExp ? "経験をつんでいるところ" : "学んでいるところ";
         r.gains = gain(life, job.s.split("").map(function (c) { return c + Math.max(1, left); }).join(" "));
         log(life, "めざす道", "「" + job.n + "」をめざして、" + (st.byExp ? "経験をつみ始めた" : st.way + "で学び始めた"));
-        life.age = 25; life.q[life.i] = {k: "goal"};
-        r.text = "「" + job.n + "」になるには、" + st.txt + "ことが必要。25歳までには終わらない。\nそれでも、めざして歩き始めた。"; r.goal = true; return r;
+        life.age = END; life.q[life.i] = {k: "goal"};
+        r.text = "「" + job.n + "」になるには、" + st.txt + "ことが必要。" + END + "歳までには終わらない。\nそれでも、めざして歩き始めた。"; r.goal = true; return r;
       }
       life.age += st.years; r.gains = gain(life, up);
       if (!st.byExp) { var rq = REQ[j.n]; if (rq.f) enroll(life, st.way, life.age - (rq.ex || 0)); else life.f.edu = rq.edu === "u" && life.f.edu !== "6" ? "u" : (life.f.edu === "h" ? "s" : life.f.edu); life.f.redo = 1; }

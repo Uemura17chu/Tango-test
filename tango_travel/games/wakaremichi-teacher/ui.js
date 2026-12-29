@@ -67,8 +67,8 @@
     if (!registered()) { show('<div class="card"><div class="big">🧭</div><h1>人生 分かれ道ゲーム</h1><p class="q">先に、単語トラベルで出席番号を登録してね。</p><a class="btn" href="../../index.html">単語トラベルへ</a></div>'); return; }
     if (tester()) h += '<div class="note">先生用試作です。本番イラストを使用しています。コイン・生徒の学習記録は変更しません。</div>';
     h += '<div class="card"><img class="hero" src="img/cover.webp" alt=""><h1>人生 分かれ道ゲーム</h1>' +
-      '<p class="q" style="text-align:center">生まれてから、25歳まで。\nどの道を行くかは、きみが決める。</p>' +
-      '<p class="sub">・分かれ道は、自分でえらぶ。とちゅうで道を変えてもいい。<br>・力は、へらない。失敗しても、何かの力がふえる。<br>・仕事の試験と面接だけは、ルーレット。力が大きいほど、受かりやすい。<br>・1回は、10〜15分くらい。とちゅうでやめても、つづきから遊べる。</p>';
+      '<p class="q" style="text-align:center">生まれてから、30歳まで。\nどの道を行くかは、きみが決める。</p>' +
+      '<p class="sub">・分かれ道は、自分でえらぶ。とちゅうで道を変えてもいい。<br>・力は、へらない。失敗しても、何かの力がふえる。<br>・仕事の試験と面接だけは、ルーレット。力が大きいほど、受かりやすい。<br>・1回は、15分くらい。とちゅうでやめても、つづきから遊べる。</p>';
     if (life && !life.done) h += '<button class="btn gold" id="cont">つづきから（' + esc(WK_CHARS[life.ch].n) + "・" + life.age + '歳）</button><button class="btn gray" id="new">この人生をやめて、新しい人生を始める（' + COST + "コイン）</button>";
     else h += '<button class="btn gold" id="new">新しい人生を始める（' + (tester() ? "先生は0" : COST) + "コイン）</button>";
     h += '<p class="sub" style="text-align:center;margin:10px 0 0">この試作で使うコイン：' + num(coins()) + "</p></div>";
@@ -154,7 +154,7 @@
     };
   }
   function jobRow(j, tag) {
-    return '<button class="job" data-n="' + esc(j.n) + '">' + (tag ? '<span class="tag ' + (tag === "出会いから" ? "t3" : tag === "新しい挑戦" ? "t2" : "") + '">' + esc(tag) + "</span>" : "") + (j.ok ? "" : '<span class="tag need">' + (j.late ? "25歳では、まだ学ぶとちゅう" : (j.byExp ? "経験が" : "学ぶ年数が") + "あと" + j.years + "年必要") + "</span>") +
+    return '<button class="job" data-n="' + esc(j.n) + '">' + (tag ? '<span class="tag ' + (tag === "出会いから" ? "t3" : tag === "新しい挑戦" ? "t2" : "") + '">' + esc(tag) + "</span>" : "") + (j.ok ? "" : '<span class="tag need">' + (j.late ? "30歳では、まだとちゅう" : (j.byExp ? "経験が" : "学ぶ年数が") + "あと" + j.years + "年必要") + "</span>") +
       "<b>" + esc(j.n) + "</b><small>合う力：" + esc(j.keys.join("・")) + '（' + esc(j.word) + "）" + (j.late ? "　→　えらぶと、「めざしているとちゅう」のゴールになる" : "　→　<b class=\"m" + j.mult + '">' + j.mult + "の倍数で合格</b>") + "</small></button>";
   }
   function jobpick(v) {
@@ -173,7 +173,7 @@
     var life = D.life;
     sheet("<h2>" + esc(j.n) + "</h2>" + (j.p ? '<p class="sub">' + esc(j.p) + (j.l ? "<br>資格：" + esc(j.l) : "") + "</p>" : "") + (j.note ? '<p class="sub">' + esc(j.note) + "</p>" : "") +
       "<p>合う力：<b>" + esc(j.keys.join("・")) + "</b>（" + esc(j.word) + "）" + (j.ok || !j.late ? "<br>試験・面接は、<b class=\"m" + j.mult + '">' + j.mult + "の倍数で合格</b>（100のうち" + j.cnt + "こ）" : "") + "</p>" +
-      (j.ok ? "" : '<div class="warn">この仕事の試験を受けるには、<b>' + esc(j.needTxt) + "</b>ことが必要。" + (j.late ? "今は" + life.age + "歳なので、25歳までには終わらない。それでも、めざして歩き始めることはできる（25歳のゴールは「めざしているとちゅう」になる）。" : "あと" + j.years + "年かかる（" + (life.age + j.years) + "歳で試験）。そのあいだに、この仕事に合う力がのびる。") + "</div>") +
+      (j.ok ? "" : '<div class="warn">この仕事の試験を受けるには、<b>' + esc(j.needTxt) + "</b>ことが必要。" + (j.late ? "今は" + life.age + "歳なので、30歳までには終わらない。それでも、めざして歩き始めることはできる（30歳のゴールは「めざしているとちゅう」になる）。" : "あと" + j.years + "年かかる（" + (life.age + j.years) + "歳で試験）。そのあいだに、この仕事に合う力がのびる。") + "</div>") +
       '<button class="btn gold" id="jy">' + (j.ok ? "この仕事を受ける" : j.late ? "めざして、歩き始める" : (j.byExp ? "経験をつんで" : "学んで") + "、この仕事をめざす") + '</button><button class="btn gray" id="jn">ほかも見る</button>');
     $("jn").onclick = closeSheet;
     $("jy").onclick = function () {
@@ -188,11 +188,11 @@
     if (!life.done) { L.act(life, 0, Math.random); var g0 = L.goal(life); D.album.unshift({d: today(), ch: c.n, ic: g0.ic, type: g0.type, job: g0.job || (g0.aim ? "「" + g0.aim + "」をめざしている" : "これから見つける")}); D.album = D.album.slice(0, 30); save(); }
     var g = L.goal(life); chrome(true);
     var jobLine = g.job ? "仕事：<b>" + esc(g.job) + "</b>" : g.aim ? (g.study ? "「" + esc(g.aim) + "」をめざして、" + esc(g.aimTxt || "学んでいるところ") : "「" + esc(g.aim) + "」の夢を、追いつづけているところ") : "仕事は、これから見つける";
-    var praise = g.job ? "えらんだ道も、ぐうぜんの出来事も、全部がきみの力になった。" : "25歳は、ゴールではなく、とちゅう。夢に向かって歩いている今のきみも、りっぱな大人だ。";
-    show('<div class="card"><img class="hero" src="img/goal.webp" alt=""><div class="big">' + g.ic + '</div><p class="sub" style="text-align:center">25歳になった ' + face(life.ch, 1) + esc(c.n) + ' は……</p><h1>' + esc(g.type) + '</h1><p class="sub" style="text-align:center">ふつうの人生とくらべて、とくに大きく育った力：<b>' + esc(g.grew) + '</b></p><p class="q" style="text-align:center">' + jobLine + '</p><div class="res" style="text-align:center">ここまで、よく歩いてきたね。\n' + praise + "</div></div>" +
+    var praise = g.job ? "えらんだ道も、ぐうぜんの出来事も、全部がきみの力になった。" : "30歳は、ゴールではなく、とちゅう。夢に向かって歩いている今のきみも、りっぱな大人だ。";
+    show('<div class="card"><img class="hero" src="img/goal.webp" alt=""><div class="big">' + g.ic + '</div><p class="sub" style="text-align:center">30歳になった ' + face(life.ch, 1) + esc(c.n) + ' は……</p><h1>' + esc(g.type) + '</h1><p class="sub" style="text-align:center">ふつうの人生とくらべて、とくに大きく育った力：<b>' + esc(g.grew) + '</b></p><p class="q" style="text-align:center">' + jobLine + '</p><div class="res" style="text-align:center">ここまで、よく歩いてきたね。\n' + praise + "</div></div>" +
       '<div class="card"><h2>🛤️ 歩いてきた道</h2><ul class="log">' + g.log.map(function (x) { return "<li><small>" + esc(x[0]) + "</small>" + esc(x[1]) + "</li>"; }).join("") + '</ul><p class="sub">この人生は、<b>' + esc(g.combo) + "</b>" + (/数$/.test(g.combo) ? "の通りの中の、" : "の中の、") + "たった1つ。まったく同じ人生の人は、まずいない。</p></div>" +
-      '<div class="card"><h2>📊 25歳の力（合計 ' + num(g.total) + "）</h2><p class=\"sub\">生まれたときは、合計100だった。</p>" + statsHTML(life.s) + "</div>" +
-      '<div class="card"><button class="btn gold" id="again">もう一度、ちがう人生を歩く（' + (tester() ? "先生は0" : COST) + 'コイン）</button><a class="btn gray" href="../../index.html" style="text-decoration:none">単語トラベルへもどる</a></div>');
+      '<div class="card"><h2>📊 30歳の力（合計 ' + num(g.total) + "）</h2><p class=\"sub\">生まれたときは、合計100だった。</p>" + statsHTML(life.s) + "</div>" +
+      '<div class="card"><p class="q open">30歳。ここまでが、きみの歩いてきた道。\nこの先は、まだ決まっていない。\nこれからどうなるかは、きみしだいだ。</p><button class="btn gold" id="again">もう一度、ちがう人生を歩く（' + (tester() ? "先生は0" : COST) + 'コイン）</button><a class="btn gray" href="../../index.html" style="text-decoration:none">単語トラベルへもどる</a></div>');
     $("statBtn").hidden = true;
     $("again").onclick = function () { D.life = null; save(); pickChar(); };
   }
