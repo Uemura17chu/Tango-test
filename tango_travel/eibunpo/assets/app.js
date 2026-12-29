@@ -592,7 +592,7 @@
     if (vInfo) {
       actions.appendChild(h("button", { type: "button", class: "btn sub video-btn", onclick: function () {
         if (vOpen) { vOpen.remove(); vOpen = null; return; }
-        vOpen = videoPanel(vInfo, "この文法のミニ授業です。"); vSlot.appendChild(vOpen);
+        vOpen = videoPanel(vInfo, "この文法のミニ授業です。", q); vSlot.appendChild(vOpen);
         vOpen.scrollIntoView({ behavior: "smooth", block: "nearest" });
       } }, ["📺 ミニ授業を見る"]));
     }
@@ -623,7 +623,7 @@
       if (!ok && vInfo) {   // まちがえたときは、対応するミニ授業を解説の下に出して、見るようにすすめる
         if (vOpen) { vOpen.remove(); vOpen = null; }
         var vb = actions.querySelector(".video-btn"); if (vb) vb.remove();   // 下の解説に出したので、ボタンは消す
-        fb.appendChild(videoPanel(vInfo, "まちがえたときは、このミニ授業（約" + vInfo.sec + "秒）で確かめてから、次へ進もう。"));
+        fb.appendChild(videoPanel(vInfo, "まちがえたときは、このミニ授業で確かめてから、次へ進もう。", q));
       }
       fbSlot.appendChild(fb);
       fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -642,8 +642,10 @@
     var V = window.GR_VIDEOS; if (!V || !q) return null;
     var k = V.byQuestion[q.id]; return k == null ? null : V.videos[k];
   }
-  function videoPanel(v, lead) {
-    var vid = h("video", { class: "mini-video", src: (window.GR_VIDEOS.base || "") + v.src, controls: "", playsinline: "", "webkit-playsinline": "", preload: "metadata" });
+  function videoPanel(v, lead, q) {
+    // 場面がいくつかある動画（仮定法など）は、その問題に合う場面から始める（12/29）。#t=秒 は、動画の決まった書き方
+    var sc = q && window.GR_VIDEOS.sceneByQuestion && v.scenes ? window.GR_VIDEOS.sceneByQuestion[q.id] : 0, at = sc && v.scenes[sc - 1] ? "#t=" + v.scenes[sc - 1] : "";
+    var vid = h("video", { class: "mini-video", src: (window.GR_VIDEOS.base || "") + v.src + at, controls: "", playsinline: "", "webkit-playsinline": "", preload: "metadata" });
     vid.addEventListener("play", function () { if (HOOKS.stopAudio) HOOKS.stopAudio(); BGM.duck(); });
     vid.addEventListener("pause", function () { BGM.unduck(); });
     vid.addEventListener("ended", function () { BGM.unduck(); });

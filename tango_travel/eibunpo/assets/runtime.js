@@ -5,7 +5,7 @@
   const KEY="uemura_grammar_grr_progress_v1"+(WHO?":"+WHO:"");
   // 問題は bank/grammar-Mxx.json（中学 M01〜M24、各100問）。dot の確認済み14問と M08 の意味つき指示は、組みこみ時に反映ずみ。
   const COUNTS={"H01": 100, "H02": 100, "M01": 100, "M02": 100, "M03": 100, "M04": 100, "M05": 100, "M06": 100, "M07": 100, "M08": 100, "M09": 100, "M10": 100, "M11": 100, "M12": 100, "M13": 100, "M14": 100, "M15": 100, "M16": 100, "M17": 100, "M18": 100, "M19": 100, "M20": 100, "M21": 100, "M22": 100, "M23": 100, "M24": 100};
-  const BANK_V="20261211";
+  const BANK_V="20261229";
   const cache={};
   function loadBank(id){
     if(cache[id])return Promise.resolve(cache[id]);
