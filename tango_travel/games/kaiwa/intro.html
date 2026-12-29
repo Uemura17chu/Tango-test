@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2f6fd6">
+<title>レオとキラの自己紹介</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;color:#22304a;background:linear-gradient(170deg,#eaf3ff,#fff4dc);min-height:100vh;-webkit-text-size-adjust:100%}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:8px 10px;background:rgba(255,255,255,.92);border-bottom:1px solid #dde5f2}
+.back{flex:none;text-decoration:none;color:#22304a;background:#eef2fa;border-radius:999px;padding:8px 12px;font-weight:700;font-size:14px}
+.ttl{flex:1;font-weight:900;font-size:15px}
+main{max-width:760px;margin:0 auto;padding:12px 12px 40px}
+.card{background:#fff;border-radius:18px;padding:16px;box-shadow:0 6px 18px rgba(40,60,100,.10);margin-bottom:12px}
+h1{font-size:22px;margin:4px 0 6px;text-align:center}
+.lead{text-align:center;font-weight:800;line-height:1.7;margin:0 0 12px}
+.two{display:flex;gap:12px}
+.one{flex:1;min-width:0;text-align:center}
+.one img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:top;border-radius:16px;background:#f4ecd8}
+.nm{font-size:20px;font-weight:900;margin:8px 0 6px}
+.btn{display:block;width:100%;border:0;border-radius:14px;background:#2f6fd6;color:#fff;font-weight:900;font-size:16px;padding:13px 6px;text-align:center;text-decoration:none}
+.btn.pink{background:#c8566a}.btn.gray{background:#e6ebf5;color:#22304a;margin-top:10px}
+.bubble{background:#fff;border:2px solid #d5e2f6;border-radius:18px;padding:14px 16px;font-size:19px;line-height:1.75;font-weight:700;min-height:104px;margin-top:12px}
+.stage{max-width:300px;margin:0 auto}
+.stage img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:top;border-radius:16px;background:#f4ecd8}
+.when{background:#fff7e0;border:2px solid #f1d58a;border-radius:14px;padding:12px;text-align:center;font-weight:900;line-height:1.7;margin-top:12px}
+.tiny{font-size:12px;color:#8a94a8;margin:8px 2px 0;text-align:center}
+.privlink{display:block;margin:6px auto 0;border:0;background:none;color:#6b7890;font-size:13px;text-decoration:underline;padding:8px}
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(20,30,50,.45);display:flex;align-items:flex-end;justify-content:center}.sheet[hidden]{display:none}
+.sheetin{background:#fff;border-radius:20px 20px 0 0;padding:18px 16px calc(env(safe-area-inset-bottom) + 18px);width:100%;max-width:760px;max-height:88vh;overflow:auto}
+.ph{font-size:16px;margin:18px 0 4px}.pp{font-size:15px;line-height:1.85;margin:0}.sub{color:#5a6880;font-size:14px}
+</style>
+</head>
+<body>
+<header class="bar"><a class="back" href="../../index.html">← もどる</a><div class="ttl">レオとキラの自己紹介</div></header>
+<main id="app"></main>
+<div class="sheet" id="sheet" hidden><div class="sheetin" id="sheetin"></div></div>
+<noscript>このページを使うには、JavaScriptを有効にしてください。</noscript>
+<script>
+/* レオとキラの自己紹介（宣伝）　12/30 上村先生
+   ・交換の前に、だれでも見られる。こちらの話は聞かない（ボタン・入力・マイクなし）。
+   ・何も保存しない。何も送らない。単語トラベルの記録には、さわらない。
+   ・絵と声は、../kaiwa-teacher/ にあるものを使う（同じものを2つ置かない）。 */
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]; }); };
+  var BASE = "../kaiwa-teacher/";
+  var WHO = {
+    b: {n: "レオ", p: "boy_", cls: "", t: ["やあ、みんな、元気？　ぼくの名前は、レオ。", "好きな教科は、体育。とくに、サッカーが好きなんだ。", "給食も、好きだよ。米粉パンの日は、朝から、うれしくなる。", "ぼくと、学校のことや、好きなもののこと、いろいろ話そう。1万ポイントで、待ってるよ。ぼくのこと、えらんでね。"],
+        a: [{"d":3.02,"s":[[1.28,1.95]]},{"d":4.22,"s":[[2.06,2.68]]},{"d":4.37,"s":[[1.28,1.89],[2.91,3.25]]},{"d":7.75,"s":[[0.48,0.77],[2.76,3.09],[3.91,4.61],[6.07,6.63]]}]},
+    g: {n: "キラ", p: "girl_", cls: " pink", t: ["ねえねえ、みんな、元気？　わたしの名前は、キラ。", "歌うことと、おどることが、大好き！　おふろでは、いつも歌ってるんだ。", "みんなの話を聞くのも、好きだよ。うれしかったことも、ちょっと、いやだったことも。", "わたしと、たくさん、おしゃべりしよう。1万ポイントで、待ってるね。わたしのこと、えらんでね！"],
+        a: [{"d":3.62,"s":[[1.58,2.27]]},{"d":5.74,"s":[[1.09,1.37],[2.06,2.3],[2.95,3.45]]},{"d":6.36,"s":[[1.7,1.92],[2.5,3.33],[4.54,4.86],[4.99,5.14]]},{"d":6.24,"s":[[2.24,2.61],[4.19,4.83]]}]}
+  };
+  var NUM = {rest: "01", blink: "02", m1: "03", m2: "04", m3: "05", smile: "08", big: "09", wink: "10"};
+  var src = function (w, k) { return BASE + "img/" + WHO[w].p + NUM[k] + ".webp?v=20261230-v7"; };
+  ["b", "g"].forEach(function (w) { Object.keys(NUM).forEach(function (k) { var i = new Image(); i.src = src(w, k); }); });
+  var app = $("app"), seq = 0, timer = null, audio = null;
+  function stop() { seq++; if (timer) { clearInterval(timer); timer = null; } if (audio) { try { audio.pause(); } catch (e) {} audio = null; } }
+  function setFace(w, k) { var el = $("who"); if (el && el.getAttribute("data-k") !== k) { el.src = src(w, k); el.setAttribute("data-k", k); } }
+
+  function home() {
+    stop();
+    app.innerHTML = '<div class="card"><h1>レオとキラが、やってくる！</h1><p class="lead">1月1日から、コイン交換所で会える、話せる友だち。<br>今は自己紹介だけ。会話は1月1日からだよ。</p><div class="two">' +
+      ["b", "g"].map(function (w) { return '<div class="one"><img src="' + src(w, "smile") + '" alt="' + WHO[w].n + '"><div class="nm">' + WHO[w].n + '</div><button class="btn' + WHO[w].cls + '" id="play_' + w + '" type="button">▶ 自己紹介を聞く</button></div>'; }).join("") +
+      '</div><div class="when">🗓 1月1日 登場<br>レオも、キラも、それぞれ 1万ポイント。<br>一度 交換したら、何回でも話せるよ。</div><button class="privlink" id="privBtn" type="button">しくみと、プライバシーについて</button></div>';
+    $("play_b").onclick = function () { play("b"); }; $("play_g").onclick = function () { play("g"); };
+    $("privBtn").onclick = showPriv;
+  }
+  function play(w) {
+    stop(); var my = seq, P = WHO[w];
+    app.innerHTML = '<div class="card"><div class="stage"><img id="who" data-k="rest" src="' + src(w, "rest") + '" alt="' + P.n + '"></div><div class="bubble" id="bubble"></div><p class="tiny" id="mute" hidden>（声を出せませんでした。字で読んでね）</p><button class="btn gray" id="backBtn" type="button">もどる</button></div>';
+    $("backBtn").onclick = home;
+    var i = 0, player = null;
+    try { player = new Audio(); } catch (e) {}
+    (function line() {
+      if (my !== seq) return;
+      if (i >= P.t.length) { setFace(w, "wink"); $("backBtn").textContent = "もう一人の自己紹介も、聞いてみる"; return; }
+      var text = P.t[i], meta = P.a[i], t0 = Date.now(), ended = false, step = 0, mouths = ["m1", "m2", "m1", "m3", "rest"];
+      $("bubble").textContent = text;
+      var fin = function () { if (my !== seq || ended) return; ended = true; if (timer) { clearInterval(timer); timer = null; } setFace(w, i === P.t.length - 1 ? "wink" : "smile"); i++; setTimeout(line, 550); };
+      var mute = function () { audio = null; if (my === seq && $("mute")) $("mute").hidden = false; };
+      try { if (!player) throw new Error("audio unavailable"); audio = player; audio.src = BASE + "audio/" + w + "_pr_" + (i + 1) + ".mp3?v=20261230-v7"; audio.onended = fin; audio.onplaying = function () { t0 = Date.now(); }; audio.onerror = mute; var p = audio.play(); if (p && p.catch) p.catch(mute); } catch (e) { mute(); }
+      timer = setInterval(function () {
+        if (my !== seq) return;
+        var t = audio && !isNaN(audio.currentTime) && audio.currentTime > 0 ? audio.currentTime : (Date.now() - t0) / 1000, silent = false;
+        for (var k = 0; k < meta.s.length; k++) if (t >= meta.s[k][0] && t < meta.s[k][1]) silent = true;
+        setFace(w, silent ? "rest" : mouths[step++ % mouths.length]);
+        if (t >= meta.d + 0.05 || (Date.now() - t0) / 1000 >= meta.d + 0.6) fin();
+      }, 115);
+    })();
+  }
+  var PRIV = [
+    ["これは、どんなものですか", "レオとキラは、あらかじめ用意した言葉（台本）の中から、返事をえらんで出すキャラクターです。AIではありません。人が、会話を聞いたり、読んだりしているのでもありません。\nこの自己紹介のページは、声と絵を流すだけです。何も保存せず、入力や録音もしません。"],
+    ["会話の中身は、だれかに伝わりますか", "伝わりません。このアプリは、えらんだ答えや打った言葉、会話の中身を外部へ送信しません。ただし「声で答える」機能には、下に説明する端末の音声認識サービスによる処理があります。先生（教員）にも、学校にも、このアプリを作った人にも、伝わりません。先生が集める成績のQRコードにも、入りません。"],
+    ["端末の中に、何をおぼえますか", "同じ話をくり返さないために、次のものだけを、その端末の中におぼえます。①ボタンでえらんだ答え（質問の番号と、何番目のボタンか、という数字）　②来た回数と、最後に来た日　③話したテーマ　④気分を聞かれて、元気じゃない答えがつづいた回数（数字だけ）　⑤「いやなことがあった」をえらんだときの、種類（友だち・家・勉強や部活）と日づけ。\n⑤は、次に話すとき「もう、大丈夫？」と聞くためのものです。「もう大丈夫」「この前のことは、わすれてね」をえらぶと、すぐ消えます。何もしなくても、14日で消えます。\n自分で打った言葉そのものは、おぼえません。\n「全部わすれてもらう」で、いつでも、記憶を全部消せます。"],
+    ["「声で答える」について", "「🎤 声で答える」は、使いたい人だけが使う、おまけの機能です。押したときだけ、端末にもともと入っている「聞き取り」の機能を使います。声でえらべるのは、画面に出ているボタンの内容だけです。\nこのアプリは、声を録音しません。聞き取った文も、ボタンと見くらべたら、すぐ捨てます。\nなお、聞き取りのために、声が、端末を作っている会社（iPadなら Apple）などの音声認識サービスに送られて処理されることがあります。これは、キーボードのマイクで文字を入れるときと、よく似たしくみです。\n使わなくても、すべての会話ができます。"],
+    ["心配な言葉があったとき", "命や安全にかかわる言葉、深い悩みを思わせる言葉があったときは、ふつうの会話を止めて、先生や、家の人、近くの信頼できる大人に相談するよう、すすめる言葉を出します。\nただし、言葉の見つけ方は、完全ではありません。また、先生に知らせが届くしくみは、ありません。気になることがあるときは、直接、声をかけてあげてください。"],
+    ["そのほか", "・好きだと言われたときは、気持ちに「ありがとう」と言ったうえで、「画面の中のキャラクターだから、恋人にはなれない」と、やさしく、はっきり伝えます。\n・勉強の質問には、答えを作りません。英語は単語トラベルへ、ほかは「メモして、先生に聞いてみよう」と返します。\n・名前や連絡先は、聞きません。書かないように、とも伝えています。\n・このページは、ふつうのウェブサイトと同じように、インターネットから読みこみます。読みこむときの接続の記録が、配信元（GitHub）に残ることがありますが、会話の中身は、ふくまれません。"]
+  ];
+  function showPriv() {
+    $("sheetin").innerHTML = "<h1>しくみと、プライバシーについて</h1><p class=\"sub\">おうちの方・先生へ</p>" + PRIV.map(function (p) { return "<h2 class=\"ph\">" + esc(p[0]) + "</h2><p class=\"pp\">" + esc(p[1]).replace(/\n/g, "<br>") + "</p>"; }).join("") + '<button class="btn gray" id="shClose" type="button">とじる</button>';
+    $("sheet").hidden = false; $("sheetin").scrollTop = 0; $("shClose").onclick = function () { $("sheet").hidden = true; };
+  }
+  $("sheet").onclick = function (e) { if (e.target === $("sheet")) $("sheet").hidden = true; };
+  home();
+})();
+</script>
+</body>
+</html>
