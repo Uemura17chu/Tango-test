@@ -148,7 +148,7 @@ const Play = (() => {
     if (x.type === "music" && x.free && x.href) return leave(x.href);
     if (x.type === "game") {
       try { if (window.TTLock && TTLock.quiet()) { TTLock.show(TTLock.guardMessage); return; } } catch (e) {}   // 平日の昼間はゲームを開かない（お知らせの窓）
-      if (x.ticket || x.free) { leave(x.href); return; }   // 夜明けまで：ゲームの中で交換する
+      if (x.ticket || x.free || x.selfpay) { leave(x.href); return; }   // 夜明けまで・人生 分かれ道ゲーム：ゲームの中で交換する（selfpay：カードの値段は cost のまま出す）
       return ask(`${price(x)}コインを使って<br>「${esc(x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))}」で遊びますか？`, () => {
         if (!TT.spend(price(x), "ゲーム：" + x.title.replace(/^[^\p{L}\p{N}「]+\s*/u, ""))) return short();
         leave(x.href);

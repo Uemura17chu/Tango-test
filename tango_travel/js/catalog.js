@@ -42,6 +42,7 @@ window.TT_CATALOG = [
 
   // ---- ゲーム（外のページ） ----
   {id: "solar", rw: "solar", type: "game", title: "🚀 ソーラーダッシュ", desc: "光の輪をくぐって、太陽系を横断しよう", img: "games/solar/cover.webp", href: "games/solar/ten.html", added: "2026-12-04"},
+  {id: "wakaremichi", type: "game", selfpay: true, cost: 100, title: "🧭 人生 分かれ道ゲーム", desc: "生まれてから30歳まで。道は、自分で決める", img: "games/wakaremichi/cover.webp", href: "games/wakaremichi/index.html", added: "2026-12-29"},
   {id: "yoake", type: "game", ticket: true, title: "🌌 夜明けまで、あと5枚", desc: "1回の交換で5回遊べる、オーロラの駅の物語", img: "games/yoake/aurora.webp", href: "games/yoake/index.html", added: "2026-12-04"},
   // ---- ゲーム（単語トラベルの中のごほうびゲーム：play.js） ----
   {id: "mole", rw: "bi_mole", type: "game", builtin: true, added: "2026-11-01"},
