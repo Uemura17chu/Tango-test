@@ -9,6 +9,7 @@
   window.addEventListener("storage", function(e){if(e.key===TT.KEY || e.key===null)window.location.reload();});
   var L = window.WKL, KEY = "tt_wakare_teacher_preview_1899_v1", COST = 0;
   var $ = function (id) { return document.getElementById(id); };
+  var face = function (i, small) { return '<img class="fc' + (small ? " s" : "") + '" src="img/f' + (i < 9 ? "0" : "") + (i + 1) + '.webp" alt="">'; };   // 10人の顔（絵）
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]; }); };
   var num = function (n) { return Math.round(n).toLocaleString("ja-JP"); };
   /* 保存の形：{v:2, u:{ "番号": {life, album} }}。同じ端末で番号が変わっても（番号の直し・登録のし直し）、前の番号の続きやアルバムは出さない。
@@ -55,7 +56,7 @@
   $("sheet").onclick = function (e) { if (e.target === $("sheet")) closeSheet(); };
   $("statBtn").onclick = function () {
     if (!D.life) return; var c = WK_CHARS[D.life.ch];
-    sheet('<h2>' + c.ic + " " + esc(c.n) + "（" + D.life.age + "歳）の力</h2><p class=\"sub\">力は、へりません。青は教科、オレンジは教科ではない力です。</p>" + statsHTML(D.life.s) + '<button class="btn gray" id="shx">とじる</button>');
+    sheet('<h2>' + face(D.life.ch, 1) + esc(c.n) + "（" + D.life.age + "歳）の力</h2><p class=\"sub\">力は、へりません。青は教科、オレンジは教科ではない力です。</p>" + statsHTML(D.life.s) + '<button class="btn gray" id="shx">とじる</button>');
     $("shx").onclick = closeSheet;
   };
 
@@ -64,8 +65,8 @@
     chrome(false);
     var life = D.life, h = "";
     if (!registered()) { show('<div class="card"><div class="big">🧭</div><h1>人生 分かれ道ゲーム</h1><p class="q">先に、単語トラベルで出席番号を登録してね。</p><a class="btn" href="../../index.html">単語トラベルへ</a></div>'); return; }
-    if (tester()) h += '<div class="note">先生用試作です。イラストは仮素材。コイン・生徒の学習記録は変更しません。</div>';
-    h += '<div class="card"><div class="big">🧭</div><h1>人生 分かれ道ゲーム</h1>' +
+    if (tester()) h += '<div class="note">先生用試作です。本番イラストを使用しています。コイン・生徒の学習記録は変更しません。</div>';
+    h += '<div class="card"><img class="hero" src="img/cover.webp" alt=""><h1>人生 分かれ道ゲーム</h1>' +
       '<p class="q" style="text-align:center">生まれてから、25歳まで。\nどの道を行くかは、きみが決める。</p>' +
       '<p class="sub">・分かれ道は、自分でえらぶ。とちゅうで道を変えてもいい。<br>・力は、へらない。失敗しても、何かの力がふえる。<br>・仕事の試験と面接だけは、ルーレット。力が大きいほど、受かりやすい。<br>・1回は、10〜15分くらい。とちゅうでやめても、つづきから遊べる。</p>';
     if (life && !life.done) h += '<button class="btn gold" id="cont">つづきから（' + esc(WK_CHARS[life.ch].n) + "・" + life.age + '歳）</button><button class="btn gray" id="new">この人生をやめて、新しい人生を始める（' + COST + "コイン）</button>";
@@ -83,8 +84,8 @@
     chrome(false); var sel = -1, started = false;   // started：1回始まったら、同じボタンが何回押されても、もうコインを使わない
     var draw = function () {
       show('<div class="card"><h1>だれの人生を歩く？</h1><p class="sub" style="text-align:center">生まれたときは、みんな合計100。ちがうのは、分け方だけ。</p><div class="chars">' +
-        WK_CHARS.map(function (c, i) { return '<button class="ch' + (i === sel ? " sel" : "") + '" data-i="' + i + '"><span>' + c.ic + "</span><b>" + esc(c.n) + "</b><small>" + esc(c.good) + "が得意</small></button>"; }).join("") + "</div>" +
-        (sel >= 0 ? '<div style="margin-top:12px"><h2>' + WK_CHARS[sel].ic + " " + esc(WK_CHARS[sel].n) + "の、生まれたときの力</h2>" + statsHTML(WK_CHARS[sel].s) + '<button class="btn gold" id="go">' + esc(WK_CHARS[sel].n) + "で始める（" + (tester() ? "先生は0" : COST) + "コイン）</button></div>" : "") +
+        WK_CHARS.map(function (c, i) { return '<button class="ch' + (i === sel ? " sel" : "") + '" data-i="' + i + '"><span>' + face(i) + "</span><b>" + esc(c.n) + "</b><small>" + esc(c.good) + "が得意</small></button>"; }).join("") + "</div>" +
+        (sel >= 0 ? '<div style="margin-top:12px"><h2>' + face(sel, 1) + esc(WK_CHARS[sel].n) + "の、生まれたときの力</h2>" + statsHTML(WK_CHARS[sel].s) + '<button class="btn gold" id="go">' + esc(WK_CHARS[sel].n) + "で始める（" + (tester() ? "先生は0" : COST) + "コイン）</button></div>" : "") +
         '<button class="btn gray" id="bk">もどる</button><div id="msg"></div></div>');
       app.querySelectorAll(".ch").forEach(function (b) { b.onclick = function () { sel = +b.getAttribute("data-i"); draw(); var g = $("go"); if (g && g.scrollIntoView) g.scrollIntoView({block: "center"}); }; });
       $("bk").onclick = home;
@@ -188,7 +189,7 @@
     var g = L.goal(life); chrome(true);
     var jobLine = g.job ? "仕事：<b>" + esc(g.job) + "</b>" : g.aim ? (g.study ? "「" + esc(g.aim) + "」をめざして、" + esc(g.aimTxt || "学んでいるところ") : "「" + esc(g.aim) + "」の夢を、追いつづけているところ") : "仕事は、これから見つける";
     var praise = g.job ? "えらんだ道も、ぐうぜんの出来事も、全部がきみの力になった。" : "25歳は、ゴールではなく、とちゅう。夢に向かって歩いている今のきみも、りっぱな大人だ。";
-    show('<div class="card"><div class="big">' + g.ic + '</div><p class="sub" style="text-align:center">25歳になった ' + c.ic + " " + esc(c.n) + ' は……</p><h1>' + esc(g.type) + '</h1><p class="sub" style="text-align:center">ふつうの人生とくらべて、とくに大きく育った力：<b>' + esc(g.grew) + '</b></p><p class="q" style="text-align:center">' + jobLine + '</p><div class="res" style="text-align:center">ここまで、よく歩いてきたね。\n' + praise + "</div></div>" +
+    show('<div class="card"><img class="hero" src="img/goal.webp" alt=""><div class="big">' + g.ic + '</div><p class="sub" style="text-align:center">25歳になった ' + face(life.ch, 1) + esc(c.n) + ' は……</p><h1>' + esc(g.type) + '</h1><p class="sub" style="text-align:center">ふつうの人生とくらべて、とくに大きく育った力：<b>' + esc(g.grew) + '</b></p><p class="q" style="text-align:center">' + jobLine + '</p><div class="res" style="text-align:center">ここまで、よく歩いてきたね。\n' + praise + "</div></div>" +
       '<div class="card"><h2>🛤️ 歩いてきた道</h2><ul class="log">' + g.log.map(function (x) { return "<li><small>" + esc(x[0]) + "</small>" + esc(x[1]) + "</li>"; }).join("") + '</ul><p class="sub">この人生は、<b>' + esc(g.combo) + "</b>" + (/数$/.test(g.combo) ? "の通りの中の、" : "の中の、") + "たった1つ。まったく同じ人生の人は、まずいない。</p></div>" +
       '<div class="card"><h2>📊 25歳の力（合計 ' + num(g.total) + "）</h2><p class=\"sub\">生まれたときは、合計100だった。</p>" + statsHTML(life.s) + "</div>" +
       '<div class="card"><button class="btn gold" id="again">もう一度、ちがう人生を歩く（' + (tester() ? "先生は0" : COST) + 'コイン）</button><a class="btn gray" href="../../index.html" style="text-decoration:none">単語トラベルへもどる</a></div>');
