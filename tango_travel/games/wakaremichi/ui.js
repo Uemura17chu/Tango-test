@@ -129,7 +129,7 @@
     h += '<div class="card"><img class="hero" src="img/cover.webp" alt=""><h1>人生 分かれ道ゲーム</h1>' +
       '<p class="q" style="text-align:center">生まれてから、30歳まで。\nどの道を行くかは、きみが決める。</p>' +
       '<p class="sub">・分かれ道は、自分でえらぶ。とちゅうで道を変えてもいい。<br>・力は、へらない。失敗しても、何かの力がふえる。<br>・仕事の試験と面接だけは、ルーレット。力が大きいほど、受かりやすい。<br>・1回は、15分くらい。とちゅうでやめても、つづきから遊べる。</p>';
-    if (life && !life.done) h += '<button class="btn gold" id="cont">つづきから（' + esc(WK_CHARS[life.ch].n) + "・" + life.age + '歳）</button><button class="btn gray" id="new">この人生をやめて、新しい人生を始める（' + COST + "コイン）</button>";
+    if (life && !life.done) h += '<button class="btn gold" id="cont">つづきから（' + esc(WK_CHARS[life.ch].n) + "・" + life.age + '歳）</button><button class="btn gray" id="new">この人生をやめて、新しい人生を始める（' + (tester() ? "先生は0" : COST) + "コイン）</button>";
     else h += '<button class="btn gold" id="new">新しい人生を始める（' + (tester() ? "先生は0" : COST) + "コイン）</button>";
     h += '<p class="sub" style="text-align:center;margin:10px 0 0">今のコイン：' + num(coins()) + "</p></div>";
     if (D.album.length) h += '<div class="card"><h2>📔 これまでの人生（' + D.album.length + '）</h2><div class="album">' + D.album.slice(0, 30).map(function (a) { return "<div><b>" + esc(a.ic) + " " + esc(a.ch) + "</b>　" + esc(a.type) + "<br>" + esc(a.job) + "　<span class=\"sub\">" + esc(a.d) + "</span></div>"; }).join("") + "</div></div>";
@@ -137,7 +137,7 @@
     if ($("cont")) $("cont").onclick = play;
     if ($("hx")) $("hx").onclick = function () { sheet('<h2>とってある人生（' + D.holds.length + 'つ）を、消しますか？</h2><p>消すと、もとにもどせません。コインは、ふえもへりもしません。</p><button class="btn" id="hy">消す</button><button class="btn gray" id="hn">消さない</button>'); $("hy").onclick = function () { closeSheet(); delete D.holds; save(); home(); }; $("hn").onclick = closeSheet; };
     $("new").onclick = function () {
-      if (life && !life.done) { sheet('<h2>今の人生を、やめますか？</h2><p>とちゅうの人生は消えて、新しい人生が始まります（' + COST + 'コイン）。</p><button class="btn" id="sy">やめて、新しく始める</button><button class="btn gray" id="sn">やめない</button>'); $("sy").onclick = function () { closeSheet(); pickChar(); }; $("sn").onclick = closeSheet; }
+      if (life && !life.done) { sheet('<h2>今の人生を、やめますか？</h2><p>とちゅうの人生は消えて、新しい人生が始まります（' + (tester() ? "先生は0" : COST) + 'コイン）。</p><button class="btn" id="sy">やめて、新しく始める</button><button class="btn gray" id="sn">やめない</button>'); $("sy").onclick = function () { closeSheet(); pickChar(); }; $("sn").onclick = closeSheet; }
       else pickChar();
     };
   }
