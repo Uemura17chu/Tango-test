@@ -35,3 +35,6 @@ p{line-height:1.8;margin:8px 0}
 .sheetin{background:#fff;border-radius:20px 20px 0 0;padding:18px 16px calc(env(safe-area-inset-bottom) + 18px);width:100%;max-width:760px;max-height:88vh;overflow:auto}
 .heavy{background:#fff7ef;border:2px solid #f3c9a6;border-radius:16px;padding:14px 16px;font-size:18px;line-height:1.9;font-weight:700}
 @media(max-width:520px){.stage{display:block}.who{width:46%;margin:0 auto 10px}.bubble:before{display:none}.bubble{font-size:18px}}
+.privlink{display:block;margin:14px auto 0;border:0;background:none;color:#6b7890;font-size:13px;text-decoration:underline;padding:8px}
+.ph{font-size:16px;margin:18px 0 4px;color:#22304a}
+.pp{font-size:15px;line-height:1.85;margin:0}

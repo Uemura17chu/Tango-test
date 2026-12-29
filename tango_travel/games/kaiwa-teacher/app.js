@@ -1,6 +1,6 @@
 /* レオと話そう（会話してくれる相手）　先生用の試し
    ・1899 だけ。無料。単語トラベルの記録（TT）は、番号を読むだけ。1文字も書かない。
-   ・AI・通信・マイクなし。台本（script.js）の中から返事をえらぶだけ。
+   ・AI・会話の外部送信なし。マイクは任意の端末音声認識のみ。台本（script.js）の中から返事をえらぶだけ。
    ・自分で打った文は、その場で話題を見るだけ。どこにも送らない・残さない（変数もすぐ空にする）。
    ・おぼえるのは、ボタンでえらんだ「好きな教科」と、来た回数・日づけ・話したテーマだけ（この端末の中）。 */
 (function () {
@@ -62,11 +62,16 @@
     extra = extra || {};
     var h = opts.map(function (o, i) { return '<button class="opt" data-i="' + i + '">' + esc(o.t) + "</button>"; }).join("");
     if (extra.free) h += '<button class="opt sub2" id="freeBtn">✏️ 自分の言葉で答える</button>';
+    if (extra.free && SR) h += '<button class="opt sub2" id="micBtn">🎤 声で答える</button>';
     if (extra.other) h += '<button class="opt sub2" id="otherBtn">ちがう話にする</button>';
     if (extra.end) h += '<button class="opt sub2" id="endBtn">今日は、ここまでにする</button>';
     setOpts(h); setTimeout(function () { if (face === "rest") setFace("listen"); }, 900);
     Array.prototype.forEach.call(document.querySelectorAll(".opt[data-i]"), function (b) { b.onclick = function () { opts[+b.getAttribute("data-i")].go("button"); }; });
     if ($("freeBtn")) $("freeBtn").onclick = function () { freeBox(opts, extra); };
+    if ($("micBtn")) $("micBtn").onclick = function () {
+      setOpts('<p class="tiny">音声を聞き取るため、端末の音声認識サービス（Appleなど）に音声が送られる場合があります。このアプリは録音や聞き取った文章を保存しません。画面のボタンの言葉だけ話してね。</p><button class="opt" id="micAgree">わかった、声で答える</button><button class="opt sub2" id="micCancel">ボタンでえらぶ</button>');
+      $("micAgree").onclick = function () { listen(opts, extra); }; $("micCancel").onclick = function () { choices(opts, extra); };
+    };
     if ($("otherBtn")) $("otherBtn").onclick = function () { extra.other(); };
     if ($("endBtn")) $("endBtn").onclick = function () { bye(); };
   }
@@ -78,13 +83,66 @@
   function isHeavy(s) { var n = norm(s); for (var i = 0; i < HEAVY.length; i++) if (n.indexOf(norm(HEAVY[i])) >= 0) return true; return false; }
   // えらぶボタンの文と重なる言葉があれば、そのボタンとして進める（打ち消しの言葉があるときは、決めつけない）
   function matchOpt(s, opts) {
-    var n = norm(s); for (var k = 0; k < NEG.length; k++) if (n.indexOf(NEG[k]) >= 0) return -1;
+    var n = norm(s), same = -1, sc = 0;
+    opts.forEach(function (o, i) { var b = norm(String(o.t).replace(/　（前は、これ）$/, "").replace(/（.*?）/g, "")); if (b.length >= 2 && (n === b || (n.length <= b.length + 6 && n.indexOf(b) >= 0) || (n.length >= 3 && b.indexOf(n) >= 0))) { same = i; sc++; } });
+    if (sc === 1) return same;   // ボタンの文を、そのまま言った・打った
+    for (var k = 0; k < NEG.length; k++) if (n.indexOf(NEG[k]) >= 0) return -1;
     var hit = -1, cnt = 0;
     opts.forEach(function (o, i) { var words = String(o.t).split(/[、・，,\s　やとかの（）()]/).map(norm).filter(function (w) { return w.length >= 2; }); for (var j = 0; j < words.length; j++) if (n.indexOf(words[j]) >= 0) { hit = i; cnt++; break; } });
     return cnt === 1 ? hit : -1;   // 2つ以上に当てはまるときも、決めつけない
   }
   function favQ(s) { var n = norm(s); if (!/(すき|好き|おすすめ|オススメ)/.test(n)) return ""; if (/(ゲム|げむ)/.test(n)) return "fav_game"; if (/(うた|歌|きょく|曲|おんがく|音楽)/.test(n)) return "fav_song"; return ""; }
+  /* 恋愛の話（12/30 上村先生）：気持ちは、よろこんで受けとる。でも恋人にはなれないと、やさしく、はっきり言う。だれが好きかの名前は、聞かない。
+     me＝相手（レオ・キラ）への告白、ask＝「好きな人いる？」と聞かれた、talk＝自分の好きな人の話 */
+  function loveQ(s) {
+    var n = norm(s), you = /(レオ|れお|キラ|きら|きみ|君|あなた|おまえ)/.test(n);
+    if (/(つきあっ|付き合っ|つきあお|付き合お|こくはく|告白|けっこん|結婚|こいびと|恋人|かのじょにな|彼女にな|かれしにな|彼氏にな)/.test(n) && (you || !/(ひと|人|子|先ぱい|先輩|クラス)/.test(n))) return "me";
+    if (you && /(すき|好き|あいして|愛して)/.test(n) && !/(ゲム|げむ|うた|歌|きょく|曲|たべ|食べ|きょうか|教科|なに|何)/.test(n)) return /(ひと|人)/.test(n) ? "ask" : "me";
+    if (/(すきなひと|好きな人|すきな子|好きな子|かたおもい|片思い|片想い|こいバナ|恋バナ|こいばな|こいして|恋して|こいを|恋を|きになるひと|気になる人)/.test(n)) return (you || /[?？]/.test(String(s)) || /(いるの|いるかな|いますか|おるん)$/.test(n)) && !/(わたし|ぼく|おれ|自分|じぶん)/.test(n) ? "ask" : "talk";
+    return "";
+  }
+  function loveTalk(back) {
+    say("love_q", function () {
+      var a = function (id) { return function () { sayMany([id, "love_end"], function () { setTimeout(back, 500); }); }; };
+      choices([{t: "やさしいところ", go: a("love_a1")}, {t: "おもしろいところ", go: a("love_a2")}, {t: "ひみつ", go: a("love_a3")}], {other: pick, end: true});
+    });
+  }
+  /* 勉強の質問（12/30 上村先生）：答えは作らない。英語は単語トラベルへ。それ以外は「メモして、先生に聞いてみよう」 */
+  function hwQ(s) {
+    var n = norm(s);
+    if (!/(おしえて|教えて|わからな|分からな|わからん|わかんな|ときかた|解き方|とけな|解けな|いみは|意味は|ってなに|って何|やくして|訳して|どうかく|どう書く|スペル|しゅくだいやって|宿題やって)/.test(n)) return "";
+    return /(えいご|英語|えいたんご|英単語|たんご|単語|スペル|えいぶん|英文|[a-zA-Z]{2,})/.test(n) ? "hw_en" : "hw_q";
+  }
   function dayQ(s) { var n = norm(s); return /(なんようび|何曜日|何曜)/.test(n) ? "wd_" + new Date().getDay() : ""; }
+  /* ---------- 声で答える（12/30 上村先生：先生用で試す。声でえらべるのは、出ているボタンの内容だけ） ----------
+     ・端末の聞き取り（SpeechRecognition）を使う。声は、聞き取りのために、端末の会社（Apple など）に送られることがある。
+     ・アプリは、声を録音しない。聞き取った文は、ボタンと見くらべたら、すぐ捨てる。保存しない・送らない。
+     ・重い言葉は、ここでも、いちばん先に見る。声でえらんだ答えは、おぼえない（聞きまちがいがあるため。おぼえるのは、指で押したときだけ）。 */
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null, rec = null;
+  var KANA = [["普通", "ふつう"], ["疲れ", "つかれ"], ["嫌な", "いやな"], ["お任せ", "おまかせ"], ["任せ", "まかせ"], ["寝る", "ねる"], ["誰か", "だれか"], ["友達", "友だち"], ["一人", "ひとり"], ["1人", "ひとり"], ["美味し", "おいし"], ["甘い", "あまい"], ["ご飯", "ごはん"], ["温かい", "あたたかい"], ["暖かい", "あたたかい"], ["謝る", "あやまる"], ["落ち込", "落ちこ"], ["誤魔化", "ごまか"], ["優しい", "やさしい"], ["続け", "つづけ"], ["分から", "わから"], ["選べ", "えらべ"], ["静か", "しずか"], ["秘密", "ひみつ"], ["面白い", "おもしろい"], ["忘れ", "わすれ"], ["違う", "ちがう"], ["出掛け", "出かけ"], ["漫画", "まんが"], ["勧め", "すすめ"], ["後回し", "あとまわし"], ["取り敢えず", "とりあえず"], ["特に", "とくに"], ["気にならな", "気にならな"], ["まだ分から", "まだ、わから"]];
+  function toKana(t) { t = String(t); KANA.forEach(function (p) { t = t.split(p[0]).join(p[1]); }); return t; }
+  function stopListen() { if (rec) { try { rec.onresult = rec.onerror = rec.onend = null; rec.abort(); } catch (e) {} rec = null; } }
+  function listen(opts, extra) {
+    stopTalk(); stopListen(); setFace("listen");
+    var back = function (msg) { stopListen(); choices(opts, extra); if (msg && $("opts")) { var p = document.createElement("p"); p.className = "tiny"; p.id = "micMsg"; p.textContent = msg; $("opts").insertBefore(p, $("opts").firstChild); } };
+    setOpts('<p class="tiny" id="micOn">🎤 聞いています…　ボタンの言葉を、言ってみてね。</p><button class="opt sub2" id="micStop">やめる</button>');
+    $("micStop").onclick = function () { back(""); };
+    var got = false;
+    try {
+      rec = new SR(); rec.lang = "ja-JP"; rec.interimResults = false; rec.continuous = false; rec.maxAlternatives = 3;
+      rec.onresult = function (e) {
+        got = true; var heavy = false, idx = -1, r = e.results && e.results[0];
+        for (var i = 0; r && i < r.length; i++) { var t = toKana(r[i].transcript); if (isHeavy(r[i].transcript) || isHeavy(t)) heavy = true; if (idx < 0) idx = matchOpt(t, opts); t = ""; }
+        r = null; stopListen();   // 聞き取った文は、ここで捨てる
+        if (heavy) return heavyFlow();
+        if (idx >= 0) { unknown = 0; return opts[idx].go("voice"); }
+        back("うまく聞き取れなかったみたい。もう一度言うか、ボタンを押してね。");
+      };
+      rec.onerror = function (e) { if (got) return; got = true; back(e && (e.error === "not-allowed" || e.error === "service-not-allowed") ? "マイクが使えませんでした。ボタンを押して、えらんでね。" : "うまく聞き取れなかったみたい。もう一度言うか、ボタンを押してね。"); };
+      rec.onend = function () { if (!got) back("うまく聞き取れなかったみたい。もう一度言うか、ボタンを押してね。"); };
+      rec.start();
+    } catch (e) { back("この端末では、声で答えるのは使えません。ボタンを押して、えらんでね。"); }
+  }
   var unknown = 0;
   function freeBox(opts, extra) {
     setOpts('<p class="tiny">40字まで。名前や連絡先は、書かないでね。打った言葉は、どこにも送られず、残りません。</p><div class="free"><input id="freeIn" type="text" maxlength="40" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" inputmode="text" enterkeyhint="send"><button id="freeGo" type="button">送る</button></div><button class="opt sub2" id="freeBack">ボタンでえらぶ</button>');
@@ -92,8 +150,9 @@
     var go = function () {
       var v = inp.value; inp.value = "";            // すぐ空にする
       if (!norm(v)) return;
-      var heavy = isHeavy(v), fq = heavy ? "" : (favQ(v) || dayQ(v)), idx = heavy || fq ? -1 : matchOpt(v, opts); v = "";   // 文そのものは、ここで捨てる
+      var heavy = isHeavy(v), lv = heavy ? "" : loveQ(v), fq = heavy || lv ? "" : (favQ(v) || dayQ(v) || hwQ(v)), idx = heavy || fq || lv ? -1 : matchOpt(v, opts); v = "";   // 文そのものは、ここで捨てる
       if (heavy) return heavyFlow();
+      if (lv) { unknown = 0; var again = function () { choices(opts, extra); }; if (lv === "talk") return loveTalk(again); return say(lv === "me" ? "love_me" : "love_ask", function () { setTimeout(again, 500); }); }
       if (fq) { unknown = 0; return say(fq, function () { setTimeout(function () { choices(opts, extra); }, 500); }); }
       if (idx >= 0) { unknown = 0; return opts[idx].go("free"); }
       unknown++;
@@ -107,7 +166,7 @@
   /* ---------- 重い言葉・こまったとき ---------- */
   var heavyHtml = function () { return '<div class="heavy">' + ["heavy_1", "heavy_2", "heavy_3"].map(function (k) { return esc(LINES[k][WHO] || LINES[k].b); }).join("<br>") + "</div>"; };
   function heavyFlow() {   // ふつうの会話は止める。軽い返事をしない
-    stopTalk(); setFace("rest");
+    stopListen(); stopTalk(); setFace("rest");
     app.innerHTML = '<div class="card"><div class="stage"><div class="who"><img id="who" data-k="rest" src="' + imgSrc("rest") + '" alt="レオ"></div><div class="talk"><p class="name">レオ</p>' + heavyHtml() + '</div></div><p class="sub">レオは、用意された言葉で話すキャラクターです。きみの話を、人やAIが聞いているわけではありません。だから、本当にこまっていることは、まわりの大人に話してね。</p><button class="btn gray" id="hvBack">はじめの画面にもどる</button></div>';
     $("hvBack").onclick = home;
   }
@@ -115,15 +174,29 @@
     $("sheetin").innerHTML = "<h1>こまったとき</h1>" + heavyHtml() + '<p class="sub">レオは、用意された言葉で話すキャラクターです。人やAIが聞いているわけではありません。</p><button class="btn gray" id="shClose">とじる</button>';
     $("sheet").hidden = false; $("shClose").onclick = function () { $("sheet").hidden = true; };
   };
+  /* しくみと、プライバシーについて（12/30 上村先生：くわしい説明は、表に大きく出さない。気になった大人が、ボタンを押して読めるようにする） */
+  var PRIV = [
+    ["これは、どんなものですか", "レオは、あらかじめ用意した言葉（台本）の中から、返事をえらんで出すキャラクターです。AIではありません。人が、会話を聞いたり、読んだりしているのでもありません。"],
+    ["会話の中身は、だれかに伝わりますか", "伝わりません。このアプリは、えらんだ答えや打った言葉、会話の中身を外部へ送信しません。ただし「声で答える」機能には、下に説明する端末の音声認識サービスによる処理があります。先生（教員）にも、学校にも、このアプリを作った人にも、伝わりません。先生が集める成績のQRコードにも、入りません。"],
+    ["端末の中に、何をおぼえますか", "同じ話をくり返さないために、次のものだけを、この端末の中におぼえます。①ボタンでえらんだ答え（質問の番号と、何番目のボタンか、という数字）　②来た回数と、最後に来た日　③話したテーマ　④気分を聞かれて、元気じゃない答えがつづいた回数（数字だけ）　⑤「いやなことがあった」をえらんだときの、種類（友だち・家・勉強や部活）と日づけ。\n⑤は、次に話すとき「もう、大丈夫？」と聞くためのものです。「もう大丈夫」「この前のことは、わすれてね」をえらぶと、すぐ消えます。何もしなくても、14日で消えます。\n自分で打った言葉そのものは、おぼえません。\nはじめの画面の「全部わすれてもらう」で、いつでも、全部消せます。"],
+    ["「声で答える」について", "「🎤 声で答える」は、使いたい人だけが使う、おまけの機能です。押したときだけ、端末にもともと入っている「聞き取り」の機能を使います。声でえらべるのは、画面に出ているボタンの内容だけです。\nこのアプリは、声を録音しません。聞き取った文も、ボタンと見くらべたら、すぐ捨てます。\nなお、聞き取りのために、声が、端末を作っている会社（iPadなら Apple）などの音声認識サービスに送られて処理されることがあります。これは、キーボードのマイクで文字を入れるときと、よく似たしくみです。\n使わなくても、すべての会話ができます。"],
+    ["心配な言葉があったとき", "命や安全にかかわる言葉、深い悩みを思わせる言葉があったときは、ふつうの会話を止めて、先生や、家の人、近くの信頼できる大人に相談するよう、すすめる言葉を出します。画面の右上の「こまったとき」からも、いつでも同じ言葉を読めます。\nただし、言葉の見つけ方は、完全ではありません。また、先生に知らせが届くしくみは、ありません。気になることがあるときは、直接、声をかけてあげてください。"],
+    ["そのほか", "・好きだと言われたときは、気持ちに「ありがとう」と言ったうえで、「画面の中のキャラクターだから、恋人にはなれない」と、やさしく、はっきり伝えます。\n・勉強の質問には、答えを作りません。英語は単語トラベルへ、ほかは「メモして、先生に聞いてみよう」と返します。\n・名前や連絡先は、聞きません。書かないように、とも伝えています。\n・このページは、ふつうのウェブサイトと同じように、インターネットから読みこみます。読みこむときの接続の記録が、配信元（GitHub）に残ることがありますが、会話の中身は、ふくまれません。"]
+  ];
+  function showPriv() {
+    $("sheetin").innerHTML = "<h1>しくみと、プライバシーについて</h1><p class=\"sub\">おうちの方・先生へ</p>" + PRIV.map(function (p) { return "<h2 class=\"ph\">" + esc(p[0]) + "</h2><p class=\"pp\">" + esc(p[1]).replace(/\n/g, "<br>") + "</p>"; }).join("") + '<button class="btn gray" id="shClose">とじる</button>';
+    $("sheet").hidden = false; $("sheetin").scrollTop = 0; $("shClose").onclick = function () { $("sheet").hidden = true; };
+  }
   $("sheet").onclick = function (e) { if (e.target === $("sheet")) $("sheet").hidden = true; };
 
   /* ---------- 会話の流れ ---------- */
   function home() {
-    stopTalk(); setFace("rest");
+    stopListen(); stopTalk(); setFace("rest");
     app.innerHTML = '<div class="card"><div class="who" style="width:44%;max-width:240px;margin:0 auto 8px"><img id="who" data-k="rest" src="' + imgSrc("rest") + '" alt="レオ"></div><h1>レオと話そう</h1>' +
-      '<div class="note">これは、<b>用意された会話</b>です。人やAIが、きみの話を聞いているわけではありません。<br>えらんだ答えや、打った言葉は、どこにも送られません。</div>' +
-      '<div class="note">先生用の試しです。声は、まだ一部だけ入っています。声のない言葉は、字と口の動きだけです。</div>' +
-      '<button class="btn" id="go">話す</button>' + (M.n || M.keep.sub ? '<button class="btn gray small" id="forget">レオがおぼえていることを、全部わすれてもらう</button>' : "") + "</div>";
+      '<div class="note">これは、<b>用意された会話</b>です。人やAIが、きみの話を聞いているわけではありません。<br>えらんだ答えや、打った言葉は、先生にも、だれにも、伝わりません。</div>' +
+      '<div class="note">先生用の試しです。レオの声は、ほとんど入りました。12月30日に足した19の言葉（恋愛・勉強の質問・気にかける言葉など）だけ、まだ字と口の動きだけです。</div>' +
+      '<button class="btn" id="go">話す</button>' + (M.n || M.keep.sub || M.ans || M.care ? '<button class="btn gray small" id="forget">レオがおぼえていることを、全部わすれてもらう</button>' : "") + "<button class=\"privlink\" id=\"privBtn\" type=\"button\">しくみと、プライバシーについて</button></div>";
+    $("privBtn").onclick = showPriv;
     $("go").onclick = start; if ($("forget")) $("forget").onclick = function () { M = {v: 1, n: 0, last: "", keep: {}, done: []}; save(); screen(""); say("mem_forget", function () { setTimeout(home, 900); }); };
     startBlink();
   }
@@ -133,15 +206,34 @@
     else if (M.last && (now - new Date(M.last + "T00:00:00")) / 864e5 >= 7) id = "hi_long";
     else if (M.n === 9) id = "hi_10";
     M.n++; M.last = ymd(now); save(); unknown = 0;
-    screen(""); say(id, function () { setTimeout(mood, 500); });
+    screen(""); say(id, function () { setTimeout(careDue() ? care : mood, 500); });
   }
+  /* 気分の聞き方（12/30 上村先生）：いつもは、答えやすい「今日も、元気？」。
+     元気じゃない返事（つかれた・いやなこと・話したくない）が2回つづいたら、元気を決めつけない「今日は、どんな感じ？」に変える。
+     おぼえるのは、つづいた回数の数字だけ（ボタンでえらんだときだけ数える。この端末の中だけ）。 */
   function mood() {
-    say("mood_q", function () {
-      var go = function (id, next) { return function () { say(id, function () { setTimeout(next, 500); }); }; };
+    var open = (M.low || 0) >= 2;
+    say(open ? "mood_q" : "mood_q2", function () {
+      var go = function (id, next, low) { return function (via) { if (via === "button") { M.low = low ? (M.low || 0) + 1 : 0; save(); } say(id, function () { setTimeout(next, 500); }); }; };
       choices([
-        {t: "いい感じ", go: go("mood_good", recall)}, {t: "ふつう", go: go("mood_ok", recall)}, {t: "つかれた", go: go("mood_tired", recall)},
-        {t: "ちょっと、いやなことがあった", go: go("mood_bad", bad)}, {t: "話したくない", go: go("mood_skip", function () { runTheme(byId("t10"), 1); })}
+        {t: open ? "いい感じ" : "元気！", go: go("mood_good", recall, 0)}, {t: "ふつう", go: go("mood_ok", recall, 0)}, {t: "つかれた", go: go("mood_tired", recall, 1)},
+        {t: "ちょっと、いやなことがあった", go: function (via) { go("mood_bad", via === "button" ? careKind : bad, 1)(via); }}, {t: "話したくない", go: go("mood_skip", function () { runTheme(byId("t10"), 1); }, 1)}
       ], {free: true, other: pick, onFree: recall});
+    });
+  }
+  /* 12/30 上村先生：いやなことは、「種類」（友だち・家・勉強や部活）と「気にかけている印」（日づけ）だけおぼえる。
+     文は、おぼえない。次に話すとき「もう、大丈夫？」と聞き、「もう大丈夫」か「この前のことは、わすれてね」で、すぐ消す。14日たっても消す。 */
+  function careKind() {
+    say("care_kind_q", function () {
+      var k = function (kind) { return function () { M.care = {d: ymd(new Date()), k: kind}; save(); say("free_ok", function () { setTimeout(bad, 500); }); }; };
+      choices([{t: "友だちのこと", go: k("friend")}, {t: "家のこと", go: k("home")}, {t: "勉強や部活のこと", go: k("study")}, {t: "言いたくない", go: k("")}], {end: true});
+    });
+  }
+  function careDue() { if (!M.care || !M.care.d) { if (M.care) { delete M.care; save(); } return false; } var d = (new Date() - new Date(M.care.d + "T00:00:00")) / 864e5; if (d > 14) { delete M.care; save(); return false; } return M.care.d !== ymd(new Date()); }
+  function care() {
+    say(M.care.k ? "care_q_" + M.care.k : "care_q", function () {
+      var done = function (id, next, keep) { return function () { if (!keep) { delete M.care; save(); } say(id, function () { setTimeout(next, 500); }); }; };
+      choices([{t: "もう大丈夫", go: done("care_ok", pick)}, {t: "まだ、ちょっと…", go: done("care_still", bad, true)}, {t: "この前のことは、わすれてね", go: done("care_forget", pick)}], {end: true});
     });
   }
   function bad() {   // いやなことがあった：ふつうの話にもどるか、大人に相談することかを、自分でえらぶ
@@ -169,17 +261,21 @@
     (function step() {
       var s = t.steps[si];
       if (!s) return after();
-      say(s.say, function () {
+      /* 12/30 上村先生：全部の質問について、ボタンでえらんだ答えをおぼえる（質問のIDと、何番目のボタンかの数字だけ）。
+         前に答えた質問は、「前にも聞いたけど…」と言ってから聞き、前にえらんだボタンに印をつける。自分の言葉は、おぼえない。 */
+      var prev = s.opts && !t.keep_none && M.ans ? M.ans[s.say] : undefined, asked = typeof prev === "number";
+      var ask = function () { say(s.say, function () {
         if (!s.opts) return setTimeout(function () { si++; step(); }, 700);
-        var o = s.opts.map(function (op) {
-          return {t: op.btn, go: function (via) {
+        var o = s.opts.map(function (op, oi) {
+          return {t: op.btn + (asked && prev === oi ? "　（前は、これ）" : ""), go: function (via) {
             unknown = 0;
-            if (via === "button" && op.keep && !t.keep_none) { M.keep.sub = op.keep.replace("sub_", ""); save(); }   // 実際にボタンでえらんだときだけ、おぼえる（自分の言葉からは、同じ答えでも、おぼえない）
+            if (via === "button" && !t.keep_none) { M.ans = M.ans || {}; M.ans[s.say] = oi; if (op.keep) M.keep.sub = op.keep.replace("sub_", ""); save(); }   // 実際にボタンでえらんだときだけ、おぼえる
             say(op.say, function () { setTimeout(function () { if (op.end) return pick(); si++; step(); }, 650); });
           }};
         });
         choices(o, {free: true, other: pick, dk: t.id === "t03", onFree: function () { si++; step(); }});
-      });
+      }); };
+      if (asked) say("mem_again", function () { setTimeout(ask, 300); }); else ask();
     })();
   }
   function after() { choices([{t: "もう1つ、話す", go: pick}, {t: "レオに、聞いてみる", go: ask}], {end: true}); }
@@ -190,7 +286,7 @@
   function ask() {   // レオに聞く：好きなゲームと歌は、コイン交換所にあるもので答える
     say("ask_q", function () {
       var a = function (id) { return function () { say(id, function () { setTimeout(after, 500); }); }; };
-      choices([{t: "好きなゲームは、何？", go: a("fav_game")}, {t: "好きな歌は、何？", go: a("fav_song")}, {t: "今日は、何曜日？", go: a("wd_" + new Date().getDay())}, {t: "今日は、何月何日？", go: sayDate}], {other: pick, end: true});
+      choices([{t: "好きなゲームは、何？", go: a("fav_game")}, {t: "好きな歌は、何？", go: a("fav_song")}, {t: "好きな人、いる？", go: a("love_ask")}, {t: "今日は、何曜日？", go: a("wd_" + new Date().getDay())}, {t: "今日は、何月何日？", go: sayDate}], {other: pick, end: true});
     });
   }
   function bye() {
