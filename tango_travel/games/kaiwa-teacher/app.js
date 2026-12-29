@@ -201,7 +201,7 @@
     app.innerHTML = '<div class="card"><div class="who" style="width:44%;max-width:240px;margin:0 auto 8px"><img id="who" data-k="rest" src="' + imgSrc("rest") + '" alt="' + NAME + '"></div><h1>' + NAME + 'と話そう</h1>' +
       '<div class="whosel"><button type="button" id="whoB" class="' + (WHO === "b" ? "on" : "") + '"><img src="' + imgSrc("smile", "b") + '" alt="">レオ</button><button type="button" id="whoG" class="' + (WHO === "g" ? "on" : "") + '"><img src="' + imgSrc("smile", "g") + '" alt="">キラ</button></div>' +
       '<div class="note">これは、<b>用意された会話</b>です。人やAIが、きみの話を聞いているわけではありません。<br>えらんだ答えや、打った言葉は、先生にも、だれにも、伝わりません。</div>' +
-      '<div class="note">先生用の試しです。レオとキラを、えらべます（先生は、どちらも無料）。レオの声は、全部入っています。キラの声は、まだこれからです（字と口の動きだけ）。</div>' +
+      '<div class="note">先生用の試しです。レオとキラを、えらべます（先生は、どちらも無料）。レオの声は、全部入っています。キラの声は、自己紹介を含めて52本入りました。残りは字と口の動きだけです。</div>' +
       '<button class="btn" id="go">話す</button>' + (M.n || M.keep.sub || M.ans || M.care ? '<button class="btn gray small" id="forget">' + NAME + 'がおぼえていることを、全部わすれてもらう</button>' : "") + '<button class="btn gray small" id="forgetBoth">二人の記憶を、全部わすれてもらう</button>' + "<button class=\"privlink\" id=\"privBtn\" type=\"button\">しくみと、プライバシーについて</button></div>";
     $("privBtn").onclick = showPriv;
     var sw = function (w) { return function () { if (w === WHO) return; stopListen(); stopTalk(); WHO = w; NAME = NAMES[w]; KEY = KEY0 + (w === "g" ? "_g" : ""); try { localStorage.setItem(WKEY, w); } catch (e) {} M = load(); face = "rest"; preload(); home(); }; };
