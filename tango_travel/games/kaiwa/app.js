@@ -21,15 +21,21 @@
   try { TT.get(); } catch (e) {}
   var SEEN = rawStr();   // このページが知っている保存先の中身（開いたとき。自分で交換したあとは、入れかえる）
   var ttChanged = function () { var r = rawStr(); return r === null || r !== SEEN; };
-  var owns = function (w) { if (TEACHER) return true; var r = rawTT(); return !!(r && r.books && r.books[OWNID[w]]); };
-  var coins = function () { var r = rawTT(); return (r && r.points) || 0; };
+  /* 交換のお試し（先生の確認用番号 1899 だけ）：テスト用の 4000ポイントで、生徒と同じ交換の流れを見る。
+     テスト用のポイントと「持っている」印は DKEY の中だけ。本物のポイント・通帳・印・学習の記録は、読みも書きもしない（TT.spend も呼ばない）。
+     お試し中の会話の記憶も、べつの入れ物（_demo）。「やり直す」「もどる」で消す。 */
+  var CAN_DEMO = TEACHER && NUM === "1" + "899", DKEY = "tt_kaiwa_demo_v1_" + UID, DEMO0 = 4000;
+  var DEMO = null; if (CAN_DEMO) { try { var dd = JSON.parse(localStorage.getItem(DKEY)); if (dd && dd.v === 1 && typeof dd.pts === "number" && dd.own) DEMO = dd; } catch (e) { DEMO = null; } }
+  var saveDemo = function () { try { localStorage.setItem(DKEY, JSON.stringify(DEMO)); return localStorage.getItem(DKEY) === JSON.stringify(DEMO); } catch (e) { return false; } };
+  var owns = function (w) { if (DEMO) return !!DEMO.own[w]; if (TEACHER) return true; var r = rawTT(); return !!(r && r.books && r.books[OWNID[w]]); };
+  var coins = function () { if (DEMO) return DEMO.pts; var r = rawTT(); return (r && r.points) || 0; };
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]; }); };
   var LINES = window.KW_LINES, THEMES = window.KW_THEMES, AUDIO = window.KW_AUDIO, WHO = "b";   // b＝レオ、g＝キラ。はじめの画面でえらぶ
-  var NAMES = {b: "レオ", g: "キラ"}, NAME = "レオ", WKEY = "tt_kaiwa_v1_who_" + UID;
+  var NAMES = {b: "レオ", g: "キラ"}, NAME = "レオ", WKEY = "tt_kaiwa_v1_who_" + UID + (DEMO ? "_demo" : "");
   try { if (localStorage.getItem(WKEY) === "g") WHO = "g"; } catch (e) {}
   NAME = NAMES[WHO];
-  var KEY0 = "tt_kaiwa_v1_" + UID, KEY = KEY0 + (WHO === "g" ? "_g" : "");   // おぼえることは、レオとキラで、べつべつ
+  var KEY0 = "tt_kaiwa_v1_" + UID + (DEMO ? "_demo" : ""), KEY = KEY0 + (WHO === "g" ? "_g" : "");   // おぼえることは、レオとキラで、べつべつ
   var app = $("app");
 
   /* ---------- おぼえておくこと（端末の中だけ） ---------- */
@@ -219,7 +225,7 @@
   function stale() { buying = false; $("sheetin").innerHTML = "<h1>読みこみ直します</h1><p>ほかの画面で、記録が変わっていました。<br>まちがいがないように、このページを読みこみ直します。ポイントは、減っていません。</p><button class=\"btn\" id=\"shReload\">読みこみ直す</button>"; $("sheet").hidden = false; $("shReload").onclick = function () { location.reload(); }; }
   function buy() {
     if (buying || owns(WHO)) return home();
-    if (ttChanged()) return stale();
+    if (!DEMO && ttChanged()) return stale();
     var have = coins();
     if (have < COST) { $("sheetin").innerHTML = "<h1>ポイントが、まだ足りません</h1><p>" + NAME + "と話すには、" + COST + "ポイントがいります。<br>今は " + have + "ポイント。あと <b>" + (COST - have) + "ポイント</b>です。</p><p class=\"sub\">単語トラベルで学習すると、ポイントがたまります。</p><button class=\"btn gray\" id=\"shClose\">とじる</button>"; $("sheet").hidden = false; $("shClose").onclick = function () { $("sheet").hidden = true; }; return; }
     $("sheetin").innerHTML = "<h1>" + NAME + "と、友だちになる</h1><p><b>" + COST + "ポイント</b>を使って、" + NAME + "と話せるようにしますか？</p><p class=\"sub\">一度 交換すれば、何回でも話せます。<br>" + (WHO === "b" ? "キラ" : "レオ") + "は、べつに " + COST + "ポイントです。<br>今のポイント：" + have + " → 交換のあと：" + (have - COST) + "</p><button class=\"btn\" id=\"buyYes\">" + COST + "ポイントで交換する</button><button class=\"btn gray\" id=\"shClose\">やめておく</button>";
@@ -228,6 +234,12 @@
       if (buying) return; buying = true; $("buyYes").disabled = true;
       var fail = function (msg) { buying = false; $("sheetin").innerHTML = "<h1>交換できませんでした</h1><p>" + msg + "</p><button class=\"btn gray\" id=\"shClose\">とじる</button>"; $("shClose").onclick = function () { $("sheet").hidden = true; home(); }; };
       if (owns(WHO)) { buying = false; $("sheet").hidden = true; return home(); }   // べつの画面で、もう交換していたとき：2回 使わない
+      if (DEMO) {   // 交換のお試し：テスト用の入れ物だけを書く。本物の記録には、さわらない
+        if (DEMO.pts < COST) return fail("ポイントが足りません。");
+        DEMO.pts -= COST; DEMO.own[WHO] = 1;
+        if (!saveDemo()) { DEMO.pts += COST; delete DEMO.own[WHO]; return fail("この端末に、保存できませんでした。"); }
+        buying = false; $("sheet").hidden = true; return start();
+      }
       if (ttChanged()) return stale();                                             // 確認を出している間に、ほかの画面で記録が変わったとき：古い記録で上書きしない
       var why = "話せる友だち：" + NAME, id = OWNID[WHO], st = null, had = false, ok = false;
       try { st = TT.get(); had = !!st.books; st.books = st.books || {}; st.books[id] = TT.today(); ok = TT.spend(COST, why) === true; } catch (e) { ok = false; }   // 印を先に入れてから TT.spend：引くのと印が、1回の保存でいっしょに書かれる
@@ -244,7 +256,8 @@
     var mine = owns(WHO), lv = level(), other = WHO === "b" ? "g" : "b";
     app.innerHTML = '<div class="card"><div class="who" style="width:44%;max-width:240px;margin:0 auto 8px"><img id="who" data-k="rest" src="' + imgSrc("rest") + '" alt="' + NAME + '"></div><h1>' + NAME + 'と話そう</h1>' +
       '<div class="whosel"><button type="button" id="whoB" class="' + (WHO === "b" ? "on" : "") + '"><img src="' + imgSrc("smile", "b") + '" alt="">レオ' + (owns("b") ? "" : " 🔒") + '</button><button type="button" id="whoG" class="' + (WHO === "g" ? "on" : "") + '"><img src="' + imgSrc("smile", "g") + '" alt="">キラ' + (owns("g") ? "" : " 🔒") + '</button></div>' +
-      (TEACHER ? '<div class="note">先生の確認用の番号です。ポイントを使わずに、レオとも、キラとも話せます。</div>' : "") +
+      (DEMO ? '<div class="note" id="demoBox" style="background:#fff3d6;border:2px solid #f0a919"><b>【交換のお試し中】</b>生徒と同じ交換の流れを、テスト用のポイント（はじめは ' + DEMO0 + '）で試せます。<br>本物のポイント・通帳・学習の記録は、何も変わりません。<br><button class="btn gray small" id="demoReset" type="button">お試しを、はじめからやり直す</button><button class="btn gray small" id="demoOff" type="button">ふつうの先生用にもどる</button></div>'
+        : TEACHER ? '<div class="note">先生の確認用の番号です。ポイントを使わずに、レオとも、キラとも話せます。' + (CAN_DEMO ? '<br><button class="btn gray small" id="demoOn" type="button">生徒と同じ交換を試す（テスト用の ' + DEMO0 + 'ポイント）</button>' : "") + '</div>' : "") +
       (mine ? '<div class="note" id="lvBox" style="text-align:center"><b>' + NAME + 'との なかよし度</b><br><span style="font-size:22px;color:#f0a919;letter-spacing:2px">' + stars(lv.k) + '</span>　' + lv.name + '<br><span class="sub">話した回数 ' + (M.n || 0) + '回' + (lv.next ? "　あと" + lv.next + "回で、次へ" : "") + '</span></div>' +
           '<button class="btn" id="go">' + NAME + 'と話す</button>'
         : '<div class="note" id="buyBox" style="text-align:center">' + NAME + 'とは、まだ友だちになっていません。<br><b>' + COST + 'ポイント</b>で交換すると、何回でも話せます。<br><span class="sub">今のポイント：' + coins() + '</span></div>' +
@@ -252,6 +265,11 @@
       '<div class="note">これは、<b>用意された会話</b>です。人やAIが、きみの話を聞いているわけではありません。<br>えらんだ答えや、打った言葉は、先生にも、だれにも、伝わりません。</div>' +
       (mine && (M.n || M.keep.sub || M.ans || M.care) ? '<button class="btn gray small" id="forget">' + NAME + 'がおぼえていることを、全部わすれてもらう</button>' : "") + (owns("b") && owns("g") ? '<button class="btn gray small" id="forgetBoth">二人の記憶を、全部わすれてもらう</button>' : "") + "<button class=\"privlink\" id=\"privBtn\" type=\"button\">しくみと、プライバシーについて</button></div>";
     $("privBtn").onclick = showPriv;
+    var demoWipe = function () { try { ["", "_g"].forEach(function (x) { localStorage.removeItem("tt_kaiwa_v1_" + UID + "_demo" + x); }); localStorage.removeItem("tt_kaiwa_v1_who_" + UID + "_demo"); } catch (e) {} };
+    var demoGo = function (on) { stopListen(); stopTalk(); demoWipe(); try { if (on) localStorage.setItem(DKEY, JSON.stringify({v: 1, pts: DEMO0, own: {}})); else localStorage.removeItem(DKEY); } catch (e) {} location.reload(); };
+    if ($("demoOn")) $("demoOn").onclick = function () { if (CAN_DEMO) demoGo(true); };
+    if ($("demoReset")) $("demoReset").onclick = function () { demoGo(true); };
+    if ($("demoOff")) $("demoOff").onclick = function () { demoGo(false); };
     var sw = function (w) { return function () { if (w === WHO) return; stopListen(); stopTalk(); WHO = w; NAME = NAMES[w]; KEY = KEY0 + (w === "g" ? "_g" : ""); try { localStorage.setItem(WKEY, w); } catch (e) {} M = load(); face = "rest"; preload(); home(); }; };
     $("whoB").onclick = sw("b"); $("whoG").onclick = sw("g");
     if ($("forgetBoth")) $("forgetBoth").onclick = function () { try { localStorage.removeItem(KEY0); localStorage.removeItem(KEY0 + "_g"); localStorage.removeItem(WKEY); } catch (e) {} M = {v: 1, n: 0, last: "", keep: {}, done: []}; screen(""); say("mem_forget", function () { setTimeout(home, 900); }); };
