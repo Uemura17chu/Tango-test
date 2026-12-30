@@ -33,6 +33,8 @@ const Play = (() => {
     const legacyDates = new Map(catalog.filter(x => x.type === "music" && x.src).map(x => [x.id, x.added]));
     const base = catalog.map((x, i) => {
       if (x.type === "music") return null; // 音楽は曲の一覧だけを使い、入口や旧カードを重ねない。
+      if (x.from && !TT.isTester() && new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10) < x.from) return null; // 12/31 from：その日（日本時間）までは、生徒に出さない（レオ・キラと話そう＝1/1 から）。先生の確認用番号には出す
+      if (x.teacherOnly && !TT.isTester()) return null; // 12/31 teacherOnly：先生の確認用番号のときだけ出す（生徒には、いつになっても出ない）
       if (x.shelf) return null; // 12/20 東海道五十七次は、カードではなく上の「巻の棚」に出す（棚からは交換しない。巻のページで値段を見て交換）
       if (!x.builtin) return Object.assign({k: i}, x);
       const g = LIST.find(y => y.id === x.id); if (!g) return null;
