@@ -673,7 +673,7 @@ function showTitle(msg) {
     <div style="width:min(420px,90%);margin-top:26px">${gate ? "" : `<button class="btn gold" id="go">✈ 旅に出る</button>`}
       ${!gate && !(TT.get() && TT.get().entryYear) && (typeof Move !== "undefined") ? `<button class="btn gray" id="mvin" style="margin-top:8px;font-size:15px">📦 別の端末から引っ越してきた人</button>${isIcon() ? ICON_RECV_NOTE : ""}` : ""}</div>
     ${needIcon() ? `<div style="max-width:560px;width:92%">${iconNoteHTML(true)}</div>` : phoneHint()}
-    ${gate || !promoReady() ? "" : kaiwaPromoHTML() + wakarePromoHTML()}
+    ${gate || !promoReady() ? "" : kaiwaPromoHTML()}
   </div>`);
   // 12/25 7:44 上村先生：宣伝からゲームは始めない。コイン交換所（ゲームのたな）を開くだけ。交換は、交換所でレストランを押してから
   if ($("pmKaiwa")) $("pmKaiwa").onclick = () => { location.href = "games/kaiwa/intro.html?v=20261230-promo2"; };
