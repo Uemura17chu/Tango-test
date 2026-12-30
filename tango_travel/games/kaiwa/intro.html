@@ -65,7 +65,7 @@ h1{font-size:22px;margin:4px 0 6px;text-align:center}
     stop();
     app.innerHTML = '<div class="card"><h1>レオとキラが、やってくる！</h1><p class="lead">1月1日から、コイン交換所で会える、話せる友だち。<br>今は自己紹介だけ。会話は1月1日からだよ。</p><div class="two">' +
       ["b", "g"].map(function (w) { return '<div class="one"><img src="' + src(w, "smile") + '" alt="' + WHO[w].n + '"><div class="nm">' + WHO[w].n + '</div><button class="btn' + WHO[w].cls + '" id="play_' + w + '" type="button">▶ 自己紹介を聞く</button></div>'; }).join("") +
-      '</div><div class="when">🗓 1月1日 登場<br>レオも、キラも、それぞれ 1万ポイント。<br>一度 交換したら、何回でも話せるよ。</div><button class="privlink" id="privBtn" type="button">しくみと、プライバシーについて</button></div>';
+      '</div><div class="when">🗓 1月1日 登場<br>レオも、キラも、それぞれ 3,000ポイント。<br>一度 交換したら、何回でも話せるよ。</div><button class="privlink" id="privBtn" type="button">しくみと、プライバシーについて</button></div>';
     $("play_b").onclick = function () { play("b"); }; $("play_g").onclick = function () { play("g"); };
     $("privBtn").onclick = showPriv;
   }

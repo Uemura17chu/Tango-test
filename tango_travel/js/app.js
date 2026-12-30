@@ -676,7 +676,7 @@ function showTitle(msg) {
     ${gate || !promoReady() ? "" : kaiwaPromoHTML()}
   </div>`);
   // 12/25 7:44 上村先生：宣伝からゲームは始めない。コイン交換所（ゲームのたな）を開くだけ。交換は、交換所でレストランを押してから
-  if ($("pmKaiwa")) $("pmKaiwa").onclick = () => { location.href = "games/kaiwa/intro.html?v=20261230-promo2"; };
+  if ($("pmKaiwa")) $("pmKaiwa").onclick = () => { location.href = "games/kaiwa/intro.html?v=20261231-3000"; };
   if ($("pmWakare")) $("pmWakare").onclick = () => { if (typeof Play !== "undefined" && typeof Play.menu === "function") Play.menu("game"); else alert("ページを一度更新してから開いてね。"); };
   if ($("pmRest")) $("pmRest").onclick = () => { if (typeof Play !== "undefined" && typeof Play.menu === "function") Play.menu("game"); else alert("ページを一度更新してから開いてね。"); };
   if ($("icg")) $("icg").onclick = () => showIconGuide(showTitle);
