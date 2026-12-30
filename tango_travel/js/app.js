@@ -1223,7 +1223,6 @@ function showHome(first) {
     <button class="btn green" id="prac">📚 練習する<small style="display:block;font-size:13px;font-weight:700;opacity:.9">Program・カテゴリ・単語ゲーム</small></button>
     ${basicTop ? `<button class="btn gold" id="basic">🎒 小学校で出会った単語で遊ぼう</button>` : ""}
     ${ms.map((m, i) => `<button class="btn gold" data-m="${i}">${esc(m.icon || "⭐")} ${esc(m.title)}</button>`).join("")}
-    ${coinTipHTML(s.points)}
     ${teacherMsg()}
     </div></div>
     <div class="grid">
@@ -1280,6 +1279,8 @@ function showHome(first) {
   showBonus();
 }
 /* ---------- コインが2,000をこえたときの交換案内（2026-12） ----------
+   ★12/31 上村先生：ホーム（学習の画面）に出す、この大きなカードは やめた。ホームでは、もう呼んでいない。
+     案内は、自分でコイン交換所に入ったときだけ、小さな1行で出す（js/play.js の menu）。下の関数は、使わないまま残してある。
    いま使えるコイン（s.points）が2,001以上のとき、ホームに閉じられる小さなカードを出す。累計ポイントは使わない。
    閉じたことは学習記録とは別に、この端末の localStorage（tt_coinTip）だけにおぼえる。成績QR・引っ越しQRには入らない。
    ホームを開いたとき残高が2,000以下なら、閉じた印を消す（もう一度2,000をこえたら、また出る）。

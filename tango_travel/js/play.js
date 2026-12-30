@@ -78,6 +78,7 @@ const Play = (() => {
       <div class="tabs">${TABS.map(([id, name]) => `<button class="tab${tab === id ? " on" : ""}" data-tab="${id}" aria-pressed="${tab === id}">${name}</button>`).join("")}</div>
       <div id="ttHoursNote" class="msg" style="background:#fff4d6;color:#5a3d00;border:2px solid #f0a919;font-weight:800;margin:8px 0 4px;line-height:1.6"${hoursOn() ? "" : " hidden"}>⏰ 平日の昼間（8時30分〜15時40分）は、コインの交換とゲームはできません。本や音楽など交換ずみのものは、いつでも使えます。<br>（今は使えない時間です）</div>
       <div class="hint">${hint}</div>
+      ${s.points > 2000 ? `<div id="coinTipLine" style="font-size:13px;line-height:20px;height:20px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:#8a6d2b;font-weight:700;margin:2px 0 0">🪙 コインがたまってきたね。交換してみませんか？</div>` : "" /* 12/31 上村先生：2,000をこえたときの案内は、交換所の中だけ・小さな1行（高さ20px。画面が広くても大きくしない）。ホームの大きなカードは やめた */}
       ${tab === "music" && items().some(x => x.type === "music" && x.src && owns(s, x)) ? `<button class="btn green" id="player" style="margin:8px 0 0">🎧 コインで交換した音楽を聴く</button>` : ""}
       ${tab === "all" || tab === "book" ? `<div id="tkShelf">${tkShelf(s)}</div>` : ""}
       <div class="playgrid">${list.map(card).join("")}</div>
