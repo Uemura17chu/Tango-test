@@ -17,6 +17,8 @@ button{font:inherit;border:none;border-radius:14px;padding:15px 18px;font-size:1
 .sub{background:#e8eef9;color:var(--main)}
 .ghost{background:transparent;color:#888;font-size:15px;padding:10px}
 .speed{display:flex;gap:6px;justify-content:center;margin:2px 0 10px}.speed .sp{flex:1;max-width:150px;margin:0;padding:9px 4px;font-size:15px;background:#fff;color:#555;border:2px solid #d9dfea;border-radius:999px}.speed .sp.on{background:var(--main);color:#fff;border-color:var(--main)}
+/* 2026-12-31 「ゆっくりの速さ」のボタンは、えらぶ前だけ うすいピンクで見つけやすく。えらんだら、今までどおり青。速さ・記録・ポイントは変えていない */
+.speed .sp{max-width:185px;white-space:nowrap;font-size:14px;padding:10px 2px}.speed .sp[data-sp="0.7"]:not(.on){background:#ffe4ee;color:#a61e55;border-color:#e2578f;font-weight:700}
 .choice{background:#fff;border:2px solid #c9d5ea;color:var(--ink);text-align:left}
 .choice.ok{border-color:var(--ok);background:#e6f6ee}.choice.ng{border-color:var(--ng);background:#fbe9e8}
 .choice.sel{border-color:var(--main);background:#eaf1ff}
@@ -12566,7 +12568,7 @@ const audioFail = new Set();
 const player = new Audio(); player.preload = "auto";
 let speakTok = 0, pendingAudio = null;
 /* 2026-12-23 スピーキングの「質問を聞く」の速さ（ゆっくり・ふつう）。記録やQRには入れない */
-const SPEED_KEY = "fuyuSpeed_v1", SPEEDS = [[0.7, "🐢 ゆっくり"], [1, "ふつう"]];
+const SPEED_KEY = "fuyuSpeed_v1", SPEEDS = [[0.7, "🐢 ゆっくりの速さ"], [1, "ふつうの速さ"]];
 let speakRate = 1;
 function getSpeed() { try { const v = parseFloat(localStorage.getItem(SPEED_KEY)); if (SPEEDS.some(x => x[0] === v)) return v; } catch (e) {} return 1; }
 function speedBar() { const cur = getSpeed(); return `<div class="speed">${SPEEDS.map(([v, t]) => `<button type="button" class="sp${v === cur ? " on" : ""}" data-sp="${v}">${t}</button>`).join("")}</div>`; }
