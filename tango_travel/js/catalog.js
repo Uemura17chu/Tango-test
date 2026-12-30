@@ -45,7 +45,7 @@ window.TT_CATALOG = [
   // 12/31 上村先生：レオ・キラと話そう【先生だけの版】。teacherOnly：先生の確認用番号のときだけカードを出す（play.js）。日にちで自動に開くことは、ない。
   //   生徒に出すときは、teacherOnly を外して from: "2027-01-01" などにし、games/kaiwa/index.html の TEACHER_ONLY を false にする（2か所）。
   //   selfpay：交換は、開いた先のページの中で（レオ・キラそれぞれ 3000。一度 交換したら何回でも）。カードの値段は cost を出すだけ。
-  {id: "kaiwa", type: "game", selfpay: true, cost: 3000, teacherOnly: true, title: "💬 レオ・キラと話そう", desc: "話しかけてくれる友だち。レオとキラ、どちらにする？", freeTxt: "1人 3000。一度 交換すれば、何回でも", img: "games/kaiwa/cover.webp", href: "games/kaiwa/index.html", added: "2027-01-01"},
+  {id: "kaiwa", type: "game", selfpay: true, cost: 3000, from: "2027-01-01", title: "💬 レオ・キラと話そう", desc: "話しかけてくれる友だち。レオとキラ、どちらにする？", freeTxt: "1人 3000。一度 交換すれば、何回でも", img: "games/kaiwa/cover.webp", href: "games/kaiwa/index.html", added: "2027-01-01"},
   {id: "wakaremichi", type: "game", selfpay: true, cost: 100, title: "🧭 人生 分かれ道ゲーム", desc: "生まれてから30歳まで。道は、自分で決める", img: "games/wakaremichi/cover.webp", href: "games/wakaremichi/index.html", added: "2026-12-29"},
   {id: "yoake", type: "game", ticket: true, title: "🌌 夜明けまで、あと5枚", desc: "1回の交換で5回遊べる、オーロラの駅の物語", img: "games/yoake/aurora.webp", href: "games/yoake/index.html", added: "2026-12-04"},
   // ---- ゲーム（単語トラベルの中のごほうびゲーム：play.js） ----
