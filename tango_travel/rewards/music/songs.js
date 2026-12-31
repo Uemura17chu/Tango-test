@@ -1,4 +1,5 @@
 window.SONGS = [
+  {"id":"song28","title":"新しい朝へ — A New Beginning","artist":"単語トラベル","credit":"Sunoで制作","file":"/jukebox/song28.mp3","img":"atarashii-asa-e.webp","added":"2027-01-01"},
   {"id":"song27","title":"未来への回路 — Beyond the Circuit","artist":"単語トラベル","credit":"Sunoで制作","file":"/jukebox/song27.mp3","img":"mirai-e-no-kairo.webp","added":"2026-12-31"},
   {"id":"song26","title":"ほどけた糸","artist":"単語トラベル","credit":"Sunoで制作","file":"/jukebox/song26.mp3","img":"hodoketa-ito.webp","added":"2026-12-26"},
   {
