@@ -36,11 +36,12 @@ footer{text-align:center;font-size:12px;color:var(--sub);margin:8px 0 16px}foote
 body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));max-height:min(69dvh,560px)}#lyricsPanel h2{font-size:1rem;margin:0;line-height:1.35}.lyrics-head{position:sticky;top:0;background:#20243c;border-bottom:1px solid #ffffff26;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}.lyrics-head button{min-height:42px;border:1px solid #ffffff50;border-radius:10px;background:#303653;color:var(--ink);font-weight:700;padding:6px 9px}.lyrics-controls{display:flex;flex-wrap:wrap;gap:5px;width:100%}.lyrics-controls button[aria-pressed=true]{background:var(--ok);color:#06281a}
 #ttMusicNote{max-width:720px;margin:12px auto 10px;padding:10px 14px;border:2px solid #ffb84d;border-radius:12px;background:#3a2f22;color:#fff1d4;font-size:.95rem;font-weight:700;line-height:1.55}#ttMusicNote[hidden]{display:none}@media(max-width:750px){#ttMusicNote{margin-inline:14px}}
 #lyricsText{padding:14px 15px 20px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:1rem;line-height:1.85;margin:0}
+.song .try{margin:0 9px 7px;min-height:44px;font-size:.82rem;padding:6px 4px;background:#303653;color:var(--ink);border:1px solid #ffffff50}.song .try[aria-pressed=true]{background:var(--ink);color:#20233a}.owned .song .try{display:none}
 </style></head><body>
 <header><a id="back" href="../../index.html">← もどる</a><h1>🎵 音楽</h1><span id="wallet"></span></header>
 <p id="ttMusicNote" hidden>授業中に音楽を流すことは、先生の許可がない限りひかえましょう。</p>
 <p class="intro" id="artHint" style="margin:14px 16px 0;color:var(--acc);font-weight:700">交換した曲は、絵を押すと、歌詞とリピートの画面が開きます。</p>
-<p class="intro">コインで音楽を交換すると、何度でも聞けます。新作27曲は100コイン、これまでの3曲は50コインです。</p>
+<p class="intro">コインで音楽を交換すると、何度でも聞けます。新作27曲は100コイン、これまでの3曲は50コインです。<br>交換する前に、サビを10秒だけ聞けます（無料）。</p>
 <nav class="switch" aria-label="音楽の表示"><button type="button" id="seeAll" aria-pressed="true">すべての曲</button><button type="button" id="seeOwned" aria-pressed="false">コインで交換した音楽を聴く</button></nav>
 <main class="list" id="list" aria-label="曲一覧"></main>
 <div id="bar"><div class="row"><button id="pp" aria-label="再生・一時停止">⏸</button><div class="nm" id="nm"></div></div><input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"></div>
@@ -105,6 +106,24 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
     var active=cur===i&&curVersion===version&&!au.paused;
     return '<button type="button" class="action play" data-play="'+i+'" data-version="'+version+'">'+(active?'⏸ ':'▶ ')+label+'</button>';
   }
+  /* 12/31 上村先生：交換する前に、サビを10秒だけ聞ける（無料・何回でも）。
+     音は preview/曲ID.mp3（10秒に切った別のファイル。終わりは音が小さくなる）。コイン・交換の記録・成績QRには何も書かない。
+     交換ずみの曲には出さない（先生の確認用番号には、確かめられるように出す）。平日の昼間は、交換と同じく止める。 */
+  var pv=new Audio(), pvI=-1; pv.preload='none';
+  function tester(){try{return !!TT.isTester();}catch(e){return false;}}
+  function tryLabel(i){return pvI===i?'⏸ とめる':'🎧 サビを10秒聞く';}
+  function tryButton(i){return '<button type="button" class="try" data-try="'+i+'" aria-pressed="'+(pvI===i)+'">'+tryLabel(i)+'</button>';}
+  function trySync(){list.querySelectorAll('[data-try]').forEach(function(b){var i=+b.dataset.try;b.textContent=tryLabel(i);b.setAttribute('aria-pressed',String(pvI===i));});}
+  function tryStop(){if(pvI<0)return;pvI=-1;pv.pause();trySync();}
+  function tryPlay(i){
+    if(pvI===i){tryStop();return;}
+    if(window.TTLock&&TTLock.quiet()){TTLock.show('平日の昼間（8時30分〜15時40分）は、曲をためして聞くことはできません。放課後や土日・祝日に聞いてね。');return;}
+    au.pause(); pv.pause(); pvI=i; pv.src='preview/'+SONGS[i].id+'.mp3'; pv.currentTime=0;
+    var p=pv.play(); if(p)p.catch(function(){if(pvI===i&&pv.paused){tryStop();notice('音が出ないときは、もう一度押してね。');}});
+    trySync();
+  }
+  pv.onended=tryStop;
+  if(window.TTLock&&TTLock.onQuiet)TTLock.onQuiet(tryStop);
   function render(){
     wallet();
     list.classList.toggle('owned',ownedMode);
@@ -116,11 +135,12 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
       if(ownedMode&&!own)return '';
       var btn=!ready?'<button class="action soon" disabled>準備中</button>':own?'<button class="action play" data-play="'+i+'">'+(cur===i&&!au.paused?'⏸ とめる':'▶ きく')+'</button>':'<button class="action buy" data-buy="'+i+'">'+price(s)+'コイン</button>';
       if(hasVersions(s)){btn=own?'<div class="song-versions" aria-label="曲のバージョン">'+ '<div class="lyrics-actions">'+variantButton(i,'standard','標準語版')+variantButton(i,'kansai','関西弁版')+'<button type="button" class="action lyrics-toggle" aria-controls="lyricsPanel" data-lyrics="'+i+'">歌詞を見る</button></div></div>':'<div class="song-versions locked-versions"><span>標準語版・関西弁版が聴けます</span>'+btn+'</div>';}
-      return '<div class="song'+(own?'':' locked')+(cur===i?' now':'')+(targetIndex===i?' arrival':'')+'"><button type="button" class="no" aria-label="曲のイラスト：'+esc(s.title)+'" data-art="'+i+'" style="background-image:url(\''+esc(s.img)+'\')"><b>'+(i+1)+'</b></button><div class="meta"><div class="t">'+(ready?esc(s.title):'？？？')+'</div>'+(ready&&s.artist?'<div class="a">'+esc(s.artist)+'</div>':'')+(ready&&s.credit?'<div class="c">音源：'+esc(s.credit)+'</div>':'')+'</div>'+btn+'</div>';
+      return '<div class="song'+(own?'':' locked')+(cur===i?' now':'')+(targetIndex===i?' arrival':'')+'"><button type="button" class="no" aria-label="曲のイラスト：'+esc(s.title)+'" data-art="'+i+'" style="background-image:url(\''+esc(s.img)+'\')"><b>'+(i+1)+'</b></button><div class="meta"><div class="t">'+(ready?esc(s.title):'？？？')+'</div>'+(ready&&s.artist?'<div class="a">'+esc(s.artist)+'</div>':'')+(ready&&s.credit?'<div class="c">音源：'+esc(s.credit)+'</div>':'')+'</div>'+(ready&&(!own||tester())?tryButton(i):'')+btn+'</div>';
     }).join('') || '<p class="empty">交換した音楽はまだありません。<br>「すべての曲」から選べます。</p>';
   }
   function play(i,version){
     var s=SONGS[i]; if(!s||!s.title||!owns(s))return;
+    tryStop();
     version=hasVersions(s)&&version==='kansai'?'kansai':'standard';
     if(!panel.hidden){if(lyricsIndex===i)syncLyrics(version);else closeLyrics(false);}
     if(cur===i&&curVersion===version){ if(au.paused)au.play().catch(function(){}); else au.pause(); return; }
@@ -140,7 +160,7 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
     return {ok:true};
   }
   function confirmBuy(s){ var b=list.querySelector('[data-buy="'+SONGS.indexOf(s)+'"]'); if(b&&!b.dataset.sure){b.dataset.sure='1';b.textContent='コインで交換する？';setTimeout(function(){if(b.isConnected){delete b.dataset.sure;b.textContent=price(s)+'コイン';}},3000);return false;} return true; }
-  list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.lyrics!==undefined)openLyrics(+b.dataset.lyrics);else if(b.dataset.play)play(+b.dataset.play,b.dataset.version);else if(b.dataset.buy)buy(+b.dataset.buy);else if(b.dataset.art){var i=+b.dataset.art;if(owns(SONGS[i])){if(!openSingle(i))play(i);}else buy(i);}});
+  list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.try!==undefined)tryPlay(+b.dataset.try);else if(b.dataset.lyrics!==undefined)openLyrics(+b.dataset.lyrics);else if(b.dataset.play)play(+b.dataset.play,b.dataset.version);else if(b.dataset.buy)buy(+b.dataset.buy);else if(b.dataset.art){var i=+b.dataset.art;if(owns(SONGS[i])){if(!openSingle(i))play(i);}else buy(i);}});
   /* 12/23 上村先生：交換した曲のイラストを押すと、その1曲だけのページ（ジュークボックスの1曲ページ）を全画面で開く。
      1曲ページの×で閉じる（1曲ページから同じ origin へ {type:"jukebox-close",song:曲ID} が届く。origin・送り元・曲IDを確かめてから閉じる）。
      未交換の曲・ボタンの再生・交換のしかた・コイン・記録は変えない。全曲の一覧には行かない。 */
@@ -149,7 +169,7 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
   function closeSingle(){if(!single)return;window.removeEventListener('message',single.onmsg);document.removeEventListener('keydown',single.onkey);single.box.remove();document.body.style.overflow='';var f=single.focus;single=null;if(f&&f.focus)f.focus({preventScroll:true});}
   function openSingle(i){
     var s=SONGS[i],tk=s&&SINGLE[s.id];if(!tk||single)return !!single;
-    au.pause();if(!panel.hidden)closeLyrics(false);
+    au.pause();tryStop();if(!panel.hidden)closeLyrics(false);
     var box=document.createElement('div');box.id='singleBox';box.setAttribute('role','dialog');box.setAttribute('aria-label',s.title);
     box.style.cssText='position:fixed;inset:0;z-index:20;background:#000';
     var fr=document.createElement('iframe');fr.src='/jukebox/play/?s='+tk+'&from=koukan';fr.title=s.title;fr.allow='autoplay';fr.style.cssText='border:0;width:100%;height:100%;display:block';
@@ -160,14 +180,14 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
     single={box:box,frame:fr,onmsg:onmsg,onkey:onkey,focus:document.activeElement};
     return true;
   }
-  $('#pp').onclick=function(){if(cur<0)return;if(au.paused)au.play().catch(function(){});else au.pause();};
+  $('#pp').onclick=function(){if(cur<0)return;tryStop();if(au.paused)au.play().catch(function(){});else au.pause();};
   au.onplay=au.onpause=function(){$('#pp').textContent=au.paused?'▶':'⏸';render();};
   au.ontimeupdate=function(){if(au.duration)$('#seek').value=Math.round(au.currentTime/au.duration*1000);};
   $('#seek').oninput=function(){if(au.duration)au.currentTime=this.value/1000*au.duration;};
   au.onended=function(){$('#pp').textContent='▶';render();};
   au.onerror=function(){if(cur>=0){notice('この曲の音声がまだありません。');render();}};
-  window.addEventListener('pagehide',function(){au.pause();});
-  document.addEventListener('visibilitychange',function(){if(document.hidden)au.pause();});
+  window.addEventListener('pagehide',function(){au.pause();tryStop();});
+  document.addEventListener('visibilitychange',function(){if(document.hidden){au.pause();tryStop();}});
   render();
   if(targetIndex>=0){
     requestAnimationFrame(function(){
