@@ -258,7 +258,9 @@
   function pick() {
     var pool = THEMES.filter(function (t) { return (t.when !== "school_day" || schoolDay()) && M.done.indexOf(t.id) < 0; });
     if (pool.length < 3) { M.done = []; save(); pool = THEMES.filter(function (t) { return t.when !== "school_day" || schoolDay(); }); }
-    pool = pool.slice().sort(function () { return Math.random() - 0.5; }).slice(0, 3);
+    pool = pool.slice().sort(function () { return Math.random() - 0.5; });
+    var own = pool.filter(function (t) { return !t.x; })[0]; if (own) pool = [own].concat(pool.filter(function (t) { return t !== own; }));   // 12/31：元からの話題が残っている間は、3つのうち1つを、必ずそこから出す
+    pool = pool.slice(0, 3);
     say("pick_q", function () {
       var o = pool.map(function (t) { return {t: t.name, go: function () { runTheme(t, 0); }}; });
       o.push({t: "おまかせ", go: function () { say("pick_any", function () { setTimeout(function () { runTheme(pool[0], 0); }, 400); }); }});
