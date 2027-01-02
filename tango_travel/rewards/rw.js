@@ -41,6 +41,7 @@
   ITEMS.song26 = {title: "ほどけた糸", kind: "own", cost: 100};   // 12/26
   ITEMS.song27 = {title: "未来への回路 — Beyond the Circuit", kind: "own", cost: 100};   // 12/31
   ITEMS.song28 = {title: "新しい朝へ — A New Beginning", kind: "own", cost: 100};   // 1/1
+  ITEMS.song30 = {title: "僕の帰る街", kind: "own", cost: 100};   // 1/2
   var PROTO = !window.TT;   // 単語トラベル本体の外（試作ページ）だけ、試作用ポイントを使う
   var PLAY_KEY = PROTO ? "proto_rw_v1" : "tt_rewards_v1";
   var RUN_MS = 3 * 60 * 1000;   // 1回のゲームとみなす時間
