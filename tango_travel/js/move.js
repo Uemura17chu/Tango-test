@@ -258,11 +258,15 @@ const Move = (() => {
   }
 
   /* ---------- 画面 ---------- */
+  // 1/2 上村先生：引っ越しの画面に「移るもの・移らないもの」を出す（移るものを先に）。QRを出す前にも同じものを見せて、たしかめる。
+  const MOVE_LISTS = `<div style="margin-top:10px;padding:10px 12px;border-radius:12px;background:#eaf7ee;font-size:15px;line-height:1.8;text-align:left"><b>⭕ 移るもの</b><br>・覚えた単語と、練習の記録（詳しい日ごとの記録は直近60日分）<br>・旅の進み、スタンプ、ランク<br>・ポイント（コイン）<br>・コインで交換したもの（交換済みの情報）<br>・冬休みミッションの、日ごとの達成と力だめしの結果</div>
+      <div style="margin-top:8px;padding:10px 12px;border-radius:12px;background:#fdecec;font-size:15px;line-height:1.8;text-align:left"><b>❌ 移らないもの</b>（もとの端末に残ります）<br>・英文法トラベルの進み<br>・歴史・地理・公民・数学・理科・漢字など、ほかのトラベルの記録<br>・まだコインにかえていない「星のかけら」（先にコインにかえ、単語トラベルの残高に反映されたことを確かめてね）<br>・レオ・キラとの会話<br>・分かれ道ゲームの記録<br>・ポイント通帳の細かい明細や、一部のゲームの途中の記録<br>・冬休みミッションの、とちゅうの問題（区切りまで終えてから引っ越してね）</div>`;
   function menu() {
     const s = TT.get(), reg = s && s.entryYear;
     show(`<div class="bar"><button class="back" id="mb">← もどる</button><div class="t">📦 引っ越し</div></div>
       <div class="card"><div class="hint" style="font-size:16px;line-height:1.8">ほかの端末（iPad・スマホ）に、単語トラベルの記録をまとめて移します。<br>
-      覚えた単語・旅・ポイント・冬休みミッション・コインで交換したものも一緒に移ります。ネットは使いません。</div>
+      ネットは使いません。できるだけ同じ端末で学習し、必要なときだけ引っ越しをしてください。</div>
+      ${MOVE_LISTS}
       ${reg ? `<button class="btn gold" id="send">この端末から送る（QRを出す）</button>` : ""}
       <button class="btn ${reg ? "gray" : "gold"}" id="recv">この端末で受けとる（QRを写す）</button>
       <div class="hint" style="margin-top:10px">・送ったあとも、この端末の記録は残ります（スマホの記録が消えたときの控えになります）。<br>・両方の端末に記録があるときは、2台分を合わせます（覚えた単語は良いほう、練習の記録とポイントは合計）。何回行き来しても、同じ記録を2回数えません。<br>・2台ともでもらった同じボーナスは、1回分だけ引きます。</div>
@@ -274,7 +278,17 @@ const Move = (() => {
   }
   let out = null;
   const demoStop = () => { show(`<div class="card center"><div class="msg warn">試し用の番号（1851〜1853）の記録は、作りものです。ほかの番号には移せません（引っ越しはできません）。</div><button class="btn" id="dmb">もどる</button></div>`); $("dmb").onclick = menu; return true; };
+  // QRを出す前のたしかめ（ここではまだQRを作らない）。「やめる」を目立たせる。
   function send() {
+    if (TT.isDemo && TT.isDemo()) return demoStop();
+    show(`<div class="bar"><button class="back" id="mb">← もどる</button><div class="t">📦 引っ越しの前に</div></div>
+      <div class="card"><div class="hint" style="font-size:16px;line-height:1.8">引っ越しで移るのは、単語トラベルの記録です。できるだけ同じ端末で学習してください。移らないものもあります。それでも引っ越ししますか？</div>
+      ${MOVE_LISTS}
+      <button class="btn gold" id="mvNo" style="margin-top:12px">やめる（もどる）</button>
+      <button class="btn gray" id="mvYes">引っ越しする（QRを表示）</button></div>`);
+    $("mb").onclick = menu; $("mvNo").onclick = menu; $("mvYes").onclick = sendGo;
+  }
+  function sendGo() {
     if (TT.isDemo && TT.isDemo()) return demoStop();
     if (!window.pako) return show(`<div class="card"><div class="msg ng">引っ越しの準備ができませんでした。ネットにつないで開き直してください。</div><button class="btn" onclick="showHome()">もどる</button></div>`);
     out = makeQR(); if (!out) return showHome();
