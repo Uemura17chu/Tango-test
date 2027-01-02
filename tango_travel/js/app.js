@@ -479,6 +479,15 @@ const isIPad = () => /iPad/.test(navigator.userAgent) || (/Macintosh/.test(navig
 const isIPhone = () => /iPhone/.test(navigator.userAgent);
 // 止めるのはiPadだけ（学校のiPad）。iPhoneのSafariは今までどおり使え、小さい案内だけ出す
 const needIcon = () => isIPad() && !isIcon();
+/* 1/2 上村先生：スマホで使っている人には、開くたびに知らせる（使えなくはしない）。×で閉じても、消えるのはその回だけ。
+   何も保存しない（前の案の tt_phoneNote は読まない・消さない）。学習の記録・成績QR・引っ越しQRには関係しない。 */
+let phoneNoteShut = false;
+const isSmartPhone = () => { try { return isIPhone() || /Android.+Mobile/.test(navigator.userAgent); } catch (e) { return false; } };
+function phoneMoveNote() {
+  if (phoneNoteShut || !isSmartPhone()) return "";
+  return `<div class="card hint" id="phoneNote" style="position:relative;max-width:520px;margin:10px auto;text-align:left;line-height:1.75;padding-right:36px">📱 <b>スマホで使っている人へ</b><br>できるだけ、いつも使っている学校のiPadで学習を続けましょう。<br>引っ越しで<b>移るもの</b>：覚えた単語、旅の進み、ポイント、コインで交換したもの。<br><b>移らないもの</b>：英文法トラベルの進み、歴史・数学などほかのトラベルの記録、まだコインにかえていない「星のかけら」、レオ・キラとの会話、分かれ道ゲームの記録。<br>引っ越しは必要なときだけ。くわしくは「📦 引っ越し」の画面で見られます。<button id="phoneNoteX" aria-label="閉じる" style="position:absolute;top:4px;right:6px;border:0;background:none;font-size:24px;font-weight:900;color:#667;cursor:pointer;padding:4px 8px">×</button></div>`;
+}
+function phoneMoveNoteBind() { const x = $("phoneNoteX"); if (x) x.onclick = () => { phoneNoteShut = true; const n = $("phoneNote"); if (n) n.remove(); }; }
 const phoneHint = () => isIPhone() && !isIcon() ? `<div class="card hint" style="max-width:520px;margin:10px auto;text-align:left">📌 記録を消さないために、Safariの共有ボタン → 「ホーム画面に追加」から開くと安心です。</div>` : "";
 // iPadのSafari（Teamsから開いたときも）では練習に進めない（iPhoneは止めない）。先生の確認用番号の端末だけは進める
 // 2026年12月15日（火）午前3時（日本時間）から、iPadのSafariでは練習に進めない。それまでは「まもなく」のお知らせだけ出す
@@ -1266,6 +1275,7 @@ function showHome(first) {
       <span class="chip" title="${r ? esc(r.name) : "カードなし"}">${r ? `<span class="mini" style="background-image:url(img/cards/card_${r.id}.webp)"></span>` : "カードなし"}</span>
       ${sndBtn()}</div>
     ${Date.now() >= Date.UTC(2026, 11, 13, 21, 0, 0) ? (needIcon() ? iconNoteHTML(false) : phoneHint()) : ""}
+    ${phoneMoveNote()}
     ${lc === "final" ? `<div class="msg warn">🎓 3年間の旅もあと少し。「先生に報告」から最後の報告をしよう。<br>報告がすんだら、自分で記録を消して卒業できます（3月1日からは、開いたときに自動で消えます）。<button class="btn gray" id="gradErase" style="margin-top:8px;width:auto;padding:8px 18px;font-size:16px">記録を消して卒業する</button></div>` : ""}
     <div class="homegrid"><div class="homeL">
     ${sceneHTML(s.city, first ? "jump" : "wave")}
@@ -1300,6 +1310,7 @@ function showHome(first) {
   $("rec").onclick = () => Practice.testFocus() ? Practice.startTest() : Practice.startRecommend();
   $("prac").onclick = () => Practice.menu();
   coinTipBind();
+  phoneMoveNoteBind();
   $("coin").onclick = () => { Play.menu(); try { if (window.TTLock && TTLock.quiet()) TTLock.show(); } catch (e) {} };   // 平日の昼間はお知らせを出す
   $("kadaiTop").onclick = showKadai; if ($("kadaiBig")) $("kadaiBig").onclick = showKadai;
   setTimeout(() => { try { kadaiCheck(); } catch (e) {} }, 400);   // 課題を全部覚えていたら、ボーナス（課題ごとに1回）
