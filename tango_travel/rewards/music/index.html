@@ -198,4 +198,31 @@ body.playing #lyricsPanel{bottom:calc(105px + env(safe-area-inset-bottom,0px));m
     });
   }
 })();
-</script></body></html>
+</script>
+<script>
+/* 2027-01-02 先生用先行試聴。通常の曲一覧にsong29が入ったら自動的に非表示。
+   交換・保存・コイン処理には接続しない。先生確認番号の表示上の判定のみ。 */
+(function(){
+  function syncTeacherSong29(){
+    var panel=document.getElementById('teacherSong29');
+    var allowed=false;
+    try { allowed=!!(window.TT && TT.isTester() && Array.isArray(window.SONGS) &&
+      !SONGS.some(function(s){return s.id==='song29';})); } catch(e){}
+    if(!allowed){if(panel)panel.remove();return;}
+    if(panel)return;
+    var list=document.getElementById('list');if(!list)return;
+    panel=document.createElement('section');panel.id='teacherSong29';
+    panel.setAttribute('aria-label','先生用先行試聴');
+    panel.style.cssText='max-width:900px;margin:0 auto 18px;padding:14px;border:2px solid #ffcf70;border-radius:14px;background:#262a43;text-align:center';
+    var note=document.createElement('p');note.textContent='先生用先行試聴　零度の向こうへ（無料）';
+    note.style.cssText='margin:0 0 10px;font-weight:800;color:#ffcf70';
+    var link=document.createElement('a');link.href='/jukebox/play/?s=147f4014c4bbafcbd2ed2e54759c4b2f';link.target='_blank';link.rel='noopener';
+    link.textContent='▶ 新曲をきく（ジュークボックス）';link.style.cssText='display:inline-block;background:#ffcf70;color:#211a0d;font-weight:800;text-decoration:none;padding:12px 16px;border-radius:12px';
+    panel.appendChild(note);panel.appendChild(link);list.parentNode.insertBefore(panel,list);
+  }
+  syncTeacherSong29();
+  window.addEventListener('pageshow',syncTeacherSong29);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)syncTeacherSong29();});
+})();
+</script>
+</body></html>
