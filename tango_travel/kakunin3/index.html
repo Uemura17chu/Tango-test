@@ -1,0 +1,36 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="たしかめ3"><title>たしかめ3</title><style>body{font-family:-apple-system,"Hiragino Sans",sans-serif;margin:0;padding:16px;background:#f6f7fb;color:#222;font-size:17px;line-height:1.7}
+h1{font-size:20px;margin:0 0 8px}.c{background:#fff;border-radius:14px;padding:14px;margin:12px 0;box-shadow:0 1px 4px #0002}
+button{font-size:19px;padding:14px;border:0;border-radius:12px;background:#3b5bdb;color:#fff;width:100%;margin-top:8px}
+.big{font-size:22px;font-weight:700}.ok{color:#0a7a3b}.ng{color:#c92a2a}small{color:#666}#log{font-size:13px;white-space:pre-wrap;color:#444}</style></head><body><h1>たしかめページ（下の画面）３：設定なし（手順1）</h1>
+<div class="c"><small>先生用です。生徒の記録は読みません・書きません。このページだけの印（kakunin_）を使います。</small></div>
+<div class="c">ホーム画面のアイコンから開いた：<span class="big" id="md"></span><br>このページが開いた時刻：<span id="born"></span><br>前に開いたときの印が残っていた：<b id="had"></b><br>今：かくれている <b id="h"></b>／さわっている <b id="f"></b></div>
+<div class="c"><b>やり方</b><br>1. 下の青いボタンをおす。<br>2. 次の画面で「合図を送る」を3回おす。<br>3. 左上の×（なければ「もどる」）で、ここにもどる。<br>4. 下の「結果」を読む。</div>
+<button id="go">上の画面へ行く</button>
+<div class="c"><b>結果</b><div id="res" class="big">まだです</div><div id="code"></div></div>
+<div class="c"><b>こまかい記録</b><div id="log"></div><button id="clr" style="background:#888">このページの印を消す</button></div>
+<script>
+function hhmmss(){const d=new Date();return d.toTimeString().slice(0,8)}
+function mode(){let s=false;try{s=navigator.standalone===true||matchMedia("(display-mode: standalone)").matches}catch(e){}return s}
+function st(){let h=null,f=null;try{h=document.hidden}catch(e){}try{f=document.hasFocus()}catch(e){}return {h:h,f:f}}
+function yn(b){return b?"はい":"いいえ"}
+
+var born=hhmmss(), L=[], got=0, gotFocus=0, gotHidden=0, left=false, reloaded=false;
+try{ if(sessionStorage.getItem("kakunin3_left")){ reloaded=true; left=true; sessionStorage.removeItem("kakunin3_left"); } }catch(e){}
+var hadMark=false;try{ hadMark=!!localStorage.getItem("kakunin3_first"); if(!hadMark) localStorage.setItem("kakunin3_first", new Date().toLocaleString("ja-JP")); }catch(e){}
+try{ localStorage.setItem("kakunin_markA", String(Date.now())); }catch(e){}
+function log(t){var s=st();L.push(hhmmss()+" "+t+"（かくれ:"+yn(s.h)+" さわり:"+yn(s.f)+"）");if(L.length>60)L.shift();show()}
+function show(){var s=st();document.getElementById("md").textContent=yn(mode());document.getElementById("born").textContent=born;document.getElementById("had").textContent=hadMark?("はい（はじめて開いた日時 "+(localStorage.getItem("kakunin3_first")||"")+"）"):"いいえ（はじめて、または消えた）";
+ document.getElementById("h").textContent=yn(s.h);document.getElementById("f").textContent=yn(s.f);document.getElementById("log").textContent=L.join("\n");
+ var r=document.getElementById("res"),c=document.getElementById("code");
+ if(reloaded&&!got){r.textContent="1枚でした。もどったとき、このページは開き直しになりました（下に残っていなかった）。";r.className="big ok";c.textContent="けっか記号：R-"+(mode()?"A":"S");return}
+ if(!got){r.textContent=left?"合図は、下の画面に届きませんでした。":"まだです";r.className="big";c.textContent=left?"けっか記号：N-"+(mode()?"A":"S"):"";return}
+ r.className="big";r.innerHTML="2枚でした。合図が "+got+" 回、下の画面に届きました。<br>そのとき「さわっている」と答えた：<span class='"+(gotFocus?"ng":"ok")+"'>"+gotFocus+" 回</span><br>そのとき「かくれている」と答えた："+gotHidden+" 回";
+ c.textContent="けっか記号：T"+got+"-F"+gotFocus+"-H"+gotHidden+"-"+(mode()?"A":"S");}
+window.addEventListener("storage",function(e){if(e.key!=="kakunin_ping"||!e.newValue)return;var s=st();got++;if(s.f)gotFocus++;if(s.h)gotHidden++;log("合図が届いた")});
+["focus","blur","pageshow","pagehide"].forEach(function(n){window.addEventListener(n,function(){if(n==="focus"||n==="pageshow"){if(!reloaded&&sessionStorageLeft())left=true}log(n)})});
+function sessionStorageLeft(){try{return !!sessionStorage.getItem("kakunin3_left")}catch(e){return false}}
+document.addEventListener("visibilitychange",function(){log("visibilitychange")});
+document.getElementById("go").onclick=function(){left=true;try{sessionStorage.setItem("kakunin3_left","1")}catch(e){}log("上の画面へ");location.href="/sugaku-travel/kakunin/index.html?from=kakunin3"};
+document.getElementById("clr").onclick=function(){try{["kakunin_markA","kakunin_ping","kakunin3_first"].forEach(function(k){localStorage.removeItem(k)});sessionStorage.removeItem("kakunin3_left")}catch(e){}L=[];got=gotFocus=gotHidden=0;left=false;reloaded=false;show()};
+log("開いた");setInterval(show,500);
+</script></body></html>
