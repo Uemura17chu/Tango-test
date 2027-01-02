@@ -285,7 +285,7 @@ function showRikaSoon(back) {
 }
 // 12/20 上村さん：歴史・地理・公民トラベルの入口。05:54「全部公開して、制作中ですというメッセージに」。公開したら、その教科だけ true にする（true にするまでは「準備中」の窓だけ。中のページには移らない）
 // 12/25 上村先生：ほかのトラベル一覧に数学を追加。押したら準備中、本編へ移らない。
-const SHAKAI_OPEN = {rekishi: true, chiri: true, koumin: true, sugaku: false};
+const SHAKAI_OPEN = {rekishi: true, chiri: true, koumin: true, sugaku: true};
 const SHAKAI = {rekishi: ["🏺", "歴史トラベル", "#8a2a3a", "/rekishi-travel/"], chiri: ["🗺️", "地理トラベル", "#1f6f8b", "/chiri-travel/"], koumin: ["🏛️", "公民トラベル", "#c8661c", "/koumin-travel/"], sugaku: ["📐", "数学トラベル", "#3b5bdb", "/sugaku-travel/"]};
 // 12/25 数学トラベルの事前アンケート。フォーム送信後に自己申告で100ポイント、同じ学習記録では1回だけ。
 const MATH_SURVEY_URL = "https://forms.cloud.microsoft/r/qmab8LDv4W?origin=lprLink";
@@ -316,14 +316,14 @@ function mathSurveyAward() {
 function showMathSurvey(back) {
   const s=TT.get(), claimed=mathSurveyClaimed(s), opened=mathSurveyWasOpened(s);
   const o=overlay(`<div class="h1" style="font-size:22px">📐 数学トラベル</div>
-    <p style="font-size:17px;font-weight:800">🚧 準備中です</p>
+    ${SHAKAI_OPEN.sugaku ? `<a class="btn" id="mathOpen" href="/sugaku-travel/" style="display:block;text-align:center;text-decoration:none;background:#3b5bdb;font-size:19px">📐 数学トラベルを開く</a>` : `<p style="font-size:17px;font-weight:800">🚧 準備中です</p>`}
     <p>中学校の数学を中心に、小学校から大学までの数学が物語でつながる旅です。みんなの意見を聞かせてね。</p>
     <p style="font-weight:800;color:#8b5611">アンケートに回答してくれた人に100ポイントプレゼント！（1回限り）</p>
     <a class="btn" id="mathSurveyForm" href="${MATH_SURVEY_URL}" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none;background:#3b5bdb">アンケートに答える</a>
     <p class="hint">フォームを送信したら、この画面へ戻って「回答しました」を押してね。</p>
     <button class="btn gold" id="mathSurveyClaim" ${claimed||!opened?"disabled":""}>${claimed?"100ポイント受け取り済み":"回答しました（100ポイント受け取る）"}</button>
     <p class="hint" id="mathSurveyMsg" role="status"></p>
-    ${TT.isTester() ? `<a class="btn" href="/sugaku-travel/" style="display:block;text-align:center;text-decoration:none;background:#3b5bdb">先生用の枠を開く</a>` : ""}
+    ${TT.isTester() && !SHAKAI_OPEN.sugaku ? `<a class="btn" href="/sugaku-travel/" style="display:block;text-align:center;text-decoration:none;background:#3b5bdb">先生用の枠を開く</a>` : ""}
     <button class="btn gray" id="mathSurveyBack">もどる</button>`);
   const close=popClose(o,back), claim=o.querySelector("#mathSurveyClaim"), msg=o.querySelector("#mathSurveyMsg");
   o.querySelector("#mathSurveyForm").onclick=()=>{
@@ -342,7 +342,8 @@ function showMathSurvey(back) {
 }
 
 function showShakai(k, back) {
-  if (k === "sugaku") return showMathSurvey(back);
+  // 1/2 上村先生：公開したら、アンケートの画面は全部とばして、すぐ数学トラベルを開く（公開前＝SHAKAI_OPEN.sugaku が false の間は、今までどおりアンケートの画面）。
+  if (k === "sugaku" && !SHAKAI_OPEN.sugaku) return showMathSurvey(back);
   const t = SHAKAI[k];
   if (SHAKAI_OPEN[k]) { location.href = t[3]; return; }
   const o = overlay(`<div class="h1" style="font-size:22px">${t[0]} ${t[1]}</div>
@@ -887,7 +888,7 @@ function applyGrammarPoints() {
 }
 // 記録を消すとき（卒業・新学期の消去・引っ越しの消去）は、英文法トラベルの受けとり待ちもいっしょに捨てる
 // 12/19 dot さんの指摘：記録を消したら、理科トラベルの受けとり待ち（tt_rika_log）もいっしょに捨てる。消したあと同じ番号で登録し直しても、前に受けとったポイントが二重に入らないように
-(function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} try { localStorage.removeItem("tt_rika_log"); } catch (e) {} ["tt_rekishi_log", "tt_chiri_log", "tt_koumin_log", "tt_kanji_log"].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} }); return r; }; })();
+(function () { const ca = TT.clearAll; TT.clearAll = function () { const r = ca.apply(this, arguments); try { localStorage.removeItem("tt_gram_log"); } catch (e) {} try { localStorage.removeItem("tt_rika_log"); } catch (e) {} ["tt_rekishi_log", "tt_chiri_log", "tt_koumin_log", "tt_kanji_log", "tt_sugaku_log"].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} }); sugakuDropPending(); sugakuGenBump(); return r; }; })();
 // 2つの画面を同時に開いていても記録が消えないように（core.js は変えない）。そろえられたら true
 /* ---------- 理科トラベルのポイント受けとり（2026-12-19 上村先生） ----------
    理科トラベル（/rika-travel/、同じ uemura17chu.github.io）は、localStorage "tt_rika_log" に
@@ -920,11 +921,28 @@ function applyRikaPoints() {
    {w: "入学年-番号", q: 通し番号, b: ポイント} を足すだけ。ここで、理科と同じやり方で1回だけポイント通帳に入れる。
    受けとった所は s.rekishi／s.chiri／s.koumin（{w, done}）。成績QR・引っ越しQRには入らない（決まった項目だけを使うため）。 */
 const SHAKAI_LOGS = [["rekishi", "tt_rekishi_log", "歴史トラベル"], ["chiri", "tt_chiri_log", "地理トラベル"], ["koumin", "tt_koumin_log", "公民トラベル"],
-  ["kanji", "tt_kanji_log", "漢字トラベル"]];   // 12/22 上村先生：漢字トラベルのコインもつなぐ（同じやり方。受けとった所は s.kanji）
+  ["kanji", "tt_kanji_log", "漢字トラベル"],
+  ["sugaku", "tt_sugaku_log", "数学トラベル"]];   // 1/2 数学トラベルのコインもつなぐ（歴史・地理・公民と同じやり方。受けとった所は s.sugaku）
+// 12/22 上村先生：漢字トラベルのコインもつなぐ（同じやり方。受けとった所は s.kanji）
 function shakaiLog(k) { try { const x = JSON.parse(localStorage.getItem(k)); return Array.isArray(x) ? x : []; } catch (e) { return []; } }
-function shakaiDropIfNoRecord() { try { if (localStorage.getItem("tangoTravel_v1") == null) SHAKAI_LOGS.forEach(([, k]) => localStorage.removeItem(k)); } catch (e) {} }
+/* 1/2 数学：記録を消した・登録し直した（同じ番号でも）ときに変わる目じるし。数学トラベルの古い画面は、開いたときの目じるしとちがうと止まる。
+   学習の記録・成績QR・引っ越しQRには入らない（localStorage "tt_sugaku_gen" だけ）。 */
+function sugakuDropPending() { try { const SUGAKU_EK = "tt_sugaku_e:", ks = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.indexOf(SUGAKU_EK) === 0) ks.push(k); } ks.forEach(k => localStorage.removeItem(k)); } catch (e) {} }
+// この画面にもどってきたとき：たまっている数学の分を足す（applyShakaiPoints は、同じ分を2回足さない）。
+try { window.addEventListener("focus", () => { try { applyShakaiPoints(); } catch (x) {} }); document.addEventListener("visibilitychange", () => { if (!document.hidden) { try { applyShakaiPoints(); } catch (x) {} } }); } catch (e) {}
+function sugakuGenBump() { try { localStorage.setItem("tt_sugaku_gen", Date.now().toString(36) + Math.random().toString(36).slice(2, 8)); } catch (e) {} }
+function shakaiDropIfNoRecord() { try { if (localStorage.getItem("tangoTravel_v1") == null) { SHAKAI_LOGS.forEach(([, k]) => localStorage.removeItem(k)); sugakuDropPending(); sugakuGenBump(); } } catch (e) {} }
 function applyShakaiPoints() {
+  // 数学（1/2）：はじめに「世代」と「記録の中身」を1回ずつ読んでおく。そのあと ttResync でメモリを合わせ、もう一度読んで同じかをたしかめる。
+  // ちがえば、読んでいる間にほかの画面が書きかえたということなので、数学の分は今回は足さない（次の見なおしで足す）。
+  let raw0 = null, sgGen = "0", sgAny = false, sgOk = true;
+  // 数学の分を足すのは「今さわっている画面」だけ（1/2 上村先生「一つの画面だけでやる」）。うしろにかくれた画面・さわっていない画面は、数学の分を足さない。
+  // 記録を消す・登録し直すのも、今さわっている画面でしか起こらないので、「足す」と「消す」が別々の画面で同時に重なることがなくなる。
+  // 足さなかった分はキーに残っているので、その画面にもどったとき（下の focus／visibilitychange）か、次に開いたときに足す。
+  try { if (document.hidden || (document.hasFocus && !document.hasFocus())) sgOk = false; } catch (x) {}
+  try { sgGen = localStorage.getItem("tt_sugaku_gen") || "0"; raw0 = localStorage.getItem("tangoTravel_v1"); } catch (x) { sgOk = false; }
   if (!ttResync()) return 0;
+  try { if (localStorage.getItem("tangoTravel_v1") !== raw0 || (localStorage.getItem("tt_sugaku_gen") || "0") !== sgGen) sgOk = false; } catch (x) { sgOk = false; }
   const s = TT.get(), who = rikaWho(s); if (!who) return 0;
   const keep = {points: s.points, book: s.book ? s.book.slice() : s.book, b0: s.book && s.book[0] ? Object.assign({}, s.book[0]) : null};
   SHAKAI_LOGS.forEach(([id]) => { keep[id] = s[id]; });
@@ -936,19 +954,56 @@ function applyShakaiPoints() {
     // 漢字：1件ごとに「その記録が送った合計（c）」と記録の目じるし（r）がある。同じ分が2つのタブから2回届いても、
     // 「今まで受けとった合計（cs[r]）より大きい分」だけを足すので、1回しか入らない（12/22 dot さんの指摘）。
     const cs = Object.assign({}, r0.cs || {});
+    // 数学（1/2）：正解・読み終わりの記録には「どの話のどの問題か」の目じるし（k）がつく。同じ k は、この番号では1回しか足さない
+    // （2つの画面から同じ分が2回届いても、1回だけ）。星のかけらの交換には k がないので、今までどおり通し番号だけで見る。
+    const ks = Object.assign({}, r0.ks || {});
     shakaiLog(key).forEach(e => { const q = +(e && e.q); let b = Math.floor(+(e && e.b)); if (e && e.w === who && q > r0.done && b >= 1 && b <= 2000) {
       if (id === "kanji" && typeof e.r === "string" && e.r && isFinite(+e.c) && +e.c > 0) { const c = Math.floor(+e.c), was = +cs[e.r] || 0; b = Math.max(0, Math.min(b, c - was)); if (c > was) cs[e.r] = c; }
+      if (id === "sugaku" && typeof e.k === "string" && e.k && e.k.length <= 24) { if (ks[e.k]) b = 0; else ks[e.k] = 1; }
       sum += b; if (q > top) top = q; if (id !== "kanji" && shakaiPastStar(e)) past += b; } });
     if (top === (+r0.done || 0)) return;
-    changed = true; s[id] = id === "kanji" ? {w: who, done: top, cs} : {w: who, done: top};
+    changed = true; s[id] = id === "kanji" ? {w: who, done: top, cs} : id === "sugaku" ? {w: who, done: top, ks} : {w: who, done: top};
     if (sum > 0) {
       total += sum; s.points += sum;
       const b = s.book && s.book[0];
       if (b && b.d === d && b.t === title) { b.n += sum; b.b = s.points; } else { (s.book = s.book || []).unshift({d, t: title, n: sum, b: s.points}); if (s.book.length > 300) s.book.length = 300; }
     }
   });
+  // 数学（1/2）：1件＝1つのキー（tt_sugaku_e:入学年-番号:目じるし）で届く分。通し番号は使わず、目じるし（k）だけで「1回だけ」を決める。
+  try {
+    const SUGAKU_K = /^(q:[0-9]{1,3}:[0-9]{1,3}|r:[0-9]{1,3}|s:[0-9]{1,3}:[A-Za-z0-9]{1,8})$/;
+    // 世代（gen）：記録を消す・登録し直すたびに変わる。はじめに読んだ世代（sgGen）のキーだけを読む。ほかの世代のキーは、読まないし、消さない
+    // （ここで消すと、この画面の世代が古かったとき、新しい登録の正しいキーを消してしまう。キーを消すのは、記録を消したときだけ）。
+    if (!sgOk) throw 0;
+    const all = "tt_sugaku_e:" + who + ":";
+    const pre = all + sgGen + ":", r0 = s.sugaku && s.sugaku.w === who ? s.sugaku : {w: who, done: 0};
+    const ks = Object.assign({}, r0.ks || {}); let sum = 0, any = false;
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i); if (!key || key.indexOf(pre) !== 0) continue;
+      const k = key.slice(pre.length); let e = null; try { e = JSON.parse(localStorage.getItem(key)); } catch (x) {}
+      const b = Math.floor(+(e && e.b));
+      if (!SUGAKU_K.test(k) || !e || e.w !== who || e.k !== k || e.g !== sgGen || !(b >= 1 && b <= 2000)) continue;
+      if (!ks[k]) { ks[k] = 1; sum += b; any = true; }
+    }
+    if (any) {
+      sgAny = true;
+      changed = true; s.sugaku = {w: who, done: +r0.done || 0, ks};
+      total += sum; s.points += sum;
+      const b = s.book && s.book[0];
+      if (b && b.d === d && b.t === "数学トラベル") { b.n += sum; b.b = s.points; } else { (s.book = s.book || []).unshift({d, t: "数学トラベル", n: sum, b: s.points}); if (s.book.length > 300) s.book.length = 300; }
+    }
+  } catch (x) {}
   if (!changed) return 0;
+  // 数学の分を足したときだけ：保存の直前に、もう一度たしかめる。足し始めたあとで、ほかの画面が記録を消した・登録し直した（世代が変わった）・
+  // 記録を書きかえた、のどれかなら、この画面の古い中身は保存しない（もどして、やめる。キーは残っているので、次の見なおしで正しく入る）。
+  if (sgAny) {
+    let same = false; try { same = !document.hidden && !(document.hasFocus && !document.hasFocus()) && (localStorage.getItem("tt_sugaku_gen") || "0") === sgGen && localStorage.getItem("tangoTravel_v1") === raw0; } catch (x) {}   // 保存の直前にも「今さわっている画面か」を見る（第10版）
+    if (!same) { s.points = keep.points; s.book = keep.book; if (keep.b0 && s.book && s.book[0]) Object.assign(s.book[0], keep.b0); SHAKAI_LOGS.forEach(([id]) => { s[id] = keep[id]; }); try { ttResync(); } catch (x) {} return 0; }
+  }
   if (!TT.save()) { s.points = keep.points; s.book = keep.book; if (keep.b0 && s.book && s.book[0]) Object.assign(s.book[0], keep.b0); SHAKAI_LOGS.forEach(([id]) => { s[id] = keep[id]; }); return 0; }
+  // 数学のキーは、受けとったあとも消さない。開いたままの古い画面が古い記録を保存して、受けとった分（ポイントと ks）が消えても、
+  // キーが残っているので、次に見なおしたとき（ほかの画面の保存を知らせる storage でも）「ks に無い分」だけをもう一度足せる。
+  // ks にある分は足さないので、何回見なおしても合計は同じ。キーを消すのは、記録を消したとき（sugakuDropPending）だけ。
   if (past > 0) { try { shakaiPastNotice(past); } catch (e) {} }   // 保存できたときだけ。お知らせは表示だけ（ポイントは上で1回だけ足した）
   return total;
 }
@@ -968,7 +1023,7 @@ function shakaiPastNotice(n) {
     <button class="btn" id="shkOk">OK</button>`);
   o.querySelector("#shkOk").onclick = () => o.remove();
 }
-window.addEventListener("storage", e => { if (e.key === "tangoTravel_v1" || e.key === null || SHAKAI_LOGS.some(([, k]) => k === e.key)) { try { applyShakaiPoints(); } catch (x) {} } });
+window.addEventListener("storage", e => { if (e.key === "tangoTravel_v1" || e.key === null || SHAKAI_LOGS.some(([, k]) => k === e.key) || (e.key && e.key.indexOf("tt_sugaku_e:") === 0)) { try { applyShakaiPoints(); } catch (x) {} } });
 window.addEventListener("pageshow", () => { try { applyShakaiPoints(); } catch (e) {} });
 window.addEventListener("focus", () => { try { applyShakaiPoints(); } catch (e) {} });
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { try { applyShakaiPoints(); } catch (e) {} } });
